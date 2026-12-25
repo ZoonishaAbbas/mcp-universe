@@ -470,7 +470,7 @@ footer { border-top-color: rgba(167, 139, 250, .20); }
             <option>AUTH_REQUIRED</option>
             <option>PROTOCOL_ERROR</option>
             <option>CONNECTION_FAILED</option>
-            <option>NOT_TESTED</option>
+            <option>STDIO</option>
             <option>TIMEOUT</option>
         </select>
         <input id="min_security" type="number" min="0" max="100" placeholder="Minimum security">
@@ -536,7 +536,9 @@ function renderFindings(server) {
 }
 
 function renderServer(server) {
-    const status = String(server.protocol_status || 'NOT_TESTED').toUpperCase();
+    const status = String(
+    server.protocol_status_display || server.protocol_status || 'NOT_TESTED'
+).toUpperCase();
     const website = safeUrl(server.website) || safeUrl(server.repository);
     const categories = (server.categories || []).map(c =>
         `<span class="tag">${esc(c)}</span>`
@@ -636,6 +638,15 @@ async function search() {
     const response = await fetch('/api/servers?' + params);
     if (!response.ok) throw new Error('Server search failed.');
     const data = await response.json();
+
+const selectedStatus = el('status').value.trim().toUpperCase();
+
+if (selectedStatus === 'STDIO') {
+    data.items = data.items.filter(server =>
+        String(server.transport_type || '').toUpperCase() === 'STDIO'
+    );
+    data.total = data.items.length;
+}
 
     el('count').textContent = `${Number(data.total).toLocaleString()} matches · Showing ${data.items.length}`;
     el('results').innerHTML = data.items.map(renderServer).join('') ||
