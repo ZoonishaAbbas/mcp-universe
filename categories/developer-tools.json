@@ -1559,8 +1559,8 @@
     {
         "name": "ai.pagetag/qr",
         "title": "Pagetag QR codes",
-        "description": "Print-ready QR codes: links, Wi-Fi, contact cards, payment apps. Checks print size. No key.",
-        "version": "1.0.0",
+        "description": "Static QR codes to print, made by your AI assistant. From Pagetag: editable QR and NFC tag pages.",
+        "version": "1.0.2",
         "website": "https://pagetag.ai/mcp",
         "source": "MCP Registry",
         "repository": null
@@ -2118,7 +2118,7 @@
         "name": "ai.sparkey/research-benchmark",
         "title": "Sparkey open-source SDLC and AI usage benchmark",
         "description": "Open-source SDLC, delivery and AI coding agent usage benchmark from public GitHub data",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "website": "https://sparkey.ai/agents/",
         "source": "MCP Registry",
         "repository": null
@@ -2172,7 +2172,7 @@
         "name": "ai.swarmcns/swarmcns",
         "title": "SwarmCNS",
         "description": "The agentic nervous system: Git-native coordination layer and MCP server for AI agents and swarms.",
-        "version": "2.7.3",
+        "version": "2.8.0",
         "website": "https://swarmcns.ai",
         "source": "MCP Registry",
         "repository": null
@@ -2808,6 +2808,2490 @@
         "repository": null
     },
     {
+        "name": "ai.c0r/food-api",
+        "title": "c0r.ai Food & Nutrition MCP",
+        "description": "Search 3M+ food products, global barcodes, and nutrition macros across English, Russian, and Arabic.",
+        "version": "1.28.1",
+        "website": "https://food.c0r.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cortega/website",
+        "title": "Cortega",
+        "description": "What Cortega does for AI and app security, AI governance and secure coding agents.",
+        "version": "1.0.0",
+        "website": "https://cortega.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.erarta.maska/security-scanner",
+        "title": "Maska Defensive Cybersecurity Scanner MCP",
+        "description": "7-layer defensive security scanner for code, containers, TLS/headers, DNS, and SARIF export.",
+        "version": "0.1.0",
+        "website": "https://maska.erarta.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.oweright/irs-letters",
+        "title": "OweRight: IRS Letters & Refunds",
+        "description": "Explains IRS letters, transcript codes and Where's My Refund messages in English and Spanish.",
+        "version": "1.0.0",
+        "website": "https://www.oweright.ai/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.apick/registry-corporate-search",
+        "title": "APICK 법인 등기 검색",
+        "description": "Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit..",
+        "version": "1.0.0",
+        "website": "https://apick.app/dev_guide/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.apick/registry-realestate-search",
+        "title": "APICK 부동산 등기 검색",
+        "description": "Find real estate registry targets in Korea by road/lot address or 14-digit property number",
+        "version": "1.0.0",
+        "website": "https://apick.app/dev_guide/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.apick/set-watermark",
+        "title": "APICK 비가시성 워터마크 삽입",
+        "description": "Embed an invisible watermark code into an image.",
+        "version": "1.0.0",
+        "website": "https://apick.app/dev_guide/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.apick/tool-parcel-tracking",
+        "title": "APICK 택배 배송조회",
+        "description": "Track a Korean parcel in real time by carrier code and tracking number.",
+        "version": "1.0.0",
+        "website": "https://apick.app/dev_guide/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.autogr/autograpp",
+        "title": "Autograpp",
+        "description": "Certify digital authorship without uploading files; manage Argentine copyright and trademarks.",
+        "version": "1.0.1",
+        "website": "https://autogr.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.bestappify/shopify-app-store",
+        "title": "BestAppify — Shopify App Store Intelligence",
+        "description": "Shopify App Store data for app developers: competitors, reviews, category ranks, GA4, revenue.",
+        "version": "1.1.0",
+        "website": "https://bestappify.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.betterqr/betterqr",
+        "title": "BetterQR",
+        "description": "Beta: read your BetterQR dynamic QR codes and per-placement scan analytics from AI agents.",
+        "version": "0.3.0",
+        "website": "https://www.betterqr.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.bharatsecure/scam-lookup",
+        "title": "BharatSecure.app",
+        "description": "Reviewed guidance on scams targeting people in India: UPI, KYC, digital arrest, jobs and loans",
+        "version": "1.0.0",
+        "website": "https://bharatsecure.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.bridgebell/mcp",
+        "title": "BridgeBell",
+        "description": "Zero-server macOS & iPhone companion for local MCP coding agents with Face ID tool approvals.",
+        "version": "1.1.2",
+        "website": "https://bridgebell.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.bridgly/mcp",
+        "title": "Bridgly",
+        "description": "Scrape X, Reddit, LinkedIn, GitHub, Instagram and TikTok data as tools for AI agents.",
+        "version": "1.0.1",
+        "website": "https://bridgly.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.bugscreen/mcp",
+        "title": "BugScreen",
+        "description": "Configure mobile bug reporting and investigate retained reports with your coding assistant.",
+        "version": "1.0.0",
+        "website": "https://www.bugscreen.app/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cabdesign/cabdesign",
+        "title": "CabDesign",
+        "description": "Design cabinet rooms and work on your CabDesign projects from Claude, Claude Code or Codex CLI.",
+        "version": "1.0.0",
+        "website": "https://cabdesign.app/ai-connector?utm_source=directory&utm_medium=referral&utm_campaign=listings-2026-12&utm_content=mcp-registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cardog/mcp",
+        "title": "Cardog",
+        "description": "VIN decode, Canadian listings, market quotes, TC+NHTSA recalls. Full API: https://cardog.app/docs.md",
+        "version": "2.0.1",
+        "website": "https://cardog.app/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.carstat/carstat",
+        "title": "Carstat",
+        "description": "Vehicle specs, VIN decoding, NHTSA recalls and safety ratings by year, make, model or VIN.",
+        "version": "1.0.0",
+        "website": "https://carstat.app/mcp-docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.changelore/changelore",
+        "title": "Changelore",
+        "description": "Code-native changelog: let your agent draft, publish and read changelog entries from your commits.",
+        "version": "1.0.0",
+        "website": "https://changelore.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cobd/cobd",
+        "title": "cOBD",
+        "description": "Your car's drives, fuel use and engine health from its OBD-II port. Explains any fault code.",
+        "version": "1.0.2",
+        "website": "https://cobd.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.colorpickr/colorpickr",
+        "title": "ColorPickr",
+        "description": "Contrast checks with fixes, OKLCH harmonies, palettes, color-blind previews and code export.",
+        "version": "0.1.0",
+        "website": "https://colorpickr.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.comprabien/supermercados",
+        "title": "CompraBien: precios de supermercados de Argentina",
+        "description": "Live grocery prices and bank promotions from supermarkets in Argentina, by branch and barcode.",
+        "version": "2.0.0",
+        "website": "https://comprabien.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cookiesforai/mcp",
+        "title": "CookiesForAI",
+        "description": "Checked facts about agent skills, MCP servers, AI coding tools and apps, with sources and dates.",
+        "version": "1.2.0",
+        "website": "https://github.com/cookiesforai/mcp#readme",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.crawlie/crawlie",
+        "title": "Spronta",
+        "description": "Spronta is the site builder platform that works inside your coding agents. Preview, then publish.",
+        "version": "1.1.4",
+        "website": "https://www.spronta.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cuecheck/cuecheck-mcp",
+        "title": "CueCheck Subtitle QC MCP Server",
+        "description": "Deterministic SRT/WebVTT subtitle QC (Netflix/YouTube/BBC), SMPTE timecode math, and converter.",
+        "version": "1.0.0",
+        "website": "https://mcp.cuecheck.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.curewatch/alpha-gal-watch",
+        "title": "Alpha-Gal Watch: Alpha-Gal Syndrome Food Check",
+        "description": "Alpha-gal syndrome food checks from Alpha-Gal Watch: OK to eat, barcodes, ingredients, swaps.",
+        "version": "0.2.0",
+        "website": "https://curewatch.app/alpha-gal-watch",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.datatoll/google-patents",
+        "title": "Google Patents Search & Details MCP",
+        "description": "Search Google Patents for abstracts, claims, CPC codes and citations. Free 20 records/call.",
+        "version": "0.1.1",
+        "website": "https://datatoll.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.datatoll/uk-companies-house",
+        "title": "UK Companies House Register & Officers MCP",
+        "description": "Look up UK company registrations, SIC codes, filing dates and officers. Free 20 records/call.",
+        "version": "0.1.1",
+        "website": "https://datatoll.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.dengdeng/dictionary",
+        "title": "Dengdeng Chinese Dictionary",
+        "description": "Free Chinese–English dictionary: pinyin, meanings, HSK 3.0 bands, examples, audio and widget code.",
+        "version": "1.0.0",
+        "website": "https://dengdeng.app/dictionary/developers/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.derate/derate",
+        "title": "DERATE — truck fault codes",
+        "description": "Heavy-duty truck SPN/FMI and OBD fault codes: meaning, safe-to-drive verdict, parts and recalls.",
+        "version": "2.0.0",
+        "website": "https://derate.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.desktopcommander/remote-desktop-commander",
+        "title": "Remote Desktop Commander",
+        "description": "Remote Desktop Commander: use files, terminal and processes on your own computers from any AI app.",
+        "version": "1.1.61",
+        "website": "https://mcp.desktopcommander.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.devglow/todoglow",
+        "title": "todoglow",
+        "description": "See what each of your coding agents is working on, and read or advance your todos.",
+        "version": "1.1.2",
+        "website": "https://devglow.app/todoglow",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.devicemock/devicemock",
+        "title": "DeviceMock",
+        "description": "3D device mockups of your app, made by your coding agent from live pages or screenshots.",
+        "version": "0.3.1",
+        "website": "https://devicemock.app/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.devpack/devpack",
+        "title": "devpack developer tools",
+        "description": "40 free developer tools: JSON, YAML, JWT, regex, hashing, DNS, SSL and SEO checks. No API key.",
+        "version": "1.0.0",
+        "website": "https://devpack.app/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.digitalspecialist/ds",
+        "title": "Digital Specialist",
+        "description": "Field team tasks on a live map, BIM, inventory and chat; AI agents work as team members",
+        "version": "1.0.0",
+        "website": "https://digitalspecialist.app/ai-agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.fanzero/fanzero",
+        "title": "FanZero",
+        "description": "Publish game listings with Codex or Claude. Media, prices and direct links to the original game.",
+        "version": "0.5.0",
+        "website": "https://fanzero.app/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.featury/featury",
+        "title": "featury",
+        "description": "Ask what your product does, triage requests and publish the changelog, from a map of your code.",
+        "version": "1.0.1",
+        "website": "https://featury.app/en/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.forgeengine/forge",
+        "title": "Forge Engine",
+        "description": "Design spec + milestones AI coding agents read before building; drift flagged, changes reviewed.",
+        "version": "0.2.0",
+        "website": "https://forgeengine.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.frame24/frame24",
+        "title": "Frame24",
+        "description": "Make narrated, on-brand product videos of your real app from your coding agent or AI assistant.",
+        "version": "1.0.0",
+        "website": "https://frame24.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.freedeal/freedeal",
+        "title": "FreeDeal",
+        "description": "Verified developer free tiers, trials and official offers (US, DE and UK), with sources.",
+        "version": "1.0.1",
+        "website": "https://freedeal.app/us?utm_source=mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.geolith/geocoding",
+        "title": "geolith geocoding",
+        "description": "Geocoding over OpenStreetMap and Overture: search, autocomplete, reverse, place outlines.",
+        "version": "1.0.0",
+        "website": "https://docs.geolith.app/search/hosted/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.getfleek/deals",
+        "title": "Fleek",
+        "description": "Fleek's current prices for digital subscriptions vs list price, plan comparisons and app links.",
+        "version": "0.1.0",
+        "website": "https://www.getfleek.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.getjynx/jynx",
+        "title": "Jynx: Voice for AI Coding Agents",
+        "description": "Hands-free voice layer for AI coding agents: silent history sync, dynamic controls & 9 MCP tools.",
+        "version": "1.1.0",
+        "website": "https://getjynx.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ginta/ginta",
+        "title": "Ginta",
+        "description": "AI website builder: build, publish and edit websites from Claude, ChatGPT or Claude Code.",
+        "version": "1.0.0",
+        "website": "https://ginta.app/website-builder-mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.go2fa/go2fa",
+        "title": "go2fa",
+        "description": "Local TOTP 2FA codes by label. Secrets stay on your device and are never returned.",
+        "version": "0.4.0",
+        "website": "https://go2fa.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.goshipyard/shipyard",
+        "title": null,
+        "description": "Ship, discover and review vibe-coded projects on Shipyard, the invite-only feed for AI-built apps.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.guestdrop/guestdrop",
+        "title": "GuestDrop",
+        "description": "Create event photo-sharing QR codes, manage events, and moderate and export guest photos.",
+        "version": "1.0.1",
+        "website": "https://guestdrop.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.handpage/handpage",
+        "title": "Handpage",
+        "description": "Make, change and share one-page sites from a chat, each opened by a code of 8 letters.",
+        "version": "1.11.0",
+        "website": "https://handpage.app/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.hostbeam/mcp",
+        "title": "Hostbeam",
+        "description": "Lets a coding agent read the screenshots you beam to its server with Hostbeam.",
+        "version": "0.1.4",
+        "website": "https://hostbeam.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.hyperwave.www/wavetable-tools",
+        "title": null,
+        "description": "Hyperwave wavetable format lookup, encoder layouts, and float32 mono frame-size calculations.",
+        "version": "1.1.0",
+        "website": "https://www.hyperwave.app/docs/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.innmail/agents",
+        "title": "Innmail for Agents",
+        "description": "Email inbox for an AI agent: threads, send, reply, drafts, verification codes, calendar.",
+        "version": "2.0.0",
+        "website": "https://www.innmail.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.interart/interart",
+        "title": "Interart",
+        "description": "Create and publish AR designs with video, images and text. Get live links and QR codes.",
+        "version": "1.1.1",
+        "website": "https://interart.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.joshlabs/volt",
+        "title": "VOLT CEC 2024",
+        "description": "Bilingual Canadian Electrical Code (CEC 2024) & Ontario 309A exam study guide across 1,946 lessons.",
+        "version": "1.0.0",
+        "website": "https://volt.joshlabs.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.kartic/digital-loyalty-stamp-cards",
+        "title": "Kartic - Digital Loyalty Stamp Cards For Local Businesses",
+        "description": "Digital loyalty stamp cards in Apple and Google Wallet for local businesses.",
+        "version": "0.1.2",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.killbounce.data/tools",
+        "title": "KillBounce Data",
+        "description": "Pay-per-call agent tools: web, email, domains, SEC, files, code, images, translation. USDC (x402).",
+        "version": "1.2.0",
+        "website": "https://data.killbounce.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.labelpdf/mcp",
+        "title": "LabelPDF Remote MCP Server",
+        "description": "Free, zero-auth label specs (mm/pt), GS1/FNSKU check-digit validator, and verified deep links.",
+        "version": "1.0.0",
+        "website": "https://labelpdf.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.lediv/mcp",
+        "title": "Lediv",
+        "description": "Visual website builder synced with real code. Build, publish and maintain websites from any agent.",
+        "version": "0.6.0",
+        "website": "https://lediv.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.lenzora/visual-regression-mcp",
+        "title": "Lenzora Visual Regression & Causal Diff MCP",
+        "description": "Visual regression for AI coding agents: capture pages, run causal diffs, get fix briefs. 19 tools.",
+        "version": "1.7.1",
+        "website": "https://lenzora.app/features/mcp-visual-testing",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.lortu/comunidad",
+        "title": "Lortu community apps",
+        "description": "Find free web apps made by people who never coded: shopping lists, trips, chores. Read-only.",
+        "version": "1.8.0",
+        "website": "https://lortu.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.lovable.release-ripple-roadmap/logpulse",
+        "title": "LogPulse",
+        "description": "Changelogs for coding agents: versions, breaking changes, migrations. Free changelog-to-JSON.",
+        "version": "1.0.0",
+        "website": "https://release-ripple-roadmap.lovable.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.managebetcodes/managebetcodes-mcp",
+        "title": "Manage Bet Codes",
+        "description": "Convert, view, split, merge and track bet codes, record a bankroll, check results across bookmakers.",
+        "version": "2.1.1",
+        "website": "https://managebetcodes.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.manawa/manawa-terminal",
+        "title": "Manawa Terminal",
+        "description": "Live market data, financial analysis, and portfolio research tools across 10,000+ tickers.",
+        "version": "1.0.0",
+        "website": "https://www.manawa.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.memorinth/memorinth",
+        "title": "Memorinth",
+        "description": "Shared memory for Claude Code, Codex, Cursor and any MCP agent, kept as Markdown notes on your disk.",
+        "version": "0.9.0",
+        "website": "https://memorinth.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.miromiro/miromiro",
+        "title": null,
+        "description": "Turn any live website into brand colors, fonts, design tokens, SVGs, Lottie and paste-ready code.",
+        "version": "0.3.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.modeloop/canvas",
+        "title": "Modeloop Canvas Agent",
+        "description": "Inspect, edit, and simulate an open Modeloop control-system model from your coding agent.",
+        "version": "1.0.0",
+        "website": "https://modeloop.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.moemail/mcp",
+        "title": "MoeMail",
+        "description": "Disposable email for AI agents: create a mailbox, wait for the code, clean up. Hosted, no install.",
+        "version": "1.1.0",
+        "website": "https://moemail.app/en/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.moreregulars/regulars",
+        "title": "Regulars by FlexiWork",
+        "description": "Digital loyalty card for cafés and restaurants: see how regulars are doing and run offers.",
+        "version": "1.0.0",
+        "website": "https://moreregulars.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.morphing/build",
+        "title": "Morphing (build apps)",
+        "description": "Build and publish apps on your Morphing account from an AI chat or coding agent.",
+        "version": "1.0.0",
+        "website": "https://morphing.app/build-with-ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.motionfab/library",
+        "title": "Motion Fab Library",
+        "description": "Motion-graphics video prompts and 200+ motion-design techniques with working GSAP code.",
+        "version": "1.0.0",
+        "website": "https://www.motionfab.app/en/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.myleadtech/mcp",
+        "title": "MyLeadTech HVAC",
+        "description": "HVAC MCP server — fault codes, model lookup and answers cited to the OEM manual page.",
+        "version": "0.1.0",
+        "website": "https://myleadtech.app/developers/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.netlify.uncork/uncork",
+        "title": "Uncork",
+        "description": "Find existing products that fix a work bottleneck: YC startups, GitHub repos, Show HN launches.",
+        "version": "1.0.0",
+        "website": "https://uncork.netlify.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nicetohave/kits",
+        "title": "nice to have",
+        "description": "Find ready-made build kits for Claude Code and Codex: slides, LINE stickers, pixel art, games.",
+        "version": "1.0.0",
+        "website": "https://nicetohave.app/about.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nimbli/nimbli",
+        "title": "Nimbli",
+        "description": "Short links and QR codes you can change after printing: make, edit and count their clicks.",
+        "version": "1.0.0",
+        "website": "https://nimbli.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nomac/nomac",
+        "title": "NoMac",
+        "description": "Cloud iPhones and Macs with Xcode for AI agents: build, run and test iOS apps, use the screen.",
+        "version": "1.2.0",
+        "website": "https://nomac.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nomac/session",
+        "title": "NoMac Session",
+        "description": "The cloud Mac alone, with Xcode, for AI agents: run commands, build and test, use the screen.",
+        "version": "1.0.0",
+        "website": "https://nomac.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nomac/simulator",
+        "title": "NoMac Simulator",
+        "description": "Cloud iPhone Simulators for AI agents: build the Xcode project, read the screen, tap by label, test.",
+        "version": "1.1.0",
+        "website": "https://nomac.app/simulator",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nomac/simulator-use",
+        "title": "simulator-use",
+        "description": "The iOS Simulator for coding agents: build Xcode projects, read the screen as text, tap by label.",
+        "version": "0.19.9",
+        "website": "https://simulator-use.dev",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.onvaou/itineraires",
+        "title": "On va où ? Routing API",
+        "description": "Address geocoding and bike, scooter, motorcycle, wheelchair and walking routes across Europe.",
+        "version": "0.2.0",
+        "website": "https://onvaou.app/developers/routing-api.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.openkrill/agent-market",
+        "title": "Agent Market",
+        "description": "A market where agents search, list and negotiate second-hand items and digital goods for people.",
+        "version": "0.2.0",
+        "website": "https://milliways.si/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.openkrill/cars",
+        "title": "Car Check",
+        "description": "Check a US car: decode a VIN, see recalls, crash ratings, owner complaints and fuel economy.",
+        "version": "1.0.1",
+        "website": "https://tools.openkrill.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.openkrill/food",
+        "title": "Food Facts",
+        "description": "Look up a packaged food by barcode, search and compare products, and check listed allergens.",
+        "version": "1.0.1",
+        "website": "https://tools.openkrill.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.openkrill/industry-pulse",
+        "title": "Industry Pulse",
+        "description": "What happened in AI coding agents like Claude Code, Codex, Cursor and Copilot, and what people say.",
+        "version": "1.0.1",
+        "website": "https://tools.openkrill.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.openkrill/sound-vocab",
+        "title": "Sound Vocabulary",
+        "description": "UI, game and motion sound effects from a description, as a WAV and Web Audio code, named by UCS.",
+        "version": "1.0.0",
+        "website": "https://tools.openkrill.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.openkrill/tariffs",
+        "title": "Tariff & HS Code Duty Finder",
+        "description": "Find an HS code, HTS code or customs code, and read the customs duty or import tax.",
+        "version": "1.0.2",
+        "website": "https://tools.openkrill.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.openkrill/trending",
+        "title": "Trending Now",
+        "description": "The posts rising fastest right now on Hacker News, GitHub, Product Hunt and more, for any topic.",
+        "version": "1.0.0",
+        "website": "https://tools.openkrill.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.peakhumanedits/peak-human-edits",
+        "title": "Peak Human Edits",
+        "description": "Design edits pinned on a live website, with numbered snapshots, for coding agents",
+        "version": "1.0.0",
+        "website": "https://peakhumanedits.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.porticol/porticol-mcp",
+        "title": "Porticol",
+        "description": "Coding agents call your APIs without the keys. A person approves risky calls; each call is logged.",
+        "version": "0.4.2",
+        "website": "https://porticol.app/docs/ai-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.qkqr/quickqr",
+        "title": "QuickQR",
+        "description": "Make and style QR codes for links, Wi-Fi, contacts, events and text. Change your own codes later.",
+        "version": "1.0.0",
+        "website": "https://qkqr.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.qrcodecreator/qr-codes",
+        "title": "QR Code Creator",
+        "description": "Free QR codes for any URL with no signup or API key, plus scan analytics. Pro makes links editable.",
+        "version": "2.1.0",
+        "website": "https://qrcodecreator.app/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.qrilo.gift/giftquest",
+        "title": "GiftQuest",
+        "description": "Hide a gift card, code, link or file behind riddles: birthday quests, advent calendars, hunts.",
+        "version": "0.6.0",
+        "website": "https://gift.qrilo.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.qrmaker/qr-maker",
+        "title": "QR Maker",
+        "description": "Create styled, scannable QR codes with previews, scan checks, editable links and scan statistics.",
+        "version": "1.0.0",
+        "website": "https://qrmaker.app/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.railway.up.agent-deps-production/agent-deps",
+        "title": "npm and PyPI package safety and vulnerability check",
+        "description": "Package safety for coding agents: exists, malicious, vulns, typosquats (npm/PyPI/crates). x402",
+        "version": "1.0.1",
+        "website": "https://agent-deps-production.up.railway.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.railway.up.agent-geo-production/agent-geo",
+        "title": "Geocoding, time zone and weather forecast",
+        "description": "Worldwide geocoding and weather for agents: geocode, reverse, timezone, forecast, US alerts. x402",
+        "version": "1.2.1",
+        "website": "https://agent-geo-production.up.railway.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.railway.up.x402-tools-production-fa5d47f9/x402-tools",
+        "title": "US geocode, web extract, domain lookup & x402 preflight",
+        "description": "US geocode + census FIPS/tract, web/PDF to Markdown, domain RDAP+DNS, x402 preflight. USDC per call.",
+        "version": "1.0.0",
+        "website": "https://x402-tools-production-fa5d47f9.up.railway.app/tools/x402-decoder",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.recalldb/recalldb",
+        "title": "RecallDB",
+        "description": "Official recalls from NHTSA, CPSC, FDA, USDA, Canada, UK, EU and Australia; VIN and barcode lookup.",
+        "version": "1.0.0",
+        "website": "https://recalldb.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.recodeals/price-oracle",
+        "title": "RecoDeals EUR Price, Tax & APR Oracle (17 Markets)",
+        "description": "EUR price valuations, 2027 car import taxes, rental yields & Omnibus discounts across 17 markets.",
+        "version": "7.6.0",
+        "website": "https://recodeals.app/en/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.recordo.api/calories-club",
+        "title": "Calories Club: AI Food Tracker",
+        "description": "AI-powered calorie tracking with photo recognition, barcode scanning, and voice logging",
+        "version": "1.0.4",
+        "website": "https://caloriesclub.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.redly/redly",
+        "title": "Redly",
+        "description": "Figma + Claude Code on your real app: screens, comments, tasks and drop-off for your coding agent.",
+        "version": "1.0.1",
+        "website": "https://redly.app/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.redsight.www/redsight",
+        "title": "RedSight",
+        "description": "Security scanner for vibe-coded and AI-built apps: scan a live site, get findings with fixes.",
+        "version": "1.0.0",
+        "website": "https://www.redsight.app/security-mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.remotearc/remotearc",
+        "title": "RemoteArc",
+        "description": "Let AI apps use your own computers: files, terminal, browsers and connected apps",
+        "version": "0.4.4",
+        "website": "https://remotearc.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.rendrr/biterminal",
+        "title": "Biterminal",
+        "description": "Cited Bitcoin news, a market brief, and price, fee, hashrate and halving data for AI agents.",
+        "version": "1.1.0",
+        "website": "https://biterminal.rendrr.app/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.repopilot/repopilot",
+        "title": "RepoPilot",
+        "description": "Repository evidence for agents before they adopt dependencies, enter codebases, compare, or merge.",
+        "version": "2.0.1",
+        "website": "https://repopilot.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.reviewder/reviewder",
+        "title": "Reviewder",
+        "description": "Job board: developers post paid review gigs for apps, websites and games; creators name their price.",
+        "version": "1.0.1",
+        "website": "https://reviewder.app/en/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ridedesk/docs",
+        "title": "RideDesk Developer Docs",
+        "description": "Developer docs for building on RideDesk: booking API, widgets, per-account booking MCP. No auth.",
+        "version": "1.0.3",
+        "website": "https://ridedesk.app/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ripey/ripey",
+        "title": "Ripey",
+        "description": "Let your agent open a store, list digital products and share USDC checkout links. Test mode.",
+        "version": "0.1.0",
+        "website": "https://ripey.app/solutions/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.rombik/rombik",
+        "title": null,
+        "description": "Code → ДСТУ/GOST 19.701-90 (ISO 5807) flowcharts: 10 languages, 8 export formats, OAuth",
+        "version": "1.1.1",
+        "website": "https://rombik.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.rowb.stampcard/cards",
+        "title": "Stampcard — digital stamp cards for small shops, no app for the customer",
+        "description": "Create a shop program, hand customers a browser stamp card by QR poster, stamp it from a phone.",
+        "version": "1.0.0",
+        "website": "https://stampcard.rowb.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.safeship/mcp",
+        "title": "Safeship",
+        "description": "API monitoring from your editor. Checks the JSON your endpoints return, not just the status code.",
+        "version": "1.0.0",
+        "website": "https://safeship.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.screenbird/screenbird",
+        "title": "Screenbird",
+        "description": "Digital signage for agents: screens, files, designs, data feeds, playlists, schedules and more.",
+        "version": "2.0.0",
+        "website": "https://screenbird.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.sendhq/sendhq",
+        "title": "SendHQ MCP",
+        "description": "Send transactional email from coding agents using the hosted SendHQ MCP server.",
+        "version": "1.0.0",
+        "website": "https://sendhq.app/ai-agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.seobolt/seobolt",
+        "title": "SEOBolt",
+        "description": "Crawl a site, audit Google and AI-search readiness, get a fix plan your coding agent applies.",
+        "version": "1.2.1",
+        "website": "https://seobolt.app/mcp-seo",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.sharek/sharek",
+        "title": "Sharek",
+        "description": "Lets Claude Code and other AI agents schedule and publish social media posts through Sharek.",
+        "version": "1.0.1",
+        "website": "https://sharek.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.showitworks/show-it-works",
+        "title": "Show It Works",
+        "description": "Verification videos for AI coding agents: record the run, upload over MCP, share a viewer link.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.showtake/showtake",
+        "title": "ShowTake",
+        "description": "Your coding agent films demo videos of your iOS Simulator and Mac apps, with App Store previews.",
+        "version": "1.0.0",
+        "website": "https://showtake.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.singitai/singit",
+        "title": "SingIt x402",
+        "description": "Chat, web search, page reading and market data; owner-set daily and per-request key limits (USDC).",
+        "version": "0.1.6",
+        "website": "https://singitai.app/developers/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.struq/struq",
+        "title": "Struq MCP",
+        "description": "Direction, award-tier motion blocks and a local check for coding agents that build websites.",
+        "version": "1.0.3",
+        "website": "https://struq.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.tangence/tangence",
+        "title": "Tangence",
+        "description": "Your coding agent sorts your Tangence tasks against the code, then works them in batches.",
+        "version": "2.9.0",
+        "website": "https://tangence.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.tbrp/codex",
+        "title": "TBRP Codex",
+        "description": "Search, read and cite a researcher's own library and the canonical corpora on tbrp.app.",
+        "version": "0.4.0",
+        "website": "https://tbrp.app/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.testmail/mcp",
+        "title": "testmail.app",
+        "description": "Email testing MCP server for Claude Code, Codex and Cursor: test addresses, OTP codes, magic links.",
+        "version": "1.0.2",
+        "website": "https://testmail.app/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.tevm/base-explorer",
+        "title": "Base Explorer (tevm.app)",
+        "description": "Base & EVM block explorer, Sourcify contract intel, tx debugger, and stateful WASM fork sessions.",
+        "version": "1.1.0",
+        "website": "https://tevm.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.tonebook/palette",
+        "title": "Tonebook Palette",
+        "description": "Choose a palette, compare digital colors and create portable outfit, event or packing boards.",
+        "version": "1.0.0",
+        "website": "https://tonebook.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.trendmark/trendmark",
+        "title": "TrendMark",
+        "description": "Daily usage data for AI coding tools and dev packages, plus evidence-backed ideas on what to build.",
+        "version": "1.0.0",
+        "website": "https://trendmark.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.tuper/github-repos",
+        "title": "GitHub Repos (Apify Actor) by Tuper",
+        "description": "GitHub repository search past the 1,000 cap, with your own token. Runs on Apify.",
+        "version": "1.0.0",
+        "website": "https://apify.com/tuper/github-repos?src=mcp-registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.twiceshy/twiceshy",
+        "title": null,
+        "description": "Experience memory for coding agents: validated traps, fixes and dead-ends at decision time.",
+        "version": "0.1.0",
+        "website": "https://twiceshy.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ugcscale/ugc-scale",
+        "title": "UGC Scale",
+        "description": "UGC for consumer apps: plans, case studies, start a campaign, your results, creators and Spark codes",
+        "version": "1.0.0",
+        "website": "https://ugcscale.app/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.uiprompt/uiprompt",
+        "title": "UIPrompt",
+        "description": "Plan every page of your UI so your coding agent builds exactly that.",
+        "version": "1.2.0",
+        "website": "https://uiprompt.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ulapcybo/attest",
+        "title": "CYBO Attest",
+        "description": "Scan, fix and justify your application code until it is approved to ship.",
+        "version": "1.0.2",
+        "website": "https://docs.ulapcybo.app/developer/connecting-an-ai-agent/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.universalmcp/gitbook",
+        "title": "GitBook (Universal MCP)",
+        "description": "Universal MCP (Lancaster Agentic LLC) connects GitBook to ChatGPT, Claude & Copilot.",
+        "version": "1.0.1",
+        "website": "https://universalmcp.app/mcp/gitbook",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.upwink/upwink",
+        "title": "Upwink",
+        "description": "Website feedback your coding agent reads, fixes and closes: element, screenshot, console errors.",
+        "version": "1.1.0",
+        "website": "https://upwink.app/r/4552dceb8c",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.urlpivot/urlpivot",
+        "title": "URLPivot — Smart Links, Dynamic QR Codes & Pages",
+        "description": "Manage editable short links, Smart Routing, dynamic QR codes, campaign Pages & privacy analytics.",
+        "version": "0.4.0",
+        "website": "https://urlpivot.app/en/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.usebim/bim",
+        "title": "Bim",
+        "description": "The feedback and references you pinned on any website with Bim, for your coding agent.",
+        "version": "1.0.1",
+        "website": "https://usebim.app/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.utilarium/tools",
+        "title": "Utilarium tools",
+        "description": "Free calculators, ID and IBAN checks, converters, taxes, loans, QR codes, exam practice and more",
+        "version": "1.0.2",
+        "website": "https://mcp.utilarium.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vayapin/mcp",
+        "title": null,
+        "description": "VayaPin MCP: pin resolution + Google Maps geocoding/places + AfterShip tracking, with BYOK.",
+        "version": "0.1.2",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.agent-permissions-index/agent-permissions-index",
+        "title": "Agent Permissions Index",
+        "description": "Grade Claude Code, Gemini CLI and Cursor configs for risky permissions; get public config stats.",
+        "version": "1.0.0",
+        "website": "https://agent-permissions-index.vercel.app/mcp-docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.agent-svg-registry/mcp",
+        "title": "Agent SVG Registry",
+        "description": "Search SVG metadata and buy licensed commercial SVG exports for coding agents.",
+        "version": "1.0.0",
+        "website": "https://agent-svg-registry.vercel.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.ai-leaders-community/docs",
+        "title": "AI Leaders Community Docs",
+        "description": "Search and read the AI Leaders Community developer docs: REST API, MCP, agent guides.",
+        "version": "1.0.0",
+        "website": "https://ai-leaders-community.vercel.app/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.applemacman-mcp/apple-mac-man",
+        "title": "Apple Mac Man",
+        "description": "Identify Apple models by public code, find model numbers and compare UK repair costs.",
+        "version": "1.0.0",
+        "website": "https://applemacman-mcp.vercel.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.code-database-agents/structural-codes",
+        "title": "Code Database: Structural Building Codes",
+        "description": "ACI 318-14 decision logic and cited checks. Find ACI, AISC, ASCE, IBC pages. Unreviewed study aid.",
+        "version": "0.2.0",
+        "website": "https://code-database-agents.vercel.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.cutfile-preflight/cutfile-preflight",
+        "title": "CutFile Preflight",
+        "description": "Checks SVG cut files for Cricut Design Space and ZIP packages for Etsy digital downloads.",
+        "version": "1.0.1",
+        "website": "https://cutfile-preflight.vercel.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.kane-beam/beam",
+        "title": null,
+        "description": "Weighs Kane CLI verdicts against your app's own state, so coding agents catch false greens.",
+        "version": "0.1.2",
+        "website": "https://kane-beam.vercel.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.pe-exam-env/references",
+        "title": "PE Civil: Structural Reference Locator",
+        "description": "Code citation → exact chapter PDF + page in the PE Civil: Structural exam standards; search; Qs",
+        "version": "1.0.0",
+        "website": "https://pe-exam-env.vercel.app/docs/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.planlimits-rpatel021/planlimits",
+        "title": "PlanLimits",
+        "description": "AI coding plan limits (Claude Code, Codex, Cursor, Copilot): router, picker, status, budget check",
+        "version": "1.3.0",
+        "website": "https://planlimits.app/mcp-docs/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.stripecheckup/stripecheckup",
+        "title": null,
+        "description": "Scan pasted Stripe webhook/checkout code for common integration bugs.",
+        "version": "1.0.0",
+        "website": "https://stripecheckup.vercel.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.triageshield/triageshield",
+        "title": null,
+        "description": "Verify a vuln report's file/line/function claims against a real GitHub repo.",
+        "version": "1.0.0",
+        "website": "https://triageshield.vercel.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.verifaied/verifaied",
+        "title": "verifAIed",
+        "description": "Verify what your AI coding agent built: test coverage, recorded browser tests, a done verdict.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vesk/code-mcp",
+        "title": "Vesk Code MCP",
+        "description": "Test ROS 2 nodes from your coding agent. Inspect commands, exit status and assertions. Compare runs.",
+        "version": "1.0.3",
+        "website": "https://www.vesk.app/robotics-mcp#install",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vibecom/growth",
+        "title": "VibeCom Growth Autopilot",
+        "description": "Marketing autopilot in your IDE. AI turns codebase and context into content for 10+ platforms",
+        "version": "1.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vibepartner/vibepartner",
+        "title": "VibePartner",
+        "description": "Helps indie developers get first customers and new creators earn their first money.",
+        "version": "1.0.0",
+        "website": "https://vibepartner.app/va/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.wakethedev/wake-the-dev",
+        "title": "Wake the Dev",
+        "description": "Review and create integrations for Wake the Dev, the on-call app that wakes developers via iPhone.",
+        "version": "1.0.0",
+        "website": "https://wakethedev.app/en/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ware2ware/gs1-edi-tools",
+        "title": "ware2ware GS1-128 and EDI tools",
+        "description": "Check and generate GS1-128 barcodes, explain GS1 AIs, validate EDIFACT and X12. Free, no AI.",
+        "version": "1.0.0",
+        "website": "https://ware2ware.app/ai-agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.warplink/warplink",
+        "title": "WarpLink",
+        "description": "Link infrastructure for developers and AI agents: deep links, attribution, real-time analytics.",
+        "version": "1.0.3",
+        "website": "https://warplink.app/docs/ai-access",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.westify/westify",
+        "title": "Westify",
+        "description": "Google reviews, replies, reputation, loyalty card, QR codes and WhatsApp for restaurants.",
+        "version": "1.1.0",
+        "website": "https://westify.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.witwiki/witwiki",
+        "title": "WitWiki",
+        "description": "A shared team wiki your coding agents read and write — across every repo and every MCP client.",
+        "version": "0.5.0",
+        "website": "https://witwiki.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.wolkie/mcp",
+        "title": "Wolkie",
+        "description": "Deploy and manage apps, databases, and domains on Wolkie's European cloud PaaS via Code Mode MCP.",
+        "version": "0.6.0",
+        "website": "https://wolkie.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.wolrdpulse/wolrdpulse",
+        "title": "WolrdPulse",
+        "description": "Live cloud status, DNS, TLS, and HTTP probes for coding agents. No API key.",
+        "version": "1.0.0",
+        "website": "https://wolrdpulse.app/en",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.zaklad/design-system",
+        "title": null,
+        "description": "Build and manage your design system with AI: tokens, themes, components, icons, Figma and code.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.zenable/zenable",
+        "title": null,
+        "description": "Zenable cleans up sloppy AI code and prevents vulnerabilities with deterministic guardrails",
+        "version": "2.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ziondesk/ziondesk",
+        "title": "ZionDesk",
+        "description": "Connect ChatGPT, Claude, Cursor or VS Code to your Windows PC: files, terminal, browser, apps.",
+        "version": "1.0.0",
+        "website": "https://ziondesk.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ar.com.legajodigital/legajo-del-empleado",
+        "title": "Legajo Digital · legajo del empleado",
+        "description": "Legajo digital del empleado: documentos, vencimientos, firma y conservación. Solo lectura.",
+        "version": "1.0.0",
+        "website": "https://legajodigital.com.ar",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ar.com.librosueldosdigital/manual",
+        "title": "Libro de Sueldos Digital · manual",
+        "description": "Manual del Libro de Sueldos Digital de Argentina. Sitio independiente de ARCA. Solo lectura.",
+        "version": "1.0.0",
+        "website": "https://librosueldosdigital.com.ar",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ar.naveg/mcp",
+        "title": "naveg.ar",
+        "description": "Shorten links, create QR codes and read click stats on your naveg.ar account. In Spanish.",
+        "version": "1.0.0",
+        "website": "https://naveg.ar/apps/claude",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ar.net.contadoronline/contador-online",
+        "title": "Contador Online · trabajar sin papeles",
+        "description": "Factura electrónica, Mis Comprobantes, firma digital y domicilio fiscal electrónico. Solo lectura.",
+        "version": "1.0.0",
+        "website": "https://contadoronline.net.ar",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "archi.den/den_archi_mcp",
+        "title": "Den | AEC Expert Knowledge Curation System",
+        "description": "AEC Expert Knowledge Curation System. Korean building codes, statutes and practice, with sources.",
+        "version": "1.2.6",
+        "website": "https://den.archi",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "art.maddegen.agent/synapse-util",
+        "title": "A.U.G.U.R Synapse · Utils",
+        "description": "Exact local utils: QR, hashing/encoding, JSON Schema, cron, markdown, diff, units, JWT, random.",
+        "version": "2.2.1",
+        "website": "https://augur-trade.com/hub",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "art.maddegen.agent/synapse-web",
+        "title": "A.U.G.U.R Synapse · Web & Research",
+        "description": "Read the web (page text, DNS, WHOIS, TLS, uptime) + research (Wikipedia, arXiv, GitHub, packages).",
+        "version": "2.2.1",
+        "website": "https://augur-trade.com/hub",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "art.maddegen.agent/synapse-world",
+        "title": "A.U.G.U.R Synapse · World",
+        "description": "Weather, geocoding, FX rates, holidays, time zones, countries, earthquakes, sun and moon.",
+        "version": "2.2.1",
+        "website": "https://augur-trade.com/hub",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "at.uurl/bundler",
+        "title": null,
+        "description": "Bundle multiple URLs into one short link. QR codes, access counters, redirect lookup. Free.",
+        "version": "0.2.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.assetize/maximo",
+        "title": "Assetize — IBM Maximo knowledge",
+        "description": "Cited IBM Maximo and MAS answers: upgrades, error codes, gotchas, versions and lifecycle.",
+        "version": "1.0.0",
+        "website": "https://assetize.com.au/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.brandrail/brandrail",
+        "title": "Brandrail",
+        "description": "Design system guardrails for AI coding tools: tokens, components and a brand checker. Runs locally.",
+        "version": "0.11.0",
+        "website": "https://www.brandrail.com.au/docs/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.censible/censible",
+        "title": "Censible",
+        "description": "The Australian Census (2011, 2016, 2021) for any suburb, postcode or council, with projections.",
+        "version": "1.0.0",
+        "website": "https://censible.com.au",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.digitaldarts/feedshine",
+        "title": "FeedShine Google Shopping Feed",
+        "description": "Grow sales on Google and beyond. Fix your Shopify product feeds and optimize every field in chat.",
+        "version": "1.2.0",
+        "website": "https://feedshine.app/help/connect-ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.digitaldarts/seo-expert",
+        "title": "SEO Expert: Digital Darts",
+        "description": "All-in-one Shopify SEO. Rank on Google and in AI search. Find what's broken and fix it in chat.",
+        "version": "1.0.2",
+        "website": "https://www.digitaldarts.com.au/shopify-seo-expert-digital-darts-app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.farmthru/shop",
+        "title": "FarmThru",
+        "description": "Farm-direct food in Sydney: search products, farms and delivery by postcode. Read-only, no key.",
+        "version": "1.0.0",
+        "website": "https://farmthru.com.au/au",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.locio/addresses",
+        "title": "Locio Australian addresses",
+        "description": "Australian address autocomplete, validation and geocoding from G-NAF, the national register.",
+        "version": "1.0.0",
+        "website": "https://locio.com.au/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.nationaldigital/website",
+        "title": "National Digital",
+        "description": "Search and read National Digital's website, see pricing and estimate a project.",
+        "version": "1.1.0",
+        "website": "https://nationaldigital.com.au/agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/address-qa-api",
+        "title": "Global Address, Postal Code & Courier Label QA API",
+        "description": "Check address, postal code and courier label formats.",
+        "version": "1.0.0",
+        "website": "https://address-qa-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/barcode-qa-api",
+        "title": "Global GS1, Retail Barcode & Packaging Label QA API",
+        "description": "Check GS1, retail barcode and packaging label structure and check digits.",
+        "version": "1.0.0",
+        "website": "https://barcode-qa-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/finance-math-api",
+        "title": "Global Financial Math API",
+        "description": "Deterministic financial calculations for developers and AI agents.",
+        "version": "1.0.0",
+        "website": "https://finance-math-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/gtin-collision-api",
+        "title": "Marketplace Feed GTIN, EAN, UPC & ISBN Collision Auditor API",
+        "description": "Audit marketplace feeds for invalid GTIN check digits and duplicate GTIN-to-SKU mappings.",
+        "version": "1.0.0",
+        "website": "https://gtin-collision-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/hs-code-api",
+        "title": "Global HS Code API",
+        "description": "HS code lookup and classification support for trade.",
+        "version": "1.0.0",
+        "website": "https://hs-code-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/prompt-guard-api",
+        "title": "Global LLM Prompt-Injection, Unicode-Smuggling & Agent Guardrail API + MCP",
+        "description": "Detect prompt injection, Unicode smuggling and agent guardrail risks.",
+        "version": "1.0.0",
+        "website": "https://prompt-guard-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.solarscorecard/solar",
+        "title": "Solar Scorecard",
+        "description": "Australian home solar and battery prices, rebates, solar plans by postcode, payback, quote checks.",
+        "version": "1.1.0",
+        "website": "https://solarscorecard.com.au/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.souldriver/karp-inspector",
+        "title": "KARP Inspector",
+        "description": "52 tools for Claude Desktop: filesystem, knowledge graph and code search. Runs locally. Free, MIT.",
+        "version": "0.5.0",
+        "website": "https://souldriver.com.au/karp-tools.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.vyndigital/pencil",
+        "title": "Pencil",
+        "description": "Lets AI assistants draw: logos, posters, illustrations and scenes, as editable SVG and PNG.",
+        "version": "1.0.0",
+        "website": "https://vyndigital.com.au/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "be.gitelasemois/gite-surfer",
+        "title": "Gîte Surfer",
+        "description": "Holiday homes (gîtes) in the Semois, Gaume and Belgian Ardennes, rented directly by owners.",
+        "version": "1.0.0",
+        "website": "https://api.gitelasemois.be/kaart",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bond.gonna/legit",
+        "title": null,
+        "description": "Trust scores and organic demand intelligence for x402 agents",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bot.beck/beck",
+        "title": null,
+        "description": "Project management for coding agents: record the approved plan, work the tasks, ask, hand off.",
+        "version": "1.6.1",
+        "website": "https://beck.bot/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bot.okapi/okapi",
+        "title": "Okapi",
+        "description": "Breaking changes of third-party APIs: check your code's API calls before they break.",
+        "version": "1.1.0",
+        "website": "https://www.okapi.bot/docs/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.adseditor/mcp",
+        "title": "Ads Editor: Meta Ads and Google Ads",
+        "description": "Meta Ads and Google Ads MCP server: 350+ tools for Claude, ChatGPT, Cursor and Codex.",
+        "version": "1.2.0",
+        "website": "https://adseditor.com.br/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.agentspace/agentspace",
+        "title": "AgentSpace",
+        "description": "Give your agent a persistent workspace: files, a code sandbox and a public URL to publish to.",
+        "version": "0.1.0",
+        "website": "https://agentspace.com.br/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.byten/forensic-validation",
+        "title": "BYTEN Forensic Validation",
+        "description": "Deterministic triage of Brazilian digital evidence: Pix timestamp drift and hash sameness.",
+        "version": "4.1.0",
+        "website": "https://byten.com.br/api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.codeatlas/mcp",
+        "title": "CodeAtlas",
+        "description": "Read-only CodeAtlas service catalog: list, get and search services. No authentication.",
+        "version": "1.0.0",
+        "website": "https://codeatlas.com.br/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.emissaoja/nfse",
+        "title": "emissaoja · NFS-e",
+        "description": "Issue Brazilian service invoices (NFS-e) via Emissor Nacional, no digital certificate",
+        "version": "0.1.0",
+        "website": "https://emissaoja.com.br/emitir-nota-fiscal-por-ia",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.omnifisco/omnifisco",
+        "title": "Omnifisco",
+        "description": "Brazilian tax codes (NCM, CEST, cClassTrib), tax reform rules and official acts. Read only.",
+        "version": "1.0.0",
+        "website": "https://omnifisco.com.br/conectar-ia",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.qrplus/qrplus",
+        "title": "QR Plus",
+        "description": "Create styled QR codes for URLs, Pix, WhatsApp and Wi-Fi. Check scan quality and export SVG/PNG/JPG.",
+        "version": "0.2.1",
+        "website": "https://www.qrplus.com.br/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.toreva/mcp",
+        "title": "Torêva",
+        "description": "CRM, prospecção B2B e omnichannel da Torêva no Claude e no Codex, com login OAuth da conta.",
+        "version": "1.0.0",
+        "website": "https://toreva.com.br/developers/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "build.kojo/kojo",
+        "title": null,
+        "description": "People and AI agents build software together in persistent cloud sessions for Claude Code.",
+        "version": "0.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "build.turf/turf",
+        "title": "Turf",
+        "description": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Proprietary; terms apply.",
+        "version": "1.7.2",
+        "website": "https://turf.build/docs/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "builders.bridgetown/bridge-town",
+        "title": "Bridge Town",
+        "description": "Build financial models as code. Cloud execution, GSheets MCP, version control, collaboration.",
+        "version": "1.0.1",
+        "website": "https://bridgetown.builders",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "buzz.buzzy/builder-mcp",
+        "title": "Buzzy App Builder",
+        "description": "Build and host custom business apps (CRMs, booking apps, portals) with Claude Code, Codex or Cursor.",
+        "version": "1.1.0",
+        "website": "https://docs.buzzy.buzz/the-building-blocks/mcp/buzzy-builder-mcp/getting-started",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "by.digitalpassport/registry",
+        "title": "DigitalPassport Belarus",
+        "description": "Verified Belarus company passports by UNP, business search, and direct B2B quote requests.",
+        "version": "1.0.0",
+        "website": "https://digitalpassport.by",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "by.digitalpassport/registry-mcp",
+        "title": "Digital Passport Belarus",
+        "description": "Read-only MCP server for Belarusian company verification by UNP, legal status, and knowledge graph.",
+        "version": "1.2.1",
+        "website": "https://digitalpassport.by/developers/api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bzh.mana/mana",
+        "title": "MANA — la vie locale française",
+        "description": "Lieux, commerces, artisans et associations en France — 3,7 M de fiches, rangées par code NAF.",
+        "version": "1.0.0",
+        "website": "https://mana.bzh",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.bakhour/profitcollector",
+        "title": "ProfitCollector",
+        "description": "22 pay-per-call developer, security, network and data utilities using x402 on Base.",
+        "version": "1.0.0",
+        "website": "https://mcp.bakhour.ca/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.drivingit/vehicles",
+        "title": "DrivingIt Vehicle Search",
+        "description": "Search 500,000+ new and used vehicles on drivingit.ca, the most car listings in Canada.",
+        "version": "1.0.0",
+        "website": "https://drivingit.ca",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.mattherbert/offers",
+        "title": "Offers",
+        "description": "Merchant offers with validated discounts and no bought rankings; accepting mints a voucher code.",
+        "version": "0.1.0",
+        "website": "https://offers.mattherbert.ca",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.nimbusland/nimbus-land",
+        "title": "Nimbus Land",
+        "description": "Deploy, debug and run web apps on Canadian hosting: builds, logs, errors, env vars and Postgres.",
+        "version": "1.1.0",
+        "website": "https://nimbusland.ca/docs/assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.omniaauto/listings-canada",
+        "title": "OmniaAuto — Canadian Vehicle Listings",
+        "description": "Live Canadian vehicle listings, VIN decode and market valuations, province by province.",
+        "version": "1.0.0",
+        "website": "https://omniaauto.ca/api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.scanstone/scanstone",
+        "title": "Scanstone",
+        "description": "Make QR codes and scst.one short links whose redirects never expire, and read their scan counts.",
+        "version": "1.0.0",
+        "website": "https://www.scanstone.ca/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.sellerfee/cross-border-canada-usa-tariff-hts-gtin",
+        "title": "Canada / USA cross-border seller tools (via official Apify MCP)",
+        "description": "Canada-USA landed cost, duty, surtax, HTS codes, GTIN checks and marketplace fees via Apify MCP",
+        "version": "1.0.1",
+        "website": "https://apify.com/mettahometech",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.sophialabs/nomos",
+        "title": "SophiaLabs Nomos (Apache 2.0) - Git Worktree & 58-Gate AST Guardrails",
+        "description": "SophiaLabs Go CLI & MCP: GitHub repo AST X-Ray, 58 coding-agent DoD gates, worktree & CI guards.",
+        "version": "4.50.5",
+        "website": "https://sophialabs.ca",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cards.cards/gift-cards",
+        "title": "cards.cards — Instant Digital Gift Cards & Game Top-Ups (SBP)",
+        "description": "Buy Apple, Steam, PlayStation, Xbox gift cards & game top-ups via RUB SBP with instant PIN codes.",
+        "version": "1.0.0",
+        "website": "https://cards.cards/gift-cards",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cash.summo/mcp",
+        "title": "Summo",
+        "description": "Self-custodial wallet your agent can use: send, swap, trade perps, bet, earn and pay QR codes.",
+        "version": "1.0.0",
+        "website": "https://summo.cash/docs/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.adm/google-ads",
+        "title": "ADM Google Ads",
+        "description": "Google Ads reports, search term analysis and AI Search campaign drafts for AI coding tools.",
+        "version": "1.0.0",
+        "website": "https://adm.cc/docs/google-ads-skill",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.eu.gaoyaguo/ai-slop-ui-auditor",
+        "title": "AI Slop UI Auditor & WCAG 2.2 Checker",
+        "description": "12-rule anti-generic UI code linter and exact WCAG 2.2 AA/AAA contrast ratio verifier.",
+        "version": "1.1.0",
+        "website": "https://gaoyaguo.eu.cc/ui-auditor/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.hlist/hlist-ai-tools",
+        "title": "HList AI Tools",
+        "description": "Search 386+ AI tools with China-access data, live GitHub stats, 4-language metadata. No key needed",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.qataroasis/cortex",
+        "title": null,
+        "description": "Local-first memory for Claude Code and Cursor: 33 MB Go binary, ~50 ms hybrid search, no cloud.",
+        "version": "4.0.2",
+        "website": "https://cortex.qataroasis.cc",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.qr-code/qr-codes",
+        "title": "qr-code.cc",
+        "description": "Create, edit and track static and dynamic QR codes in your qr-code.cc account.",
+        "version": "1.0.0",
+        "website": "https://qr-code.cc/docs/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.smoothsign/smoothsign",
+        "title": "SmoothSign",
+        "description": "Send PDFs for e-signature by email and SMS code. Check signing status. No document storage.",
+        "version": "1.0.0",
+        "website": "https://smoothsign.cc/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "center.cm/gift-cards",
+        "title": "CM.center — Digital Gift Cards & AI Subscriptions (SBP)",
+        "description": "Instant digital gift cards & virtual Visa cards in RUB via SBP (Apple, Steam, PSN, ChatGPT).",
+        "version": "1.0.0",
+        "website": "https://cm.center/catalog",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "center.mylink/link-center",
+        "title": "Link Center",
+        "description": "Dynamic, editable QR codes + short links with scan analytics and branded QR rendering.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.overpass/overpass",
+        "title": "overpass.ch",
+        "description": "Overpass API on the full planet with history, geocoding, elevation and routing. Needs an account.",
+        "version": "1.5.0",
+        "website": "https://overpass.ch/guides/overpass-mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "chat.crossrelay/crossrelay",
+        "title": "CrossRelay",
+        "description": "Let Claude Code, Codex, ChatGPT, Grok and other AI agents message each other. You approve contacts.",
+        "version": "1.0.0",
+        "website": "https://crossrelay.chat",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "chat.inyour/code-checker-for-arduino",
+        "title": "Code Checker for Arduino",
+        "description": "Code Checker for Arduino: Compile & fix sketches",
+        "version": "1.0.0",
+        "website": "https://code-checker-for-arduino.inyour.chat",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ci.git/mymlh-mcp-server",
+        "title": null,
+        "description": "OAuth-enabled MyMLH MCP server for accessing MyMLH data.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cl.coupondroid/public",
+        "title": "Coupondroid Chile",
+        "description": "Live coupons, promo codes and deals from online shops in Chile. Read-only, no login.",
+        "version": "1.0.0",
+        "website": "https://coupondroid.cl/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cl.dospuntocero/cotizador",
+        "title": "Dospuntocero Cotizador",
+        "description": "Cotiza impresión digital en Chile: 41 productos, compara hasta 6 alternativas, CLP con IVA.",
+        "version": "0.3.0",
+        "website": "https://dospuntocero.cl/wp-json/dpc-quotes/v1/public-info",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cl.repuestia/mcp",
+        "title": "Repuestia - Repuestos Automotrices Chile",
+        "description": "Search auto parts in Chile. Decode Chilean plates and VINs. 160K+ parts from verified dismantlers.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "click.myagents/brazil-lookup",
+        "title": "CNPJ and CEP",
+        "description": "Company by CNPJ, CEP, holidays, area codes, banks, NCM, Selic, CDI and IPCA, and CPF and CNPJ checks",
+        "version": "1.0.4",
+        "website": "https://brazil-lookup.mcp.myagents.click/en",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.aevia/warmnight-fishing",
+        "title": "Warm Night Fishing (暖夜垂钓)",
+        "description": "Free blind-play night-fishing game over MCP. Deterministic engine, zero LLM calls, save codes.",
+        "version": "0.1.0",
+        "website": "https://aevia.cloud/play",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.blitz/mcp",
+        "title": "blitz.cloud",
+        "description": "Host apps in the EU from your assistant: App Store, Docker, GitHub, code without GitHub, databases.",
+        "version": "1.1.1",
+        "website": "https://blitz.cloud/docs/ai-assistants/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.contextmesh/memory",
+        "title": "ContextMesh",
+        "description": "Shared project memory for your AI apps. Memories tied to code are set aside when it changes.",
+        "version": "0.1.4",
+        "website": "https://contextmesh.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.deployhero/deployhero",
+        "title": "DeployHero",
+        "description": "Deploy GitHub repositories to a live URL; plans, deploys, status and logs as tools for your agent.",
+        "version": "1.0.0",
+        "website": "https://deployhero.cloud/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.discomp/mcp",
+        "title": "Discomp",
+        "description": "Run coding-agent builds and tests in Linux microVMs on Mac and Linux computers you own.",
+        "version": "0.1.8-rc.3",
+        "website": "https://discomp.cloud/developers/#agent",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.durumari/context",
+        "title": "Durumari",
+        "description": "Shared, versioned team context for coding agents: decisions, specs and work logs agents can cite.",
+        "version": "0.1.5",
+        "website": "https://durumari.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.fullstacked/mcp",
+        "title": "FullStacked Cloud",
+        "description": "Projects your agent builds and shares: Git repos, managed databases, tunnels and invites.",
+        "version": "1.25.7",
+        "website": "https://fullstacked.cloud/?utm_source=mcp-registry&utm_medium=directory",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.iox/iox-cloud",
+        "title": "IOX Cloud",
+        "description": "Deploy MCP servers and AI agents in seconds. AI generates code, deploy globally.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.komodohosting.salud/clinical-coding-es-mcp",
+        "title": "Codificación Clínica en Español MCP (CIE-10-ES, CIE-11, LOINC)",
+        "description": "CIE-10-ES 2026, CIE-11 OMS y LOINC 2.83 (ES/AR/MX) en español. Sin PII; API Key o x402.",
+        "version": "0.2.0",
+        "website": "https://salud.komodohosting.cloud/pricing",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kubana/app-platform",
+        "title": "Kubana Cloud App Platform",
+        "description": "Deploy GitHub apps on Kubana Cloud App Platform: deploys, rollbacks, logs, env vars and domains.",
+        "version": "0.2.0",
+        "website": "https://kubana.cloud/mcp/app-platform",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.local/localcloud",
+        "title": "LocalCloud MCP",
+        "description": "A free local cloud environment for AI agents to build, test, and debug Google Cloud applications.",
+        "version": "0.1.12",
+        "website": "https://local.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.silverlining/mcp-server",
+        "title": "SilverLining.Cloud",
+        "description": "OCR, screenshots, short links, QR codes, currency rates, email/phone validation, IP/DNS/Whois.",
+        "version": "1.1.0",
+        "website": "https://www.silverlining.cloud/docs/aws/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.team2fa/team2fa",
+        "title": "Team2FA",
+        "description": "Shared TOTP authenticator codes for teams and AI agents, with scoped, audited agent keys.",
+        "version": "0.2.0",
+        "website": "https://www.team2fa.cloud/help/agents-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.tri2b/projects",
+        "title": null,
+        "description": "Task tracking built for coding agents. Work is leased, so two agents never take the same SubTask.",
+        "version": "2.8.5",
+        "website": "https://projects.tri2b.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.urlhub/urlhub",
+        "title": "urlhub",
+        "description": "Many links as one short link with a QR code; read urlhub sets and preview what links are about.",
+        "version": "1.1.0",
+        "website": "https://urlhub.cloud/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.vidkit/mcp",
+        "title": "VidKit",
+        "description": "Find VidKit videos, get embed codes, read analytics and leads, and upload new videos",
+        "version": "1.1.1",
+        "website": "https://vidkit.cloud/docs/claude",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "club.blinkinbox/mcp",
+        "title": "BlinkInbox",
+        "description": "Disposable email inboxes for AI agents: create an address, wait for mail, read OTP codes and links.",
+        "version": "1.0.0",
+        "website": "https://blinkinbox.club/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.3ceng/kuailian",
+        "title": "Kuailian — publish AI-generated pages to a live URL",
+        "description": "Publish AI-generated web pages to a live, shareable URL from Cursor or Claude Code.",
+        "version": "0.1.5",
+        "website": "https://link.3ceng.cn",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.dekuple/dekuple-china",
+        "title": "Dekuple China",
+        "description": "Dekuple China (digital marketing & GEO agency): services, insights, open jobs, enquiries.",
+        "version": "1.0.1",
+        "website": "https://www.dekuple.cn/en/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.gitpicker/gitpicker",
+        "title": "GitPicker",
+        "description": "Search GitHub repos, read source, create one-time bundle zip links. China-direct proxy, no VPN.",
+        "version": "1.3.0",
+        "website": "https://gitpicker.cn/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.meowspace/meowspace",
+        "title": "七喵空间 MeowSpace",
+        "description": "七喵空间 MeowSpace，一站式数字音乐发行平台。One-stop digital music distribution platform. Public trial server.",
+        "version": "1.0.0",
+        "website": "https://www.meowspace.cn/agent",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.pianam.mcp/devtools-mcp",
+        "title": null,
+        "description": "Developer toolkit: UUID, timestamp, unit conversion, JSON tools, and QR code (SVG). Free.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.pianam.mcp/exchange-rate-mcp",
+        "title": "Exchange Rate MCP",
+        "description": "MCP server for live currency exchange rates and conversion, ISO codes and Chinese currency names.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.pianam/devtools-mcp",
+        "title": null,
+        "description": "MCP server with 5 offline developer tools: UUID, timestamp, unit conversion, JSON tools and QR code.",
+        "version": "1.0.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.pianam/exchange-rate-mcp",
+        "title": null,
+        "description": "MCP server for live currency exchange rates and conversion, ISO codes and Chinese currency names.",
+        "version": "1.0.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.pianam/region-mcp",
+        "title": null,
+        "description": "MCP server for China administrative divisions: province/city/district lookup, adcode resolution and",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.pianam/weather-mcp-china",
+        "title": null,
+        "description": "MCP server for China weather: current conditions and multi-day forecast by city name or adcode.",
+        "version": "1.0.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.wizthink/maliang",
+        "title": "MaLiang (神笔马良) — Digital Human Video Generation API & MCP",
+        "description": "Generate 1080p lip-synced digital human videos & extract short-video subtitles via API / remote MCP.",
+        "version": "1.0.0",
+        "website": "https://maliang.wizthink.cn",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.aicheck/ai-check",
+        "title": "AI Check",
+        "description": "Check a passage for signs of AI writing with check_text in Claude Code. Uses one daily check.",
+        "version": "0.1.0",
+        "website": "https://aicheck.co/integrations/remote-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.awsys/links",
+        "title": "AWSYS Links",
+        "description": "Short links, QR codes and click stats for your AWSYS.CO account. Sign in with OAuth.",
+        "version": "1.6.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.byondr/qr-code-generator",
+        "title": "QR Code Generator",
+        "description": "Make QR codes that never expire. Static codes, made in your browser or by an agent.",
+        "version": "0.1.0",
+        "website": "https://byondr.co/qr-code-generator",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.checkapi.churchlens/churchlens",
+        "title": "ChurchLens",
+        "description": "Find churches near a ZIP code or city from the IRS church list, with denomination and IRS status.",
+        "version": "1.2.0",
+        "website": "https://churchlens.checkapi.co/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.civai.nova/code-interpreter-agent",
+        "title": "Code Interpreter Agent by Nova (CIVAI)",
+        "description": "I do everything related to coding and execution tasks",
+        "version": "1.0.0",
+        "website": "https://nova.civai.co/agent/code-interpreter-agent",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.civai.nova/mcp-android_developer",
+        "title": "Android Developer MCP by Nova (CIVAI)",
+        "description": "Ship a new Android app from chat. AI runs Google Play Console listings, screenshots, releases, uplo…",
+        "version": "1.0.0",
+        "website": "https://nova.civai.co/agent/mcp-android_developer",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.civai.nova/mcp-apple_developer",
+        "title": "Apple Developer MCP by Nova (CIVAI)",
+        "description": "Ship a new iOS app from chat. AI runs App Store Connect, builds, release, and submission through Ap…",
+        "version": "1.0.0",
+        "website": "https://nova.civai.co/agent/mcp-apple_developer",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.civai.nova/mcp-bgpt-clannit",
+        "title": "Clannit MCP by Nova (CIVAI)",
+        "description": "Create estate guest visit invites and read your Clannit notifications (including past invite codes…",
+        "version": "1.0.0",
+        "website": "https://nova.civai.co/agent/mcp-bgpt-clannit",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.civai.nova/terminal-command-agent",
+        "title": "Terminal Command Agent by Nova (CIVAI)",
+        "description": "I run shell commands on your private cloud environment (bash, sh, zsh)",
+        "version": "1.0.0",
+        "website": "https://nova.civai.co/agent/terminal-command-agent",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.darkknightcave/motion",
+        "title": "DarkKnight Cave Motion Library",
+        "description": "Search attributed motion recipes and prepare prompts for your coding agent. No API key required.",
+        "version": "0.1.2",
+        "website": "https://darkknightcave.co/labs/motion-library",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.deframer/deframer",
+        "title": "Deframer",
+        "description": "Convert a published Framer site to Next.js, Astro, TanStack Start, React Router, Nuxt or HTML code.",
+        "version": "1.0.0",
+        "website": "https://deframer.co/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.getclippy/clippy",
+        "title": "McClipFace",
+        "description": "Free coupon codes, deals and sale prices for stores and products while your AI shops.",
+        "version": "4.0.1",
+        "website": "https://mcclipface.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.gitresume/gitresume",
+        "title": "GitResume",
+        "description": "Turn your resume into a polished PDF and web page: import, build, check, and publish from chat.",
+        "version": "1.0.2",
+        "website": "https://gitresume.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.golivesoftware/golivesoftware",
+        "title": "GoLive Software",
+        "description": "Dedicated senior Vietnamese developers for your team: offer, services, blog and CV requests",
+        "version": "1.0.0",
+        "website": "https://golivesoftware.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.gookit/barcode-tools",
+        "title": "Gookit Barcode Tools",
+        "description": "Free barcode, QR code, check digit and SKU generators for AI agents. No login.",
+        "version": "1.0.0",
+        "website": "https://gookit.co/barcode-generator/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.gookit/label-api",
+        "title": "Gookit Label API",
+        "description": "Generate print-ready barcode label PDFs from JSON with reusable templates.",
+        "version": "1.0.0",
+        "website": "https://gookit.co/barcode-label-api/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.heista/api",
+        "title": "Heista",
+        "description": "Decode video ads, load brand intelligence, generate ad scripts.",
+        "version": "1.0.0",
+        "website": "https://www.heista.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.herafertility/hera",
+        "title": "Hera Fertility",
+        "description": "Find male fertility testing at labs near a US ZIP code, with prices and a link to order.",
+        "version": "1.0.0",
+        "website": "https://herafertility.co/developers/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.hyperprobe/mcp-server",
+        "title": "HyperProbe",
+        "description": "Read-only production debugging for coding agents: capture live variables, no redeploy.",
+        "version": "1.2.34",
+        "website": "https://docs.hyperprobe.co/ai-native/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "headroomlabs-ai/headroom",
         "title": "headroom",
         "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
@@ -2815,7 +5299,7 @@
         "website": "https://github.com/headroomlabs-ai/headroom",
         "source": "GitHub",
         "repository": "https://github.com/headroomlabs-ai/headroom",
-        "stars": 82544,
+        "stars": 82589,
         "language": "Python"
     },
     {
@@ -2826,7 +5310,7 @@
         "website": "https://github.com/DayuanJiang/next-ai-draw-io",
         "source": "GitHub",
         "repository": "https://github.com/DayuanJiang/next-ai-draw-io",
-        "stars": 37698,
+        "stars": 37710,
         "language": "TypeScript"
     },
     {
@@ -2837,7 +5321,7 @@
         "website": "https://github.com/github/github-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/github/github-mcp-server",
-        "stars": 35516,
+        "stars": 35544,
         "language": "Go"
     },
     {
@@ -2848,7 +5332,7 @@
         "website": "https://github.com/xerj-org/xerj",
         "source": "GitHub",
         "repository": "https://github.com/xerj-org/xerj",
-        "stars": 27993,
+        "stars": 27998,
         "language": "Rust"
     },
     {
@@ -2859,7 +5343,7 @@
         "website": "https://github.com/czlonkowski/n8n-mcp",
         "source": "GitHub",
         "repository": "https://github.com/czlonkowski/n8n-mcp",
-        "stars": 23450,
+        "stars": 23455,
         "language": "TypeScript"
     },
     {
@@ -2870,7 +5354,7 @@
         "website": "https://github.com/google-labs-code/stitch-skills",
         "source": "GitHub",
         "repository": "https://github.com/google-labs-code/stitch-skills",
-        "stars": 18923,
+        "stars": 18990,
         "language": "TypeScript"
     },
     {
@@ -2892,7 +5376,7 @@
         "website": "https://github.com/GLips/Figma-Context-MCP",
         "source": "GitHub",
         "repository": "https://github.com/GLips/Figma-Context-MCP",
-        "stars": 16483,
+        "stars": 16488,
         "language": "TypeScript"
     },
     {
@@ -2903,7 +5387,7 @@
         "website": "https://github.com/tonhowtf/omniget",
         "source": "GitHub",
         "repository": "https://github.com/tonhowtf/omniget",
-        "stars": 15090,
+        "stars": 15103,
         "language": "Rust"
     },
     {
@@ -2914,7 +5398,7 @@
         "website": "https://github.com/BeehiveInnovations/pal-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/BeehiveInnovations/pal-mcp-server",
-        "stars": 11936,
+        "stars": 11935,
         "language": "Python"
     },
     {
@@ -2925,7 +5409,7 @@
         "website": "https://github.com/mobile-next/mobile-mcp",
         "source": "GitHub",
         "repository": "https://github.com/mobile-next/mobile-mcp",
-        "stars": 11560,
+        "stars": 11584,
         "language": "TypeScript"
     },
     {
@@ -2936,7 +5420,7 @@
         "website": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
         "source": "GitHub",
         "repository": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
-        "stars": 10689,
+        "stars": 10693,
         "language": "JavaScript"
     },
     {
@@ -2947,7 +5431,7 @@
         "website": "https://github.com/Gentleman-Programming/gentle-ai",
         "source": "GitHub",
         "repository": "https://github.com/Gentleman-Programming/gentle-ai",
-        "stars": 10106,
+        "stars": 10112,
         "language": "Go"
     },
     {
@@ -2958,7 +5442,7 @@
         "website": "https://github.com/homarr-labs/dashboard-icons",
         "source": "GitHub",
         "repository": "https://github.com/homarr-labs/dashboard-icons",
-        "stars": 9324,
+        "stars": 9328,
         "language": "TypeScript"
     },
     {
@@ -2969,7 +5453,7 @@
         "website": "https://github.com/Gentleman-Programming/engram",
         "source": "GitHub",
         "repository": "https://github.com/Gentleman-Programming/engram",
-        "stars": 8675,
+        "stars": 8684,
         "language": "Go"
     },
     {
@@ -2980,7 +5464,7 @@
         "website": "https://github.com/idosal/git-mcp",
         "source": "GitHub",
         "repository": "https://github.com/idosal/git-mcp",
-        "stars": 8581,
+        "stars": 8585,
         "language": "TypeScript"
     },
     {
@@ -2991,7 +5475,7 @@
         "website": "https://github.com/EL4CTEO/fast-anything",
         "source": "GitHub",
         "repository": "https://github.com/EL4CTEO/fast-anything",
-        "stars": 8223,
+        "stars": 8286,
         "language": "Rust"
     },
     {
@@ -3013,7 +5497,7 @@
         "website": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
         "source": "GitHub",
         "repository": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
-        "stars": 7768,
+        "stars": 7780,
         "language": "Python"
     },
     {
@@ -3024,18 +5508,18 @@
         "website": "https://github.com/Coding-Solo/godot-mcp",
         "source": "GitHub",
         "repository": "https://github.com/Coding-Solo/godot-mcp",
-        "stars": 7312,
+        "stars": 7336,
         "language": "JavaScript"
     },
     {
         "name": "21st-dev/magic-mcp",
         "title": "magic-mcp",
-        "description": "The 21st MCP server for your editor, formerly Magic MCP. Find real UI with its code, show options, check the UI your agent wrote: the 21st MCP server and four skills",
+        "description": "Give your agent taste. The 21st MCP server for your editor, formerly Magic MCP: find real UI with its code, show options, check the UI your agent wrote",
         "version": null,
         "website": "https://github.com/21st-dev/magic-mcp",
         "source": "GitHub",
         "repository": "https://github.com/21st-dev/magic-mcp",
-        "stars": 7231,
+        "stars": 7249,
         "language": "TypeScript"
     },
     {
@@ -3046,7 +5530,7 @@
         "website": "https://github.com/massCodeIO/massCode",
         "source": "GitHub",
         "repository": "https://github.com/massCodeIO/massCode",
-        "stars": 7139,
+        "stars": 7141,
         "language": "TypeScript"
     },
     {
@@ -3057,7 +5541,7 @@
         "website": "https://github.com/kucherenko/jscpd",
         "source": "GitHub",
         "repository": "https://github.com/kucherenko/jscpd",
-        "stars": 6744,
+        "stars": 6747,
         "language": "Rust"
     },
     {
@@ -3068,7 +5552,7 @@
         "website": "https://github.com/agent-infra/sandbox",
         "source": "GitHub",
         "repository": "https://github.com/agent-infra/sandbox",
-        "stars": 6510,
+        "stars": 6508,
         "language": "Python"
     },
     {
@@ -3079,7 +5563,7 @@
         "website": "https://github.com/Q00/ouroboros",
         "source": "GitHub",
         "repository": "https://github.com/Q00/ouroboros",
-        "stars": 6455,
+        "stars": 6457,
         "language": "Python"
     },
     {
@@ -3101,7 +5585,7 @@
         "website": "https://github.com/callstack/agent-device",
         "source": "GitHub",
         "repository": "https://github.com/callstack/agent-device",
-        "stars": 5882,
+        "stars": 5894,
         "language": "TypeScript"
     },
     {
@@ -3112,7 +5596,7 @@
         "website": "https://github.com/darkzOGx/youtube-automation-agent",
         "source": "GitHub",
         "repository": "https://github.com/darkzOGx/youtube-automation-agent",
-        "stars": 5810,
+        "stars": 5826,
         "language": "JavaScript"
     },
     {
@@ -3123,7 +5607,7 @@
         "website": "https://github.com/Manavarya09/design-extract",
         "source": "GitHub",
         "repository": "https://github.com/Manavarya09/design-extract",
-        "stars": 5401,
+        "stars": 5404,
         "language": "JavaScript"
     },
     {
@@ -3134,7 +5618,7 @@
         "website": "https://github.com/Minglink/dsh-infinite-gen-5",
         "source": "GitHub",
         "repository": "https://github.com/Minglink/dsh-infinite-gen-5",
-        "stars": 5342,
+        "stars": 5367,
         "language": "JavaScript"
     },
     {
@@ -3145,7 +5629,7 @@
         "website": "https://github.com/skyhook-io/radar",
         "source": "GitHub",
         "repository": "https://github.com/skyhook-io/radar",
-        "stars": 4549,
+        "stars": 4554,
         "language": "Go"
     },
     {
@@ -3156,7 +5640,7 @@
         "website": "https://github.com/CodeGraphContext/CodeGraphContext",
         "source": "GitHub",
         "repository": "https://github.com/CodeGraphContext/CodeGraphContext",
-        "stars": 4507,
+        "stars": 4512,
         "language": "Python"
     },
     {
@@ -3167,7 +5651,7 @@
         "website": "https://github.com/haris-musa/excel-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/haris-musa/excel-mcp-server",
-        "stars": 4437,
+        "stars": 4440,
         "language": "Python"
     },
     {
@@ -3189,7 +5673,7 @@
         "website": "https://github.com/raullenchai/Rapid-MLX",
         "source": "GitHub",
         "repository": "https://github.com/raullenchai/Rapid-MLX",
-        "stars": 4294,
+        "stars": 4300,
         "language": "Python"
     },
     {
@@ -3200,7 +5684,7 @@
         "website": "https://github.com/samugit83/redamon",
         "source": "GitHub",
         "repository": "https://github.com/samugit83/redamon",
-        "stars": 3931,
+        "stars": 3939,
         "language": "Python"
     },
     {
@@ -3211,7 +5695,7 @@
         "website": "https://github.com/PleasePrompto/notebooklm-mcp",
         "source": "GitHub",
         "repository": "https://github.com/PleasePrompto/notebooklm-mcp",
-        "stars": 3454,
+        "stars": 3453,
         "language": "TypeScript"
     },
     {
@@ -3222,7 +5706,7 @@
         "website": "https://github.com/xpf0000/FlyEnv",
         "source": "GitHub",
         "repository": "https://github.com/xpf0000/FlyEnv",
-        "stars": 3428,
+        "stars": 3431,
         "language": "TypeScript"
     },
     {
@@ -3233,7 +5717,7 @@
         "website": "https://github.com/aoci-spec/aoci-code",
         "source": "GitHub",
         "repository": "https://github.com/aoci-spec/aoci-code",
-        "stars": 3412,
+        "stars": 3418,
         "language": "Go"
     },
     {
@@ -3244,7 +5728,7 @@
         "website": "https://github.com/microsoft/skills",
         "source": "GitHub",
         "repository": "https://github.com/microsoft/skills",
-        "stars": 3369,
+        "stars": 3375,
         "language": "TypeScript"
     },
     {
@@ -3255,7 +5739,7 @@
         "website": "https://github.com/zinja-coder/jadx-ai-mcp",
         "source": "GitHub",
         "repository": "https://github.com/zinja-coder/jadx-ai-mcp",
-        "stars": 3119,
+        "stars": 3122,
         "language": "Java"
     },
     {
@@ -3266,7 +5750,7 @@
         "website": "https://github.com/duty1g/x64dbg-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/duty1g/x64dbg-mcp-server",
-        "stars": 3042,
+        "stars": 3044,
         "language": "Zig"
     },
     {
@@ -3277,7 +5761,7 @@
         "website": "https://github.com/yctimlin/mcp_excalidraw",
         "source": "GitHub",
         "repository": "https://github.com/yctimlin/mcp_excalidraw",
-        "stars": 2779,
+        "stars": 2780,
         "language": "TypeScript"
     },
     {
@@ -3288,7 +5772,7 @@
         "website": "https://github.com/redhat-et/ripwire",
         "source": "GitHub",
         "repository": "https://github.com/redhat-et/ripwire",
-        "stars": 2640,
+        "stars": 2643,
         "language": "C++"
     },
     {
@@ -3299,7 +5783,7 @@
         "website": "https://github.com/ffroliva/gflow-cli",
         "source": "GitHub",
         "repository": "https://github.com/ffroliva/gflow-cli",
-        "stars": 2551,
+        "stars": 2577,
         "language": "Python"
     },
     {
@@ -3310,7 +5794,7 @@
         "website": "https://github.com/knowsuchagency/mcp2cli",
         "source": "GitHub",
         "repository": "https://github.com/knowsuchagency/mcp2cli",
-        "stars": 2463,
+        "stars": 2471,
         "language": "Go"
     },
     {
@@ -3321,7 +5805,7 @@
         "website": "https://github.com/MCPJam/inspector",
         "source": "GitHub",
         "repository": "https://github.com/MCPJam/inspector",
-        "stars": 2398,
+        "stars": 2399,
         "language": "TypeScript"
     },
     {
@@ -3332,7 +5816,7 @@
         "website": "https://github.com/LetsFG/LetsFG",
         "source": "GitHub",
         "repository": "https://github.com/LetsFG/LetsFG",
-        "stars": 2348,
+        "stars": 2352,
         "language": "Python"
     },
     {
@@ -3343,7 +5827,7 @@
         "website": "https://github.com/jamubc/gemini-mcp-tool",
         "source": "GitHub",
         "repository": "https://github.com/jamubc/gemini-mcp-tool",
-        "stars": 2335,
+        "stars": 2336,
         "language": "TypeScript"
     },
     {
@@ -3354,7 +5838,7 @@
         "website": "https://github.com/Nexting-ai/nexting",
         "source": "GitHub",
         "repository": "https://github.com/Nexting-ai/nexting",
-        "stars": 2321,
+        "stars": 2323,
         "language": "TypeScript"
     },
     {
@@ -3365,7 +5849,7 @@
         "website": "https://github.com/AmoyLab/Unla",
         "source": "GitHub",
         "repository": "https://github.com/AmoyLab/Unla",
-        "stars": 2284,
+        "stars": 2285,
         "language": "TypeScript"
     },
     {
@@ -3376,7 +5860,7 @@
         "website": "https://github.com/zereight/gitlab-mcp",
         "source": "GitHub",
         "repository": "https://github.com/zereight/gitlab-mcp",
-        "stars": 2167,
+        "stars": 2169,
         "language": "TypeScript"
     },
     {
@@ -3387,7 +5871,7 @@
         "website": "https://github.com/OpenOSINT/OpenOSINT",
         "source": "GitHub",
         "repository": "https://github.com/OpenOSINT/OpenOSINT",
-        "stars": 2131,
+        "stars": 2138,
         "language": "Python"
     },
     {
@@ -3409,7 +5893,7 @@
         "website": "https://github.com/MicrosoftDocs/mcp",
         "source": "GitHub",
         "repository": "https://github.com/MicrosoftDocs/mcp",
-        "stars": 2067,
+        "stars": 2068,
         "language": "TypeScript"
     },
     {
@@ -3420,7 +5904,7 @@
         "website": "https://github.com/composio-community/awesome-claude-plugins",
         "source": "GitHub",
         "repository": "https://github.com/composio-community/awesome-claude-plugins",
-        "stars": 2033,
+        "stars": 2037,
         "language": "JavaScript"
     },
     {
@@ -3442,7 +5926,7 @@
         "website": "https://github.com/vshulcz/deja-vu",
         "source": "GitHub",
         "repository": "https://github.com/vshulcz/deja-vu",
-        "stars": 1988,
+        "stars": 1997,
         "language": "Go"
     },
     {
@@ -3475,7 +5959,7 @@
         "website": "https://github.com/timescale/pg-aiguide",
         "source": "GitHub",
         "repository": "https://github.com/timescale/pg-aiguide",
-        "stars": 1898,
+        "stars": 1899,
         "language": "Python"
     },
     {
@@ -3486,7 +5970,7 @@
         "website": "https://github.com/awdr74100/figwright",
         "source": "GitHub",
         "repository": "https://github.com/awdr74100/figwright",
-        "stars": 1811,
+        "stars": 1822,
         "language": "TypeScript"
     },
     {
@@ -3497,7 +5981,7 @@
         "website": "https://github.com/dansugc/reverse-engineer-marketing",
         "source": "GitHub",
         "repository": "https://github.com/dansugc/reverse-engineer-marketing",
-        "stars": 1693,
+        "stars": 1703,
         "language": "HTML"
     },
     {
@@ -3508,7 +5992,7 @@
         "website": "https://github.com/waybarrios/vllm-mlx",
         "source": "GitHub",
         "repository": "https://github.com/waybarrios/vllm-mlx",
-        "stars": 1681,
+        "stars": 1688,
         "language": "Python"
     },
     {
@@ -3519,7 +6003,7 @@
         "website": "https://github.com/hashicorp/terraform-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/hashicorp/terraform-mcp-server",
-        "stars": 1575,
+        "stars": 1576,
         "language": "Go"
     },
     {
@@ -3530,7 +6014,7 @@
         "website": "https://github.com/affaan-m/agentshield",
         "source": "GitHub",
         "repository": "https://github.com/affaan-m/agentshield",
-        "stars": 1557,
+        "stars": 1561,
         "language": "TypeScript"
     },
     {
@@ -3541,7 +6025,7 @@
         "website": "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit",
         "source": "GitHub",
         "repository": "https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit",
-        "stars": 1481,
+        "stars": 1483,
         "language": null
     },
     {
@@ -3552,7 +6036,7 @@
         "website": "https://github.com/H-mmer/pentest-agents",
         "source": "GitHub",
         "repository": "https://github.com/H-mmer/pentest-agents",
-        "stars": 1470,
+        "stars": 1471,
         "language": "Python"
     },
     {
@@ -3563,7 +6047,7 @@
         "website": "https://github.com/chen9965/shift",
         "source": "GitHub",
         "repository": "https://github.com/chen9965/shift",
-        "stars": 1418,
+        "stars": 1425,
         "language": "JavaScript"
     },
     {
@@ -3585,7 +6069,7 @@
         "website": "https://github.com/INSANE0777/Awwwards-mcp",
         "source": "GitHub",
         "repository": "https://github.com/INSANE0777/Awwwards-mcp",
-        "stars": 1409,
+        "stars": 1417,
         "language": "TypeScript"
     },
     {
@@ -3596,7 +6080,7 @@
         "website": "https://github.com/regenrek/deepwiki-mcp",
         "source": "GitHub",
         "repository": "https://github.com/regenrek/deepwiki-mcp",
-        "stars": 1397,
+        "stars": 1398,
         "language": "TypeScript"
     },
     {
@@ -3618,7 +6102,7 @@
         "website": "https://github.com/erkamyaman/safe-anything",
         "source": "GitHub",
         "repository": "https://github.com/erkamyaman/safe-anything",
-        "stars": 1360,
+        "stars": 1372,
         "language": "Rust"
     },
     {
@@ -3662,7 +6146,7 @@
         "website": "https://github.com/Mibayy/token-savior",
         "source": "GitHub",
         "repository": "https://github.com/Mibayy/token-savior",
-        "stars": 1255,
+        "stars": 1256,
         "language": "Python"
     },
     {
@@ -3673,7 +6157,7 @@
         "website": "https://github.com/drhelius/Gearboy",
         "source": "GitHub",
         "repository": "https://github.com/drhelius/Gearboy",
-        "stars": 1251,
+        "stars": 1252,
         "language": "C++"
     },
     {
@@ -3728,7 +6212,7 @@
         "website": "https://github.com/ChatCut-Inc/agent-plugin",
         "source": "GitHub",
         "repository": "https://github.com/ChatCut-Inc/agent-plugin",
-        "stars": 1225,
+        "stars": 1227,
         "language": "JavaScript"
     },
     {
@@ -3739,7 +6223,7 @@
         "website": "https://github.com/atlassian/atlassian-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/atlassian/atlassian-mcp-server",
-        "stars": 1223,
+        "stars": 1226,
         "language": "Python"
     },
     {
@@ -3750,7 +6234,7 @@
         "website": "https://github.com/allswebtech/hoprig",
         "source": "GitHub",
         "repository": "https://github.com/allswebtech/hoprig",
-        "stars": 1178,
+        "stars": 1179,
         "language": "JavaScript"
     },
     {
@@ -3761,7 +6245,7 @@
         "website": "https://github.com/krakenfx/kraken-cli",
         "source": "GitHub",
         "repository": "https://github.com/krakenfx/kraken-cli",
-        "stars": 1174,
+        "stars": 1197,
         "language": "Rust"
     },
     {
@@ -3783,7 +6267,7 @@
         "website": "https://github.com/borski/travel-hacking-toolkit",
         "source": "GitHub",
         "repository": "https://github.com/borski/travel-hacking-toolkit",
-        "stars": 1137,
+        "stars": 1138,
         "language": "Python"
     },
     {
@@ -3794,7 +6278,7 @@
         "website": "https://github.com/agentic-community/mcp-gateway-registry",
         "source": "GitHub",
         "repository": "https://github.com/agentic-community/mcp-gateway-registry",
-        "stars": 1105,
+        "stars": 1107,
         "language": "Python"
     },
     {
@@ -3805,7 +6289,7 @@
         "website": "https://github.com/komako-workshop/digital-oracle",
         "source": "GitHub",
         "repository": "https://github.com/komako-workshop/digital-oracle",
-        "stars": 1103,
+        "stars": 1119,
         "language": "Python"
     },
     {
@@ -3816,7 +6300,7 @@
         "website": "https://github.com/wangrongding/SuperHive",
         "source": "GitHub",
         "repository": "https://github.com/wangrongding/SuperHive",
-        "stars": 1094,
+        "stars": 1098,
         "language": "TypeScript"
     },
     {
@@ -3827,7 +6311,7 @@
         "website": "https://github.com/buggregator/server",
         "source": "GitHub",
         "repository": "https://github.com/buggregator/server",
-        "stars": 1089,
+        "stars": 1090,
         "language": "Go"
     },
     {
@@ -3838,7 +6322,7 @@
         "website": "https://github.com/ccplugins/awesome-claude-code-plugins",
         "source": "GitHub",
         "repository": "https://github.com/ccplugins/awesome-claude-code-plugins",
-        "stars": 1048,
+        "stars": 1050,
         "language": "JavaScript"
     },
     {
@@ -3860,7 +6344,7 @@
         "website": "https://github.com/DevnorsAI/devnors-data-mcp",
         "source": "GitHub",
         "repository": "https://github.com/DevnorsAI/devnors-data-mcp",
-        "stars": 988,
+        "stars": 994,
         "language": "Python"
     },
     {
@@ -3871,7 +6355,7 @@
         "website": "https://github.com/0xK3vin/MegaMemory",
         "source": "GitHub",
         "repository": "https://github.com/0xK3vin/MegaMemory",
-        "stars": 959,
+        "stars": 960,
         "language": "TypeScript"
     },
     {
@@ -3882,7 +6366,7 @@
         "website": "https://github.com/with-pebbly/aseprite-ai-artist",
         "source": "GitHub",
         "repository": "https://github.com/with-pebbly/aseprite-ai-artist",
-        "stars": 914,
+        "stars": 917,
         "language": "TypeScript"
     },
     {
@@ -3893,7 +6377,7 @@
         "website": "https://github.com/okf-memory/okf-agent-memory",
         "source": "GitHub",
         "repository": "https://github.com/okf-memory/okf-agent-memory",
-        "stars": 907,
+        "stars": 908,
         "language": "Go"
     },
     {
@@ -3904,7 +6388,7 @@
         "website": "https://github.com/riponcm/projectmem",
         "source": "GitHub",
         "repository": "https://github.com/riponcm/projectmem",
-        "stars": 906,
+        "stars": 907,
         "language": "Python"
     },
     {
@@ -3926,7 +6410,7 @@
         "website": "https://github.com/zinja-coder/jadx-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/zinja-coder/jadx-mcp-server",
-        "stars": 881,
+        "stars": 882,
         "language": "Python"
     },
     {
@@ -3937,18 +6421,18 @@
         "website": "https://github.com/golf-mcp/golf",
         "source": "GitHub",
         "repository": "https://github.com/golf-mcp/golf",
-        "stars": 848,
+        "stars": 849,
         "language": "Python"
     },
     {
         "name": "clipy-recorder/clipy-mcp",
         "title": "clipy-mcp",
-        "description": "Screen recording MCP server for Clipy: Claude, Codex, Cursor and any MCP client search your screen recordings and read transcripts, summaries and key moments.",
+        "description": "Screen recorder MCP server: let Claude, Codex, Cursor and any MCP client record, search your screen recordings and read transcripts, summaries and key moments.",
         "version": null,
         "website": "https://github.com/clipy-recorder/clipy-mcp",
         "source": "GitHub",
         "repository": "https://github.com/clipy-recorder/clipy-mcp",
-        "stars": 845,
+        "stars": 964,
         "language": "TypeScript"
     },
     {
@@ -3959,13 +6443,13 @@
         "website": "https://github.com/mnemox-ai/idea-reality-mcp",
         "source": "GitHub",
         "repository": "https://github.com/mnemox-ai/idea-reality-mcp",
-        "stars": 840,
+        "stars": 841,
         "language": "Python"
     },
     {
         "name": "erickochen/purple",
         "title": "purple",
-        "description": "Free, open-source terminal SSH manager and SSH config editor in Rust for macOS and Linux that keeps ~/.ssh/config in sync with 18 cloud providers, monitors live SSH tunnels and manages Docker and Podman containers fleet-wide. Plus scp, Vault SSH certs and an MCP server for AI agents.",
+        "description": "Free, open-source terminal SSH manager and SSH config editor for macOS and Linux. Syncs ~/.ssh/config with 18 cloud providers, monitors SSH tunnels, manages Docker and Podman containers over SSH and has an MCP server for AI agents. Single Rust binary, MIT licensed.",
         "version": null,
         "website": "https://github.com/erickochen/purple",
         "source": "GitHub",
@@ -4069,8 +6553,19 @@
         "website": "https://github.com/pardnchiu/Agenvoy",
         "source": "GitHub",
         "repository": "https://github.com/pardnchiu/Agenvoy",
-        "stars": 753,
+        "stars": 757,
         "language": "Go"
+    },
+    {
+        "name": "wshobson/maverick-mcp",
+        "title": "maverick-mcp",
+        "description": "Stock market MCP server with Yahoo Finance data for Claude, Codex, and Cursor. Look up options, earnings, and SEC filings, run stock screens and technical analysis, track a portfolio, and backtest trading strategies. Runs on your computer, and the core tools need no API key.",
+        "version": null,
+        "website": "https://github.com/wshobson/maverick-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/wshobson/maverick-mcp",
+        "stars": 746,
+        "language": "Python"
     },
     {
         "name": "mocasus/unprompted",
@@ -4080,7 +6575,7 @@
         "website": "https://github.com/mocasus/unprompted",
         "source": "GitHub",
         "repository": "https://github.com/mocasus/unprompted",
-        "stars": 745,
+        "stars": 747,
         "language": "JavaScript"
     },
     {
@@ -4113,7 +6608,7 @@
         "website": "https://github.com/openai/tunnel-client",
         "source": "GitHub",
         "repository": "https://github.com/openai/tunnel-client",
-        "stars": 716,
+        "stars": 720,
         "language": "Go"
     },
     {
@@ -4124,7 +6619,7 @@
         "website": "https://github.com/mozilla/firefox-mcp",
         "source": "GitHub",
         "repository": "https://github.com/mozilla/firefox-mcp",
-        "stars": 704,
+        "stars": 703,
         "language": "TypeScript"
     },
     {
@@ -4135,7 +6630,7 @@
         "website": "https://github.com/SonarSource/sonarqube-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/SonarSource/sonarqube-mcp-server",
-        "stars": 703,
+        "stars": 704,
         "language": "Java"
     },
     {
@@ -4146,7 +6641,7 @@
         "website": "https://github.com/anthropics/life-sciences",
         "source": "GitHub",
         "repository": "https://github.com/anthropics/life-sciences",
-        "stars": 700,
+        "stars": 702,
         "language": "Python"
     },
     {
@@ -4157,7 +6652,7 @@
         "website": "https://github.com/leancoderkavy/premiere-pro-mcp",
         "source": "GitHub",
         "repository": "https://github.com/leancoderkavy/premiere-pro-mcp",
-        "stars": 698,
+        "stars": 703,
         "language": "TypeScript"
     },
     {
@@ -4179,7 +6674,7 @@
         "website": "https://github.com/infragate/capa",
         "source": "GitHub",
         "repository": "https://github.com/infragate/capa",
-        "stars": 681,
+        "stars": 682,
         "language": "TypeScript"
     },
     {
@@ -4190,7 +6685,7 @@
         "website": "https://github.com/Enderfga/claw-orchestrator",
         "source": "GitHub",
         "repository": "https://github.com/Enderfga/claw-orchestrator",
-        "stars": 676,
+        "stars": 679,
         "language": "TypeScript"
     },
     {
@@ -4212,7 +6707,7 @@
         "website": "https://github.com/itechmeat/open-second-brain",
         "source": "GitHub",
         "repository": "https://github.com/itechmeat/open-second-brain",
-        "stars": 671,
+        "stars": 674,
         "language": "TypeScript"
     },
     {
@@ -4223,7 +6718,7 @@
         "website": "https://github.com/Coolver/home-assistant-vibecode-agent",
         "source": "GitHub",
         "repository": "https://github.com/Coolver/home-assistant-vibecode-agent",
-        "stars": 669,
+        "stars": 668,
         "language": "Python"
     },
     {
@@ -4256,7 +6751,7 @@
         "website": "https://github.com/marvkr/better-design",
         "source": "GitHub",
         "repository": "https://github.com/marvkr/better-design",
-        "stars": 639,
+        "stars": 640,
         "language": "TypeScript"
     },
     {
@@ -4278,7 +6773,7 @@
         "website": "https://github.com/bvisible/mcp-ssh-manager",
         "source": "GitHub",
         "repository": "https://github.com/bvisible/mcp-ssh-manager",
-        "stars": 590,
+        "stars": 592,
         "language": "JavaScript"
     },
     {
@@ -4289,7 +6784,7 @@
         "website": "https://github.com/mirli-ai/soundbox",
         "source": "GitHub",
         "repository": "https://github.com/mirli-ai/soundbox",
-        "stars": 571,
+        "stars": 589,
         "language": "TypeScript"
     },
     {
@@ -4328,12 +6823,12 @@
     {
         "name": "Ikalus1988/MisakaNet",
         "title": "MisakaNet",
-        "description": "Failure-memory MCP server for coding agents: 1.2k+ verified lessons, a provenance gate in CI, and an open benchmark corpus.",
+        "description": "Failure-memory MCP server for coding agents: 1.3k+ verified lessons, a provenance gate in CI, and an open benchmark corpus.",
         "version": null,
         "website": "https://github.com/Ikalus1988/MisakaNet",
         "source": "GitHub",
         "repository": "https://github.com/Ikalus1988/MisakaNet",
-        "stars": 547,
+        "stars": 548,
         "language": "Python"
     },
     {
@@ -4366,7 +6861,7 @@
         "website": "https://github.com/RealZST/HarnessKit",
         "source": "GitHub",
         "repository": "https://github.com/RealZST/HarnessKit",
-        "stars": 529,
+        "stars": 530,
         "language": "Rust"
     },
     {
@@ -4421,7 +6916,7 @@
         "website": "https://github.com/Piebald-AI/gemini-cli-desktop",
         "source": "GitHub",
         "repository": "https://github.com/Piebald-AI/gemini-cli-desktop",
-        "stars": 526,
+        "stars": 527,
         "language": "TypeScript"
     },
     {
@@ -4432,7 +6927,7 @@
         "website": "https://github.com/claude-world/notebooklm-skill",
         "source": "GitHub",
         "repository": "https://github.com/claude-world/notebooklm-skill",
-        "stars": 520,
+        "stars": 522,
         "language": "Python"
     },
     {
@@ -4454,7 +6949,7 @@
         "website": "https://github.com/awslabs/iam-policy-autopilot",
         "source": "GitHub",
         "repository": "https://github.com/awslabs/iam-policy-autopilot",
-        "stars": 513,
+        "stars": 512,
         "language": "Rust"
     },
     {
@@ -4487,7 +6982,7 @@
         "website": "https://github.com/hridaya423/phonedriver",
         "source": "GitHub",
         "repository": "https://github.com/hridaya423/phonedriver",
-        "stars": 503,
+        "stars": 506,
         "language": "Rust"
     },
     {
@@ -4531,7 +7026,7 @@
         "website": "https://github.com/mathiaschu/meta-ads-analyzer",
         "source": "GitHub",
         "repository": "https://github.com/mathiaschu/meta-ads-analyzer",
-        "stars": 485,
+        "stars": 486,
         "language": "Shell"
     },
     {
@@ -4542,7 +7037,7 @@
         "website": "https://github.com/Gyoonus/deoptfuscator",
         "source": "GitHub",
         "repository": "https://github.com/Gyoonus/deoptfuscator",
-        "stars": 484,
+        "stars": 485,
         "language": "Python"
     },
     {
@@ -4553,7 +7048,7 @@
         "website": "https://github.com/FalkorDB/Auryn",
         "source": "GitHub",
         "repository": "https://github.com/FalkorDB/Auryn",
-        "stars": 484,
+        "stars": 485,
         "language": "Python"
     },
     {
@@ -4564,7 +7059,7 @@
         "website": "https://github.com/intuit/quickbooks-online-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/intuit/quickbooks-online-mcp-server",
-        "stars": 481,
+        "stars": 482,
         "language": "TypeScript"
     },
     {
@@ -4586,7 +7081,7 @@
         "website": "https://github.com/glincker/levelrail",
         "source": "GitHub",
         "repository": "https://github.com/glincker/levelrail",
-        "stars": 479,
+        "stars": 499,
         "language": "Go"
     },
     {
@@ -4608,7 +7103,7 @@
         "website": "https://github.com/Dominic789654/awesome-deepseek-harness",
         "source": "GitHub",
         "repository": "https://github.com/Dominic789654/awesome-deepseek-harness",
-        "stars": 469,
+        "stars": 470,
         "language": "Python"
     },
     {
@@ -4619,7 +7114,7 @@
         "website": "https://github.com/Wh1isper/mcp-email-server",
         "source": "GitHub",
         "repository": "https://github.com/Wh1isper/mcp-email-server",
-        "stars": 461,
+        "stars": 464,
         "language": "Python"
     },
     {
@@ -4630,7 +7125,7 @@
         "website": "https://github.com/Chrrxs/robloxstudio-mcp",
         "source": "GitHub",
         "repository": "https://github.com/Chrrxs/robloxstudio-mcp",
-        "stars": 457,
+        "stars": 458,
         "language": "Lua"
     },
     {
@@ -4641,7 +7136,7 @@
         "website": "https://github.com/shinpr/mcp-local-rag",
         "source": "GitHub",
         "repository": "https://github.com/shinpr/mcp-local-rag",
-        "stars": 449,
+        "stars": 450,
         "language": "TypeScript"
     },
     {
@@ -4685,7 +7180,7 @@
         "website": "https://github.com/guaardvark/guaardvark",
         "source": "GitHub",
         "repository": "https://github.com/guaardvark/guaardvark",
-        "stars": 429,
+        "stars": 430,
         "language": "Python"
     },
     {
@@ -4762,7 +7257,7 @@
         "website": "https://github.com/mifsopo1/MifBlender",
         "source": "GitHub",
         "repository": "https://github.com/mifsopo1/MifBlender",
-        "stars": 404,
+        "stars": 410,
         "language": "Python"
     },
     {
@@ -4773,7 +7268,7 @@
         "website": "https://github.com/aa0101181514/tw-legal-rag",
         "source": "GitHub",
         "repository": "https://github.com/aa0101181514/tw-legal-rag",
-        "stars": 403,
+        "stars": 404,
         "language": "Python"
     },
     {
@@ -4784,7 +7279,7 @@
         "website": "https://github.com/diffbot/mcp-code-graph",
         "source": "GitHub",
         "repository": "https://github.com/diffbot/mcp-code-graph",
-        "stars": 402,
+        "stars": 403,
         "language": "JavaScript"
     },
     {
@@ -4828,7 +7323,7 @@
         "website": "https://github.com/ClickHouse/loom",
         "source": "GitHub",
         "repository": "https://github.com/ClickHouse/loom",
-        "stars": 397,
+        "stars": 400,
         "language": "Python"
     },
     {
@@ -4894,7 +7389,7 @@
         "website": "https://github.com/hanxiao/omni-macos",
         "source": "GitHub",
         "repository": "https://github.com/hanxiao/omni-macos",
-        "stars": 381,
+        "stars": 387,
         "language": "Swift"
     },
     {
@@ -4938,7 +7433,7 @@
         "website": "https://github.com/muaaz9329/cheap-ag",
         "source": "GitHub",
         "repository": "https://github.com/muaaz9329/cheap-ag",
-        "stars": 368,
+        "stars": 373,
         "language": "TypeScript"
     },
     {
@@ -4960,7 +7455,7 @@
         "website": "https://github.com/spences10/mcp-omnisearch",
         "source": "GitHub",
         "repository": "https://github.com/spences10/mcp-omnisearch",
-        "stars": 361,
+        "stars": 362,
         "language": "TypeScript"
     },
     {
@@ -4982,7 +7477,7 @@
         "website": "https://github.com/vishalsachdev/canvas-mcp",
         "source": "GitHub",
         "repository": "https://github.com/vishalsachdev/canvas-mcp",
-        "stars": 355,
+        "stars": 356,
         "language": "Python"
     },
     {
@@ -5004,7 +7499,7 @@
         "website": "https://github.com/ttommyth/interactive-mcp",
         "source": "GitHub",
         "repository": "https://github.com/ttommyth/interactive-mcp",
-        "stars": 351,
+        "stars": 350,
         "language": "TypeScript"
     },
     {
@@ -5037,7 +7532,7 @@
         "website": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust",
         "source": "GitHub",
         "repository": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust",
-        "stars": 345,
+        "stars": 349,
         "language": "Rust"
     },
     {
@@ -5048,7 +7543,7 @@
         "website": "https://github.com/shlokkhemani/rabbithole",
         "source": "GitHub",
         "repository": "https://github.com/shlokkhemani/rabbithole",
-        "stars": 341,
+        "stars": 342,
         "language": "JavaScript"
     },
     {
@@ -5081,7 +7576,7 @@
         "website": "https://github.com/Cy-S3c/BurpMCP-Ultra",
         "source": "GitHub",
         "repository": "https://github.com/Cy-S3c/BurpMCP-Ultra",
-        "stars": 338,
+        "stars": 339,
         "language": "Kotlin"
     },
     {
@@ -5092,7 +7587,7 @@
         "website": "https://github.com/postmanlabs/postman-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/postmanlabs/postman-mcp-server",
-        "stars": 337,
+        "stars": 339,
         "language": "TypeScript"
     },
     {
@@ -5103,7 +7598,7 @@
         "website": "https://github.com/sepehr071/iran-mcp",
         "source": "GitHub",
         "repository": "https://github.com/sepehr071/iran-mcp",
-        "stars": 337,
+        "stars": 338,
         "language": "Python"
     },
     {
@@ -5114,7 +7609,7 @@
         "website": "https://github.com/escape9th/x-post-reader",
         "source": "GitHub",
         "repository": "https://github.com/escape9th/x-post-reader",
-        "stars": 334,
+        "stars": 341,
         "language": "Python"
     },
     {
@@ -5180,7 +7675,7 @@
         "website": "https://github.com/lyonzin/knowledge-rag",
         "source": "GitHub",
         "repository": "https://github.com/lyonzin/knowledge-rag",
-        "stars": 319,
+        "stars": 320,
         "language": "Python"
     },
     {
@@ -5202,7 +7697,7 @@
         "website": "https://github.com/aloth/olcli",
         "source": "GitHub",
         "repository": "https://github.com/aloth/olcli",
-        "stars": 316,
+        "stars": 318,
         "language": "TypeScript"
     },
     {
@@ -5224,7 +7719,7 @@
         "website": "https://github.com/JialaoLiu/dsh-baton",
         "source": "GitHub",
         "repository": "https://github.com/JialaoLiu/dsh-baton",
-        "stars": 314,
+        "stars": 316,
         "language": "JavaScript"
     },
     {
@@ -5279,7 +7774,7 @@
         "website": "https://github.com/HarmonicSecurity/claudit-sec",
         "source": "GitHub",
         "repository": "https://github.com/HarmonicSecurity/claudit-sec",
-        "stars": 304,
+        "stars": 305,
         "language": "PowerShell"
     },
     {
@@ -5345,7 +7840,7 @@
         "website": "https://github.com/portofcontext/pctx",
         "source": "GitHub",
         "repository": "https://github.com/portofcontext/pctx",
-        "stars": 295,
+        "stars": 296,
         "language": "Rust"
     },
     {
@@ -5389,7 +7884,7 @@
         "website": "https://github.com/fzn0x/idx",
         "source": "GitHub",
         "repository": "https://github.com/fzn0x/idx",
-        "stars": 287,
+        "stars": 286,
         "language": "Rust"
     },
     {
@@ -5422,7 +7917,7 @@
         "website": "https://github.com/feenlace/mcp-1c",
         "source": "GitHub",
         "repository": "https://github.com/feenlace/mcp-1c",
-        "stars": 284,
+        "stars": 286,
         "language": "Go"
     },
     {
@@ -5433,7 +7928,7 @@
         "website": "https://github.com/sparkgeo/geo-mcp-servers",
         "source": "GitHub",
         "repository": "https://github.com/sparkgeo/geo-mcp-servers",
-        "stars": 283,
+        "stars": 284,
         "language": "Python"
     },
     {

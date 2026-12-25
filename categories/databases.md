@@ -1,6 +1,6 @@
 # Databases
 
-132 catalog entries.
+170 catalog entries.
 
 - **agency.shipmate/shipready-mcp** - Local scan of Next.js, Supabase and Stripe repos for missing RLS, leaked secrets, unsigned webhooks
 - **[Aevia](https://aeviamodeler.ai/mcp?src=mcp-registry)** - AI-powered life cycle assessment and modelling: connect to LCA databases, build and analyze systems
@@ -8,7 +8,6 @@
 - **[ai.argushq/enforcement-database](https://argushq.ai)** - Search Argus HQ public FDA enforcement data: warning letters, recalls, approvals, 483s.
 - **[Azquo](https://azquo.com)** - Shared memory for AI agents: a hierarchical database where totals add up and writes are attributed.
 - **[Boomlink](https://boomlink.ai)** - Build and host working websites from ChatGPT or Claude, with templates and a built-in database.
-- **[boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents](https://boxfor.ai)** - No-signup Linux & HTTPS hosting for AI agents: deploy Python, Node, Docker & SQLite free for 72h.
 - **[Chipp Actions and components](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: custom actions, action collections, custom components, and database connections
 - **[Chipp Observability](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: a deployed project's database (read), logs, errors, analytics, CI status, custom actions.
 - **[Databrush](https://databrush.ai/docs/mcp)** - Churn and retention answers from your Supabase database: who may leave and what keeps customers.
@@ -88,6 +87,45 @@
 - **[Gratka MCP](https://mcps.wondel.ai/servers/gratka/)** - Polish property on Gratka.pl/Morizon.pl (one database): flats, houses, plots, premises, buy or rent.
 - **[Xodia](https://xodia.ai/ai/mcp)** - Build and edit websites and apps in Xodia: real code, sign-in, a built-in database, server tasks.
 - **[ZenBrain Memory](https://zensation.ai/en/open-source)** - Agent memory: working, episodic, semantic, procedural and core layers. Local SQLite, no account.
+- **[Baclet](https://www.baclet.app)** - Explore your Baclet projects, database tables, storage buckets and docs.
+- **[clicloud](https://clicloud.app)** - Deploy apps, databases and paid APIs on CLI, the agent-native cloud, with spend caps and approvals.
+- **[DataRunner](https://datarunner.app)** - Query, monitor and schedule SQL across your databases: schemas, read-only SQL, alerts, hosts.
+- **[Automata](https://getautomata.app)** - Open-source MCP access control for AI agents: scoped WhatsApp, Telegram, PostgreSQL and email.
+- **[Malinois](https://malinois.app/mcp)** - Check a live app you own for public databases, leaked keys and exposed files.
+- **[Recall Check](https://tools.openkrill.app/)** - Check US recalls for a car, a baby product, a food or a medicine in the official recall databases.
+- **[Rimbra](https://rimbra.app/docs/mcp)** - Deploy apps, run databases and domains, read logs, and send email and WhatsApp messages on Rimbra.
+- **Simple Host** - Publish websites with a small backend (KV, SQLite, files). MCP for AI agents.
+- **[TopInvestor MCP](https://topinvestor.app/docs?src=registry)** - 115 tools over thirteen databases, keyless counts plus 5-record sample
+- **[Uarpie](https://uarpie.app)** - Put an app built with AI online with one command: a private URL, database, storage and jobs.
+- **[uivoid](https://www.uivoid.app)** - Manage uivoid projects, tools, keys, hosted databases and teams from your agent.
+- **[Code Database: Structural Building Codes](https://code-database-agents.vercel.app/)** - ACI 318-14 decision logic and cited checks. Find ACI, AISC, ASCE, IBC pages. Unreviewed study aid.
+- **MINDSET** - Semantic search over MINDSET's brand strategy topic database, plus its system prompt.
+- **[Wolkie](https://wolkie.app)** - Deploy and manage apps, databases, and domains on Wolkie's European cloud PaaS via Code Mode MCP.
+- **Atlarium Habitat Database MCP** - Structured habitat data and advisory tools for aquariums, marine tanks, terrariums and paludariums.
+- **Icecat** - Retrieve product specifications and technical details from Icecat's database
+- **Grimoire for Gamemasters** - D&D and TTRPG campaign manager for GMs: your AI reads and writes a live, typed campaign database.
+- **[DIVZ PostgreSQL](https://divz.com.br/docs/mcp)** - Managed PostgreSQL from Brazil: create databases, run SQL and migrations, branches, advisors.
+- **[SuperDB](https://superdb.com.br/mcp)** - Backend brasileiro (Postgres, login, storage): a IA cria tabelas, liga RLS e roda SQL no projeto.
+- **[Leash](https://leash.build/docs)** - One sign-in and a private Postgres database for every app you build with AI. Hosted, OAuth sign-in.
+- **[Nimbus Land](https://nimbusland.ca/docs/assistants)** - Deploy, debug and run web apps on Canadian hosting: builds, logs, errors, env vars and Postgres.
+- **[capital.hove/read-only-local-mysql-mcp-server](https://hove.capital)** - MCP server for read-only MySQL database queries in Claude Desktop
+- **[capital.hove/read-only-local-postgres-mcp-server](https://hove.capital)** - MCP server for read-only PostgreSQL database queries in Claude Desktop
+- **[CheckLeaked](https://checkleaked.cc)** - Search breach databases, crack hashes, run OSINT lookups, and monitor accounts via CheckLeaked.cc.
+- **[cyon](https://www.cyon.ch)** - Build and publish websites on cyon hosting: sites, domains, databases, HTTPS and deployment.
+- **[Aderlo Cloud](https://aderlo.cloud/mcp)** - Manage Aderlo Cloud hosting: files, DNS, MySQL/PostgreSQL databases and WP-CLI over OAuth scopes.
+- **[blitz.cloud](https://blitz.cloud/docs/ai-assistants/)** - Host apps in the EU from your assistant: App Store, Docker, GitHub, code without GitHub, databases.
+- **[briq](https://briq.cloud/docs)** - Give your agent its own cloud: Postgres, Redis, a sandbox or any Docker image, in one MCP call.
+- **[Ferrite](https://ferrite.cloud/)** - Build, deploy and clone Rust apps with a database, queues, streams and object storage over MCP.
+- **[freebase.cloud](https://freebase.cloud)** - Free cloud databases over MCP: query, store, list and annotate across 15 engines.
+- **[FullStacked Cloud](https://fullstacked.cloud/?utm_source=mcp-registry&utm_medium=directory)** - Projects your agent builds and shares: Git repos, managed databases, tunnels and invites.
+- **[Hostless](https://docs.hostless.cloud/mcp)** - Deploy and manage apps, workers, cron jobs, sites and databases on Hostless.
+- **[hutir](https://hutir.cloud/)** - Hosting in Ukraine that your AI agent runs: apps, Postgres, deploys, logs, S3, VMs. Paid in UAH.
+- **[kites.cloud](https://kites.cloud)** - Deploy web apps, run security scans, and manage databases & domains on kites.cloud.
+- **[Mengi Cloud](https://mengi.cloud)** - Manage Kubernetes clusters, deployments, databases, secrets and observability on Mengi Cloud.
+- **[moonbase](https://moonbase.cloud)** - Deploy and run AI-built apps on moonbase: hosting, PostgreSQL, domains, rollbacks, analytics.
+- **cloud.redu/mcp** - Agent-native cloud built for speed: 28 ms sandboxes, VMs, databases, networks. Generous free tier.
+- **[zeroconfig cloud](https://zeroconfig.cloud)** - Cloud hosting your AI can use: deploy apps and databases; free site analysis and pricing advice.
+- **[CMO Studio](https://studio.cmopartners.co)** - Hosting, Postgres, file storage and email that your AI agent deploys and runs. EU or US data.
 - **[dbx](https://github.com/t8y2/dbx)** - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
 - **[Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)** - 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.
 - **[mcp-toolbox](https://github.com/googleapis/mcp-toolbox)** - MCP Toolbox for Databases is an open source MCP server for databases.
@@ -96,7 +134,7 @@
 - **[engram](https://github.com/Gentleman-Programming/engram)** - Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.
 - **[tabularis](https://github.com/TabularisDB/tabularis)** - Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by default.
 - **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext)** - An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.
-- **[dbhub](https://github.com/bytebase/dbhub)** - Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB
+- **[dbhub](https://github.com/bytebase/dbhub)** - Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB, MongoDB
 - **[FlyEnv](https://github.com/xpf0000/FlyEnv)** - Native local development environment for Windows, macOS & Linux. A modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding tools and MCP.
 - **[aoci-code](https://github.com/aoci-spec/aoci-code)** - A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
 - **[carbon](https://github.com/crbnos/carbon)** - Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.

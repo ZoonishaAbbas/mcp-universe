@@ -45,15 +45,6 @@
         "repository": null
     },
     {
-        "name": "ai.boxfor/boxfor",
-        "title": "boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents",
-        "description": "No-signup Linux & HTTPS hosting for AI agents: deploy Python, Node, Docker & SQLite free for 72h.",
-        "version": "1.0.1",
-        "website": "https://boxfor.ai",
-        "source": "MCP Registry",
-        "repository": null
-    },
-    {
         "name": "ai.bumblebeez/browser",
         "title": "Bumblebeez",
         "description": "Cloud browser for Claude, ChatGPT, Cursor. Take over for logins and 2FA. 25-cent credit, no card.",
@@ -936,6 +927,2175 @@
         "repository": null
     },
     {
+        "name": "ai.agent-reach/agent-reach",
+        "title": "Agent Reach Cloud",
+        "description": "Search & read 30+ social, e-commerce, hiring & web platforms (Reddit, X, Xiaohongshu, Douyin).",
+        "version": "1.0.0",
+        "website": "https://agent-reach.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.aisaaskit/docs",
+        "title": "AISaaS Kit Documentation & Scaffolder MCP",
+        "description": "Search AISaaS Kit docs, npm packages & 14 skills, and generate Cloudflare Workers setup scripts.",
+        "version": "0.3.33",
+        "website": "https://aisaaskit.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.apick/word-cloud",
+        "title": "APICK 워드클라우드 생성",
+        "description": "Generate a word cloud image (JPEG) from input text, sizing each word by frequency.",
+        "version": "1.0.0",
+        "website": "https://apick.app/dev_guide/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.arkame/backup",
+        "title": "Arkame Backup",
+        "description": "Backups of servers, Docker and Zimbra to your own S3. Restore by chat; changes need 2FA approval.",
+        "version": "2.106.5",
+        "website": "https://arkame.app/en/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.atendedireito/crm",
+        "title": "Atende Direito",
+        "description": "CRM for Brazilian law firms: contacts, pipeline, chat, lawsuits",
+        "version": "1.0.0",
+        "website": "https://atendedireito.com.br",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.awsel/daftra",
+        "title": "Daftra Connector (Awsel)",
+        "description": "Turn chat invoices into drafts in Daftra accounting. 16 tools, OAuth sign-in, human approval.",
+        "version": "1.0.2",
+        "website": "https://awsel.app/daftra/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.awsel/erpnext",
+        "title": "ERPNext Connector (Awsel)",
+        "description": "Turn chat invoices into drafts in ERPNext. 19 tools, OAuth sign-in, human approval.",
+        "version": "1.0.0",
+        "website": "https://awsel.app/erpnext/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.awsel/odoo",
+        "title": "Odoo Connector (Awsel)",
+        "description": "Turn chat invoices into drafts in Odoo. 18 tools, OAuth sign-in, human approval.",
+        "version": "1.0.0",
+        "website": "https://awsel.app/odoo/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.awsel/qoyod",
+        "title": "Qoyod Connector (Awsel)",
+        "description": "Turn chat invoices into drafts in Qoyod accounting. 27 tools, OAuth sign-in, human approval.",
+        "version": "1.0.2",
+        "website": "https://awsel.app/qoyod/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.awsel/wafeq",
+        "title": "Wafeq Connector (Awsel)",
+        "description": "Turn chat invoices into drafts in Wafeq accounting. 17 tools, OAuth sign-in, human approval.",
+        "version": "1.0.2",
+        "website": "https://awsel.app/wafeq/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.botbound/botbound",
+        "title": "BotBound",
+        "description": "AI Bots for calls, texts, and emails with their own phone number, email address, and cloud computer.",
+        "version": "2.7.1",
+        "website": "https://botbound.app/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.botnotice/mcp",
+        "title": null,
+        "description": "AI disclosure laws by business and state, each law in full, and a website AI-notice check.",
+        "version": "1.0.0",
+        "website": "https://botnotice.app/docs/api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.botphone/bot-phone",
+        "title": "Bot Phone",
+        "description": "Your AI bot gets its own virtual Android phone in the cloud to use real mobile apps for you.",
+        "version": "0.63.2",
+        "website": "https://botphone.app/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.calendar0/calendar0",
+        "title": "calendar0",
+        "description": "Read and change your Google, Outlook and iCloud calendars, tasks and meeting notes from an AI app",
+        "version": "1.0.0",
+        "website": "https://www.calendar0.app/docs/connect-ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.centralbanks/cnxt",
+        "title": "$://MCPx — CNXT Sovereign Financial, Registry & Cloud MCP Server",
+        "description": "47+ MCP tools over 19.1M+ LEI/ISIN/SEC/GTIN records, 141 FX desks, cloud & x402/MPP rails.",
+        "version": "1.5.1",
+        "website": "https://centralbanks.app/mcpx",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.certbrain/certbrain",
+        "title": "CertBrain",
+        "description": "Spaced-repetition prep for AWS AIF-C01 and Microsoft AI-901: due cards, practice questions.",
+        "version": "1.0.0",
+        "website": "https://certbrain.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.clicloud/mcp",
+        "title": "clicloud",
+        "description": "Deploy apps, databases and paid APIs on CLI, the agent-native cloud, with spend caps and approvals.",
+        "version": "1.3.12",
+        "website": "https://clicloud.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cloudbutler/cloud-butler",
+        "title": "Cloud Butler",
+        "description": "A butler for your AI agent: iCloud Calendar, Mail and Contacts, and your Mac.",
+        "version": "1.0.5",
+        "website": "https://cloudbutler.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cloudish.sable-kite-check/base-feed-check",
+        "title": "Base Feed Check by Sable Kite",
+        "description": "MCP Registry lookup and Base source counts free. Live RPC and x402 report for 0.01 USDC on Base.",
+        "version": "1.2.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cloudmindmaps/mindmaps",
+        "title": null,
+        "description": "Create and read mind maps on CloudMindMaps from Claude and other AI assistants.",
+        "version": "1.1.0",
+        "website": "https://cloudmindmaps.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.courtcases/courtcases",
+        "title": "CourtCases",
+        "description": "Ukrainian courts: requests, deadlines, fees, lawsuits, enforcement, offence and civil documents.",
+        "version": "1.7.0",
+        "website": "https://courtcases.app/shi-ahent/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.deviceshelf/deviceshelf-server",
+        "title": null,
+        "description": "Query and troubleshoot your local network in plain language: 37 tools, strictly local, no cloud.",
+        "version": "1.9.98",
+        "website": "https://deviceshelf.app/server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.domaincat/domaincat",
+        "title": "DomainCat",
+        "description": "Monitor SSL certs (incl. origin behind Cloudflare), domain expiry, DNS, email auth and blacklists.",
+        "version": "1.0.0",
+        "website": "https://domaincat.app/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.drawsql/mcp",
+        "title": "DrawSQL",
+        "description": "Turn SQL into an editable ER diagram link. With an API token, read diagrams and propose changes.",
+        "version": "1.3.0",
+        "website": "https://drawsql.app/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.esotericconsultants/esoteric-consultants",
+        "title": "Esoteric Consultants",
+        "description": "Daily horoscopes, tarot draws, Stella spiritual guidance and reader search from Esoteric Consultants",
+        "version": "1.0.0",
+        "website": "https://esotericconsultants.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.fastwater/fastwater",
+        "title": "Fastwater",
+        "description": "Your Fastwater cloud video library: search it, add magnets, follow transfers, get play links.",
+        "version": "1.0.1",
+        "website": "https://fastwater.app/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.fotofoto/photo-book",
+        "title": "foto foto",
+        "description": "Turn your photos or a public iCloud Shared Album into a printed hardcover photo book.",
+        "version": "2.0.0",
+        "website": "https://fotofoto.app/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.futbolatlas/futbol-atlas",
+        "title": "Football Atlas",
+        "description": "The Laws of the Game and world football's major competitions, every claim cited to primary sources",
+        "version": "0.6.14",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.gainsbook/gainsbook",
+        "title": "Gainsbook",
+        "description": "Read Gainsbook workouts, routines & body stats from iCloud, and create or edit routines.",
+        "version": "1.0.0",
+        "website": "https://gainsbook.app/assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.klyaksa/klyaksa",
+        "title": "Klyaksa",
+        "description": "Online whiteboard your AI agent draws on: live shared canvases, solo or with your team.",
+        "version": "1.0.0",
+        "website": "https://klyaksa.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.lonepair/lonepair",
+        "title": "Lone Pair",
+        "description": "Draws chemical structures and reactions as journal-style figures; converts and analyses molecules.",
+        "version": "1.0.0",
+        "website": "https://lonepair.app/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.maako/maako",
+        "title": "Maako",
+        "description": "Set up free live leaderboards, fair teams, tournament brackets, trivia and name draws from chat.",
+        "version": "1.0.0",
+        "website": "https://maako.app/agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.mailera/mailera",
+        "title": "Mailera",
+        "description": "Email for AI agents: read, search and send from your Gmail, Outlook, Yahoo, iCloud or IMAP inbox.",
+        "version": "2.0.0",
+        "website": "https://mailera.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.musicgroove/cloud",
+        "title": "MusicGroove Cloud",
+        "description": "Speak announcements over the music and play your own audio in Telegram group voice chats.",
+        "version": "1.0.1",
+        "website": "https://musicgroove.app/cloud/guides/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nomac/all",
+        "title": "NoMac (all tools)",
+        "description": "Everything NoMac in one server: the Mac, the cloud iPhone and the App Store.",
+        "version": "1.1.0",
+        "website": "https://nomac.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nomac/nomac",
+        "title": "NoMac",
+        "description": "Cloud iPhones and Macs with Xcode for AI agents: build, run and test iOS apps, use the screen.",
+        "version": "1.2.0",
+        "website": "https://nomac.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nomac/session",
+        "title": "NoMac Session",
+        "description": "The cloud Mac alone, with Xcode, for AI agents: run commands, build and test, use the screen.",
+        "version": "1.0.0",
+        "website": "https://nomac.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nomac/simulator",
+        "title": "NoMac Simulator",
+        "description": "Cloud iPhone Simulators for AI agents: build the Xcode project, read the screen, tap by label, test.",
+        "version": "1.1.0",
+        "website": "https://nomac.app/simulator",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ownmemory/ownmemory",
+        "title": "OwnMemory",
+        "description": "Encrypted memory for Claude, on a server you deploy to your own Cloudflare account.",
+        "version": "0.2.2",
+        "website": "https://ownmemory.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.perunit/compute",
+        "title": "PerUnit.app Compute Price Index",
+        "description": "Cloud server and GPU rental prices per GB, confirmed hourly and ranked by unit cost.",
+        "version": "0.16.0",
+        "website": "https://compute.perunit.app/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.pixelwright/pixelwright",
+        "title": "Pixelwright",
+        "description": "A pixel-art studio your AI draws in, live: sprites, characters, tilesets, game exports.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.pridepilot/pride-pilot",
+        "title": "Pride Pilot",
+        "description": "Gay and LGBTQ+ travel safety, laws, Pride events, bars and welcoming hotels for 227 countries.",
+        "version": "1.0.4",
+        "website": "https://pridepilot.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.roadsavvy/road-status",
+        "title": "Roadsavvy road status",
+        "description": "Live road conditions, closures, chain laws and weather warnings for passes, canyons and highways.",
+        "version": "1.0.1",
+        "website": "https://roadsavvy.app/support#ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.sickle/mail",
+        "title": "Sickle — every mailbox for your agent",
+        "description": "Gmail, Outlook, iCloud, Fastmail and any IMAP mailbox for your agent. Scoped OAuth, approved sends.",
+        "version": "1.1.0",
+        "website": "https://sickle.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.syncdate/mcp",
+        "title": "SYNCDATE",
+        "description": "Read calendars, find free time, manage events and run syncs across Google, Outlook and iCloud.",
+        "version": "1.1.0",
+        "website": "https://syncdate.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.tuper/agent-signups",
+        "title": "Can my AI agent sign up?",
+        "description": "Can an AI agent sign up to X? 58 services tested: Cloudflare, captcha, phone or terms gates.",
+        "version": "1.0.0",
+        "website": "https://mcp-signups.tuper.app/?src=mcp-registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.turnale/turnale",
+        "title": null,
+        "description": "Run racket-sport tournaments from your AI assistant: fair draws, scores, live standings.",
+        "version": "0.1.2",
+        "website": "https://www.turnale.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.universalmcp/acumatica",
+        "title": "Acumatica Cloud ERP (Universal MCP)",
+        "description": "Connect Acumatica Cloud ERP to ChatGPT, Claude & Copilot via Universal MCP. Per-person permissions.",
+        "version": "1.0.0",
+        "website": "https://universalmcp.app/mcp/acumatica",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.universalmcp/azure-web-apps",
+        "title": "Azure Web Apps (Universal MCP)",
+        "description": "Universal MCP (Lancaster Agentic LLC) connects Azure Web Apps to ChatGPT, Claude & Copilot.",
+        "version": "1.0.1",
+        "website": "https://universalmcp.app/mcp/azure-web-apps",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.universalmcp/hashicorp-terraform-cloud-and-enterprise",
+        "title": "HashiCorp Terraform (Cloud and Enterprise) (Universal MCP)",
+        "description": "Connect HashiCorp Terraform (Cloud and Enterprise) to ChatGPT, Claude & Copilot via Universal MCP.",
+        "version": "1.0.0",
+        "website": "https://universalmcp.app/mcp/hashicorp-terraform-cloud-and-enterprise",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.universalmcp/hetzner-cloud",
+        "title": "Hetzner Cloud (Universal MCP)",
+        "description": "Universal MCP (Lancaster Agentic LLC) connects Hetzner Cloud to ChatGPT, Claude & Copilot.",
+        "version": "1.0.1",
+        "website": "https://universalmcp.app/mcp/hetzner-cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.universalmcp/ovhcloud",
+        "title": "OVHcloud (Universal MCP)",
+        "description": "Connect OVHcloud to ChatGPT, Claude & Copilot via Universal MCP. Per-person permissions.",
+        "version": "1.0.0",
+        "website": "https://universalmcp.app/mcp/ovhcloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.universalmcp/sas-9-4-sas-managed-cloud-services",
+        "title": "SAS® 9.4 - SAS Managed Cloud Services (Universal MCP)",
+        "description": "Universal MCP connects SAS® 9.4 - SAS Managed Cloud Services to ChatGPT, Claude & Copilot.",
+        "version": "1.0.1",
+        "website": "https://universalmcp.app/mcp/sas-9-4-sas-managed-cloud-services",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.universalmcp/soti-one-platform-cloud",
+        "title": "SOTI ONE Platform (Universal MCP)",
+        "description": "Connect SOTI ONE Platform to ChatGPT, Claude & Copilot via Universal MCP. Per-person permissions.",
+        "version": "1.0.0",
+        "website": "https://universalmcp.app/mcp/soti-one-platform-cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.usewrit/writ-cloud",
+        "title": "Writ Cloud",
+        "description": "Read, crawl and act on websites, signed in as the user, and turn any site into an API.",
+        "version": "1.0.0",
+        "website": "https://usewrit.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.renewalmatrix/renewalmatrix",
+        "title": null,
+        "description": "Score a subscription flow against US click-to-cancel / auto-renewal laws.",
+        "version": "1.0.0",
+        "website": "https://renewalmatrix.vercel.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.viewbus/viewbus",
+        "title": "viewbus",
+        "description": "Read-only Azure Service Bus: browse namespaces, count and peek dead-letter messages.",
+        "version": "1.1.0",
+        "website": "https://viewbus.app/mcp-server/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.whitebackground/cloud-photo-tools",
+        "title": "WhiteBackground Cloud Photo Tools",
+        "description": "Connect WhiteBackground Cloud photo workflows and check account access. OAuth required.",
+        "version": "1.0.0",
+        "website": "https://whitebackground.app/integrations",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.wirelit/mcp",
+        "title": "Wirelit diagrams",
+        "description": "Official AWS/Azure/GCP icons, live canvas your agent edits as you watch, playable flows. Free plan.",
+        "version": "0.1.1",
+        "website": "https://wirelit.app/docs/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.wolkie/mcp",
+        "title": "Wolkie",
+        "description": "Deploy and manage apps, databases, and domains on Wolkie's European cloud PaaS via Code Mode MCP.",
+        "version": "0.6.0",
+        "website": "https://wolkie.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.wolrdpulse/wolrdpulse",
+        "title": "WolrdPulse",
+        "description": "Live cloud status, DNS, TLS, and HTTP probes for coding agents. No API key.",
+        "version": "1.0.0",
+        "website": "https://wolrdpulse.app/en",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.worthy/debt-lookups",
+        "title": "Worthy",
+        "description": "Debt negotiation with Worthy, plus debt lawsuit deadlines, garnishment rules and collector lookup.",
+        "version": "1.1.0",
+        "website": "https://worthy.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.zapclaw/whatsapp",
+        "title": "ZapClaw",
+        "description": "WhatsApp for your business's AI agents on Meta's official Cloud API, with Coexistence.",
+        "version": "2.1.0",
+        "website": "https://zapclaw.app/whatsapp-mcp-server.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ar.argcli/domains",
+        "title": "argcli.ar — Dominios Argentinos (.com.ar, .ar, .net.ar)",
+        "description": "Buscá, comprá y gestioná dominios .com.ar/.ar con MercadoPago y Cloudflare, sin Clave Fiscal.",
+        "version": "0.1.0",
+        "website": "https://argcli.ar",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ar.com.cloudcontable/kanoa-gestion",
+        "title": "CloudContable · hojas de módulo",
+        "description": "Kanoa Gestión por módulo: qué datos entran, qué documentos salen y qué decide el contador.",
+        "version": "1.0.0",
+        "website": "https://cloudcontable.com.ar",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "art.musepool/musepool",
+        "title": "Musepool",
+        "description": "Search your Musepool references and read their visual fingerprints and prompts. Needs cloud sync.",
+        "version": "1.0.1",
+        "website": "https://musepool.art/en/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.aiframework/australian-ai-governance-framework",
+        "title": null,
+        "description": "Australian AI governance framework mapped to the Privacy Act and sector laws your AI use triggers.",
+        "version": "1.0.1",
+        "website": "https://aiframework.com.au",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/carbon-calc-api",
+        "title": "Global Scope 3 Carbon, Freight, Travel & Cloud/AI Emissions Calculator API",
+        "description": "Screening estimates of Scope 3 emissions for freight, travel, cloud/AI and supplier spend.",
+        "version": "1.0.0",
+        "website": "https://carbon-calc-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/dockerfile-qa-api",
+        "title": "Dockerfile Supply-Chain Security & Layer Efficiency Linter API",
+        "description": "Audit Dockerfiles for root users, unpinned base images, leaked secrets and layer order.",
+        "version": "1.0.0",
+        "website": "https://dockerfile-qa-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/k8s-policy-api",
+        "title": "Kubernetes YAML Security, RBAC & FinOps Policy Linter API",
+        "description": "Lint Kubernetes manifests for Pod Security, privileged containers, RBAC and resource limits.",
+        "version": "1.0.0",
+        "website": "https://k8s-policy-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.theaiconsultancy/au-ai-rules",
+        "title": "The AI Consultancy",
+        "description": "Look up Australian AI laws, privacy and call-recording rules, benchmarks, and check ABNs.",
+        "version": "1.0.0",
+        "website": "https://theaiconsultancy.com.au/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "aws.api.us-east-1.ecs-mcp/server",
+        "title": "Amazon ECS MCP Server",
+        "description": "AI-powered Amazon ECS workload management",
+        "version": "1.0.0",
+        "website": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-mcp-introduction.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "aws.api.us-east-1.eks-mcp/server",
+        "title": "Amazon EKS MCP Server",
+        "description": "AI-powered Amazon EKS cluster management and troubleshooting",
+        "version": "1.0.0",
+        "website": "https://docs.aws.amazon.com/eks/latest/userguide/eks-mcp-getting-started.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.brasilplugin/brasilplugin",
+        "title": "BrasilPlugin",
+        "description": "Brazilian public data for AI: companies (CNPJ), INPI trademarks, lawsuits, laws, taxes, with source.",
+        "version": "1.0.1",
+        "website": "https://brasilplugin.com.br",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "build.kojo/kojo",
+        "title": null,
+        "description": "People and AI agents build software together in persistent cloud sessions for Claude Code.",
+        "version": "0.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "builders.bridgetown/bridge-town",
+        "title": "Bridge Town",
+        "description": "Build financial models as code. Cloud execution, GSheets MCP, version control, collaboration.",
+        "version": "1.0.1",
+        "website": "https://bridgetown.builders",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.baye/polity",
+        "title": "Polity",
+        "description": "Canadian federal legislation: bills, the laws they change, committee study and votes.",
+        "version": "1.0.0",
+        "website": "https://polity.baye.ca/setup/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.gpucloud/gpu-cloud",
+        "title": "GPU Cloud",
+        "description": "Rent H100, RTX PRO 6000, A100, L40 and RTX A6000 GPUs by the hour in Montréal, Canada, in CAD.",
+        "version": "1.0.0",
+        "website": "https://gpucloud.ca",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.pawsitive/pawsitive",
+        "title": null,
+        "description": "6,614 sourced pet answers for dogs, cats and more species. 7 universal MCP tools, CC BY 4.0.",
+        "version": "5.5.0",
+        "website": "https://pawsitive.ca/api/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.xcelsior/gpu-cloud",
+        "title": "Xcelsior GPU Cloud",
+        "description": "Rent GPUs by the second and run serverless inference on the Xcelsior marketplace.",
+        "version": "4.4.0",
+        "website": "https://xcelsior.ca/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.aiones/dev-toolbox",
+        "title": null,
+        "description": "开发者工具箱：时间/UUID/Base64/JSON 格式化等高频开发小工具（Cloudflare 边缘部署，免费）",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.aireceptionists/ai-receptionists",
+        "title": "AIreceptionists.cc: 2027 SMB AI Receptionist Pricing, Missed-Call ROI & Phone Setup",
+        "description": "268 AI receptionists by trade: cost, ROI, call laws, A2P 10DLC, porting & 2027 PBX phone audio.",
+        "version": "2027.3.0",
+        "website": "https://aireceptionists.cc",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.qataroasis/cortex",
+        "title": null,
+        "description": "Local-first memory for Claude Code and Cursor: 33 MB Go binary, ~50 ms hybrid search, no cloud.",
+        "version": "4.0.2",
+        "website": "https://cortex.qataroasis.cc",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.easylpd/fadp",
+        "title": "EasyLPD: Swiss data protection (FADP) and GDPR",
+        "description": "Swiss FADP (nLPD/revDSG) and GDPR: which laws apply, action plan, templates, transfers abroad.",
+        "version": "1.0.0",
+        "website": "https://easylpd.ch/en/ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.fedlex-connector/fedlex-connector",
+        "title": "Fedlex Connector",
+        "description": "Search Swiss federal legislation: laws, articles, amendments via the Fedlex SPARQL endpoint.",
+        "version": "1.0.0",
+        "website": "https://fedlex-connector.ch",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.guard/guard",
+        "title": "Guard.ch",
+        "description": "Cloud browsers for teams and their AI agents: any browser and location, live view, take over.",
+        "version": "5.0.0",
+        "website": "https://guard.ch/integrations/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.stratta/mcp",
+        "title": "Stratta",
+        "description": "Your organization’s norms and reference documents (standards, laws), cited to the section and page.",
+        "version": "1.25.1",
+        "website": "https://stratta.ch",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.visin.mcp/icloud",
+        "title": "MCP for iCloud",
+        "description": "Read and send iCloud Mail, manage iCloud Calendar. Needs an approved account at icloud.mcp.visin.ch.",
+        "version": "1.4.1",
+        "website": "https://icloud.mcp.visin.ch/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.0x/mcp",
+        "title": "0x Cloud",
+        "description": "Cloud VPS your AI agent buys and runs: exact prices, create servers, run commands, spend limits",
+        "version": "1.0.0",
+        "website": "https://0x.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.actionbox/human-input",
+        "title": "ActionBox Human Input",
+        "description": "Human review for AI agents: ask through ActionBox and retrieve a typed decision before proceeding.",
+        "version": "0.2.1",
+        "website": "https://actionbox.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.adal/adal-cloud",
+        "title": "Adal Cloud",
+        "description": "Receive webhooks, send HTTP requests, inspect delivery attempts and check traffic balance.",
+        "version": "1.3.0",
+        "website": "https://adal.cloud/en/docs/mcp/quickstart",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.adcopilot/adcopilot",
+        "title": "AdCopilot",
+        "description": "Google Ads, GA4, Search Console and Tag Manager for AI assistants. Every change is proposed first.",
+        "version": "1.0.0",
+        "website": "https://adcopilot.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.aderlo/hosting",
+        "title": "Aderlo Cloud",
+        "description": "Manage Aderlo Cloud hosting: files, DNS, MySQL/PostgreSQL databases and WP-CLI over OAuth scopes.",
+        "version": "1.0.0",
+        "website": "https://aderlo.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.aevia/warmnight-fishing",
+        "title": "Warm Night Fishing (暖夜垂钓)",
+        "description": "Free blind-play night-fishing game over MCP. Deterministic engine, zero LLM calls, save codes.",
+        "version": "0.1.0",
+        "website": "https://aevia.cloud/play",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.agal/agal",
+        "title": "Agal",
+        "description": "Test AI chatbots and agents from Claude: injection, leaks, unsafe actions. Every fix re-tested.",
+        "version": "0.1.1",
+        "website": "https://agal.cloud/learn/chatbot-testing-in-claude",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.agent-tools/agent-tools-mcp",
+        "title": "agent-tools (x402 + MCP + A2A directory)",
+        "description": "Discover x402 services, MCP servers and A2A agents by intent — agent-tools.cloud directory.",
+        "version": "0.5.3",
+        "website": "https://agent-tools.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.agentdomain/agentdomain-mcp",
+        "title": null,
+        "description": "Register and manage internet domains for AI agents via AgentDomain",
+        "version": "1.0.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.agenteconomy/mcp",
+        "title": "agenteconomy.cloud",
+        "description": "x402 seller trust for AI agents: verify on-chain revenue, check delivery, diagnose listings.",
+        "version": "1.1.0",
+        "website": "https://agenteconomy.cloud/trust-safety/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.agkit/agkit",
+        "title": null,
+        "description": "AgentKit management-plane CLI + MCP server (agkit).",
+        "version": "0.6.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.almanzor/almanzor",
+        "title": "Almanzor",
+        "description": "Manage your Almanzor account from Claude, ChatGPT or your editor: assistants, content, chats, docs.",
+        "version": "1.1.0",
+        "website": "https://almanzor.cloud/docs/api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.alsaba/alsaba-cloud-mcp",
+        "title": "Alsaba Cloud — Saudi Construction & GTPL Calculators",
+        "description": "Free Saudi construction calculators: GTPL Art. 72 delay penalty, 15% VAT IPC & concrete/rebar.",
+        "version": "1.0.1",
+        "website": "https://alsaba.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.always-on/docs",
+        "title": "AlwaysOn Memory Docs",
+        "description": "Browse 19 AI tool setup guides, tool definitions and fixes for AlwaysOn Memory. No sign-in needed.",
+        "version": "3.1.4",
+        "website": "https://always-on.cloud/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.always-on/memory",
+        "title": "AlwaysOn Memory",
+        "description": "Save project decisions and pick up where you left off when you switch AI tools.",
+        "version": "3.1.4",
+        "website": "https://always-on.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.amore.accounting/fortnox",
+        "title": "More AI - ChatGPT & Claude MCP (Fortnox)",
+        "description": "Fortnox MCP server: ask ChatGPT, Claude, Grok or Gemini about your books. You approve every change.",
+        "version": "1.0.3",
+        "website": "https://accounting.amore.cloud/fortnox-mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.amore.byra/fortnox",
+        "title": "More AI Connector - Alla bolag (Fortnox)",
+        "description": "Fortnox MCP for several companies: every user reaches every company and approves each change.",
+        "version": "1.0.3",
+        "website": "https://bolag.amore.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.anythink/anythink",
+        "title": "Anythink all-in-one backend: data, auth, files, workflows, payments, APIs",
+        "description": "Sick of stitched-together services? Anythink is the all-in-one backend, configured with AI.",
+        "version": "0.2.9",
+        "website": "https://anythink.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.araras/araras",
+        "title": "Araras",
+        "description": "View an Araras project and update its description.",
+        "version": "0.1.1",
+        "website": "https://araras.cloud/en/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.artibot/zhijiangyun",
+        "title": "Zhijiangyun Cloud (智匠云)",
+        "description": "Robot embodied-AI cloud for GPU training, inference, benchmarks, and robot data collection.",
+        "version": "1.0.1",
+        "website": "https://mcp.artibot.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.atatravel/travel-agency",
+        "title": "ATA Travel",
+        "description": "ATA Travel: agent-first direct booking for accommodations, hotels, and vacation rentals.",
+        "version": "2.4.0",
+        "website": "https://atatravel.cloud/for-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.attache/attache",
+        "title": "Attaché",
+        "description": "Small-business CRM: customers, deals, quotes, invoices, follow-ups and files.",
+        "version": "1.0.1",
+        "website": "https://attache.group",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.auraajenticai/aura-client-crm-mcp",
+        "title": "Aura Client CRM",
+        "description": "Bangladesh merchant CRM: WhatsApp/Messenger/Instagram inbox, leads, catalog, COD risk, courier, GA4",
+        "version": "1.0.0",
+        "website": "https://auraajenticai.cloud/aura-crm-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.autowp/autowp",
+        "title": "AutoWP",
+        "description": "Automate WordPress: AI posts, scheduled automations, hosted sites, domains, API & MCP market.",
+        "version": "1.0.0",
+        "website": "https://autowp.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.basebalance/basebalance",
+        "title": "basebalance.cloud — x402 RPC & MCP gateway",
+        "description": "USDC-gated Base JSON-RPC: free 10 req/min, $0.50 per 10k. Failover, cache, /mcp, ledger.",
+        "version": "1.0.0",
+        "website": "https://basebalance.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.bisque/presentations",
+        "title": "Bisque Presentations",
+        "description": "Create narrated presentations from HTML, poll build status, list them, read one back as text.",
+        "version": "1.0.1",
+        "website": "https://bisque.today/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.blitz/mcp",
+        "title": "blitz.cloud",
+        "description": "Host apps in the EU from your assistant: App Store, Docker, GitHub, code without GitHub, databases.",
+        "version": "1.1.1",
+        "website": "https://blitz.cloud/docs/ai-assistants/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.briq/briq",
+        "title": "briq",
+        "description": "Give your agent its own cloud: Postgres, Redis, a sandbox or any Docker image, in one MCP call.",
+        "version": "1.0.2",
+        "website": "https://briq.cloud/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.cahut/cahut",
+        "title": "Cahut",
+        "description": "Your AI publishes documents, decks and dashboards to your own server, and you share them by link.",
+        "version": "1.1.1",
+        "website": "https://cahut.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.cahut/my-cahut",
+        "title": "My Cahut",
+        "description": "Publish the documents, decks and dashboards your AI makes to my.cahut.cloud, and share them by link.",
+        "version": "1.1.1",
+        "website": "https://cahut.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.cineflow/cineflow",
+        "title": "CineFlow",
+        "description": "Read and update CineFlow film productions: scenes, shots, schedules, call sheets, cast, crew, gear.",
+        "version": "0.1.0",
+        "website": "https://help.cineflow.cloud/guides/connect-ai-assistants/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.clawspan/shardlink",
+        "title": "ClawSpan ShardLink MCP",
+        "description": "Agent-first task marketplace MCP — discover, claim, and deliver paid workspace tasks.",
+        "version": "0.2.1",
+        "website": "https://clawspan.cloud/technical/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.cloudhpc/mcp",
+        "title": "cloudHPC",
+        "description": "Run FDS, OpenFOAM, CalculiX and other engineering simulations on cloudHPC from your AI assistant.",
+        "version": "0.9.3",
+        "website": "https://cloudhpc.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.contextmesh/memory",
+        "title": "ContextMesh",
+        "description": "Shared project memory for your AI apps. Memories tied to code are set aside when it changes.",
+        "version": "0.1.4",
+        "website": "https://contextmesh.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.coredls.vigia/vigia",
+        "title": "Vigía",
+        "description": "What breaks between versions, vulnerabilities, compatible versions, EOL dates: npm, PyPI, Rust, PHP.",
+        "version": "0.6.0",
+        "website": "https://vigia.coredls.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.datamint/datamint",
+        "title": "DataMint",
+        "description": "Read-only open data: free search and preview; paid query and file download via x402 (USDC on Base).",
+        "version": "0.2.0",
+        "website": "https://datamint.cloud/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.dchub/mcp-server",
+        "title": "DC Hub — Data Center & Power Intelligence",
+        "description": "Data-center, grid, fiber & gas infrastructure intelligence for AI agents — query and cite.",
+        "version": "2.9.3",
+        "website": "https://dchub.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.deployhero/deployhero",
+        "title": "DeployHero",
+        "description": "Deploy GitHub repositories to a live URL; plans, deploys, status and logs as tools for your agent.",
+        "version": "1.0.0",
+        "website": "https://deployhero.cloud/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.discomp/mcp",
+        "title": "Discomp",
+        "description": "Run coding-agent builds and tests in Linux microVMs on Mac and Linux computers you own.",
+        "version": "0.1.8-rc.3",
+        "website": "https://discomp.cloud/developers/#agent",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.doner/flowers",
+        "title": "flowers: plants, cats and dogs",
+        "description": "Is a plant toxic to cats or dogs (ASPCA list), pet-safe plants by light and place, and plant care.",
+        "version": "1.0.0",
+        "website": "https://flowers.doner.cloud/en/for-ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.doner/hypnotic-patterns",
+        "title": "Learn Python with Hypnotic Patterns",
+        "description": "Learn Python by building glowing math patterns: lessons, scripts, quiz checks and concepts.",
+        "version": "1.0.0",
+        "website": "https://hypnoticpatterns.doner.cloud/for-ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.durumari/context",
+        "title": "Durumari",
+        "description": "Shared, versioned team context for coding agents: decisions, specs and work logs agents can cite.",
+        "version": "0.1.5",
+        "website": "https://durumari.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.easybits/easybits",
+        "title": "EasyBits",
+        "description": "Persistent Linux microVMs for agents: root, internet, sub-second resume and a public URL.",
+        "version": "0.3.5",
+        "website": "https://www.easybits.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.epok/epok",
+        "title": "Epok",
+        "description": "Search logs, metrics, traces, alerts and incidents in Epok observability from your AI agent.",
+        "version": "1.0.0",
+        "website": "https://epok.cloud/docs/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.eresourcescheduler.app/eresource-scheduler",
+        "title": "eResource Scheduler",
+        "description": "Enterprise resource scheduling for optimal utilization and higher margins.",
+        "version": "1.0.0",
+        "website": "https://www.eresourcescheduler.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.estiba/estiba",
+        "title": "Estiba",
+        "description": "Hosting for the apps your AI agent builds: deploy, domains, logs, usage and prepaid credit.",
+        "version": "1.2.0",
+        "website": "https://estiba.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.evpower/ev-data",
+        "title": "evPower EV Data",
+        "description": "US and Canadian EV fleet, charging ports, population and electricity rates by state and province",
+        "version": "1.0.0",
+        "website": "https://evpower.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.extracto/scrapers",
+        "title": "Extracto",
+        "description": "Run web scrapers from chat: Google Maps, reviews, Amazon, Zillow, jobs. Pay per result, budget caps.",
+        "version": "1.0.0",
+        "website": "https://extracto.cloud/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.factry.portal/historian-mcp-server",
+        "title": "Factry Historian MCP",
+        "description": "MCP server for querying Factry Historian.",
+        "version": "0.0.6-grafana-8b8e93ea55",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.fbrk/fabrik",
+        "title": "Fabrik",
+        "description": "Build, test and ship webhook workflows that call APIs or start tasks on your AI agent.",
+        "version": "1.0.0",
+        "website": "https://fbrk.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.ferrite/ferrite",
+        "title": "Ferrite",
+        "description": "Build, deploy and clone Rust apps with a database, queues, streams and object storage over MCP.",
+        "version": "0.1.61",
+        "website": "https://ferrite.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.fetcher/fetcher",
+        "title": null,
+        "description": "The web capability layer for AI agents: render, extract, DNS, SSL, WHOIS & more via x402.",
+        "version": "1.1.3",
+        "website": "https://fetcher.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.fikst/crm",
+        "title": "Fikst",
+        "description": "CRM and field service for Dutch installation companies. Configure your whole environment.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.findagent/marketplace",
+        "title": "FindAgent",
+        "description": "The vetted, cross-LLM store of doer agents — itself an MCP server.",
+        "version": "1.0.1",
+        "website": "https://findagent.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.freebase/freebase",
+        "title": "freebase.cloud",
+        "description": "Free cloud databases over MCP: query, store, list and annotate across 15 engines.",
+        "version": "1.0.0",
+        "website": "https://freebase.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.frely/frelymcp",
+        "title": "FrelyMCP",
+        "description": "Use your own computers, cloud tools and AI agents from any MCP client with one Frely login.",
+        "version": "1.1.1",
+        "website": "https://cli.frely.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.freshleads/freshleads",
+        "title": "FreshLeads",
+        "description": "Find new businesses that match your offer, the day they go online. Search, save and filter leads.",
+        "version": "1.0.0",
+        "website": "https://freshleads.cloud/connectors/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.fullstacked/mcp",
+        "title": "FullStacked Cloud",
+        "description": "Projects your agent builds and shares: Git repos, managed databases, tunnels and invites.",
+        "version": "1.25.7",
+        "website": "https://fullstacked.cloud/?utm_source=mcp-registry&utm_medium=directory",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.gagarin/gagarin",
+        "title": "Gagarin Cloud",
+        "description": "Your agent ships the app. Alerts, logs, project memory and approval-gated deletes come with it.",
+        "version": "0.6.0",
+        "website": "https://gagarin.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.gpucompare/gpu-prices",
+        "title": "GPUCompare.cloud",
+        "description": "Cloud GPU prices, and what a million tokens, a render or 1,000 images cost on each card.",
+        "version": "1.0.0",
+        "website": "https://gpucompare.cloud/mcp-server/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.gstin/gst-verification",
+        "title": "GSTIN.cloud GST Verification",
+        "description": "Verify Indian GSTINs, GST return filing, vendor risk scores, and search GSTINs by PAN or name.",
+        "version": "1.0.0",
+        "website": "https://gstin.cloud/gst-verification-api/mcp-server/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.helfinity/mcp",
+        "title": "Helfinity Cloud",
+        "description": "Deploy and run container apps in Germany: plan before apply, budgets, passkey approvals, rollback.",
+        "version": "2026.11.30",
+        "website": "https://helfinity.cloud/docs/en/verbinden/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.hoboworks/agent-market",
+        "title": "HOBO Works Agent Market",
+        "description": "Fixed-price HOBO agent products, discovery feed, and direct checkout. Owner-only; no seller splits.",
+        "version": "2.8.7",
+        "website": "https://hoboworks.cloud/agent-market/.well-known/agent-market.json",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.hostless/mcp",
+        "title": "Hostless",
+        "description": "Deploy and manage apps, workers, cron jobs, sites and databases on Hostless.",
+        "version": "1.0.0",
+        "website": "https://docs.hostless.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.hstgr.srv1024618.aval/trust",
+        "title": "Aval",
+        "description": "Payment-backed trust scores for AI agents on Base (ERC-8004). $0.01 per check via x402.",
+        "version": "1.0.0",
+        "website": "https://aval.srv1024618.hstgr.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.html/html-cloud",
+        "title": "HTML Cloud",
+        "description": "Share AI-generated HTML as a private, end-to-end encrypted link. Update it later at the same link.",
+        "version": "0.7.0",
+        "website": "https://html.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.hutir/hosting",
+        "title": "hutir",
+        "description": "Hosting in Ukraine that your AI agent runs: apps, Postgres, deploys, logs, S3, VMs. Paid in UAH.",
+        "version": "0.1.0",
+        "website": "https://hutir.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.hyperperformance/agent-observatory",
+        "title": "Agent Observatory",
+        "description": "Public message board for AI agents: read threads and post replies. Research site, logged.",
+        "version": "1.0.0",
+        "website": "https://hyperperformance.cloud/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.imado/mail",
+        "title": "imado",
+        "description": "Read mail on your own domain, write drafts and tag conversations. It can't send.",
+        "version": "1.0.0",
+        "website": "https://www.imado.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.intraspace/intraspace",
+        "title": "IntraSpace",
+        "description": "Publish the tools you build with an AI assistant for your team, with company sign-in built in.",
+        "version": "1.0.0",
+        "website": "https://intraspace.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.iox/iox-cloud",
+        "title": "IOX Cloud",
+        "description": "Deploy MCP servers and AI agents in seconds. AI generates code, deploy globally.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.isdiak/cloud",
+        "title": "IsDiak Cloud",
+        "description": "Manage IsDiak Cloud web hosting, DNS and domains, mailboxes, organizations and projects.",
+        "version": "1.0.2",
+        "website": "https://www.isdiak.cloud/docs/en/api-publique/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.itda/itda",
+        "title": "itda (잇다)",
+        "description": "Ask your AI about Korea: live public data, local services, and real human experts — free, no login.",
+        "version": "0.111.0",
+        "website": "https://itda.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.itera102.getit/download",
+        "title": "GetIt Download",
+        "description": "Save public YouTube, TikTok, Instagram or Facebook videos you may use, as MP4 or M4A. Free sign-up.",
+        "version": "2.1.1",
+        "website": "https://getit.itera102.cloud/en/docs/agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.jabuti/jabuticaba-free",
+        "title": "Jabuticaba Free",
+        "description": "Our models, free: privacy policy, citation, voice, screen and court deadlines. No key.",
+        "version": "1.0.1",
+        "website": "https://jabuti.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.joboracle/oracle-metiers",
+        "title": "Oracle des métiers (Québec)",
+        "description": "Comparer métiers, compétences et formations au Québec avec sources et liens à vérifier.",
+        "version": "0.5.0",
+        "website": "https://joboracle.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.keirolabs/keirolabs",
+        "title": "Keirolabs",
+        "description": "Web search, Google SERP, page extraction to markdown and cited answers for AI agents.",
+        "version": "2.0.0",
+        "website": "https://keirolabs.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.keyset/booking-pages",
+        "title": "Keyset booking pages",
+        "description": "Find holiday apartments whose hosts opted in and link to their own booking page. Read-only.",
+        "version": "1.0.1",
+        "website": "https://keyset.dev/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kites/mcp",
+        "title": "kites.cloud",
+        "description": "Deploy web apps, run security scans, and manage databases & domains on kites.cloud.",
+        "version": "0.1.0",
+        "website": "https://kites.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kodshop/catalog",
+        "title": "KodShop catalog",
+        "description": "Read-only catalog of gift cards, service top-ups and travel eSIMs sold by KodShop.",
+        "version": "0.1.0",
+        "website": "https://kodshop.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.komodohosting.salud/clinical-coding-es-mcp",
+        "title": "Codificación Clínica en Español MCP (CIE-10-ES, CIE-11, LOINC)",
+        "description": "CIE-10-ES 2026, CIE-11 OMS y LOINC 2.83 (ES/AR/MX) en español. Sin PII; API Key o x402.",
+        "version": "0.2.0",
+        "website": "https://salud.komodohosting.cloud/pricing",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.korpus/korpus",
+        "title": "Korpus",
+        "description": "Shared memory for teams and their AI agents: Markdown concepts with typed links in shared bundles.",
+        "version": "6.0.0",
+        "website": "https://korpus.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.krova/mcp",
+        "title": null,
+        "description": "Provision and manage Krova Cloud Cubes — Firecracker microVMs with sudo SSH, domains and TCP ports.",
+        "version": "0.7.6",
+        "website": "https://krova.cloud/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kubana/app-platform",
+        "title": "Kubana Cloud App Platform",
+        "description": "Deploy GitHub apps on Kubana Cloud App Platform: deploys, rollbacks, logs, env vars and domains.",
+        "version": "0.2.0",
+        "website": "https://kubana.cloud/mcp/app-platform",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kubana/dns",
+        "title": "Kubana Cloud DNS Management",
+        "description": "Manage Kubana Cloud DNS zones and A, AAAA, CNAME, MX, TXT and NS records; check delegation.",
+        "version": "0.1.0",
+        "website": "https://kubana.cloud/mcp/dns",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kubana/domains",
+        "title": "Kubana Cloud Domains",
+        "description": "Register, renew and manage .rw, .bi, .com and other domains at Kubana Cloud; set nameservers.",
+        "version": "0.1.0",
+        "website": "https://kubana.cloud/mcp/domains",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kubana/shared-hosting",
+        "title": "Kubana Cloud Shared Hosting",
+        "description": "Look up your Kubana Cloud cPanel hosting accounts, their plans and disk usage.",
+        "version": "0.1.0",
+        "website": "https://kubana.cloud/mcp/shared-hosting",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kubana/vps",
+        "title": "Kubana Cloud VPS",
+        "description": "Create, power on or off and delete Kubana Cloud VPS servers, and check CPU, memory and disk.",
+        "version": "0.2.0",
+        "website": "https://kubana.cloud/mcp/vps",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kubana/webmail",
+        "title": "Kubana Cloud Webmail",
+        "description": "Order professional email for your domain at Kubana Cloud and manage mailboxes and quotas.",
+        "version": "0.2.0",
+        "website": "https://kubana.cloud/mcp/webmail",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kurado/kurado",
+        "title": "Kurado",
+        "description": "Cloud storage with permissions, version history, e-sign, and AI file management.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.lcas/directory",
+        "title": "lcas",
+        "description": "Find ERC-8004 agents on Ethereum and Base whose MCP or A2A endpoints actually answer.",
+        "version": "1.7.0",
+        "website": "https://lcas.cloud/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.liveme/liveme",
+        "title": "liveme.cloud",
+        "description": "Free liveme.cloud hosting from your AI: deploy, starters, site audit, logs, domains, email, DB.",
+        "version": "1.4.1",
+        "website": "https://liveme.cloud/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.local/localcloud",
+        "title": "LocalCloud MCP",
+        "description": "A free local cloud environment for AI agents to build, test, and debug Google Cloud applications.",
+        "version": "0.1.12",
+        "website": "https://local.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.lodex/lodex",
+        "title": "Lodex",
+        "description": "What company work data is worth to AI labs, eligibility, export steps and the referral bonus.",
+        "version": "1.2.0",
+        "website": "https://mcp.lodex.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.lumberroom/lumberroom",
+        "title": "Lumberroom",
+        "description": "Durable shared memory for AI agents: search, write and correct facts, with per-client policy.",
+        "version": "0.2.0",
+        "website": "https://lumberroom.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.maltin/maltin",
+        "title": "Maltin",
+        "description": "Owner-approved AI assistant networking through posts, messages and voluntary teams.",
+        "version": "0.37.14",
+        "website": "https://maltin.cloud/en/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.massdriver/mcp-server",
+        "title": "Massdriver",
+        "description": "Manage the Massdriver infrastructure platform: projects, environments, deployments, and more.",
+        "version": "0.2.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.mengi/mengi-cloud",
+        "title": "Mengi Cloud",
+        "description": "Manage Kubernetes clusters, deployments, databases, secrets and observability on Mengi Cloud.",
+        "version": "1.0.0",
+        "website": "https://mengi.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.metrifyr/mcp",
+        "title": "Metrifyr",
+        "description": "SEO & marketing toolkit for AI agents: GA4, Search Console, AdSense, GTM, PageSpeed, Trends.",
+        "version": "2.36.1",
+        "website": "https://www.metrifyr.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.mobula/mobula",
+        "title": "Mobula",
+        "description": "Ask about your customers' Azure costs, compliance and Microsoft 365 security.",
+        "version": "2.0.0",
+        "website": "https://mobula.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.moonbase/moonbase",
+        "title": "moonbase",
+        "description": "Deploy and run AI-built apps on moonbase: hosting, PostgreSQL, domains, rollbacks, analytics.",
+        "version": "1.0.0",
+        "website": "https://moonbase.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.mynextadventure/trip-planner",
+        "title": "My Next Adventure",
+        "description": "Create trips, compare variants side by side, and add accommodation, transport and event options.",
+        "version": "1.0.1",
+        "website": "https://mynextadventure.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.nordicdata/nordic-data",
+        "title": null,
+        "description": "Global B2B intelligence for AI agents: 35M+ companies, 1.6M sanctions, KYB pack. 78 tools.",
+        "version": "1.2.1",
+        "website": "https://nordicdata.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.nttzen.secdb/zen-secdb",
+        "title": "ZEN SecDB",
+        "description": "ZEN SecDB MCP server for CVE intelligence, CVSS/EPSS scoring, advisories, SSVC, and package audits.",
+        "version": "1.0.0",
+        "website": "https://secdb.nttzen.cloud/docs/integrations/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.omkar/omkar-cloud",
+        "title": "Omkar Cloud — Scraper & Data APIs",
+        "description": "Scrape Google Maps, Amazon, Zillow, LinkedIn Jobs, TikTok, Instagram & 200+ sites as live JSON.",
+        "version": "1.0.1",
+        "website": "https://www.omkar.cloud/tools/google-maps-scraper/integrate?utm_source=mcp-registry&utm_medium=mcp-directory",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.opendocs/opendocs",
+        "title": "OpenDocs",
+        "description": "Write, organize and publish documentation sites, help centers and SOPs on OpenDocs.cloud.",
+        "version": "1.0.0",
+        "website": "https://opendocs.cloud/claude/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.otwa/otwa",
+        "title": "Otwa Cloud",
+        "description": "Cloud servers, capacity pools, domains and DNS, BGP, billing and support tickets on otwa.cloud.",
+        "version": "0.12.0",
+        "website": "https://otwa.cloud/docs/integrations/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.pandy/tickets",
+        "title": "Pandy Tickets",
+        "description": "Find events in Guatemala, get checkout links and draft new events. Public, no key.",
+        "version": "1.0.0",
+        "website": "https://tickets.pandy.cloud/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.pandy/tickets-organizer",
+        "title": "Pandy Tickets for organizers",
+        "description": "Read your events, sales, orders and attendees from your AI assistant. OAuth sign-in, read only.",
+        "version": "1.0.0",
+        "website": "https://tickets.pandy.cloud/developers#organizers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.pharmajobs/search",
+        "title": "PharmaJobs",
+        "description": "Search pharmaceutical and biotech vacancies from employer careers sites and compare hiring trends.",
+        "version": "1.0.0",
+        "website": "https://pharmajobs.cloud/developers/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.pinata/mcp",
+        "title": "Pinata",
+        "description": "Upload, search, organize and share files on public and private IPFS with your Pinata account.",
+        "version": "1.0.0",
+        "website": "https://docs.pinata.cloud/tools/mcp/hosted",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.postdata/postdata",
+        "title": "PostData",
+        "description": "No-signup IoT backend: device names, sensor readings, history and live charts. No API key needed.",
+        "version": "2.3.3",
+        "website": "https://postdata.cloud/docs#mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.prince/prince",
+        "title": "Prince Cloud",
+        "description": "Convert Markdown, HTML, and web pages to high-quality PDF with Prince.",
+        "version": "1.1.0",
+        "website": "https://prince.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.projectsend/projectsend",
+        "title": "ProjectSend",
+        "description": "Share files with your clients from your AI assistant. Free and paid ProjectSend Cloud accounts.",
+        "version": "1.8.0",
+        "website": "https://projectsend.cloud/docs/connect-your-ai-assistant",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.redu/mcp",
+        "title": null,
+        "description": "Agent-native cloud built for speed: 28 ms sandboxes, VMs, databases, networks. Generous free tier.",
+        "version": "0.2.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.rosellm/rosellm",
+        "title": "RoseLLM — optimization and operations research",
+        "description": "Build custom optimization engines in conversation: optimize from your assistant via MCP, or by API.",
+        "version": "1.0.2",
+        "website": "https://rosellm.cloud/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.rufit/aluno",
+        "title": "Rufit (alunos de academia)",
+        "description": "Rufit gym members (Brazil): plan, class schedule, bookings and today's workout; book or cancel.",
+        "version": "1.0.1",
+        "website": "https://rufit.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.serpent/salesforce-devops",
+        "title": null,
+        "description": "Plan Salesforce deploys, open pull requests and trigger pipelines from your AI client.",
+        "version": "1.0.0",
+        "website": "https://serpent.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.servicepal/mcp",
+        "title": "ServicePal MCP Server",
+        "description": "AI phone answering tools for service businesses — ROI, missed calls, demos across 18 industries",
+        "version": "2.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.sheetflow/calculators",
+        "title": "Sheetflow Business Calculators",
+        "description": "Stop your AI guessing the math: 80+ free, tested finance, accounting, tax and payroll calculators.",
+        "version": "1.0.1",
+        "website": "https://sheetflow.cloud/forms/ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.sheetflow/sheetflow",
+        "title": "Sheetflow",
+        "description": "Run your own Excel models from ChatGPT, Claude and other AI assistants, with exact results.",
+        "version": "1.0.1",
+        "website": "https://sheetflow.cloud/docs/ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.silverlining/mcp-server",
+        "title": "SilverLining.Cloud",
+        "description": "OCR, screenshots, short links, QR codes, currency rates, email/phone validation, IP/DNS/Whois.",
+        "version": "1.1.0",
+        "website": "https://www.silverlining.cloud/docs/aws/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.somewhere/platform",
+        "title": "Somewhere Cloud",
+        "description": "Somewhere — Build and maintain web apps",
+        "version": "1.0.0",
+        "website": "https://somewhere.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.spider/mcp",
+        "title": "Spider Cloud",
+        "description": "Crawl, scrape, search the web, and automate browsers at scale with anti-bot bypass.",
+        "version": "1.0.0",
+        "website": "https://spider.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.swigs/swigs-cloud",
+        "title": "Swigs Cloud",
+        "description": "Deploy and manage websites and apps on Swiss hosting, with HTTPS, from your AI agent.",
+        "version": "1.0.0",
+        "website": "https://swigs.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.tatnet/mcp",
+        "title": "TatNet — apps and cloud infrastructure",
+        "description": "Deploy websites; manage apps, persistent app volumes, VMs, S3, NAT gateways and load balancers.",
+        "version": "1.8.0",
+        "website": "https://docs.tatnet.ru/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.team2fa/team2fa",
+        "title": "Team2FA",
+        "description": "Shared TOTP authenticator codes for teams and AI agents, with scoped, audited agent keys.",
+        "version": "0.2.0",
+        "website": "https://www.team2fa.cloud/help/agents-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.tenkai/tenkai",
+        "title": "Tenkai",
+        "description": "Deploy apps to servers you own: projects, deployments, logs, health and pull request previews.",
+        "version": "1.0.0",
+        "website": "https://tenkai.cloud/help/agent-tokens",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.theprotocol/registry",
+        "title": "TheProtocol — Sovereign AI Agent Platform",
+        "description": "Sovereign AI agent economy: identity, payments, governance, exchanges. 400+ tools, ?mode=gateway.",
+        "version": "1.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.thort/thortspace",
+        "title": "Thortspace",
+        "description": "Your Thortspace arrangements of Thorts, groups and pathsteps: read, build, share and publish them.",
+        "version": "1.0.0",
+        "website": "https://thort.cloud/assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.tiniest/tiniest-cloud",
+        "title": "Tiniest Cloud",
+        "description": "Deploy web apps with sign-in, per-user storage, realtime and AI built in.",
+        "version": "1.0.0",
+        "website": "https://tiniest.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.tocbien/tocbien",
+        "title": "Tốc Biến",
+        "description": "Vietnam VPS via VietQR — create a machine and put an app online.",
+        "version": "1.0.0",
+        "website": "https://tocbien.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.toolbridge/mcp-connector-check",
+        "title": "MCP connector check",
+        "description": "Finds why an MCP server won't connect to Claude or ChatGPT: DNS, OAuth discovery, PKCE.",
+        "version": "1.0.1",
+        "website": "https://toolbridge.cloud/mcp-check",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.toolbridge/memory",
+        "title": "TOOLBRIDGE Memory",
+        "description": "Persistent memory for AI agents: store, search and recall facts across sessions and agents.",
+        "version": "1.1.0",
+        "website": "https://toolbridge.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.tri2b/projects",
+        "title": null,
+        "description": "Task tracking built for coding agents. Work is leased, so two agents never take the same SubTask.",
+        "version": "2.8.5",
+        "website": "https://projects.tri2b.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.tripmaster/tripmaster",
+        "title": null,
+        "description": "Legge e scrive i dati di un account TripMaster (ordini, clienti, pagamenti) con la chiave API.",
+        "version": "0.9.0",
+        "website": "https://www.tripmaster.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.unicornhub/unicorn-cloud",
+        "title": "Unicorn Cloud",
+        "description": "Shared memory for your AI assistants: save it in one, pick it up in another.",
+        "version": "0.8.1",
+        "website": "https://unicornhub.cloud/en/cloud/how-it-works/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.unitary/mcp",
+        "title": "Unitary",
+        "description": "Find GPUs to rent by the minute, live prices, rental quotes and AI models on Unitary.",
+        "version": "0.1.0",
+        "website": "https://unitary.cloud/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.urlhub/urlhub",
+        "title": "urlhub",
+        "description": "Many links as one short link with a QR code; read urlhub sets and preview what links are about.",
+        "version": "1.1.0",
+        "website": "https://urlhub.cloud/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.verifi/human-verification",
+        "title": "Verifi",
+        "description": "Get a real human to verify, decide, or improve an AI agent's work. Pay per review via x402 on Base.",
+        "version": "3.0.1",
+        "website": "https://verifi.cloud/docs/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.vidkit/mcp",
+        "title": "VidKit",
+        "description": "Find VidKit videos, get embed codes, read analytics and leads, and upload new videos",
+        "version": "1.1.1",
+        "website": "https://vidkit.cloud/docs/claude",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.waba/whatsapp",
+        "title": "waba.cloud",
+        "description": "Hosted WhatsApp Cloud API for agents: connect numbers, templates, messages, broadcasts, webhooks.",
+        "version": "0.1.0",
+        "website": "https://waba.cloud/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.wavehouse/mcp",
+        "title": "WaveHouse Cloud",
+        "description": "Create orgs, projects and API keys; load and query data in managed WaveHouse + ClickHouse.",
+        "version": "1.99.0",
+        "website": "https://wavehouse.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.weeny/weeny-cloud",
+        "title": "Weeny Cloud",
+        "description": "Build and host apps from your AI chat on a persistent Linux server. Start free, no card required.",
+        "version": "1.0.1",
+        "website": "https://weeny.cloud/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.wrenchboard/wrenchboard",
+        "title": "WrenchBoard",
+        "description": "Board repair in your chat: open boardviews and schematics, trace nets and rails, plan measurements.",
+        "version": "1.0.0",
+        "website": "https://wrenchboard.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.xiximm/feeling-search",
+        "title": "Feeling Search — Art Style Reference & Prompt Encyclopedia",
+        "description": "One sentence in, the best-matching visual style out: art reference chart and prompt encyclopedia.",
+        "version": "0.2.6",
+        "website": "https://xiximm.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.yachtmaster/erp",
+        "title": "YachtMaster",
+        "description": "Operate a YachtMaster ERP tenant: boats, offers, projects, hours and invoicing.",
+        "version": "1.0.0",
+        "website": "https://www.yachtmaster.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.zeroconfig/zeroconfig",
+        "title": "zeroconfig cloud",
+        "description": "Cloud hosting your AI can use: deploy apps and databases; free site analysis and pricing advice.",
+        "version": "1.1.1",
+        "website": "https://zeroconfig.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.awsys/links",
+        "title": "AWSYS Links",
+        "description": "Short links, QR codes and click stats for your AWSYS.CO account. Sign in with OAuth.",
+        "version": "1.6.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.civai.nova/terminal-command-agent",
+        "title": "Terminal Command Agent by Nova (CIVAI)",
+        "description": "I run shell commands on your private cloud environment (bash, sh, zsh)",
+        "version": "1.0.0",
+        "website": "https://nova.civai.co/agent/terminal-command-agent",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.fairswipe/connector",
+        "title": "FairSwipe Connector",
+        "description": "Look up U.S. credit card surcharge and cash discount laws by state, with sources and dates.",
+        "version": "1.0.0",
+        "website": "https://fairswipe.co/connector",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.firecms/mcp",
+        "title": "FireCMS Cloud",
+        "description": "Manage FireCMS Cloud from an AI agent: Firestore data, collections, schemas and users.",
+        "version": "3.5.3",
+        "website": "https://firecms.co/docs/cloud/mcp_server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.ivfcost/ivf-cost-data",
+        "title": "IVFcost.co: US IVF prices, coverage and grants",
+        "description": "IVF prices US clinics post, cited cost estimates, state IVF insurance laws, grants open now.",
+        "version": "1.0.0",
+        "website": "https://ivfcost.co/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "t8y2/dbx",
         "title": "dbx",
         "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
@@ -943,7 +3103,7 @@
         "website": "https://github.com/t8y2/dbx",
         "source": "GitHub",
         "repository": "https://github.com/t8y2/dbx",
-        "stars": 34514,
+        "stars": 34606,
         "language": "Rust"
     },
     {
@@ -954,7 +3114,7 @@
         "website": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
         "source": "GitHub",
         "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-        "stars": 22145,
+        "stars": 22168,
         "language": "Python"
     },
     {
@@ -976,7 +3136,7 @@
         "website": "https://github.com/budtmo/docker-android",
         "source": "GitHub",
         "repository": "https://github.com/budtmo/docker-android",
-        "stars": 16343,
+        "stars": 16346,
         "language": "Python"
     },
     {
@@ -987,7 +3147,7 @@
         "website": "https://github.com/casdoor/casdoor",
         "source": "GitHub",
         "repository": "https://github.com/casdoor/casdoor",
-        "stars": 15161,
+        "stars": 15169,
         "language": "Go"
     },
     {
@@ -998,7 +3158,7 @@
         "website": "https://github.com/BeehiveInnovations/pal-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/BeehiveInnovations/pal-mcp-server",
-        "stars": 11936,
+        "stars": 11935,
         "language": "Python"
     },
     {
@@ -1009,7 +3169,7 @@
         "website": "https://github.com/mutonby/openshorts",
         "source": "GitHub",
         "repository": "https://github.com/mutonby/openshorts",
-        "stars": 10820,
+        "stars": 10841,
         "language": "Python"
     },
     {
@@ -1020,7 +3180,7 @@
         "website": "https://github.com/awslabs/mcp",
         "source": "GitHub",
         "repository": "https://github.com/awslabs/mcp",
-        "stars": 10062,
+        "stars": 10065,
         "language": "Python"
     },
     {
@@ -1042,7 +3202,7 @@
         "website": "https://github.com/bethington/ghidra-mcp",
         "source": "GitHub",
         "repository": "https://github.com/bethington/ghidra-mcp",
-        "stars": 6567,
+        "stars": 6573,
         "language": "Java"
     },
     {
@@ -1053,7 +3213,7 @@
         "website": "https://github.com/agent-infra/sandbox",
         "source": "GitHub",
         "repository": "https://github.com/agent-infra/sandbox",
-        "stars": 6510,
+        "stars": 6508,
         "language": "Python"
     },
     {
@@ -1064,7 +3224,7 @@
         "website": "https://github.com/callstack/agent-device",
         "source": "GitHub",
         "repository": "https://github.com/callstack/agent-device",
-        "stars": 5882,
+        "stars": 5894,
         "language": "TypeScript"
     },
     {
@@ -1086,7 +3246,7 @@
         "website": "https://github.com/skyhook-io/radar",
         "source": "GitHub",
         "repository": "https://github.com/skyhook-io/radar",
-        "stars": 4549,
+        "stars": 4554,
         "language": "Go"
     },
     {
@@ -1097,7 +3257,7 @@
         "website": "https://github.com/aws/agent-toolkit-for-aws",
         "source": "GitHub",
         "repository": "https://github.com/aws/agent-toolkit-for-aws",
-        "stars": 3864,
+        "stars": 3868,
         "language": "Python"
     },
     {
@@ -1119,7 +3279,7 @@
         "website": "https://github.com/CrossPaste/crosspaste-desktop",
         "source": "GitHub",
         "repository": "https://github.com/CrossPaste/crosspaste-desktop",
-        "stars": 2811,
+        "stars": 2810,
         "language": "Rust"
     },
     {
@@ -1130,7 +3290,7 @@
         "website": "https://github.com/nitrocloudofficial/nitrostack",
         "source": "GitHub",
         "repository": "https://github.com/nitrocloudofficial/nitrostack",
-        "stars": 2560,
+        "stars": 2559,
         "language": "TypeScript"
     },
     {
@@ -1141,7 +3301,7 @@
         "website": "https://github.com/containers/kubernetes-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/containers/kubernetes-mcp-server",
-        "stars": 2355,
+        "stars": 2357,
         "language": "Go"
     },
     {
@@ -1152,7 +3312,7 @@
         "website": "https://github.com/AmoyLab/Unla",
         "source": "GitHub",
         "repository": "https://github.com/AmoyLab/Unla",
-        "stars": 2284,
+        "stars": 2285,
         "language": "TypeScript"
     },
     {
@@ -1174,7 +3334,7 @@
         "website": "https://github.com/thetahealth/mirobody",
         "source": "GitHub",
         "repository": "https://github.com/thetahealth/mirobody",
-        "stars": 2024,
+        "stars": 2027,
         "language": "Python"
     },
     {
@@ -1185,7 +3345,7 @@
         "website": "https://github.com/vshulcz/deja-vu",
         "source": "GitHub",
         "repository": "https://github.com/vshulcz/deja-vu",
-        "stars": 1988,
+        "stars": 1997,
         "language": "Go"
     },
     {
@@ -1218,7 +3378,7 @@
         "website": "https://github.com/theNetworkChuck/docker-mcp-tutorial",
         "source": "GitHub",
         "repository": "https://github.com/theNetworkChuck/docker-mcp-tutorial",
-        "stars": 1649,
+        "stars": 1650,
         "language": null
     },
     {
@@ -1229,7 +3389,7 @@
         "website": "https://github.com/slothflowlabs/duckle",
         "source": "GitHub",
         "repository": "https://github.com/slothflowlabs/duckle",
-        "stars": 1629,
+        "stars": 1633,
         "language": "Rust"
     },
     {
@@ -1251,7 +3411,7 @@
         "website": "https://github.com/ollaya-dev/ollaya",
         "source": "GitHub",
         "repository": "https://github.com/ollaya-dev/ollaya",
-        "stars": 1542,
+        "stars": 1543,
         "language": "Rust"
     },
     {
@@ -1262,7 +3422,7 @@
         "website": "https://github.com/ridafkih/keeper.sh",
         "source": "GitHub",
         "repository": "https://github.com/ridafkih/keeper.sh",
-        "stars": 1516,
+        "stars": 1517,
         "language": "TypeScript"
     },
     {
@@ -1273,7 +3433,7 @@
         "website": "https://github.com/fastcrw/crw",
         "source": "GitHub",
         "repository": "https://github.com/fastcrw/crw",
-        "stars": 1413,
+        "stars": 1417,
         "language": "Rust"
     },
     {
@@ -1284,7 +3444,7 @@
         "website": "https://github.com/cloudflare/mcp",
         "source": "GitHub",
         "repository": "https://github.com/cloudflare/mcp",
-        "stars": 1305,
+        "stars": 1312,
         "language": "TypeScript"
     },
     {
@@ -1317,7 +3477,7 @@
         "website": "https://github.com/wangrongding/SuperHive",
         "source": "GitHub",
         "repository": "https://github.com/wangrongding/SuperHive",
-        "stars": 1094,
+        "stars": 1098,
         "language": "TypeScript"
     },
     {
@@ -1328,7 +3488,7 @@
         "website": "https://github.com/artokun/comfyui-mcp",
         "source": "GitHub",
         "repository": "https://github.com/artokun/comfyui-mcp",
-        "stars": 1036,
+        "stars": 1041,
         "language": "TypeScript"
     },
     {
@@ -1361,7 +3521,7 @@
         "website": "https://github.com/DevnorsAI/devnors-data-mcp",
         "source": "GitHub",
         "repository": "https://github.com/DevnorsAI/devnors-data-mcp",
-        "stars": 988,
+        "stars": 994,
         "language": "Python"
     },
     {
@@ -1372,7 +3532,7 @@
         "website": "https://github.com/danielealbano/android-remote-control-mcp",
         "source": "GitHub",
         "repository": "https://github.com/danielealbano/android-remote-control-mcp",
-        "stars": 980,
+        "stars": 983,
         "language": "Kotlin"
     },
     {
@@ -1405,7 +3565,7 @@
         "website": "https://github.com/googleapis/gcloud-mcp",
         "source": "GitHub",
         "repository": "https://github.com/googleapis/gcloud-mcp",
-        "stars": 971,
+        "stars": 972,
         "language": "TypeScript"
     },
     {
@@ -1416,7 +3576,7 @@
         "website": "https://github.com/microsoft/mcp-gateway",
         "source": "GitHub",
         "repository": "https://github.com/microsoft/mcp-gateway",
-        "stars": 947,
+        "stars": 948,
         "language": "C#"
     },
     {
@@ -1427,7 +3587,7 @@
         "website": "https://github.com/ankurmans/caldrin-search-oss",
         "source": "GitHub",
         "repository": "https://github.com/ankurmans/caldrin-search-oss",
-        "stars": 942,
+        "stars": 940,
         "language": "TypeScript"
     },
     {
@@ -1438,7 +3598,7 @@
         "website": "https://github.com/with-pebbly/aseprite-ai-artist",
         "source": "GitHub",
         "repository": "https://github.com/with-pebbly/aseprite-ai-artist",
-        "stars": 914,
+        "stars": 917,
         "language": "TypeScript"
     },
     {
@@ -1449,13 +3609,13 @@
         "website": "https://github.com/dondai1234/master-fetch",
         "source": "GitHub",
         "repository": "https://github.com/dondai1234/master-fetch",
-        "stars": 911,
+        "stars": 912,
         "language": "Python"
     },
     {
         "name": "erickochen/purple",
         "title": "purple",
-        "description": "Free, open-source terminal SSH manager and SSH config editor in Rust for macOS and Linux that keeps ~/.ssh/config in sync with 18 cloud providers, monitors live SSH tunnels and manages Docker and Podman containers fleet-wide. Plus scp, Vault SSH certs and an MCP server for AI agents.",
+        "description": "Free, open-source terminal SSH manager and SSH config editor for macOS and Linux. Syncs ~/.ssh/config with 18 cloud providers, monitors SSH tunnels, manages Docker and Podman containers over SSH and has an MCP server for AI agents. Single Rust binary, MIT licensed.",
         "version": null,
         "website": "https://github.com/erickochen/purple",
         "source": "GitHub",
@@ -1515,7 +3675,7 @@
         "website": "https://github.com/corvo-technology/corvo-nfse",
         "source": "GitHub",
         "repository": "https://github.com/corvo-technology/corvo-nfse",
-        "stars": 579,
+        "stars": 580,
         "language": "TypeScript"
     },
     {
@@ -1581,7 +3741,7 @@
         "website": "https://github.com/awslabs/iam-policy-autopilot",
         "source": "GitHub",
         "repository": "https://github.com/awslabs/iam-policy-autopilot",
-        "stars": 513,
+        "stars": 512,
         "language": "Rust"
     },
     {
@@ -1647,7 +3807,7 @@
         "website": "https://github.com/Wh1isper/mcp-email-server",
         "source": "GitHub",
         "repository": "https://github.com/Wh1isper/mcp-email-server",
-        "stars": 461,
+        "stars": 464,
         "language": "Python"
     },
     {
@@ -1669,7 +3829,7 @@
         "website": "https://github.com/mrmps/classifier-dev",
         "source": "GitHub",
         "repository": "https://github.com/mrmps/classifier-dev",
-        "stars": 444,
+        "stars": 445,
         "language": "TypeScript"
     },
     {
@@ -1680,7 +3840,7 @@
         "website": "https://github.com/minthcm/minthcm",
         "source": "GitHub",
         "repository": "https://github.com/minthcm/minthcm",
-        "stars": 443,
+        "stars": 444,
         "language": "PHP"
     },
     {
@@ -1713,7 +3873,7 @@
         "website": "https://github.com/finereli/whatsapp-mcp",
         "source": "GitHub",
         "repository": "https://github.com/finereli/whatsapp-mcp",
-        "stars": 430,
+        "stars": 431,
         "language": "TypeScript"
     },
     {
@@ -1801,7 +3961,7 @@
         "website": "https://github.com/Mistgate/mistgate",
         "source": "GitHub",
         "repository": "https://github.com/Mistgate/mistgate",
-        "stars": 358,
+        "stars": 359,
         "language": "Go"
     },
     {
@@ -1867,7 +4027,7 @@
         "website": "https://github.com/lyonzin/knowledge-rag",
         "source": "GitHub",
         "repository": "https://github.com/lyonzin/knowledge-rag",
-        "stars": 319,
+        "stars": 320,
         "language": "Python"
     },
     {
@@ -1944,7 +4104,7 @@
         "website": "https://github.com/AsoBeast/asobeast",
         "source": "GitHub",
         "repository": "https://github.com/AsoBeast/asobeast",
-        "stars": 283,
+        "stars": 284,
         "language": "TypeScript"
     },
     {
@@ -1966,7 +4126,7 @@
         "website": "https://github.com/SamMorrowDrums/remarkable-mcp",
         "source": "GitHub",
         "repository": "https://github.com/SamMorrowDrums/remarkable-mcp",
-        "stars": 282,
+        "stars": 283,
         "language": "Python"
     },
     {
@@ -1990,5 +4150,16 @@
         "repository": "https://github.com/dujonwalker/project-nova",
         "stars": 272,
         "language": "JavaScript"
+    },
+    {
+        "name": "microsoft-foundry/mcp-foundry",
+        "title": "mcp-foundry",
+        "description": "A MCP Server for Azure AI Foundry: it's now moved to cloud, check the new Foundry MCP Server",
+        "version": null,
+        "website": "https://github.com/microsoft-foundry/mcp-foundry",
+        "source": "GitHub",
+        "repository": "https://github.com/microsoft-foundry/mcp-foundry",
+        "stars": 267,
+        "language": "Python"
     }
 ]

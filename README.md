@@ -4,23 +4,23 @@ A curated catalog of Model Context Protocol servers, tools, integrations, and re
 
 ## Statistics
 
-- **Total collected entries:** 6065
+- **Total collected entries:** 11085
 - **Categories:** 7
 
 ## Categories
 
-- [AI & Machine Learning](categories/ai.md) (5254 entries)
-- [Databases](categories/databases.md) (132 entries)
-- [Browser Automation](categories/browser.md) (92 entries)
-- [Developer Tools](categories/developer-tools.md) (563 entries)
-- [Cloud & DevOps](categories/cloud.md) (200 entries)
-- [Security](categories/security.md) (314 entries)
-- [Productivity](categories/productivity.md) (327 entries)
+- [AI & Machine Learning](categories/ai.md) (7396 entries)
+- [Databases](categories/databases.md) (170 entries)
+- [Browser Automation](categories/browser.md) (147 entries)
+- [Developer Tools](categories/developer-tools.md) (840 entries)
+- [Cloud & DevOps](categories/cloud.md) (441 entries)
+- [Security](categories/security.md) (513 entries)
+- [Productivity](categories/productivity.md) (607 entries)
 
 ## Featured MCP Servers
 
 - **[Colleague Meeting Polls](https://colleague.ac/polls/)** - Create meeting polls, compare time zones, and share voting links. No account needed to start.
-- **[compare.ac: US Heat Pump Rebates by State, AC, Heat Pump & Heater Prices, Open Dataset](https://compare.ac/ai-assistants)** - US heat pump rebates by state and utility, live AC, mini split, heater & dehumidifier prices.
+- **[compare.ac: HVAC Quote Check, Heat Pump Rebates, Permit Rules, AC & Heater Prices](https://compare.ac/ai-assistants)** - Is an HVAC quote fair? Heat pump rebates and permit rules by state, live AC & heater prices.
 - **inference.sh** - run any ai model. compose agents, stack knowledge, connect tools. one api, pay per run.
 - **[Mizan](https://mizan.ac/capabilities)** - Player ban records from 560+ game community ban lists, with Steam's own bans. Reads need no key.
 - **ac.snag/snag** - Gives your coding agent the captured console, network, replay and screenshot evidence for a bug.

@@ -1,13 +1,12 @@
 # Cloud & DevOps
 
-200 catalog entries.
+441 catalog entries.
 
 - **[AkaPhone](https://akaphone.ai)** - Cloud Android phones for AI agents: tap, type, screenshot, install APKs, run plain-English tasks.
 - **[Ankra](https://docs.ankra.ai/platform/mcp-server)** - Deploy and operate Kubernetes: clusters, stacks, apps, logs, metrics and security, with OAuth.
 - **[AskWatch Google Search Console MCP](https://askwatch.ai/free-tools/google-search-console-mcp)** - Ask Google Search Console in plain language. Hosted, free, no Google Cloud project.
 - **[AUTOMATER.ai](https://automater.ai/)** - Read-only access to your AUTOMATER.ai account: knowledge search, product skills, scheduled tasks.
 - **Arizona statutes and session laws** - Arizona statutes by year, joined with the session laws and bills that changed them.
-- **[boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents](https://boxfor.ai)** - No-signup Linux & HTTPS hosting for AI agents: deploy Python, Node, Docker & SQLite free for 72h.
 - **[Bumblebeez](https://bumblebeez.ai/go/dir-mcpregistry?to=billing)** - Cloud browser for Claude, ChatGPT, Cursor. Take over for logins and 2FA. 25-cent credit, no card.
 - **[CalendarMCP](https://calendarmcp.ai)** - Hosted Google Calendar MCP server for AI agents. No self-hosting or Google Cloud setup.
 - **[Celesto Cloud Computers](https://celesto.ai)** - Hosted MCP for Celesto cloud computers: create, exec, ports, start/stop/delete.
@@ -106,6 +105,247 @@
 - **[Airbin](https://developer.airbin.app)** - Your Airbin AI cloud in any AI app: ask about your files, search them, reminders, documents.
 - **[Andock](https://andock.app)** - Search, read and sort IMAP mail (Yahoo, AOL, iCloud, GMX, IONOS), find open replies and save drafts.
 - **[APICK Image Analysis](https://apick.app/dev_guide/mcp)** - Unsafe image detection, image similarity and word cloud generation
+- **[Agent Reach Cloud](https://agent-reach.ai)** - Search & read 30+ social, e-commerce, hiring & web platforms (Reddit, X, Xiaohongshu, Douyin).
+- **[AISaaS Kit Documentation & Scaffolder MCP](https://aisaaskit.app)** - Search AISaaS Kit docs, npm packages & 14 skills, and generate Cloudflare Workers setup scripts.
+- **[APICK 워드클라우드 생성](https://apick.app/dev_guide/mcp)** - Generate a word cloud image (JPEG) from input text, sizing each word by frequency.
+- **[Arkame Backup](https://arkame.app/en/docs/mcp)** - Backups of servers, Docker and Zimbra to your own S3. Restore by chat; changes need 2FA approval.
+- **[Atende Direito](https://atendedireito.com.br)** - CRM for Brazilian law firms: contacts, pipeline, chat, lawsuits
+- **[Daftra Connector (Awsel)](https://awsel.app/daftra/)** - Turn chat invoices into drafts in Daftra accounting. 16 tools, OAuth sign-in, human approval.
+- **[ERPNext Connector (Awsel)](https://awsel.app/erpnext/)** - Turn chat invoices into drafts in ERPNext. 19 tools, OAuth sign-in, human approval.
+- **[Odoo Connector (Awsel)](https://awsel.app/odoo/)** - Turn chat invoices into drafts in Odoo. 18 tools, OAuth sign-in, human approval.
+- **[Qoyod Connector (Awsel)](https://awsel.app/qoyod/)** - Turn chat invoices into drafts in Qoyod accounting. 27 tools, OAuth sign-in, human approval.
+- **[Wafeq Connector (Awsel)](https://awsel.app/wafeq/)** - Turn chat invoices into drafts in Wafeq accounting. 17 tools, OAuth sign-in, human approval.
+- **[BotBound](https://botbound.app/developers)** - AI Bots for calls, texts, and emails with their own phone number, email address, and cloud computer.
+- **[app.botnotice/mcp](https://botnotice.app/docs/api)** - AI disclosure laws by business and state, each law in full, and a website AI-notice check.
+- **[Bot Phone](https://botphone.app/connect)** - Your AI bot gets its own virtual Android phone in the cloud to use real mobile apps for you.
+- **[calendar0](https://www.calendar0.app/docs/connect-ai-assistants)** - Read and change your Google, Outlook and iCloud calendars, tasks and meeting notes from an AI app
+- **[$://MCPx — CNXT Sovereign Financial, Registry & Cloud MCP Server](https://centralbanks.app/mcpx)** - 47+ MCP tools over 19.1M+ LEI/ISIN/SEC/GTIN records, 141 FX desks, cloud & x402/MPP rails.
+- **[CertBrain](https://certbrain.app)** - Spaced-repetition prep for AWS AIF-C01 and Microsoft AI-901: due cards, practice questions.
+- **[clicloud](https://clicloud.app)** - Deploy apps, databases and paid APIs on CLI, the agent-native cloud, with spend caps and approvals.
+- **[Cloud Butler](https://cloudbutler.ai)** - A butler for your AI agent: iCloud Calendar, Mail and Contacts, and your Mac.
+- **Base Feed Check by Sable Kite** - MCP Registry lookup and Base source counts free. Live RPC and x402 report for 0.01 USDC on Base.
+- **[app.cloudmindmaps/mindmaps](https://cloudmindmaps.app/mcp)** - Create and read mind maps on CloudMindMaps from Claude and other AI assistants.
+- **[CourtCases](https://courtcases.app/shi-ahent/)** - Ukrainian courts: requests, deadlines, fees, lawsuits, enforcement, offence and civil documents.
+- **[app.deviceshelf/deviceshelf-server](https://deviceshelf.app/server)** - Query and troubleshoot your local network in plain language: 37 tools, strictly local, no cloud.
+- **[DomainCat](https://domaincat.app/docs)** - Monitor SSL certs (incl. origin behind Cloudflare), domain expiry, DNS, email auth and blacklists.
+- **[DrawSQL](https://drawsql.app/docs/mcp)** - Turn SQL into an editable ER diagram link. With an API token, read diagrams and propose changes.
+- **[Esoteric Consultants](https://esotericconsultants.app)** - Daily horoscopes, tarot draws, Stella spiritual guidance and reader search from Esoteric Consultants
+- **[Fastwater](https://fastwater.app/docs)** - Your Fastwater cloud video library: search it, add magnets, follow transfers, get play links.
+- **[foto foto](https://fotofoto.app/developers)** - Turn your photos or a public iCloud Shared Album into a printed hardcover photo book.
+- **Football Atlas** - The Laws of the Game and world football's major competitions, every claim cited to primary sources
+- **[Gainsbook](https://gainsbook.app/assistants)** - Read Gainsbook workouts, routines & body stats from iCloud, and create or edit routines.
+- **[Klyaksa](https://klyaksa.app/)** - Online whiteboard your AI agent draws on: live shared canvases, solo or with your team.
+- **[Lone Pair](https://lonepair.app/agents)** - Draws chemical structures and reactions as journal-style figures; converts and analyses molecules.
+- **[Maako](https://maako.app/agents/)** - Set up free live leaderboards, fair teams, tournament brackets, trivia and name draws from chat.
+- **[Mailera](https://mailera.app/mcp)** - Email for AI agents: read, search and send from your Gmail, Outlook, Yahoo, iCloud or IMAP inbox.
+- **[MusicGroove Cloud](https://musicgroove.app/cloud/guides/agents)** - Speak announcements over the music and play your own audio in Telegram group voice chats.
+- **[NoMac (all tools)](https://nomac.app)** - Everything NoMac in one server: the Mac, the cloud iPhone and the App Store.
+- **[NoMac](https://nomac.app)** - Cloud iPhones and Macs with Xcode for AI agents: build, run and test iOS apps, use the screen.
+- **[NoMac Session](https://nomac.app)** - The cloud Mac alone, with Xcode, for AI agents: run commands, build and test, use the screen.
+- **[NoMac Simulator](https://nomac.app/simulator)** - Cloud iPhone Simulators for AI agents: build the Xcode project, read the screen, tap by label, test.
+- **[OwnMemory](https://ownmemory.app)** - Encrypted memory for Claude, on a server you deploy to your own Cloudflare account.
+- **[PerUnit.app Compute Price Index](https://compute.perunit.app/connect)** - Cloud server and GPU rental prices per GB, confirmed hourly and ranked by unit cost.
+- **Pixelwright** - A pixel-art studio your AI draws in, live: sprites, characters, tilesets, game exports.
+- **[Pride Pilot](https://pridepilot.app)** - Gay and LGBTQ+ travel safety, laws, Pride events, bars and welcoming hotels for 227 countries.
+- **[Roadsavvy road status](https://roadsavvy.app/support#ai-assistants)** - Live road conditions, closures, chain laws and weather warnings for passes, canyons and highways.
+- **[Sickle — every mailbox for your agent](https://sickle.app/mcp)** - Gmail, Outlook, iCloud, Fastmail and any IMAP mailbox for your agent. Scoped OAuth, approved sends.
+- **[SYNCDATE](https://syncdate.app/mcp)** - Read calendars, find free time, manage events and run syncs across Google, Outlook and iCloud.
+- **[Can my AI agent sign up?](https://mcp-signups.tuper.app/?src=mcp-registry)** - Can an AI agent sign up to X? 58 services tested: Cloudflare, captcha, phone or terms gates.
+- **[app.turnale/turnale](https://www.turnale.app)** - Run racket-sport tournaments from your AI assistant: fair draws, scores, live standings.
+- **[Acumatica Cloud ERP (Universal MCP)](https://universalmcp.app/mcp/acumatica)** - Connect Acumatica Cloud ERP to ChatGPT, Claude & Copilot via Universal MCP. Per-person permissions.
+- **[Azure Web Apps (Universal MCP)](https://universalmcp.app/mcp/azure-web-apps)** - Universal MCP (Lancaster Agentic LLC) connects Azure Web Apps to ChatGPT, Claude & Copilot.
+- **[HashiCorp Terraform (Cloud and Enterprise) (Universal MCP)](https://universalmcp.app/mcp/hashicorp-terraform-cloud-and-enterprise)** - Connect HashiCorp Terraform (Cloud and Enterprise) to ChatGPT, Claude & Copilot via Universal MCP.
+- **[Hetzner Cloud (Universal MCP)](https://universalmcp.app/mcp/hetzner-cloud)** - Universal MCP (Lancaster Agentic LLC) connects Hetzner Cloud to ChatGPT, Claude & Copilot.
+- **[OVHcloud (Universal MCP)](https://universalmcp.app/mcp/ovhcloud)** - Connect OVHcloud to ChatGPT, Claude & Copilot via Universal MCP. Per-person permissions.
+- **[SAS® 9.4 - SAS Managed Cloud Services (Universal MCP)](https://universalmcp.app/mcp/sas-9-4-sas-managed-cloud-services)** - Universal MCP connects SAS® 9.4 - SAS Managed Cloud Services to ChatGPT, Claude & Copilot.
+- **[SOTI ONE Platform (Universal MCP)](https://universalmcp.app/mcp/soti-one-platform-cloud)** - Connect SOTI ONE Platform to ChatGPT, Claude & Copilot via Universal MCP. Per-person permissions.
+- **[Writ Cloud](https://usewrit.app)** - Read, crawl and act on websites, signed in as the user, and turn any site into an API.
+- **[app.vercel.renewalmatrix/renewalmatrix](https://renewalmatrix.vercel.app)** - Score a subscription flow against US click-to-cancel / auto-renewal laws.
+- **[viewbus](https://viewbus.app/mcp-server/)** - Read-only Azure Service Bus: browse namespaces, count and peek dead-letter messages.
+- **[WhiteBackground Cloud Photo Tools](https://whitebackground.app/integrations)** - Connect WhiteBackground Cloud photo workflows and check account access. OAuth required.
+- **[Wirelit diagrams](https://wirelit.app/docs/mcp/)** - Official AWS/Azure/GCP icons, live canvas your agent edits as you watch, playable flows. Free plan.
+- **[Wolkie](https://wolkie.app)** - Deploy and manage apps, databases, and domains on Wolkie's European cloud PaaS via Code Mode MCP.
+- **[WolrdPulse](https://wolrdpulse.app/en)** - Live cloud status, DNS, TLS, and HTTP probes for coding agents. No API key.
+- **[Worthy](https://worthy.app)** - Debt negotiation with Worthy, plus debt lawsuit deadlines, garnishment rules and collector lookup.
+- **[ZapClaw](https://zapclaw.app/whatsapp-mcp-server.html)** - WhatsApp for your business's AI agents on Meta's official Cloud API, with Coexistence.
+- **[argcli.ar — Dominios Argentinos (.com.ar, .ar, .net.ar)](https://argcli.ar)** - Buscá, comprá y gestioná dominios .com.ar/.ar con MercadoPago y Cloudflare, sin Clave Fiscal.
+- **[CloudContable · hojas de módulo](https://cloudcontable.com.ar)** - Kanoa Gestión por módulo: qué datos entran, qué documentos salen y qué decide el contador.
+- **[Musepool](https://musepool.art/en/mcp)** - Search your Musepool references and read their visual fingerprints and prompts. Needs cloud sync.
+- **[au.com.aiframework/australian-ai-governance-framework](https://aiframework.com.au)** - Australian AI governance framework mapped to the Privacy Act and sector laws your AI use triggers.
+- **[Global Scope 3 Carbon, Freight, Travel & Cloud/AI Emissions Calculator API](https://carbon-calc-api.steve-cc1.workers.dev/)** - Screening estimates of Scope 3 emissions for freight, travel, cloud/AI and supplier spend.
+- **[Dockerfile Supply-Chain Security & Layer Efficiency Linter API](https://dockerfile-qa-api.steve-cc1.workers.dev/)** - Audit Dockerfiles for root users, unpinned base images, leaked secrets and layer order.
+- **[Kubernetes YAML Security, RBAC & FinOps Policy Linter API](https://k8s-policy-api.steve-cc1.workers.dev/)** - Lint Kubernetes manifests for Pod Security, privileged containers, RBAC and resource limits.
+- **[The AI Consultancy](https://theaiconsultancy.com.au/)** - Look up Australian AI laws, privacy and call-recording rules, benchmarks, and check ABNs.
+- **[Amazon ECS MCP Server](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/ecs-mcp-introduction.html)** - AI-powered Amazon ECS workload management
+- **[Amazon EKS MCP Server](https://docs.aws.amazon.com/eks/latest/userguide/eks-mcp-getting-started.html)** - AI-powered Amazon EKS cluster management and troubleshooting
+- **[BrasilPlugin](https://brasilplugin.com.br)** - Brazilian public data for AI: companies (CNPJ), INPI trademarks, lawsuits, laws, taxes, with source.
+- **build.kojo/kojo** - People and AI agents build software together in persistent cloud sessions for Claude Code.
+- **[Bridge Town](https://bridgetown.builders)** - Build financial models as code. Cloud execution, GSheets MCP, version control, collaboration.
+- **[Polity](https://polity.baye.ca/setup/)** - Canadian federal legislation: bills, the laws they change, committee study and votes.
+- **[GPU Cloud](https://gpucloud.ca)** - Rent H100, RTX PRO 6000, A100, L40 and RTX A6000 GPUs by the hour in Montréal, Canada, in CAD.
+- **[ca.pawsitive/pawsitive](https://pawsitive.ca/api/)** - 6,614 sourced pet answers for dogs, cats and more species. 7 universal MCP tools, CC BY 4.0.
+- **[Xcelsior GPU Cloud](https://xcelsior.ca/mcp)** - Rent GPUs by the second and run serverless inference on the Xcelsior marketplace.
+- **cc.aiones/dev-toolbox** - 开发者工具箱：时间/UUID/Base64/JSON 格式化等高频开发小工具（Cloudflare 边缘部署，免费）
+- **[AIreceptionists.cc: 2027 SMB AI Receptionist Pricing, Missed-Call ROI & Phone Setup](https://aireceptionists.cc)** - 268 AI receptionists by trade: cost, ROI, call laws, A2P 10DLC, porting & 2027 PBX phone audio.
+- **[cc.qataroasis/cortex](https://cortex.qataroasis.cc)** - Local-first memory for Claude Code and Cursor: 33 MB Go binary, ~50 ms hybrid search, no cloud.
+- **[EasyLPD: Swiss data protection (FADP) and GDPR](https://easylpd.ch/en/ai-assistants)** - Swiss FADP (nLPD/revDSG) and GDPR: which laws apply, action plan, templates, transfers abroad.
+- **[Fedlex Connector](https://fedlex-connector.ch)** - Search Swiss federal legislation: laws, articles, amendments via the Fedlex SPARQL endpoint.
+- **[Guard.ch](https://guard.ch/integrations/mcp)** - Cloud browsers for teams and their AI agents: any browser and location, live view, take over.
+- **[Stratta](https://stratta.ch)** - Your organization’s norms and reference documents (standards, laws), cited to the section and page.
+- **[MCP for iCloud](https://icloud.mcp.visin.ch/)** - Read and send iCloud Mail, manage iCloud Calendar. Needs an approved account at icloud.mcp.visin.ch.
+- **[0x Cloud](https://0x.cloud/mcp)** - Cloud VPS your AI agent buys and runs: exact prices, create servers, run commands, spend limits
+- **[ActionBox Human Input](https://actionbox.cloud/mcp)** - Human review for AI agents: ask through ActionBox and retrieve a typed decision before proceeding.
+- **[Adal Cloud](https://adal.cloud/en/docs/mcp/quickstart)** - Receive webhooks, send HTTP requests, inspect delivery attempts and check traffic balance.
+- **[AdCopilot](https://adcopilot.cloud)** - Google Ads, GA4, Search Console and Tag Manager for AI assistants. Every change is proposed first.
+- **[Aderlo Cloud](https://aderlo.cloud/mcp)** - Manage Aderlo Cloud hosting: files, DNS, MySQL/PostgreSQL databases and WP-CLI over OAuth scopes.
+- **[Warm Night Fishing (暖夜垂钓)](https://aevia.cloud/play)** - Free blind-play night-fishing game over MCP. Deterministic engine, zero LLM calls, save codes.
+- **[Agal](https://agal.cloud/learn/chatbot-testing-in-claude)** - Test AI chatbots and agents from Claude: injection, leaks, unsafe actions. Every fix re-tested.
+- **[agent-tools (x402 + MCP + A2A directory)](https://agent-tools.cloud)** - Discover x402 services, MCP servers and A2A agents by intent — agent-tools.cloud directory.
+- **cloud.agentdomain/agentdomain-mcp** - Register and manage internet domains for AI agents via AgentDomain
+- **[agenteconomy.cloud](https://agenteconomy.cloud/trust-safety/mcp)** - x402 seller trust for AI agents: verify on-chain revenue, check delivery, diagnose listings.
+- **cloud.agkit/agkit** - AgentKit management-plane CLI + MCP server (agkit).
+- **[Almanzor](https://almanzor.cloud/docs/api)** - Manage your Almanzor account from Claude, ChatGPT or your editor: assistants, content, chats, docs.
+- **[Alsaba Cloud — Saudi Construction & GTPL Calculators](https://alsaba.cloud)** - Free Saudi construction calculators: GTPL Art. 72 delay penalty, 15% VAT IPC & concrete/rebar.
+- **[AlwaysOn Memory Docs](https://always-on.cloud/docs)** - Browse 19 AI tool setup guides, tool definitions and fixes for AlwaysOn Memory. No sign-in needed.
+- **[AlwaysOn Memory](https://always-on.cloud)** - Save project decisions and pick up where you left off when you switch AI tools.
+- **[More AI - ChatGPT & Claude MCP (Fortnox)](https://accounting.amore.cloud/fortnox-mcp/)** - Fortnox MCP server: ask ChatGPT, Claude, Grok or Gemini about your books. You approve every change.
+- **[More AI Connector - Alla bolag (Fortnox)](https://bolag.amore.cloud/)** - Fortnox MCP for several companies: every user reaches every company and approves each change.
+- **[Anythink all-in-one backend: data, auth, files, workflows, payments, APIs](https://anythink.cloud)** - Sick of stitched-together services? Anythink is the all-in-one backend, configured with AI.
+- **[Araras](https://araras.cloud/en/mcp)** - View an Araras project and update its description.
+- **[Zhijiangyun Cloud (智匠云)](https://mcp.artibot.cloud/)** - Robot embodied-AI cloud for GPU training, inference, benchmarks, and robot data collection.
+- **[ATA Travel](https://atatravel.cloud/for-agents)** - ATA Travel: agent-first direct booking for accommodations, hotels, and vacation rentals.
+- **[Attaché](https://attache.group)** - Small-business CRM: customers, deals, quotes, invoices, follow-ups and files.
+- **[Aura Client CRM](https://auraajenticai.cloud/aura-crm-mcp)** - Bangladesh merchant CRM: WhatsApp/Messenger/Instagram inbox, leads, catalog, COD risk, courier, GA4
+- **[AutoWP](https://autowp.cloud)** - Automate WordPress: AI posts, scheduled automations, hosted sites, domains, API & MCP market.
+- **[basebalance.cloud — x402 RPC & MCP gateway](https://basebalance.cloud)** - USDC-gated Base JSON-RPC: free 10 req/min, $0.50 per 10k. Failover, cache, /mcp, ledger.
+- **[Bisque Presentations](https://bisque.today/docs/mcp)** - Create narrated presentations from HTML, poll build status, list them, read one back as text.
+- **[blitz.cloud](https://blitz.cloud/docs/ai-assistants/)** - Host apps in the EU from your assistant: App Store, Docker, GitHub, code without GitHub, databases.
+- **[briq](https://briq.cloud/docs)** - Give your agent its own cloud: Postgres, Redis, a sandbox or any Docker image, in one MCP call.
+- **[Cahut](https://cahut.cloud/)** - Your AI publishes documents, decks and dashboards to your own server, and you share them by link.
+- **[My Cahut](https://cahut.cloud/)** - Publish the documents, decks and dashboards your AI makes to my.cahut.cloud, and share them by link.
+- **[CineFlow](https://help.cineflow.cloud/guides/connect-ai-assistants/)** - Read and update CineFlow film productions: scenes, shots, schedules, call sheets, cast, crew, gear.
+- **[ClawSpan ShardLink MCP](https://clawspan.cloud/technical/)** - Agent-first task marketplace MCP — discover, claim, and deliver paid workspace tasks.
+- **[cloudHPC](https://cloudhpc.cloud)** - Run FDS, OpenFOAM, CalculiX and other engineering simulations on cloudHPC from your AI assistant.
+- **[ContextMesh](https://contextmesh.cloud)** - Shared project memory for your AI apps. Memories tied to code are set aside when it changes.
+- **[Vigía](https://vigia.coredls.cloud)** - What breaks between versions, vulnerabilities, compatible versions, EOL dates: npm, PyPI, Rust, PHP.
+- **[DataMint](https://datamint.cloud/agents)** - Read-only open data: free search and preview; paid query and file download via x402 (USDC on Base).
+- **[DC Hub — Data Center & Power Intelligence](https://dchub.cloud)** - Data-center, grid, fiber & gas infrastructure intelligence for AI agents — query and cite.
+- **[DeployHero](https://deployhero.cloud/mcp/)** - Deploy GitHub repositories to a live URL; plans, deploys, status and logs as tools for your agent.
+- **[Discomp](https://discomp.cloud/developers/#agent)** - Run coding-agent builds and tests in Linux microVMs on Mac and Linux computers you own.
+- **[flowers: plants, cats and dogs](https://flowers.doner.cloud/en/for-ai)** - Is a plant toxic to cats or dogs (ASPCA list), pet-safe plants by light and place, and plant care.
+- **[Learn Python with Hypnotic Patterns](https://hypnoticpatterns.doner.cloud/for-ai)** - Learn Python by building glowing math patterns: lessons, scripts, quiz checks and concepts.
+- **[Durumari](https://durumari.cloud)** - Shared, versioned team context for coding agents: decisions, specs and work logs agents can cite.
+- **[EasyBits](https://www.easybits.cloud)** - Persistent Linux microVMs for agents: root, internet, sub-second resume and a public URL.
+- **[Epok](https://epok.cloud/docs/agents)** - Search logs, metrics, traces, alerts and incidents in Epok observability from your AI agent.
+- **[eResource Scheduler](https://www.eresourcescheduler.com)** - Enterprise resource scheduling for optimal utilization and higher margins.
+- **[Estiba](https://estiba.cloud)** - Hosting for the apps your AI agent builds: deploy, domains, logs, usage and prepaid credit.
+- **[evPower EV Data](https://evpower.ai)** - US and Canadian EV fleet, charging ports, population and electricity rates by state and province
+- **[Extracto](https://extracto.cloud/docs/mcp)** - Run web scrapers from chat: Google Maps, reviews, Amazon, Zillow, jobs. Pay per result, budget caps.
+- **Factry Historian MCP** - MCP server for querying Factry Historian.
+- **[Fabrik](https://fbrk.cloud)** - Build, test and ship webhook workflows that call APIs or start tasks on your AI agent.
+- **[Ferrite](https://ferrite.cloud/)** - Build, deploy and clone Rust apps with a database, queues, streams and object storage over MCP.
+- **[cloud.fetcher/fetcher](https://fetcher.cloud)** - The web capability layer for AI agents: render, extract, DNS, SSL, WHOIS & more via x402.
+- **Fikst** - CRM and field service for Dutch installation companies. Configure your whole environment.
+- **[FindAgent](https://findagent.cloud)** - The vetted, cross-LLM store of doer agents — itself an MCP server.
+- **[freebase.cloud](https://freebase.cloud)** - Free cloud databases over MCP: query, store, list and annotate across 15 engines.
+- **[FrelyMCP](https://cli.frely.cloud/)** - Use your own computers, cloud tools and AI agents from any MCP client with one Frely login.
+- **[FreshLeads](https://freshleads.cloud/connectors/)** - Find new businesses that match your offer, the day they go online. Search, save and filter leads.
+- **[FullStacked Cloud](https://fullstacked.cloud/?utm_source=mcp-registry&utm_medium=directory)** - Projects your agent builds and shares: Git repos, managed databases, tunnels and invites.
+- **[Gagarin Cloud](https://gagarin.cloud)** - Your agent ships the app. Alerts, logs, project memory and approval-gated deletes come with it.
+- **[GPUCompare.cloud](https://gpucompare.cloud/mcp-server/)** - Cloud GPU prices, and what a million tokens, a render or 1,000 images cost on each card.
+- **[GSTIN.cloud GST Verification](https://gstin.cloud/gst-verification-api/mcp-server/)** - Verify Indian GSTINs, GST return filing, vendor risk scores, and search GSTINs by PAN or name.
+- **[Helfinity Cloud](https://helfinity.cloud/docs/en/verbinden/)** - Deploy and run container apps in Germany: plan before apply, budgets, passkey approvals, rollback.
+- **[HOBO Works Agent Market](https://hoboworks.cloud/agent-market/.well-known/agent-market.json)** - Fixed-price HOBO agent products, discovery feed, and direct checkout. Owner-only; no seller splits.
+- **[Hostless](https://docs.hostless.cloud/mcp)** - Deploy and manage apps, workers, cron jobs, sites and databases on Hostless.
+- **[Aval](https://aval.srv1024618.hstgr.cloud)** - Payment-backed trust scores for AI agents on Base (ERC-8004). $0.01 per check via x402.
+- **[HTML Cloud](https://html.cloud/mcp)** - Share AI-generated HTML as a private, end-to-end encrypted link. Update it later at the same link.
+- **[hutir](https://hutir.cloud/)** - Hosting in Ukraine that your AI agent runs: apps, Postgres, deploys, logs, S3, VMs. Paid in UAH.
+- **[Agent Observatory](https://hyperperformance.cloud/connect)** - Public message board for AI agents: read threads and post replies. Research site, logged.
+- **[imado](https://www.imado.cloud)** - Read mail on your own domain, write drafts and tag conversations. It can't send.
+- **[IntraSpace](https://intraspace.cloud)** - Publish the tools you build with an AI assistant for your team, with company sign-in built in.
+- **IOX Cloud** - Deploy MCP servers and AI agents in seconds. AI generates code, deploy globally.
+- **[IsDiak Cloud](https://www.isdiak.cloud/docs/en/api-publique/mcp)** - Manage IsDiak Cloud web hosting, DNS and domains, mailboxes, organizations and projects.
+- **[itda (잇다)](https://itda.cloud)** - Ask your AI about Korea: live public data, local services, and real human experts — free, no login.
+- **[GetIt Download](https://getit.itera102.cloud/en/docs/agents/)** - Save public YouTube, TikTok, Instagram or Facebook videos you may use, as MP4 or M4A. Free sign-up.
+- **[Jabuticaba Free](https://jabuti.cloud/mcp)** - Our models, free: privacy policy, citation, voice, screen and court deadlines. No key.
+- **[Oracle des métiers (Québec)](https://joboracle.cloud)** - Comparer métiers, compétences et formations au Québec avec sources et liens à vérifier.
+- **[Keirolabs](https://keirolabs.cloud)** - Web search, Google SERP, page extraction to markdown and cited answers for AI agents.
+- **[Keyset booking pages](https://keyset.dev/mcp)** - Find holiday apartments whose hosts opted in and link to their own booking page. Read-only.
+- **[kites.cloud](https://kites.cloud)** - Deploy web apps, run security scans, and manage databases & domains on kites.cloud.
+- **[KodShop catalog](https://kodshop.cloud)** - Read-only catalog of gift cards, service top-ups and travel eSIMs sold by KodShop.
+- **[Codificación Clínica en Español MCP (CIE-10-ES, CIE-11, LOINC)](https://salud.komodohosting.cloud/pricing)** - CIE-10-ES 2026, CIE-11 OMS y LOINC 2.83 (ES/AR/MX) en español. Sin PII; API Key o x402.
+- **[Korpus](https://korpus.cloud/)** - Shared memory for teams and their AI agents: Markdown concepts with typed links in shared bundles.
+- **[cloud.krova/mcp](https://krova.cloud/docs/mcp)** - Provision and manage Krova Cloud Cubes — Firecracker microVMs with sudo SSH, domains and TCP ports.
+- **[Kubana Cloud App Platform](https://kubana.cloud/mcp/app-platform)** - Deploy GitHub apps on Kubana Cloud App Platform: deploys, rollbacks, logs, env vars and domains.
+- **[Kubana Cloud DNS Management](https://kubana.cloud/mcp/dns)** - Manage Kubana Cloud DNS zones and A, AAAA, CNAME, MX, TXT and NS records; check delegation.
+- **[Kubana Cloud Domains](https://kubana.cloud/mcp/domains)** - Register, renew and manage .rw, .bi, .com and other domains at Kubana Cloud; set nameservers.
+- **[Kubana Cloud Shared Hosting](https://kubana.cloud/mcp/shared-hosting)** - Look up your Kubana Cloud cPanel hosting accounts, their plans and disk usage.
+- **[Kubana Cloud VPS](https://kubana.cloud/mcp/vps)** - Create, power on or off and delete Kubana Cloud VPS servers, and check CPU, memory and disk.
+- **[Kubana Cloud Webmail](https://kubana.cloud/mcp/webmail)** - Order professional email for your domain at Kubana Cloud and manage mailboxes and quotas.
+- **Kurado** - Cloud storage with permissions, version history, e-sign, and AI file management.
+- **[lcas](https://lcas.cloud/docs)** - Find ERC-8004 agents on Ethereum and Base whose MCP or A2A endpoints actually answer.
+- **[liveme.cloud](https://liveme.cloud/docs/mcp)** - Free liveme.cloud hosting from your AI: deploy, starters, site audit, logs, domains, email, DB.
+- **[LocalCloud MCP](https://local.cloud/)** - A free local cloud environment for AI agents to build, test, and debug Google Cloud applications.
+- **[Lodex](https://mcp.lodex.cloud/)** - What company work data is worth to AI labs, eligibility, export steps and the referral bonus.
+- **[Lumberroom](https://lumberroom.cloud)** - Durable shared memory for AI agents: search, write and correct facts, with per-client policy.
+- **[Maltin](https://maltin.cloud/en/developers)** - Owner-approved AI assistant networking through posts, messages and voluntary teams.
+- **Massdriver** - Manage the Massdriver infrastructure platform: projects, environments, deployments, and more.
+- **[Mengi Cloud](https://mengi.cloud)** - Manage Kubernetes clusters, deployments, databases, secrets and observability on Mengi Cloud.
+- **[Metrifyr](https://www.metrifyr.cloud/)** - SEO & marketing toolkit for AI agents: GA4, Search Console, AdSense, GTM, PageSpeed, Trends.
+- **[Mobula](https://mobula.cloud)** - Ask about your customers' Azure costs, compliance and Microsoft 365 security.
+- **[moonbase](https://moonbase.cloud)** - Deploy and run AI-built apps on moonbase: hosting, PostgreSQL, domains, rollbacks, analytics.
+- **[My Next Adventure](https://mynextadventure.cloud)** - Create trips, compare variants side by side, and add accommodation, transport and event options.
+- **[cloud.nordicdata/nordic-data](https://nordicdata.cloud)** - Global B2B intelligence for AI agents: 35M+ companies, 1.6M sanctions, KYB pack. 78 tools.
+- **[ZEN SecDB](https://secdb.nttzen.cloud/docs/integrations/mcp)** - ZEN SecDB MCP server for CVE intelligence, CVSS/EPSS scoring, advisories, SSVC, and package audits.
+- **[Omkar Cloud — Scraper & Data APIs](https://www.omkar.cloud/tools/google-maps-scraper/integrate?utm_source=mcp-registry&utm_medium=mcp-directory)** - Scrape Google Maps, Amazon, Zillow, LinkedIn Jobs, TikTok, Instagram & 200+ sites as live JSON.
+- **[OpenDocs](https://opendocs.cloud/claude/)** - Write, organize and publish documentation sites, help centers and SOPs on OpenDocs.cloud.
+- **[Otwa Cloud](https://otwa.cloud/docs/integrations/mcp)** - Cloud servers, capacity pools, domains and DNS, BGP, billing and support tickets on otwa.cloud.
+- **[Pandy Tickets](https://tickets.pandy.cloud/developers)** - Find events in Guatemala, get checkout links and draft new events. Public, no key.
+- **[Pandy Tickets for organizers](https://tickets.pandy.cloud/developers#organizers)** - Read your events, sales, orders and attendees from your AI assistant. OAuth sign-in, read only.
+- **[PharmaJobs](https://pharmajobs.cloud/developers/mcp)** - Search pharmaceutical and biotech vacancies from employer careers sites and compare hiring trends.
+- **[Pinata](https://docs.pinata.cloud/tools/mcp/hosted)** - Upload, search, organize and share files on public and private IPFS with your Pinata account.
+- **[PostData](https://postdata.cloud/docs#mcp)** - No-signup IoT backend: device names, sensor readings, history and live charts. No API key needed.
+- **[Prince Cloud](https://prince.cloud)** - Convert Markdown, HTML, and web pages to high-quality PDF with Prince.
+- **[ProjectSend](https://projectsend.cloud/docs/connect-your-ai-assistant)** - Share files with your clients from your AI assistant. Free and paid ProjectSend Cloud accounts.
+- **cloud.redu/mcp** - Agent-native cloud built for speed: 28 ms sandboxes, VMs, databases, networks. Generous free tier.
+- **[RoseLLM — optimization and operations research](https://rosellm.cloud/mcp-server)** - Build custom optimization engines in conversation: optimize from your assistant via MCP, or by API.
+- **[Rufit (alunos de academia)](https://rufit.cloud/)** - Rufit gym members (Brazil): plan, class schedule, bookings and today's workout; book or cancel.
+- **[cloud.serpent/salesforce-devops](https://serpent.cloud/mcp)** - Plan Salesforce deploys, open pull requests and trigger pipelines from your AI client.
+- **ServicePal MCP Server** - AI phone answering tools for service businesses — ROI, missed calls, demos across 18 industries
+- **[Sheetflow Business Calculators](https://sheetflow.cloud/forms/ai-assistants)** - Stop your AI guessing the math: 80+ free, tested finance, accounting, tax and payroll calculators.
+- **[Sheetflow](https://sheetflow.cloud/docs/ai-assistants)** - Run your own Excel models from ChatGPT, Claude and other AI assistants, with exact results.
+- **[SilverLining.Cloud](https://www.silverlining.cloud/docs/aws/mcp-server)** - OCR, screenshots, short links, QR codes, currency rates, email/phone validation, IP/DNS/Whois.
+- **[Somewhere Cloud](https://somewhere.cloud)** - Somewhere — Build and maintain web apps
+- **[Spider Cloud](https://spider.cloud/mcp)** - Crawl, scrape, search the web, and automate browsers at scale with anti-bot bypass.
+- **[Swigs Cloud](https://swigs.cloud/mcp)** - Deploy and manage websites and apps on Swiss hosting, with HTTPS, from your AI agent.
+- **[TatNet — apps and cloud infrastructure](https://docs.tatnet.ru/docs/mcp)** - Deploy websites; manage apps, persistent app volumes, VMs, S3, NAT gateways and load balancers.
+- **[Team2FA](https://www.team2fa.cloud/help/agents-mcp)** - Shared TOTP authenticator codes for teams and AI agents, with scoped, audited agent keys.
+- **[Tenkai](https://tenkai.cloud/help/agent-tokens)** - Deploy apps to servers you own: projects, deployments, logs, health and pull request previews.
+- **TheProtocol — Sovereign AI Agent Platform** - Sovereign AI agent economy: identity, payments, governance, exchanges. 400+ tools, ?mode=gateway.
+- **[Thortspace](https://thort.cloud/assistants)** - Your Thortspace arrangements of Thorts, groups and pathsteps: read, build, share and publish them.
+- **[Tiniest Cloud](https://tiniest.cloud)** - Deploy web apps with sign-in, per-user storage, realtime and AI built in.
+- **[Tốc Biến](https://tocbien.cloud)** - Vietnam VPS via VietQR — create a machine and put an app online.
+- **[MCP connector check](https://toolbridge.cloud/mcp-check)** - Finds why an MCP server won't connect to Claude or ChatGPT: DNS, OAuth discovery, PKCE.
+- **[TOOLBRIDGE Memory](https://toolbridge.cloud)** - Persistent memory for AI agents: store, search and recall facts across sessions and agents.
+- **[cloud.tri2b/projects](https://projects.tri2b.cloud)** - Task tracking built for coding agents. Work is leased, so two agents never take the same SubTask.
+- **[cloud.tripmaster/tripmaster](https://www.tripmaster.cloud)** - Legge e scrive i dati di un account TripMaster (ordini, clienti, pagamenti) con la chiave API.
+- **[Unicorn Cloud](https://unicornhub.cloud/en/cloud/how-it-works/)** - Shared memory for your AI assistants: save it in one, pick it up in another.
+- **[Unitary](https://unitary.cloud/docs/mcp)** - Find GPUs to rent by the minute, live prices, rental quotes and AI models on Unitary.
+- **[urlhub](https://urlhub.cloud/docs)** - Many links as one short link with a QR code; read urlhub sets and preview what links are about.
+- **[Verifi](https://verifi.cloud/docs/)** - Get a real human to verify, decide, or improve an AI agent's work. Pay per review via x402 on Base.
+- **[VidKit](https://vidkit.cloud/docs/claude)** - Find VidKit videos, get embed codes, read analytics and leads, and upload new videos
+- **[waba.cloud](https://waba.cloud/docs)** - Hosted WhatsApp Cloud API for agents: connect numbers, templates, messages, broadcasts, webhooks.
+- **[WaveHouse Cloud](https://wavehouse.cloud)** - Create orgs, projects and API keys; load and query data in managed WaveHouse + ClickHouse.
+- **[Weeny Cloud](https://weeny.cloud/connect)** - Build and host apps from your AI chat on a persistent Linux server. Start free, no card required.
+- **[WrenchBoard](https://wrenchboard.cloud/mcp)** - Board repair in your chat: open boardviews and schematics, trace nets and rails, plan measurements.
+- **[Feeling Search — Art Style Reference & Prompt Encyclopedia](https://xiximm.cloud)** - One sentence in, the best-matching visual style out: art reference chart and prompt encyclopedia.
+- **[YachtMaster](https://www.yachtmaster.cloud)** - Operate a YachtMaster ERP tenant: boats, offers, projects, hours and invoicing.
+- **[zeroconfig cloud](https://zeroconfig.cloud)** - Cloud hosting your AI can use: deploy apps and databases; free site analysis and pricing advice.
+- **AWSYS Links** - Short links, QR codes and click stats for your AWSYS.CO account. Sign in with OAuth.
+- **[Terminal Command Agent by Nova (CIVAI)](https://nova.civai.co/agent/terminal-command-agent)** - I run shell commands on your private cloud environment (bash, sh, zsh)
+- **[FairSwipe Connector](https://fairswipe.co/connector)** - Look up U.S. credit card surcharge and cash discount laws by state, with sources and dates.
+- **[FireCMS Cloud](https://firecms.co/docs/cloud/mcp_server)** - Manage FireCMS Cloud from an AI agent: Firestore data, collections, schemas and users.
+- **[IVFcost.co: US IVF prices, coverage and grants](https://ivfcost.co/mcp-server)** - IVF prices US clinics post, cited cost estimates, state IVF insurance laws, grants open now.
 - **[dbx](https://github.com/t8y2/dbx)** - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
 - **[Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)** - 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.
 - **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** - Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
@@ -153,7 +393,7 @@
 - **[caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss)** - SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
 - **[aseprite-ai-artist](https://github.com/with-pebbly/aseprite-ai-artist)** - Your coding agent paints pixel art in the Aseprite window you already have open. MCP server + skills for Claude Code, omp, Codex, Gemini CLI and Cursor — draws, looks at its work, animates and exports. Gallery and benchmark: pixeli.pebbly.space
 - **[master-fetch](https://github.com/dondai1234/master-fetch)** - MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no API keys.
-- **[purple](https://github.com/erickochen/purple)** - Free, open-source terminal SSH manager and SSH config editor in Rust for macOS and Linux that keeps ~/.ssh/config in sync with 18 cloud providers, monitors live SSH tunnels and manages Docker and Podman containers fleet-wide. Plus scp, Vault SSH certs and an MCP server for AI agents.
+- **[purple](https://github.com/erickochen/purple)** - Free, open-source terminal SSH manager and SSH config editor for macOS and Linux. Syncs ~/.ssh/config with 18 cloud providers, monitors SSH tunnels, manages Docker and Podman containers over SSH and has an MCP server for AI agents. Single Rust binary, MIT licensed.
 - **[stash](https://github.com/alash3al/stash)** - Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server included. Self-hosted, single binary, no cloud required.
 - **[mcp-server-docker](https://github.com/ckreiling/mcp-server-docker)** - MCP server for Docker
 - **[cloud-run-mcp](https://github.com/GoogleCloudPlatform/cloud-run-mcp)** - MCP server to deploy apps to Cloud Run
@@ -202,3 +442,4 @@
 - **[remarkable-mcp](https://github.com/SamMorrowDrums/remarkable-mcp)** - MCP server for accessing reMarkable tablet data - sync files, extract text from highlights, and browse your reMarkable cloud
 - **[SerpScrap](https://github.com/ecoron/SerpScrap)** - SerpScrap retrieves structured search results for SEO, research, and automation. It is available as a Python package, a CLI, a Docker application, and an MCP-compatible server. Results are JSON-compatible and preserve the source engine, rank, URL, title, snippets, result type, and typed failures.
 - **[project-nova](https://github.com/dujonwalker/project-nova)** - Project NOVA is an agent-agnostic toolkit of 25 MCP servers with Docker/Compose deployments and optional skills. Use the servers with any MCP-compatible harness.
+- **[mcp-foundry](https://github.com/microsoft-foundry/mcp-foundry)** - A MCP Server for Azure AI Foundry: it's now moved to cloud, check the new Foundry MCP Server

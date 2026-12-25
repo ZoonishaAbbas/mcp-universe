@@ -7,7 +7,7 @@
         "website": "https://github.com/PrefectHQ/fastmcp",
         "source": "GitHub",
         "repository": "https://github.com/PrefectHQ/fastmcp",
-        "stars": 29109,
+        "stars": 29122,
         "language": "Python"
     },
     {
@@ -18,7 +18,7 @@
         "website": "https://github.com/modelcontextprotocol/python-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/python-sdk",
-        "stars": 25240,
+        "stars": 25255,
         "language": "Python"
     },
     {
@@ -29,7 +29,7 @@
         "website": "https://github.com/modelcontextprotocol/typescript-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/typescript-sdk",
-        "stars": 13984,
+        "stars": 13994,
         "language": "TypeScript"
     },
     {
@@ -40,7 +40,7 @@
         "website": "https://github.com/mcp-use/mcp-use",
         "source": "GitHub",
         "repository": "https://github.com/mcp-use/mcp-use",
-        "stars": 11096,
+        "stars": 11103,
         "language": "TypeScript"
     },
     {
@@ -51,7 +51,7 @@
         "website": "https://github.com/modelcontextprotocol/go-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/go-sdk",
-        "stars": 5506,
+        "stars": 5509,
         "language": "Go"
     },
     {
@@ -62,7 +62,7 @@
         "website": "https://github.com/modelcontextprotocol/csharp-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/csharp-sdk",
-        "stars": 4707,
+        "stars": 4710,
         "language": "C#"
     },
     {
@@ -95,7 +95,7 @@
         "website": "https://github.com/modelcontextprotocol/swift-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/swift-sdk",
-        "stars": 1677,
+        "stars": 1680,
         "language": "Swift"
     },
     {
@@ -117,7 +117,7 @@
         "website": "https://github.com/ArcadeAI/arcade-mcp",
         "source": "GitHub",
         "repository": "https://github.com/ArcadeAI/arcade-mcp",
-        "stars": 1126,
+        "stars": 1127,
         "language": "Python"
     },
     {
@@ -139,7 +139,7 @@
         "website": "https://github.com/golf-mcp/golf",
         "source": "GitHub",
         "repository": "https://github.com/golf-mcp/golf",
-        "stars": 848,
+        "stars": 849,
         "language": "Python"
     }
 ]

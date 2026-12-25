@@ -9,6 +9,15 @@
         "repository": null
     },
     {
+        "name": "app.kitbay/catalog",
+        "title": "Kitbay",
+        "description": "Read-only search of the Kitbay directory of MCP servers and agent skills, with sourced facts.",
+        "version": "1.0.0",
+        "website": "https://kitbay.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "punkpeye/awesome-mcp-servers",
         "title": "awesome-mcp-servers",
         "description": "A collection of MCP servers.",
@@ -16,7 +25,7 @@
         "website": "https://github.com/punkpeye/awesome-mcp-servers",
         "source": "GitHub",
         "repository": "https://github.com/punkpeye/awesome-mcp-servers",
-        "stars": 99553,
+        "stars": 99585,
         "language": null
     },
     {
@@ -27,7 +36,7 @@
         "website": "https://github.com/yzfly/Awesome-MCP-ZH",
         "source": "GitHub",
         "repository": "https://github.com/yzfly/Awesome-MCP-ZH",
-        "stars": 7940,
+        "stars": 7943,
         "language": null
     },
     {
@@ -38,7 +47,7 @@
         "website": "https://github.com/appcypher/awesome-mcp-servers",
         "source": "GitHub",
         "repository": "https://github.com/appcypher/awesome-mcp-servers",
-        "stars": 5868,
+        "stars": 5870,
         "language": null
     },
     {
@@ -49,7 +58,7 @@
         "website": "https://github.com/wong2/awesome-mcp-servers",
         "source": "GitHub",
         "repository": "https://github.com/wong2/awesome-mcp-servers",
-        "stars": 4435,
+        "stars": 4437,
         "language": null
     },
     {
@@ -60,7 +69,7 @@
         "website": "https://github.com/TensorBlock/awesome-mcp-servers",
         "source": "GitHub",
         "repository": "https://github.com/TensorBlock/awesome-mcp-servers",
-        "stars": 1511,
+        "stars": 1517,
         "language": "TypeScript"
     },
     {
@@ -93,7 +102,7 @@
         "website": "https://github.com/Sagargupta16/awesome-mcp-servers",
         "source": "GitHub",
         "repository": "https://github.com/Sagargupta16/awesome-mcp-servers",
-        "stars": 872,
+        "stars": 911,
         "language": "Python"
     },
     {
@@ -115,7 +124,7 @@
         "website": "https://github.com/tolkonepiu/best-of-mcp-servers",
         "source": "GitHub",
         "repository": "https://github.com/tolkonepiu/best-of-mcp-servers",
-        "stars": 436,
+        "stars": 442,
         "language": null
     },
     {

@@ -18,6 +18,15 @@
         "repository": null
     },
     {
+        "name": "art.karaokemaker3000/karaoke-maker-3000",
+        "title": "Karaoke Maker 3000 MCP Integration",
+        "description": "Connect AI agents to the Karaoke Maker 3000 web app to create karaoke videos from MP3 or YouTube.",
+        "version": "0.4.2",
+        "website": "https://karaokemaker3000.art/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "choyiny/saasmail",
         "title": "saasmail",
         "description": "Self-hosted email server for SaaS teams on Cloudflare Workers with WebMCP support",

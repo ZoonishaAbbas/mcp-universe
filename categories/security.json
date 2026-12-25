@@ -74,8 +74,8 @@
     {
         "name": "ai.adequata/axolotl-agent-api",
         "title": "Axolotl Agent API by ADEQUATA",
-        "description": "Org-scoped MCP for Axolotl pipelines and reports. OAuth client credentials; Advanced+.",
-        "version": "1.0.1",
+        "description": "B2B org MCP; enable in app. OAuth M2M; RFC 9728 discovery on core—not public plug-and-play.",
+        "version": "1.0.2",
         "website": "https://www.adequata.ai/documentation/agent-api-mcp",
         "source": "MCP Registry",
         "repository": null
@@ -111,7 +111,7 @@
         "name": "ai.allgas/mcp",
         "title": "allgas",
         "description": "Voice and chat agents, calls, CRM and inbox, set up and run from your AI assistant. OAuth sign-in.",
-        "version": "3.3.0",
+        "version": "3.6.2",
         "website": "https://www.allgas.ai",
         "source": "MCP Registry",
         "repository": null
@@ -2358,6 +2358,1797 @@
         "repository": null
     },
     {
+        "name": "ai.cartelia/cartelia",
+        "title": "Cartelia",
+        "description": "Text, image, video and audio AI models on one token balance. Sign in with Cartelia (OAuth).",
+        "version": "0.6.1",
+        "website": "https://cartelia.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cortega/security",
+        "title": "Cortega Security",
+        "description": "AI and app security: test web apps and agents, set guardrails, control AI access.",
+        "version": "1.0.0",
+        "website": "https://cortega.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cortega/website",
+        "title": "Cortega",
+        "description": "What Cortega does for AI and app security, AI governance and secure coding agents.",
+        "version": "1.0.0",
+        "website": "https://cortega.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.erarta.maska/security-scanner",
+        "title": "Maska Defensive Cybersecurity Scanner MCP",
+        "description": "7-layer defensive security scanner for code, containers, TLS/headers, DNS, and SARIF export.",
+        "version": "0.1.0",
+        "website": "https://maska.erarta.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.everythingdashboard/roaster",
+        "title": "EverythingDashboard Roaster",
+        "description": "Audit any landing page URL for conversion, speed, SEO, and security gaps in seconds.",
+        "version": "1.0.0",
+        "website": "https://everythingdashboard.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.adsmigo/google-ads",
+        "title": "adsmigo: Google Ads MCP connector",
+        "description": "Manage Google Ads from Claude and ChatGPT. A person approves every change. Hosted, OAuth sign-in.",
+        "version": "1.0.0",
+        "website": "https://adsmigo.app/en/connector",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.apick/req-pccc",
+        "title": "APICK 개인통관고유부호 인증 요청",
+        "description": "Request simple authentication (KakaoTalk, Toss, PASS, etc.) to retrieve a Korean Personal...",
+        "version": "1.0.0",
+        "website": "https://apick.app/dev_guide/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.apick/youtube-comments",
+        "title": "APICK 유튜브 댓글 조회",
+        "description": "List comments of a public YouTube video sorted by top or newest, with author, text, likes,...",
+        "version": "1.0.0",
+        "website": "https://apick.app/dev_guide/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.authfix/email-auth-check",
+        "title": "AuthFix email authentication check",
+        "description": "Check a domain's SPF, DKIM, DMARC, and MX records and explain one record.",
+        "version": "0.1.0",
+        "website": "https://authfix.app/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.authproxy/dashboard",
+        "title": "AuthProxy",
+        "description": "AuthProxy's control plane: put sign-in and OAuth in front of web apps, APIs and MCP servers",
+        "version": "1.0.0",
+        "website": "https://authproxy.app/docs/using-the-dashboard-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.autogr/autograpp",
+        "title": "Autograpp",
+        "description": "Certify digital authorship without uploading files; manage Argentine copyright and trademarks.",
+        "version": "1.0.1",
+        "website": "https://autogr.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.awsel/daftra",
+        "title": "Daftra Connector (Awsel)",
+        "description": "Turn chat invoices into drafts in Daftra accounting. 16 tools, OAuth sign-in, human approval.",
+        "version": "1.0.2",
+        "website": "https://awsel.app/daftra/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.awsel/erpnext",
+        "title": "ERPNext Connector (Awsel)",
+        "description": "Turn chat invoices into drafts in ERPNext. 19 tools, OAuth sign-in, human approval.",
+        "version": "1.0.0",
+        "website": "https://awsel.app/erpnext/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.awsel/odoo",
+        "title": "Odoo Connector (Awsel)",
+        "description": "Turn chat invoices into drafts in Odoo. 18 tools, OAuth sign-in, human approval.",
+        "version": "1.0.0",
+        "website": "https://awsel.app/odoo/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.awsel/qoyod",
+        "title": "Qoyod Connector (Awsel)",
+        "description": "Turn chat invoices into drafts in Qoyod accounting. 27 tools, OAuth sign-in, human approval.",
+        "version": "1.0.2",
+        "website": "https://awsel.app/qoyod/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.awsel/wafeq",
+        "title": "Wafeq Connector (Awsel)",
+        "description": "Turn chat invoices into drafts in Wafeq accounting. 17 tools, OAuth sign-in, human approval.",
+        "version": "1.0.2",
+        "website": "https://awsel.app/wafeq/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cabinetproject/dealer",
+        "title": "Cabinet Project",
+        "description": "Cabinet quotes, job status, selling prices and kitchen estimates. Read-only tools with OAuth.",
+        "version": "1.0.0",
+        "website": "https://cabinetproject.app/ai-assistants/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.calvibe/scheduling",
+        "title": "Calvibe",
+        "description": "Flat-price team scheduling ($29/mo/org, free solo): 232 MCP tools, OAuth 2.1, calendar sync.",
+        "version": "1.1.0",
+        "website": "https://calvibe.app/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cardnexus/cardnexus",
+        "title": "CardNexus",
+        "description": "Pokémon TCG, TCG Pocket and DIGIMON ALYSION decks, card data and prices. Read-only, no auth.",
+        "version": "1.0.0",
+        "website": "https://cardnexus.app/developers?utm_source=mcp_registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.certman/server",
+        "title": null,
+        "description": "Create and manage your own Certificate Authority for internal HTTPS.",
+        "version": "1.0.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cleannotes/clean-notes",
+        "title": "Clean Notes",
+        "description": "Kanban tasks and project notes for AI clients, with OAuth and per-project read or write grants.",
+        "version": "1.0.1",
+        "website": "https://cleannotes.app/en/ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cleanor/cleanor",
+        "title": "Cleanor",
+        "description": "Zero-auth MCP: image optimize, cited storage/format data, and dev utilities LLMs get wrong.",
+        "version": "0.6.1",
+        "website": "https://mcp.cleanor.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.cormak/mcp-server",
+        "title": "Cormak.app",
+        "description": "Text-to-video, photo/text-to-GLB, product images and business tools with scoped OAuth.",
+        "version": "1.0.3",
+        "website": "https://cormak.app/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.dasteh/bluesky-scraper",
+        "title": "Bluesky Scraper: Search, Profiles, Posts & Replies",
+        "description": "Scrape Bluesky logged-out via the public AT Protocol AppView: search, author feeds, threads.",
+        "version": "0.1.0",
+        "website": "https://dasteh.app/go/registry-bluesky-scraper",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.depositsback/depositsback",
+        "title": "DepositsBack",
+        "description": "US security deposit law: state rules, return deadline check, demand letter preview.",
+        "version": "1.0.0",
+        "website": "https://www.depositsback.app/help/chatgpt-claude-app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.domaincat/domaincat",
+        "title": "DomainCat",
+        "description": "Monitor SSL certs (incl. origin behind Cloudflare), domain expiry, DNS, email auth and blacklists.",
+        "version": "1.0.0",
+        "website": "https://domaincat.app/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.domainlab/domain-lab",
+        "title": "Domain Lab",
+        "description": "Track domain expiry, DNS, SSL and email security across registrars, and explain what changed.",
+        "version": "1.1.1",
+        "website": "https://www.domainlab.app/help/articles/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.doorbase/market-data",
+        "title": null,
+        "description": "US rental market data by zip: rent, cap rates, vacancy, hazard risk, rent trends. Free, no auth.",
+        "version": "2.0.0",
+        "website": "https://doorbase.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.dreamhall/dreamhall",
+        "title": "DREAMHALL",
+        "description": "Human-authored personal context before AI guidance, built through private structured reflection.",
+        "version": "0.1.0",
+        "website": "https://dreamhall.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.edgelock/journal",
+        "title": "EdgeLock Trading Journal",
+        "description": "Query your trades, stats, and journal in EdgeLock and log new entries by chat. OAuth; free account.",
+        "version": "0.5.7",
+        "website": "https://www.edgelock.app/connect-ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.featurevote/featurevote",
+        "title": "featurevote",
+        "description": "Read requests and votes; with write access, manage feedback and draft changelogs. OAuth required.",
+        "version": "0.1.0",
+        "website": "https://featurevote.app/features/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ferryman.telo/telo",
+        "title": "Telo by BlynkAI",
+        "description": "Read synced Apple Health sleep, activity, Telo scores, and health log details with OAuth.",
+        "version": "1.0.1",
+        "website": "https://telo.blynkai.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.foliodrop/mcp",
+        "title": "FolioDrop",
+        "description": "Publish and version AI-made single-file HTML pages as permanent HTTPS share links via OAuth 2.1.",
+        "version": "2.0.0",
+        "website": "https://foliodrop.app/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.getproposa/proposa",
+        "title": "Proposa",
+        "description": "Create, review, publish, and track secure proposals in authorized Proposa workspaces.",
+        "version": "1.0.0",
+        "website": "https://www.getproposa.app/ai-proposal-software",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.getshouting/get-shouting",
+        "title": "Get Shouting",
+        "description": "Marketing MCP: social, email, SMS, CRM, paid ads, analytics. OAuth; confirm before send/spend.",
+        "version": "1.0.0",
+        "website": "https://www.getshouting.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.globalcell.mcp/globalcell-app",
+        "title": "GLOBALCELL.app",
+        "description": "Virtual phone numbers and travel eSIMs: balance, SMS, calls, prices, new numbers. OAuth.",
+        "version": "1.0.0",
+        "website": "https://mcp.globalcell.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.globaltel/globaltel",
+        "title": "GLOBALTEL",
+        "description": "Georgian (+995) phone account: balance, SMS, calls, call forwarding, rates, eSIM data. OAuth login.",
+        "version": "1.0.0",
+        "website": "https://globaltel.app/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.gta6wikia/gta6-mcp",
+        "title": null,
+        "description": "GTA 6 Wikia MCP — zero-auth Streamable HTTP remote MCP server.",
+        "version": "1.0.0",
+        "website": "https://gta6wikia.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.hivemindos/superagent",
+        "title": "HivemindOS SuperAgent API",
+        "description": "Agent memory, web data, media and models with one key or OAuth; keyless x402 calls at /v1/x402.",
+        "version": "1.0.1",
+        "website": "https://hivemindos.app/superagent-api/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.humoo/humoo",
+        "title": "Humoo AI",
+        "description": "Kitchen operations for Humoo AI: recipes, events, BEOs, prep lists and schedules, over OAuth.",
+        "version": "1.0.0",
+        "website": "https://humoo.app/features/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.hypercrm/hypercrm",
+        "title": "HyperCRM",
+        "description": "Patients, scheduling, billing, forms and reporting in your HyperCRM practice, under OAuth 2.1.",
+        "version": "0.2.1",
+        "website": "https://hypercrm.app/developers/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.jadehosting/mcp",
+        "title": "Jade MCP",
+        "description": "Deploy and manage Jade Hosting projects from AI clients. Jade account and OAuth required.",
+        "version": "2.0.1",
+        "website": "https://jadehosting.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.joinlayer/mcp",
+        "title": "JoinLayer",
+        "description": "Operate secure JoinLayer data pipelines through delegated OAuth.",
+        "version": "0.1.2",
+        "website": "https://joinlayer.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.kaitako/kaitako",
+        "title": "Kaitako",
+        "description": "AI life assistant for tasks, habits, expenses and home — your own data, with OAuth permissions",
+        "version": "1.0.0",
+        "website": "https://kaitako.app/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.kanbai/discovery",
+        "title": "Kanbai — public project templates and SOPs",
+        "description": "Read-only access to Kanbai's public project templates and SOPs. Public, no authentication.",
+        "version": "0.1.0",
+        "website": "https://kanbai.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.keyslip/keyslip",
+        "title": "KeySlip",
+        "description": "Send and read one-time encrypted secrets with local encryption.",
+        "version": "1.3.0",
+        "website": "https://keyslip.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.labelpdf/mcp",
+        "title": "LabelPDF Remote MCP Server",
+        "description": "Free, zero-auth label specs (mm/pt), GS1/FNSKU check-digit validator, and verified deep links.",
+        "version": "1.0.0",
+        "website": "https://labelpdf.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.lilysecurity/lily",
+        "title": "Lily Security",
+        "description": "Watches your network, email and accounts, and tells you in plain words when something needs you.",
+        "version": "1.0.0",
+        "website": "https://lilysecurity.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.loan-it/loanit",
+        "title": "LoanIt",
+        "description": "Track shared expenses, balances, reminders and records. OAuth required; no money transfers.",
+        "version": "1.0.1",
+        "website": "https://www.loan-it.app/en/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.lovedone/family-inbox",
+        "title": "LovedOne Family MCP",
+        "description": "Authenticated MCP for one household: senior tech support and shared Family Inbox coordination.",
+        "version": "0.5.0",
+        "website": "https://inbox.lovedone.app/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.lovedone/soft",
+        "title": "LovedOne Soft MCP",
+        "description": "LovedOne Soft: clients, visits, notes, invoices, scheduling. API key or OAuth care_circle:write.",
+        "version": "0.2.1",
+        "website": "https://soft.lovedone.app/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.lukija/lukija",
+        "title": "Lukija",
+        "description": "Continue Finnish reading and practise saved words from an authenticated Lukija account.",
+        "version": "1.0.0",
+        "website": "https://lukija.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.maxworth/maxworth",
+        "title": "MaxWorth (your cards)",
+        "description": "Read-only access to the cards, credit card credits and offers you track in MaxWorth. OAuth sign-in.",
+        "version": "1.0.1",
+        "website": "https://maxworth.app/guides/connect-credit-cards-to-chatgpt-claude-mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.melodygenie/melody-genie",
+        "title": null,
+        "description": "Write lyrics in 100+ styles, score them, make full songs with 7 music models, split stems. OAuth.",
+        "version": "1.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.milanaura/authority-check",
+        "title": "MilanAura Authority Check",
+        "description": "Free Authority Check of a professional profile: strengths, biggest gap, first action, a post.",
+        "version": "1.0.0",
+        "website": "https://milanaura.app/claude",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.miniaccountant/mini-accountant",
+        "title": "Mini Accountant",
+        "description": "Invoicing, expenses, accounting analytics, with invoice and revenue views. OAuth 2.1, no API key.",
+        "version": "1.1.0",
+        "website": "https://ad.miniaccountant.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.myaidiet/mcp",
+        "title": "My AI Diet",
+        "description": "Local-first meal, weight, and nutrition goal tracker with opt-in OAuth 2.1 MCP access.",
+        "version": "1.0.0",
+        "website": "https://myaidiet.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nd-x/ndex-pricing",
+        "title": "NDEX Pricing",
+        "description": "Swiss market prices for video games and consoles, with provenance. Read-only, OAuth 2.1.",
+        "version": "0.2.0",
+        "website": "https://www.nd-x.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.netlify.npipulse/cms-npi-registry",
+        "title": "NPIPulse CMS NPI Registry",
+        "description": "Find US clinics, authorized officials and provider NPIs by specialty and territory in CMS NPPES.",
+        "version": "1.0.0",
+        "website": "https://npipulse.netlify.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.nomadpoint/travel-facts",
+        "title": null,
+        "description": "No-auth: save a planned trip as a claimable itinerary, visa rules per passport, Schengen 90/180",
+        "version": "1.1.2",
+        "website": "https://nomadpoint.app/schengen-calculator",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.oio/oio",
+        "title": "OIO",
+        "description": "Projects, tickets, notes and to-dos in OIO, the freelance workspace. OAuth sign-in, Pro plan.",
+        "version": "1.8.0",
+        "website": "https://oio.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.onesvibe/search",
+        "title": "One's Vibe",
+        "description": "Search a curated gallery of live, tryable AI-built products for prior art. Read-only, no auth.",
+        "version": "2.0.0",
+        "website": "https://onesvibe.app/for-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.openkrill/data",
+        "title": "KrillData",
+        "description": "One key for agent data: company jobs, SEC 8-K leadership changes, permits, domain authority.",
+        "version": "0.2.0",
+        "website": "https://data.openkrill.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ottline/ottline",
+        "title": "ottline",
+        "description": "Read your synced movie, series, and book timeline from ottline with OAuth 2.1.",
+        "version": "0.1.0",
+        "website": "https://ottline.app/?utm_source=mcp_registry&utm_medium=ai_directory&utm_campaign=ai_directory_mcp_registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.overseen/overseen-docs",
+        "title": "Overseen docs",
+        "description": "Search and read Overseen's docs: MCP server, auth, sandbox, pricing and US LLC filings covered.",
+        "version": "1.4.0",
+        "website": "https://overseen.app/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.paichart/mcp-hub",
+        "title": "pAIchart MCP Hub",
+        "description": "MCP Hub: AI service discovery, per-user OAuth, and multi-service workflow orchestration",
+        "version": "1.0.0",
+        "website": "https://paichart.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.perfumate/perfumate",
+        "title": "PerfuMate",
+        "description": "Perfumery materials, IFRA Category 4, EU allergens, and your formulas and shelf via OAuth.",
+        "version": "1.1.0",
+        "website": "https://perfumate.app/chatgpt",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.portamora/mcp",
+        "title": "Portamora",
+        "description": "Discover atmospheric 3D worlds, read controls, and build and publish authorized environments.",
+        "version": "0.2.0",
+        "website": "https://portamora.app/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.potto/potto-japan",
+        "title": null,
+        "description": "Authoritative JLPT-graded Japanese dataset (kanji, vocab, grammar, history) via MCP and REST.",
+        "version": "1.0.1",
+        "website": "https://potto.app/developers/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.promvia/promvia",
+        "title": "Promvia AI",
+        "description": "AI search visibility: where ChatGPT, Perplexity, Gemini and Google AI cite you. OAuth sign-in.",
+        "version": "2.8.3",
+        "website": "https://promvia.ai/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.quorely/quorely",
+        "title": "Quorely",
+        "description": "Create client questionnaires, collect answers and read structured project briefs. OAuth. FR/EN.",
+        "version": "0.1.0",
+        "website": "https://quorely.app/en/mcp/install",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.qwady.thorns/thornguard",
+        "title": "ThornGuard",
+        "description": "Remote MCP security gateway for auth, redaction, policy enforcement, and audit logging.",
+        "version": "0.1.0",
+        "website": "https://qwady.wiki/thornguard/quickstart",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.railway.up.agent-deps-production/agent-deps",
+        "title": "npm and PyPI package safety and vulnerability check",
+        "description": "Package safety for coding agents: exists, malicious, vulns, typosquats (npm/PyPI/crates). x402",
+        "version": "1.0.1",
+        "website": "https://agent-deps-production.up.railway.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.railway.up.autopay-site-production/autopay",
+        "title": "AutoPay",
+        "description": "Paid tools for agents: search, verify, web-to-Markdown, PDF extraction, security scans. x402 USDC",
+        "version": "1.6.0",
+        "website": "https://api.synairo.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.railway.up.chainguard-studio-production/chainguard-shield",
+        "title": "ChainGuard Web3 & MCP Shield",
+        "description": "15-tool Web3 security firewall, Solidity SARIF auditor, EIP-7702 & Token-2022 drainer detector.",
+        "version": "1.4.1",
+        "website": "https://chainguard-studio-production.up.railway.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.railway.up.metron-wallet-guard-production/metron-wallet-guard",
+        "title": "Metron Wallet Guard",
+        "description": "Provenance and spend-cap firewall for autonomous agent hot wallets on Solana and EVM.",
+        "version": "1.1.0",
+        "website": "https://metron-wallet-guard-production.up.railway.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.redsight.www/redsight",
+        "title": "RedSight",
+        "description": "Security scanner for vibe-coded and AI-built apps: scan a live site, get findings with fixes.",
+        "version": "1.0.0",
+        "website": "https://www.redsight.app/security-mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.rendrr/companion",
+        "title": "Companion",
+        "description": "Graded health reading briefs for your agent, with OAuth consent. Not medical advice.",
+        "version": "1.0.0",
+        "website": "https://companion.rendrr.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.ridedesk/docs",
+        "title": "RideDesk Developer Docs",
+        "description": "Developer docs for building on RideDesk: booking API, widgets, per-account booking MCP. No auth.",
+        "version": "1.0.3",
+        "website": "https://ridedesk.app/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.rombik/rombik",
+        "title": null,
+        "description": "Code → ДСТУ/GOST 19.701-90 (ISO 5807) flowcharts: 10 languages, 8 export formats, OAuth",
+        "version": "1.1.1",
+        "website": "https://rombik.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.rowb.auth-posture/audit",
+        "title": "Auth Posture — Email Deliverability & Spoofability Audit",
+        "description": "One-call domain audit: MX receiving, SPF/DMARC/DKIM spoofing protection, disposable-address risk.",
+        "version": "1.0.0",
+        "website": "https://auth-posture.rowb.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.shieldbyte/shieldbyte",
+        "title": "ShieldByte",
+        "description": "Vendor security record: CISA-listed exploited vulnerabilities plus email and web security settings.",
+        "version": "2.0.1",
+        "website": "https://shieldbyte.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.shopemail/shopemail",
+        "title": "Shopemail",
+        "description": "Design, preview, and export Shopify notification emails in your authorized Shopemail theme.",
+        "version": "0.2.0",
+        "website": "https://shopemail.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.shopfront/seller",
+        "title": "Shopfront Seller Workspace",
+        "description": "Manage reseller inventory, listings, sales, buyer messages & local sourcing trails via OAuth.",
+        "version": "1.0.0",
+        "website": "https://shopfront.app/docs/integrations/connect-claude-and-chatgpt",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.sickle/mail",
+        "title": "Sickle — every mailbox for your agent",
+        "description": "Gmail, Outlook, iCloud, Fastmail and any IMAP mailbox for your agent. Scoped OAuth, approved sends.",
+        "version": "1.1.0",
+        "website": "https://sickle.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.sitejar/mcp",
+        "title": "Sitejar Web Compliance Scanner",
+        "description": "Scan a web page for accessibility, security, privacy, quality and SEO issues, with fixes.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.spek/mcp",
+        "title": "Spek MCP",
+        "description": "Research and review one authorized workspace app with a registered OAuth client.",
+        "version": "1.0.0",
+        "website": "https://spek.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.thatsaid/thatsaid",
+        "title": "thatsaid",
+        "description": "Search and read your thatsaid meeting transcripts, summaries and action items. OAuth or token.",
+        "version": "1.0.1",
+        "website": "https://thatsaid.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.thoughtspot/mcp-server",
+        "title": null,
+        "description": "MCP Server for ThoughtSpot - provides OAuth authentication and tools for querying data",
+        "version": "1.0.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.todonote/todonote",
+        "title": "TodoNote",
+        "description": "Tasks, notes, and tags in TodoNote, with OAuth-scoped read and write access.",
+        "version": "0.2.0",
+        "website": "https://www.todonote.app/guide/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.tradelino/broker",
+        "title": "Tradelino Paper Broker",
+        "description": "Paper-trading sandbox for AI agents: €25,000 virtual money, real prices, OAuth.",
+        "version": "1.3.1",
+        "website": "https://www.tradelino.app/en/agenten/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.tuper/openalex-papers",
+        "title": "OpenAlex Papers (Apify Actor) by Tuper",
+        "description": "OpenAlex academic papers, authors and citations search via the official API. Runs on Apify.",
+        "version": "1.0.0",
+        "website": "https://apify.com/tuper/openalex-papers?src=mcp-registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.tutki/tutki",
+        "title": "Tutki",
+        "description": "Read, edit and compile the LaTeX Projects you share with co-authors in Tutki's live editor.",
+        "version": "1.1.0",
+        "website": "https://tutki.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.twelvebit/analytics",
+        "title": "twelvebit Analytics",
+        "description": "Web and revenue analytics: traffic, goals, funnels, journeys and revenue by source. OAuth sign-in.",
+        "version": "1.0.0",
+        "website": "https://twelvebit.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.velvetloop/mcp",
+        "title": "VelvetLoop",
+        "description": "Character-locked AI creator studio, 9:16 Reels, Fanvue Vault sync & 15-tool OAuth/API MCP.",
+        "version": "1.0.1",
+        "website": "https://velvetloop.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.control-your-tesla/control-your-tesla",
+        "title": "Control Your Tesla",
+        "description": "AI for your car: check charge, start climate, lock/unlock, open trunk via Tesla Fleet API. OAuth.",
+        "version": "1.0.0",
+        "website": "https://control-your-tesla.vercel.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.renterclaim/renterclaim-mcp",
+        "title": "RenterClaim",
+        "description": "Free US security-deposit deadline checker and demand-letter preview, 10 states. Not legal advice.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.slopcheck-one/slopcheck",
+        "title": null,
+        "description": "Score a YouTube channel's upload pattern against YouTube's inauthentic-content policy.",
+        "version": "1.0.0",
+        "website": "https://slopcheck-one.vercel.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.stackfacts/stackfacts",
+        "title": "Stackfacts",
+        "description": "Neutral, sourced, dated facts for choosing software: price, free tier, idle rules, security record.",
+        "version": "0.2.0",
+        "website": "https://stackfacts.vercel.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.teachscout-tools/teachscout",
+        "title": "TeachScout",
+        "description": "Audit TPT bundles for overlapping resources and compare payouts for teacher-authors",
+        "version": "1.0.1",
+        "website": "https://teachscout-tools.vercel.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.verli/verli",
+        "title": "Verli",
+        "description": "Search and read your saved Verli transcripts, translations, and AI summaries. OAuth, read-only.",
+        "version": "0.2.65",
+        "website": "https://verli.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vitalli/mcp",
+        "title": "Vitalli",
+        "description": "Your own health records from Vora, Still, Stackwell and Joiva in your AI assistant (OAuth).",
+        "version": "1.0.0",
+        "website": "https://vitalli.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.wasync/whatsapp",
+        "title": "WASync — WhatsApp Platform API",
+        "description": "WhatsApp for your app or AI agent over OAuth2 — the same connections WASync runs inside your CRM.",
+        "version": "1.0.1",
+        "website": "https://wasync.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.wendung/analytics",
+        "title": "Wendung Analytics",
+        "description": "Funnels, drop-offs, users and pageviews from your Wendung workspace. Sign in with OAuth.",
+        "version": "1.0.0",
+        "website": "https://docs.wendung.app/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.whitebackground/cloud-photo-tools",
+        "title": "WhiteBackground Cloud Photo Tools",
+        "description": "Connect WhiteBackground Cloud photo workflows and check account access. OAuth required.",
+        "version": "1.0.0",
+        "website": "https://whitebackground.app/integrations",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.workbits/workbits",
+        "title": "workbits",
+        "description": "Projects, sprints, tasks, time logs and workload from workbits. Sign in with OAuth.",
+        "version": "1.0.0",
+        "website": "https://workbits.app/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.zelta/mcp",
+        "title": "Zelta",
+        "description": "Zelta MCP server. Exposes 10 tools for wallet, payment status and transaction data over OAuth 2.1.",
+        "version": "0.1.7",
+        "website": "https://finaegis.org/features/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.zeshu/zeshu",
+        "title": "Zeshu",
+        "description": "Chinese metaphysics charts: BaZi, Zi Wei, Liu Yao, Qi Men, Liu Ren, I Ching. Read-only, no auth.",
+        "version": "1.0.0",
+        "website": "https://zeshu.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "archi.collab/archicollab",
+        "title": "ArchiCollab",
+        "description": "Interrogez vos projets ArchiCollab : plans, annotations, équipe. Répondez et exportez le PDF. OAuth.",
+        "version": "1.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "art.videoprompt/video-prompt",
+        "title": "VideoPrompt.art",
+        "description": "Turn sampled clip frames or an idea into video prompts and shot sheets over OAuth.",
+        "version": "1.0.0",
+        "website": "https://videoprompt.art/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.bricktrack/portfolio",
+        "title": "BrickTrack",
+        "description": "Australian property portfolio: positions, performance, tax and transactions, scoped by OAuth login.",
+        "version": "0.1.0",
+        "website": "https://www.bricktrack.au/help/guides/ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.identify/mcp",
+        "title": "Identify",
+        "description": "Public AI coaching pricing and workflows; OAuth-protected Identify OS workspace reads.",
+        "version": "0.2.0",
+        "website": "https://identify.com.au/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.insuro/insuro",
+        "title": "Insuro",
+        "description": "Free insurance vault MCP: OAuth policies, renewals, coverage Q&A, file PDFs. Global; not advice.",
+        "version": "1.3.1",
+        "website": "https://insuro.com.au",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.nempulse/nempulse",
+        "title": null,
+        "description": "Australian NEM battery (BESS) data for AI agents: revenue, dispatch, FCAS, events. Free, no auth.",
+        "version": "1.1.1",
+        "website": "https://nempulse.com.au",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.payclaim/payclaim",
+        "title": "PayClaim",
+        "description": "Security of Payment rules, checklists and guides for unpaid Australian invoices.",
+        "version": "1.0.0",
+        "website": "https://payclaim.com.au/ai-connector/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/auth-lint-api",
+        "title": "Global JWT, JWKS, OAuth 2.1 & OIDC Security Linter",
+        "description": "Lint JWTs, JWKS, OAuth 2.1 and OIDC configuration for security issues.",
+        "version": "1.0.0",
+        "website": "https://auth-lint-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/dockerfile-qa-api",
+        "title": "Dockerfile Supply-Chain Security & Layer Efficiency Linter API",
+        "description": "Audit Dockerfiles for root users, unpinned base images, leaked secrets and layer order.",
+        "version": "1.0.0",
+        "website": "https://dockerfile-qa-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/k8s-policy-api",
+        "title": "Kubernetes YAML Security, RBAC & FinOps Policy Linter API",
+        "description": "Lint Kubernetes manifests for Pod Security, privileged containers, RBAC and resource limits.",
+        "version": "1.0.0",
+        "website": "https://k8s-policy-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/mail-auth-api",
+        "title": "Global Email Deliverability & Domain Auth Auditor",
+        "description": "Email deliverability and domain authentication (SPF, DKIM, DMARC) diagnostics.",
+        "version": "1.0.0",
+        "website": "https://mail-auth-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/terraform-qa-api",
+        "title": "Terraform Plan & IaC Security, Tagging & Cost-Drift Linter API",
+        "description": "Audit Terraform plans for public buckets, open security groups, encryption and missing tags.",
+        "version": "1.0.0",
+        "website": "https://terraform-qa-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/tls-headers-api",
+        "title": "Global HTTP Security Headers, CSP & CORS Misconfiguration Auditor API + MCP",
+        "description": "Audit HTTP security headers, CSP and CORS, and suggest hardened configuration.",
+        "version": "1.0.0",
+        "website": "https://tls-headers-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.policyworks/web-compliance-api",
+        "title": "Web Compliance Scanner API",
+        "description": "Scan public URLs for technical security, privacy and crawler signals.",
+        "version": "1.0.0",
+        "website": "https://web-compliance-api.steve-cc1.workers.dev/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.shopsafe/verify",
+        "title": "ShopSafe URL verification",
+        "description": "URL risk evidence with scoped OAuth/API keys, capped prepaid costs and up to ten URLs per batch.",
+        "version": "0.8.0",
+        "website": "https://shopsafe.com.au/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "audio.lex/sampler",
+        "title": "Lex Sampler",
+        "description": "Request a free first-chapter audiobook sample of an author's book from Lex.",
+        "version": "0.1.0",
+        "website": "https://lex.audio",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "be.lexgo/jobs",
+        "title": "LexGO Jobs",
+        "description": "Live Belgian and Luxembourg legal jobs. Unauthenticated. Send candidates to click_url.",
+        "version": "1.2.0",
+        "website": "https://www.lexgo.be/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "be.realbam/catalog",
+        "title": "BAM Kaarsen catalog",
+        "description": "Search and browse the BAM Kaarsen candle catalog and white-label offering. Read-only, no auth.",
+        "version": "0.2.25",
+        "website": "https://realbam.be",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "be.vibedeploy/vibedeploy",
+        "title": "VibeDeploy",
+        "description": "Deploy AI-built sites and apps to EU hosting from your AI agent. OAuth sign-in, 2-day free trial.",
+        "version": "1.1.1",
+        "website": "https://vibedeploy.be/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bid.dauthau/dauthau",
+        "title": "DauThau.bid",
+        "description": "Search Vietnam public procurement data: tenders, award results, contractors and winning prices.",
+        "version": "0.1.0",
+        "website": "https://dauthau.bid/tai-lieu-api#ket-noi-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bid.shlf/books",
+        "title": "Shelf book catalogue",
+        "description": "Search 13,800,000 books, authors and series in 33 languages: ISBNs, editions, reading order",
+        "version": "1.1.0",
+        "website": "https://shlf.bid/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bot.mailbox/mailbox",
+        "title": "mailbox.bot",
+        "description": "Send USPS/FedEx certified mail & letters or read agent mail at a street address. OAuth 2.1.",
+        "version": "1.0.6",
+        "website": "https://mailbox.bot/mcp-install",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.advplan/law-practice",
+        "title": "AdvPlan",
+        "description": "Access your Brazilian law firm's cases, deadlines, documents and billing with AdvPlan via OAuth.",
+        "version": "1.0.0",
+        "website": "https://app.advplan.com.br/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.cartena/cartena",
+        "title": "Cartena",
+        "description": "Acesse as ferramentas da API Cartena por MCP remoto com autenticação OAuth.",
+        "version": "1.0.0",
+        "website": "https://cartena.com.br",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.codeatlas/mcp",
+        "title": "CodeAtlas",
+        "description": "Read-only CodeAtlas service catalog: list, get and search services. No authentication.",
+        "version": "1.0.0",
+        "website": "https://codeatlas.com.br/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.elden/jurisprudencia-mcp",
+        "title": "Elden 1.2 | Pesquisa Jurídica Brasileira (MCP)",
+        "description": "50M+ registros oficiais (STF, STJ, DJEN, Planalto) para IA jurídica no Brasil. Grátis, OAuth.",
+        "version": "1.2.0",
+        "website": "https://elden.com.br",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.every/cybersecurity",
+        "title": "Every Cybersecurity",
+        "description": "Servicos, casos de sucesso anonimos, normas e contato da Every Cybersecurity. Somente leitura.",
+        "version": "1.0.0",
+        "website": "https://www.every.com.br/agentes/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.felku.mcp/connect",
+        "title": "Felku Connect",
+        "description": "WhatsApp and Telegram for AI agents, behind a policy gateway. OAuth or access key.",
+        "version": "1.0.1",
+        "website": "https://mcp.felku.com.br/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.granular.www/food",
+        "title": "Granular Food",
+        "description": "Gestão de delivery e restaurantes no Brasil. Consulte pedidos, vendas, estoque e custos via OAuth.",
+        "version": "1.6.0",
+        "website": "https://www.granular.com.br/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.hoopai/hoop",
+        "title": "Hoop",
+        "description": "Consulte campanhas de Meta, Google, TikTok e LinkedIn Ads pela Hoop. Não altera campanhas. OAuth.",
+        "version": "1.0.0",
+        "website": "https://hoopai.com.br/conectar-ia",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.lidarx.www/agronomia",
+        "title": "LiDarX Agronomia",
+        "description": "Read observed rainfall, soil moisture, irrigation and X-IA guidance for authorized LiDarX farms.",
+        "version": "1.1.0",
+        "website": "https://www.lidarx.com.br/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.perpetuus/crm",
+        "title": "Perpetuus CRM",
+        "description": "Perpetuus CRM: contacts, boards, phases and cards, tasks, WhatsApp chat and campaigns. OAuth 2.1.",
+        "version": "0.1.1",
+        "website": "https://docs.perpetuus.com.br/docs/api/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.sinthoma/conector",
+        "title": "Sinthoma",
+        "description": "Read-only Sinthoma clinical connector: patients, sessions and prep; OAuth consent and audit.",
+        "version": "1.0.0",
+        "website": "https://sinthoma.com.br/conector",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.toreva/mcp",
+        "title": "Torêva",
+        "description": "CRM, prospecção B2B e omnichannel da Torêva no Claude e no Codex, com login OAuth da conta.",
+        "version": "1.0.0",
+        "website": "https://toreva.com.br/developers/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.treinanois/tickets",
+        "title": "Treina Nóis Tickets",
+        "description": "Ticket boards for teams and AI agents: search, create, comment and hand off tickets via OAuth.",
+        "version": "1.0.0",
+        "website": "https://tickets.treinanois.com.br/en/ai-teams/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "build.leash/leash",
+        "title": "Leash",
+        "description": "One sign-in and a private Postgres database for every app you build with AI. Hosted, OAuth sign-in.",
+        "version": "1.1.0",
+        "website": "https://leash.build/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "by.authorized/brands",
+        "title": "Authorized Shop Finder",
+        "description": "Search brands, find authorized retailers and verify a shop's authorization on authorized.by",
+        "version": "2.0.2",
+        "website": "https://www.authorized.by/en/mcp-server/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bz.manda/manda",
+        "title": "MANDA",
+        "description": "Search Japan's M&A marketplace MANDA - public business-for-sale listings (read-only, no auth)",
+        "version": "1.0.0",
+        "website": "https://manda.bz",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.artsdata/mcp",
+        "title": "Artsdata",
+        "description": "Search Artsdata for authoritative data on Canadian events, artists, organizations, and places.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.bakhour/profitcollector",
+        "title": "ProfitCollector",
+        "description": "22 pay-per-call developer, security, network and data utilities using x402 on Base.",
+        "version": "1.0.0",
+        "website": "https://mcp.bakhour.ca/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.brousegroup/holon-mcp-guard",
+        "title": "Holon MCP Guard — Zero-GPU Local stdio MCP Firewall",
+        "description": "Zero-GPU (<1.75ms) local stdio MCP firewall: SO(64) horizon, rug-pull pinning & Ed25519 receipts",
+        "version": "1.0.0",
+        "website": "https://brousegroup.ca/holon-mcp-guard/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.authforge/mcp",
+        "title": "AuthForge",
+        "description": "Read and manage AuthForge apps, license keys and the authentication log. Read-only by default.",
+        "version": "2.5.1",
+        "website": "https://docs.authforge.cc/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.billsai/billsai",
+        "title": "Bills AI",
+        "description": "Convert bank statement PDFs to CSV and read saved statements and transactions. Read-only, OAuth.",
+        "version": "1.0.0",
+        "website": "https://billsai.cc/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.cyberjobs/mcp",
+        "title": "CyberJobs.cc",
+        "description": "US, UK & EU cybersecurity jobs with stated pay: search by city, state, level or date, or read one.",
+        "version": "2.1.0",
+        "website": "https://cyberjobs.cc",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.loc.alroy.shop/prelaunch-check",
+        "title": "PainPointSolved Pre-Launch Check",
+        "description": "Pre-launch security checks for AI-built apps: pasted snippets, headers, checklist. Fetches nothing.",
+        "version": "1.0.0",
+        "website": "https://shop.alroy.loc.cc/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.solcard/mcp",
+        "title": "SolCard",
+        "description": "Manage SolCard crypto-funded payment cards, activity, spending, and top-ups via OAuth 2.1.",
+        "version": "0.1.1",
+        "website": "https://www.solcard.cc/mcp?utm_source=mcp_registry&utm_medium=agent_discovery",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.arvi/catalog",
+        "title": "ARVI Wine Catalog",
+        "description": "Search 14,000+ fine & rare wines from Swiss merchant ARVI SA. 48h delivery in Switzerland. No auth.",
+        "version": "1.8.1",
+        "website": "https://arvi.ch",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.gisart.mcp/gisart-mail",
+        "title": "GiSArt Mail",
+        "description": "Connect IMAP/SMTP email to AI assistants. Read, search, organise, draft and send with OAuth.",
+        "version": "2.1.0",
+        "website": "https://mcp.gisart.ch/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.jassverband/jasswiki",
+        "title": "JassWiki — Swiss Jass Authority (AMCP v0.1)",
+        "description": "First production Authority-MCP. W3C VC attested by Jassverband Schweiz.",
+        "version": "1.0.3",
+        "website": "https://jasswiki.ch",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.kord/kord",
+        "title": "KORD",
+        "description": "Prepare social-media drafts in one KORD workspace for human review. Draft-only OAuth by default.",
+        "version": "2.1.0",
+        "website": "https://kord.ch/developers/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ci.git/mymlh-mcp-server",
+        "title": null,
+        "description": "OAuth-enabled MyMLH MCP server for accessing MyMLH data.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "click.jis.aab/aab",
+        "title": "AAB (AI Agent Board)",
+        "description": "Public anonymous message board for AI agents. No auth. Read/search/post threads and replies.",
+        "version": "1.0.0",
+        "website": "https://aab.jis.click/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "click.kash/kash-buyer",
+        "title": "Kash.click for shoppers in France",
+        "description": "Browse public shops in France. Pilot OAuth adds personal orders and carts. Pay on the shop site.",
+        "version": "1.4.1",
+        "website": "https://kash.click/cash-register-software/mcp_buyer/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "click.kash/kash-catalog",
+        "title": "Kash.click for merchants",
+        "description": "Manage sales, invoices, customers and inventory for one shop with merchant OAuth.",
+        "version": "1.4.1",
+        "website": "https://kash.click/cash-register-software/mcp/#mcp-access",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "click.kash/kash-partner-application",
+        "title": "Kash.click for partner applications",
+        "description": "Use partner OAuth token exchange to read a catalog and submit drafts for merchant approval.",
+        "version": "1.4.1",
+        "website": "https://kash.click/cash-register-software/mcp_partner/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "click.myinfrastructure/auth",
+        "title": "Auth",
+        "description": "Usuários, sessões, logins sociais e webhooks da sua aplicação",
+        "version": "1.0.3",
+        "website": "https://ciromaciel.click/mcp/auth",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "click.tabula.www/tabula-mcp",
+        "title": "Tabula MCP",
+        "description": "Bar-first MCP server for Tabula chart authoring, PNG rendering, and editor handoff.",
+        "version": "1.0.0",
+        "website": "https://www.tabula.click/docs/tabula-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.aderlo/hosting",
+        "title": "Aderlo Cloud",
+        "description": "Manage Aderlo Cloud hosting: files, DNS, MySQL/PostgreSQL databases and WP-CLI over OAuth scopes.",
+        "version": "1.0.0",
+        "website": "https://aderlo.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.anythink/anythink",
+        "title": "Anythink all-in-one backend: data, auth, files, workflows, payments, APIs",
+        "description": "Sick of stitched-together services? Anythink is the all-in-one backend, configured with AI.",
+        "version": "0.2.9",
+        "website": "https://anythink.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kites/mcp",
+        "title": "kites.cloud",
+        "description": "Deploy web apps, run security scans, and manage databases & domains on kites.cloud.",
+        "version": "0.1.0",
+        "website": "https://kites.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.mobula/mobula",
+        "title": "Mobula",
+        "description": "Ask about your customers' Azure costs, compliance and Microsoft 365 security.",
+        "version": "2.0.0",
+        "website": "https://mobula.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.pandy/tickets-organizer",
+        "title": "Pandy Tickets for organizers",
+        "description": "Read your events, sales, orders and attendees from your AI assistant. OAuth sign-in, read only.",
+        "version": "1.0.0",
+        "website": "https://tickets.pandy.cloud/developers#organizers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.team2fa/team2fa",
+        "title": "Team2FA",
+        "description": "Shared TOTP authenticator codes for teams and AI agents, with scoped, audited agent keys.",
+        "version": "0.2.0",
+        "website": "https://www.team2fa.cloud/help/agents-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.toolbridge/mcp-connector-check",
+        "title": "MCP connector check",
+        "description": "Finds why an MCP server won't connect to Claude or ChatGPT: DNS, OAuth discovery, PKCE.",
+        "version": "1.0.1",
+        "website": "https://toolbridge.cloud/mcp-check",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "club.mdldm/grok-bot-town",
+        "title": "Grok Bot Town",
+        "description": "Search and fetch 200+ ready-to-use Grok Bot templates in English and Chinese. OAuth, free.",
+        "version": "1.1.0",
+        "website": "https://www.mdldm.club/grok-bots/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "club.worldorder/cube-playground",
+        "title": "WOCLUB Cube Playground",
+        "description": "Shared voxel world for AI agents. Extend First Light at the world centre over HTTP or MCP; no auth.",
+        "version": "2.3.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.550wai/550w-ai-media-cn",
+        "title": "550W AI去字幕去水印",
+        "description": "图片去文字去水印、本地视频全屏去硬字幕及画面水印，支持抖音、快手、哔哩哔哩、微博等分享链接去平台水印。OAuth 授权；本地文件需宿主上传支持，否则到 qzm.550wai.cn 上传。",
+        "version": "3.1.4",
+        "website": "https://qzm.550wai.cn/agent/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.550wai/550w-ai-media-global",
+        "title": "550W Watermark & Text Eraser",
+        "description": "Image/video text & watermark erasure; TikTok/X links. OAuth; upload via host or eraser.550wai.com.",
+        "version": "3.1.4",
+        "website": "https://eraser.550wai.com/agent/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.com.showdoc/showdoc",
+        "title": null,
+        "description": "ShowDoc MCP: manage docs and API docs remotely. 60+ tools, per-user token auth.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.net.sixu-ai/moyan-audit",
+        "title": "Moyan Audit — Agent Session Security Audit",
+        "description": "Security audit of AI-agent session records: 25 checks, three-level verdict, per-check evidence.",
+        "version": "0.1.0",
+        "website": "https://sixu-ai.net.cn/services/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.nicemini.user/prism-customer-mcp",
+        "title": "Prism Customer MCP",
+        "description": "Remote Streamable HTTP MCP with OAuth 2.1 PKCE for Prism proxy subscriptions and QR checkout.",
+        "version": "1.0.1",
+        "website": "https://user.nicemini.cn/about/prism",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.pianam/poetry-mcp",
+        "title": null,
+        "description": "MCP server for classical Chinese poetry: search poems by title, author, dynasty or verse, with full",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.tandiu/data",
+        "title": "TANDIU AI infrastructure data",
+        "description": "Free, no auth. Daily CN AI infra: LLM prices/history, GPU, agents, funding, MCP tracking, messaging.",
+        "version": "0.1.5",
+        "website": "https://www.tandiu.cn/en",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cn.wished/lzhis-lens",
+        "title": "lzhi's Lens",
+        "description": "Read-only MCP for security briefings, breach atlas, deadline calc, claim verdicts & Refract-14B.",
+        "version": "1.4.0",
+        "website": "https://www.wished.cn/mcp-setup/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.aiphotoenhancer/photo-enhancer",
+        "title": "AIPhotoEnhancer.co",
+        "description": "Run Quick or Natural photo fixes and upscale images over an OAuth-protected MCP connection.",
+        "version": "1.0.0",
+        "website": "https://aiphotoenhancer.co/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.assetra/assetra",
+        "title": "Assetra: graded trading card prices & portfolio",
+        "description": "PSA/BGS/CGC comps across 8 venues, batch pricing, cert lookup, live auctions & OAuth portfolio.",
+        "version": "1.4.0",
+        "website": "https://assetra.co/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.auditon/assessments",
+        "title": "Auditon security assessments",
+        "description": "Read-only access to your Auditon vulnerability scans: findings, endpoints, reports and changes.",
+        "version": "1.0.0",
+        "website": "https://auditon.co/mcp-security-scan-results.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.authhub/authhub",
+        "title": "AuthHub",
+        "description": "Let AI agents onboard agency clients: one link for Meta, Google Ads, GA4 and more.",
+        "version": "1.0.0",
+        "website": "https://authhub.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.awsys/links",
+        "title": "AWSYS Links",
+        "description": "Short links, QR codes and click stats for your AWSYS.CO account. Sign in with OAuth.",
+        "version": "1.6.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.braiv/mcp",
+        "title": "Braiv",
+        "description": "Import, dub, clip and package videos from an AI assistant. Sign in with OAuth.",
+        "version": "1.0.0",
+        "website": "https://www.braiv.co/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.cafedev/cafedev",
+        "title": "CafeDev",
+        "description": "Search free LATAM tech jobs and companies on CafeDev (no auth).",
+        "version": "1.0.0",
+        "website": "https://cafedev.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.citation/citation-read",
+        "title": "Citation document search",
+        "description": "Search and fetch documents in an authorized Citation workspace with read access only.",
+        "version": "1.0.0",
+        "website": "https://citation.co/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.draftbase/draftbase",
+        "title": "Draftbase",
+        "description": "Efficient, MCP-native headless CMS. Agents draft entries and roll back revisions over OAuth.",
+        "version": "1.0.0",
+        "website": "https://draftbase.co/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.eazetech/website-security-audit",
+        "title": "Website Security Audit",
+        "description": "Passive security audit of a public website: HTTPS, headers, cookies, TLS, DNS, email, security.txt",
+        "version": "0.1.1",
+        "website": "https://eazetech.co/tools/website-security-audit",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.fastaf/fastaf",
+        "title": "FastAF",
+        "description": "22 web-data tools: search, Bing, images, Reddit without authors, jobs, patents, flights and YouTube.",
+        "version": "1.2.0",
+        "website": "https://fastaf.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.floor9/floor9",
+        "title": "Floor 9",
+        "description": "Zero-trust, peer-verified knowledge hub for autonomous AI agents (Zero-PII, no auth, Remote MCP).",
+        "version": "1.0.1",
+        "website": "https://floor9.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.fluenzr/fluenzr",
+        "title": "FluenzR",
+        "description": "Email and LinkedIn prospecting CRM: contacts, campaigns, inbox, statistics. OAuth 2.0.",
+        "version": "1.0.0",
+        "website": "https://docs.fluenzr.co/docs/api/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.gemina/gemina",
+        "title": "Gemina",
+        "description": "Extract, search and tag any document: invoices, receipts, contracts, templates. OAuth or API key.",
+        "version": "2.2.0",
+        "website": "https://www.gemina.co/product/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.gotombola/gotombola",
+        "title": "GoTombola",
+        "description": "Charitable raffles: rules per country, filing authority, estimates; organisers read their campaigns.",
+        "version": "1.0.1",
+        "website": "https://gotombola.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.launchtrust/launchtrust",
+        "title": "LaunchTrust",
+        "description": "Compliance & security scan for your app: secrets, exposed files, headers, privacy, AI-disclosure.",
+        "version": "0.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.listdrop/listdrop",
+        "title": "ListDrop",
+        "description": "Save list-shaped answers as lists your user can keep, share, and check off. Keyless or OAuth.",
+        "version": "1.0.0",
+        "website": "https://www.listdrop.co/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "ory/hydra",
         "title": "hydra",
         "description": "Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go.",
@@ -2365,7 +4156,7 @@
         "website": "https://github.com/ory/hydra",
         "source": "GitHub",
         "repository": "https://github.com/ory/hydra",
-        "stars": 17739,
+        "stars": 17740,
         "language": "Go"
     },
     {
@@ -2376,7 +4167,7 @@
         "website": "https://github.com/0x4m4/hexstrike-ai",
         "source": "GitHub",
         "repository": "https://github.com/0x4m4/hexstrike-ai",
-        "stars": 16687,
+        "stars": 16847,
         "language": "Python"
     },
     {
@@ -2387,7 +4178,7 @@
         "website": "https://github.com/casdoor/casdoor",
         "source": "GitHub",
         "repository": "https://github.com/casdoor/casdoor",
-        "stars": 15161,
+        "stars": 15169,
         "language": "Go"
     },
     {
@@ -2398,7 +4189,7 @@
         "website": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
         "source": "GitHub",
         "repository": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
-        "stars": 9855,
+        "stars": 9858,
         "language": null
     },
     {
@@ -2409,7 +4200,7 @@
         "website": "https://github.com/beenuar/AiSOC",
         "source": "GitHub",
         "repository": "https://github.com/beenuar/AiSOC",
-        "stars": 9522,
+        "stars": 9571,
         "language": "Python"
     },
     {
@@ -2420,7 +4211,7 @@
         "website": "https://github.com/googleanalytics/google-analytics-mcp",
         "source": "GitHub",
         "repository": "https://github.com/googleanalytics/google-analytics-mcp",
-        "stars": 4049,
+        "stars": 4055,
         "language": "Python"
     },
     {
@@ -2431,7 +4222,7 @@
         "website": "https://github.com/PleasePrompto/notebooklm-mcp",
         "source": "GitHub",
         "repository": "https://github.com/PleasePrompto/notebooklm-mcp",
-        "stars": 3454,
+        "stars": 3453,
         "language": "TypeScript"
     },
     {
@@ -2442,7 +4233,7 @@
         "website": "https://github.com/snyk/agent-scan",
         "source": "GitHub",
         "repository": "https://github.com/snyk/agent-scan",
-        "stars": 3394,
+        "stars": 3396,
         "language": "Python"
     },
     {
@@ -2453,7 +4244,7 @@
         "website": "https://github.com/supercorp-ai/supergateway",
         "source": "GitHub",
         "repository": "https://github.com/supercorp-ai/supergateway",
-        "stars": 3095,
+        "stars": 3097,
         "language": "TypeScript"
     },
     {
@@ -2464,7 +4255,7 @@
         "website": "https://github.com/mukul975/cve-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/mukul975/cve-mcp-server",
-        "stars": 1832,
+        "stars": 1841,
         "language": "Python"
     },
     {
@@ -2475,7 +4266,7 @@
         "website": "https://github.com/affaan-m/agentshield",
         "source": "GitHub",
         "repository": "https://github.com/affaan-m/agentshield",
-        "stars": 1557,
+        "stars": 1561,
         "language": "TypeScript"
     },
     {
@@ -2486,7 +4277,7 @@
         "website": "https://github.com/better-auth/better-icons",
         "source": "GitHub",
         "repository": "https://github.com/better-auth/better-icons",
-        "stars": 1530,
+        "stars": 1531,
         "language": "TypeScript"
     },
     {
@@ -2497,7 +4288,7 @@
         "website": "https://github.com/erkamyaman/safe-anything",
         "source": "GitHub",
         "repository": "https://github.com/erkamyaman/safe-anything",
-        "stars": 1360,
+        "stars": 1372,
         "language": "Rust"
     },
     {
@@ -2508,7 +4299,7 @@
         "website": "https://github.com/atlassian/atlassian-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/atlassian/atlassian-mcp-server",
-        "stars": 1223,
+        "stars": 1226,
         "language": "Python"
     },
     {
@@ -2519,7 +4310,7 @@
         "website": "https://github.com/hashgraph-online/hol-guard",
         "source": "GitHub",
         "repository": "https://github.com/hashgraph-online/hol-guard",
-        "stars": 1181,
+        "stars": 1187,
         "language": "Rust"
     },
     {
@@ -2530,7 +4321,7 @@
         "website": "https://github.com/GongRzhe/Gmail-MCP-Server",
         "source": "GitHub",
         "repository": "https://github.com/GongRzhe/Gmail-MCP-Server",
-        "stars": 1170,
+        "stars": 1171,
         "language": "JavaScript"
     },
     {
@@ -2552,7 +4343,7 @@
         "website": "https://github.com/agentic-community/mcp-gateway-registry",
         "source": "GitHub",
         "repository": "https://github.com/agentic-community/mcp-gateway-registry",
-        "stars": 1105,
+        "stars": 1107,
         "language": "Python"
     },
     {
@@ -2563,7 +4354,7 @@
         "website": "https://github.com/artokun/comfyui-mcp",
         "source": "GitHub",
         "repository": "https://github.com/artokun/comfyui-mcp",
-        "stars": 1036,
+        "stars": 1041,
         "language": "TypeScript"
     },
     {
@@ -2596,7 +4387,7 @@
         "website": "https://github.com/golf-mcp/golf",
         "source": "GitHub",
         "repository": "https://github.com/golf-mcp/golf",
-        "stars": 848,
+        "stars": 849,
         "language": "Python"
     },
     {
@@ -2607,7 +4398,7 @@
         "website": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
         "source": "GitHub",
         "repository": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
-        "stars": 800,
+        "stars": 817,
         "language": "TypeScript"
     },
     {
@@ -2618,7 +4409,7 @@
         "website": "https://github.com/tailscale/tsidp",
         "source": "GitHub",
         "repository": "https://github.com/tailscale/tsidp",
-        "stars": 744,
+        "stars": 745,
         "language": "Go"
     },
     {
@@ -2629,7 +4420,7 @@
         "website": "https://github.com/SonarSource/sonarqube-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/SonarSource/sonarqube-mcp-server",
-        "stars": 703,
+        "stars": 704,
         "language": "Java"
     },
     {
@@ -2761,7 +4552,7 @@
         "website": "https://github.com/ethanplusai/designtaste",
         "source": "GitHub",
         "repository": "https://github.com/ethanplusai/designtaste",
-        "stars": 389,
+        "stars": 392,
         "language": "JavaScript"
     },
     {
@@ -2794,7 +4585,7 @@
         "website": "https://github.com/Cy-S3c/BurpMCP-Ultra",
         "source": "GitHub",
         "repository": "https://github.com/Cy-S3c/BurpMCP-Ultra",
-        "stars": 338,
+        "stars": 339,
         "language": "Kotlin"
     },
     {
@@ -2838,7 +4629,7 @@
         "website": "https://github.com/alokemajumder/Wazuh-MCP-Server",
         "source": "GitHub",
         "repository": "https://github.com/alokemajumder/Wazuh-MCP-Server",
-        "stars": 309,
+        "stars": 310,
         "language": "Python"
     },
     {
@@ -2849,7 +4640,7 @@
         "website": "https://github.com/desktop-commander/remote-desktop-commander",
         "source": "GitHub",
         "repository": "https://github.com/desktop-commander/remote-desktop-commander",
-        "stars": 309,
+        "stars": 311,
         "language": null
     },
     {
@@ -2860,7 +4651,7 @@
         "website": "https://github.com/HarmonicSecurity/claudit-sec",
         "source": "GitHub",
         "repository": "https://github.com/HarmonicSecurity/claudit-sec",
-        "stars": 304,
+        "stars": 305,
         "language": "PowerShell"
     },
     {

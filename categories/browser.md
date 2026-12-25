@@ -1,6 +1,6 @@
 # Browser Automation
 
-92 catalog entries.
+147 catalog entries.
 
 - **[AgentUtility Browser Workflow](https://mcp.agentutility.ai/browser-workflow/)** - MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…
 - **[Bumblebeez](https://bumblebeez.ai/go/dir-mcpregistry?to=billing)** - Cloud browser for Claude, ChatGPT, Cursor. Take over for logins and 2FA. 25-cent credit, no card.
@@ -46,6 +46,60 @@
 - **[ZeusQA](https://zeusqa.ai/docs/mcp)** - Tests web apps in a real browser. Read QA and security findings, rerun tests and check your fixes.
 - **[BrowserHere](https://browserhere.1ts.app)** - Control a real browser from AI agents: navigate, click, type, screenshot, read the page.
 - **[Actionbook](https://actionbook.app/integrations)** - Let your AI agent operate any website through a real, logged-in browser session.
+- **Ultra Billiard Pool** - Eight-ball pool in the browser: table state, shot physics, rules and live match data.
+- **[app.crawlio/crawlio-browser](https://www.crawlio.app/browser-agent)** - Bridge a live Chrome browser to your agent: 150 tools for capture, extraction, and observation.
+- **[DocWand](https://docwand.app)** - Sign, fill, merge and split PDFs entirely in your browser - files never leave your device.
+- **[Enarro](https://enarro.app)** - Ask the Enarro Chrome extension to record real browser videos, then save the ones you approve.
+- **[app.faylee/faylee](https://faylee.app/docs/agents/mcp)** - Read browser bug recordings: video, console, network, steps. Fix the bug and comment back.
+- **[genMC – AI Minecraft studio](https://genmc.app/)** - Minecraft builds and skins made by your AI agent, live in your browser tab. Export .schem.
+- **[Respite Screen Time](https://respite.liveintently.app/ai/)** - Your phone and browser screen time from the Respite app: ask, set stricter limits, start focus.
+- **[MetaDock](https://metadock.app/mcp)** - Control the MetaDock desktop workspace over MCP: browsers, layouts, bookmarks, downloads, and more.
+- **[Montik](https://montik.app)** - Edit short ads and social videos live in a browser editor, alongside your AI agent.
+- **[Motiontone](https://motiontone.app/guides/use-in-ai-assistants)** - Motiontone is a browser-based motion graphics editor that syncs visuals to music.
+- **[Dev Facts Check](https://tools.openkrill.app/)** - Software end-of-life dates, open-source licenses, browser support for web features and RFC facts.
+- **[Paramability](https://paramability.app)** - Links your AI assistant app to the Paramability tab open in Chrome. Runs on your computer only.
+- **[Pretty Sites](https://prettysites.app/ai)** - Full-page website screenshots, every screen size, browser frames and smooth website scroll videos.
+- **[Qiksy Bridge](https://qiksy.app/qa-copilot/)** - Browser MCP for the Chrome you already have open, via the free Qiksy Bridge extension.
+- **[Queber](https://queber.app/mcp)** - Schedule Reddit posts, check removals and reply to comments via Queber Desktop browser profiles
+- **[Web page screenshot, PDF and rendered text](https://agent-browser-production-99855837.up.railway.app/)** - Headless browser for agents: screenshots, PDFs, JS-rendered text. Pay per call, x402 USDC on Base.
+- **[RemoteArc](https://remotearc.app)** - Let AI apps use your own computers: files, terminal, browsers and connected apps
+- **[Stampcard — digital stamp cards for small shops, no app for the customer](https://stampcard.rowb.app)** - Create a shop program, hand customers a browser stamp card by QR poster, stamp it from a phone.
+- **app.run.a.touchdrop-studio-v3-wjm6o5deya-uc/touchdrop-consumer-postcards** - Design custom 300 DPI personal postcards, check delivery, and get browser checkout links.
+- **[Sentinel for Stacks](https://runsentinel.app/docs/mcp)** - Stacks contract monitoring: add a watch in one line, get alerts. Hosted, browser sign-in.
+- **[scrapa.app](https://docs.scrapa.app/en/mcp)** - Read web pages as markdown, search the web, list a site's URLs and run a real Chrome.
+- **[Servor](https://servor.app/mcp)** - Secure server management from anywhere: every command signed in your browser, no inbound SSH port.
+- **[SmartClip MCP](https://smartclip.app)** - Read logged-in Chrome tabs as Markdown and clip to 16 note apps via Local Bridge Hub.
+- **Suparelay** - International calls from your AI agent: price per minute and a Call link to the browser dialer.
+- **[TabRunner](https://tabrunner.app)** - Give browser tasks to TabRunner, an agent in your own Chrome that uses your logins.
+- **[Toolaby docs](https://toolaby.app/docs)** - Search and read Toolaby's docs: payments, licences and paywalls for Chrome extensions.
+- **[Toolaby](https://toolaby.app/docs/agents)** - Paid plans, licences, subscriptions and the paywall for Chrome extensions, on your own Stripe.
+- **[Trimmark](https://trimmark.app/docs/mcp)** - Local-first Chrome bookmark manager MCP bridge with Split Diff approval and cover resolution.
+- **[Tuper Site Check](https://mcp-check.tuper.app/?src=mcp-registry)** - Check a website in a real browser, or check if AI agents can use it: score, problems, report link.
+- **[uCAD](https://ucad.app/mcp/)** - A browser 3D CAD for your AI: it scripts real-size models, uCAD builds them and returns pictures.
+- **[Vaultan](https://vaultan.app/tools/)** - Free in-browser PDF and photo tools on vaultan.app, its pages as Markdown, and app facts.
+- **[Quran Reels MCP](https://quran-reels-tau.vercel.app/developers/mcp/)** - Free browser-based Quran video maker: vertical reels with 47 reciters and 8 translation languages.
+- **verifAIed** - Verify what your AI coding agent built: test coverage, recorded browser tests, a done verdict.
+- **[VibeCreator](https://vibecreator.app/conector/en)** - Turn an idea into a short animated video (stories, explainers, maps) that plays in your browser.
+- **[WhiteBackground Product Photos](https://whitebackground.app/product-photo-enhancer)** - Open a free browser workspace for editing product photos and preparing clean backgrounds.
+- **[ZionDesk](https://ziondesk.app)** - Connect ChatGPT, Claude, Cursor or VS Code to your Windows PC: files, terminal, browser, apps.
+- **[SPACE-CORE](https://space-core.at/?utm_source=mcp_registry&utm_medium=mcp_dir&utm_campaign=2611)** - Free browser MMO your AI plays via MCP: 39 tools to mine, trade, fight in 50 sectors. No download.
+- **[OfflineTabTools — Zero-Upload Utilities & Calculators](https://offlinetabtools.com/)** - 42 privacy-first browser utilities and deterministic calculators (PDF, CSV, tax, regex, media).
+- **[Uplink](https://docs.uplink.build)** - Automate a real, logged-in browser on your own device — no stored credentials, no bot detection.
+- **[Guard.ch](https://guard.ch/integrations/mcp)** - Cloud browsers for teams and their AI agents: any browser and location, live view, take over.
+- **[Conecto E-signature](https://conecto.chat/tools/esign)** - PDFs signed in the browser and sealed with a signing certificate. Pay per action.
+- **[Spider Cloud](https://spider.cloud/mcp)** - Crawl, scrape, search the web, and automate browsers at scale with anti-bot bypass.
+- **[cv.cm](https://cv.cm/en/api/)** - Search cv.cm's free browser tools, tests and tutorials; read rankings and datasets; look up a tool.
+- **[AgentFarm](https://agentfarm.co)** - A real browser on your Mac for your AI agent, signed in to your own accounts.
+- **[Bootstrapware Importer](https://bootstrapware.co/importer)** - Configure browser-side CSV/Excel importers. File contents never leave the browser.
+- **[PDF Tools](https://byondr.co/pdf-tools)** - Merge, split, organize and convert PDFs, in your browser or from an AI agent.
+- **[QR Code Generator](https://byondr.co/qr-code-generator)** - Make QR codes that never expire. Static codes, made in your browser or by an agent.
+- **[Browser Automation Agent by Nova (CIVAI)](https://nova.civai.co/agent/browsergpt-agent)** - I do everything related to Browser Automation & Management
+- **[Instagram Agent by Nova (CIVAI)](https://nova.civai.co/agent/instagram-web-agent)** - I use your Instagram Web browser session (Integrations → Instagram Web) via instagrapi, not Meta /…
+- **[Browser Control MCP by Nova (CIVAI)](https://nova.civai.co/agent/mcp-browsergpt-browser-control)** - Control your Chrome from chat: open websites, read what's on the page, click buttons, and fill in f…
+- **[OpenClaw Agent by Nova (CIVAI)](https://nova.civai.co/agent/openclaw-agent)** - I execute requests through OpenClaw as a personal AI agent with persistent context, browser and she…
+- **[Go Bananas](https://gobananas.co/connect)** - Make, change, play and share browser games by describing them.
+- **[co.instantreply/mcp](https://www.instantreply.co/mcp)** - AI access to InstantReply WhatsApp, Instagram, and Messenger inboxes, with browser pairing.
+- **[InternationalCall.co International Calling & Dialing](https://internationalcall.co/pricing)** - Call any phone abroad from a browser: numbers offices give callers abroad, how to dial, live prices.
 - **[playwright-mcp](https://github.com/microsoft/playwright-mcp)** - Playwright MCP server
 - **[omniget](https://github.com/tonhowtf/omniget)** - The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.
 - **[mcp-chrome](https://github.com/hangwin/mcp-chrome)** - Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.
@@ -94,3 +148,4 @@
 - **[tty-table](https://github.com/tecfu/tty-table)** - Cross-platform terminal table (Windows, Linux, macOS). Can also run in the browser console and provide. MCP server gives your coding agent with a quick way to add text-wrapped ASCII tables to your README or other files.
 - **[MCP-Server-Playwright](https://github.com/VikashLoomba/MCP-Server-Playwright)** - MCP server for browser automation using Playwright
 - **[fury-antidetect-browser](https://github.com/furyteamtop/fury-antidetect-browser)** - Free, open-source anti-detect browser. A Chromium 158 fork that spoofs the fingerprint in C++ rather than with injected JavaScript, with per-profile personas and proxies, a built-in MCP server for AI assistants, and a self-hostable team server with per-project access. No seats, no per-profile pricing, no telemetry.
+- **[PyScrappy](https://github.com/mldsveda/PyScrappy)** - Adaptive Python web scraping toolkit + MCP server for AI agents. Self-healing selectors that survive site changes, TLS-fingerprint stealth to bypass anti-bot filters, CSS/XPath parsing, and 24 built-in scrapers, clean, structured, LLM-ready data from any URL.

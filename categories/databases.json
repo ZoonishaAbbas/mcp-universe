@@ -54,15 +54,6 @@
         "repository": null
     },
     {
-        "name": "ai.boxfor/boxfor",
-        "title": "boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents",
-        "description": "No-signup Linux & HTTPS hosting for AI agents: deploy Python, Node, Docker & SQLite free for 72h.",
-        "version": "1.0.1",
-        "website": "https://boxfor.ai",
-        "source": "MCP Registry",
-        "repository": null
-    },
-    {
         "name": "ai.chipp/chipp-actions",
         "title": "Chipp Actions and components",
         "description": "Chipp: custom actions, action collections, custom components, and database connections",
@@ -651,7 +642,7 @@
         "name": "ai.sovantica/engrava",
         "title": null,
         "description": "The memory database for AI agents. Store, search, and query across sessions.",
-        "version": "0.8.1",
+        "version": "0.8.2",
         "website": null,
         "source": "MCP Registry",
         "repository": null
@@ -774,6 +765,357 @@
         "repository": null
     },
     {
+        "name": "app.baclet/mcp",
+        "title": "Baclet",
+        "description": "Explore your Baclet projects, database tables, storage buckets and docs.",
+        "version": "0.2.0",
+        "website": "https://www.baclet.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.clicloud/mcp",
+        "title": "clicloud",
+        "description": "Deploy apps, databases and paid APIs on CLI, the agent-native cloud, with spend caps and approvals.",
+        "version": "1.3.12",
+        "website": "https://clicloud.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.datarunner/datarunner",
+        "title": "DataRunner",
+        "description": "Query, monitor and schedule SQL across your databases: schemas, read-only SQL, alerts, hosts.",
+        "version": "0.3.1",
+        "website": "https://datarunner.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.getautomata/automata",
+        "title": "Automata",
+        "description": "Open-source MCP access control for AI agents: scoped WhatsApp, Telegram, PostgreSQL and email.",
+        "version": "1.9.3",
+        "website": "https://getautomata.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.malinois/scan",
+        "title": "Malinois",
+        "description": "Check a live app you own for public databases, leaked keys and exposed files.",
+        "version": "1.1.0",
+        "website": "https://malinois.app/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.openkrill/recalls",
+        "title": "Recall Check",
+        "description": "Check US recalls for a car, a baby product, a food or a medicine in the official recall databases.",
+        "version": "1.0.1",
+        "website": "https://tools.openkrill.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.rimbra/rimbra",
+        "title": "Rimbra",
+        "description": "Deploy apps, run databases and domains, read logs, and send email and WhatsApp messages on Rimbra.",
+        "version": "1.0.0",
+        "website": "https://rimbra.app/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.simple-host/mcp",
+        "title": "Simple Host",
+        "description": "Publish websites with a small backend (KV, SQLite, files). MCP for AI agents.",
+        "version": "1.0.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.topinvestor/topinvestor",
+        "title": "TopInvestor MCP",
+        "description": "115 tools over thirteen databases, keyless counts plus 5-record sample",
+        "version": "1.3.2",
+        "website": "https://topinvestor.app/docs?src=registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.uarpie/uarpie",
+        "title": "Uarpie",
+        "description": "Put an app built with AI online with one command: a private URL, database, storage and jobs.",
+        "version": "0.3.23",
+        "website": "https://uarpie.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.uivoid/uivoid",
+        "title": "uivoid",
+        "description": "Manage uivoid projects, tools, keys, hosted databases and teams from your agent.",
+        "version": "1.0.0",
+        "website": "https://www.uivoid.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.vercel.code-database-agents/structural-codes",
+        "title": "Code Database: Structural Building Codes",
+        "description": "ACI 318-14 decision logic and cited checks. Find ACI, AISC, ASCE, IBC pages. Unreviewed study aid.",
+        "version": "0.2.0",
+        "website": "https://code-database-agents.vercel.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.web.mindset-502113/mindset",
+        "title": "MINDSET",
+        "description": "Semantic search over MINDSET's brand strategy topic database, plus its system prompt.",
+        "version": "0.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.wolkie/mcp",
+        "title": "Wolkie",
+        "description": "Deploy and manage apps, databases, and domains on Wolkie's European cloud PaaS via Code Mode MCP.",
+        "version": "0.6.0",
+        "website": "https://wolkie.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bio.atlarium/habitat-database",
+        "title": "Atlarium Habitat Database MCP",
+        "description": "Structured habitat data and advisory tools for aquariums, marine tanks, terrariums and paludariums.",
+        "version": "2.0.3",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "biz.icecat/mcp",
+        "title": "Icecat",
+        "description": "Retrieve product specifications and technical details from Icecat's database",
+        "version": "1.0.6",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bot.ttrpg/grimoire",
+        "title": "Grimoire for Gamemasters",
+        "description": "D&D and TTRPG campaign manager for GMs: your AI reads and writes a live, typed campaign database.",
+        "version": "1.6.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.divz/mcp",
+        "title": "DIVZ PostgreSQL",
+        "description": "Managed PostgreSQL from Brazil: create databases, run SQL and migrations, branches, advisors.",
+        "version": "2.0.1",
+        "website": "https://divz.com.br/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.superdb/mcp",
+        "title": "SuperDB",
+        "description": "Backend brasileiro (Postgres, login, storage): a IA cria tabelas, liga RLS e roda SQL no projeto.",
+        "version": "1.0.0",
+        "website": "https://superdb.com.br/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "build.leash/leash",
+        "title": "Leash",
+        "description": "One sign-in and a private Postgres database for every app you build with AI. Hosted, OAuth sign-in.",
+        "version": "1.1.0",
+        "website": "https://leash.build/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ca.nimbusland/nimbus-land",
+        "title": "Nimbus Land",
+        "description": "Deploy, debug and run web apps on Canadian hosting: builds, logs, errors, env vars and Postgres.",
+        "version": "1.1.0",
+        "website": "https://nimbusland.ca/docs/assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "capital.hove/read-only-local-mysql-mcp-server",
+        "title": null,
+        "description": "MCP server for read-only MySQL database queries in Claude Desktop",
+        "version": "0.1.1",
+        "website": "https://hove.capital",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "capital.hove/read-only-local-postgres-mcp-server",
+        "title": null,
+        "description": "MCP server for read-only PostgreSQL database queries in Claude Desktop",
+        "version": "0.1.0",
+        "website": "https://hove.capital",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.checkleaked/checkleaked-mcp",
+        "title": "CheckLeaked",
+        "description": "Search breach databases, crack hashes, run OSINT lookups, and monitor accounts via CheckLeaked.cc.",
+        "version": "4.0.1",
+        "website": "https://checkleaked.cc",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.cyon/mcp",
+        "title": "cyon",
+        "description": "Build and publish websites on cyon hosting: sites, domains, databases, HTTPS and deployment.",
+        "version": "1.0.0",
+        "website": "https://www.cyon.ch",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.aderlo/hosting",
+        "title": "Aderlo Cloud",
+        "description": "Manage Aderlo Cloud hosting: files, DNS, MySQL/PostgreSQL databases and WP-CLI over OAuth scopes.",
+        "version": "1.0.0",
+        "website": "https://aderlo.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.blitz/mcp",
+        "title": "blitz.cloud",
+        "description": "Host apps in the EU from your assistant: App Store, Docker, GitHub, code without GitHub, databases.",
+        "version": "1.1.1",
+        "website": "https://blitz.cloud/docs/ai-assistants/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.briq/briq",
+        "title": "briq",
+        "description": "Give your agent its own cloud: Postgres, Redis, a sandbox or any Docker image, in one MCP call.",
+        "version": "1.0.2",
+        "website": "https://briq.cloud/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.ferrite/ferrite",
+        "title": "Ferrite",
+        "description": "Build, deploy and clone Rust apps with a database, queues, streams and object storage over MCP.",
+        "version": "0.1.61",
+        "website": "https://ferrite.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.freebase/freebase",
+        "title": "freebase.cloud",
+        "description": "Free cloud databases over MCP: query, store, list and annotate across 15 engines.",
+        "version": "1.0.0",
+        "website": "https://freebase.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.fullstacked/mcp",
+        "title": "FullStacked Cloud",
+        "description": "Projects your agent builds and shares: Git repos, managed databases, tunnels and invites.",
+        "version": "1.25.7",
+        "website": "https://fullstacked.cloud/?utm_source=mcp-registry&utm_medium=directory",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.hostless/mcp",
+        "title": "Hostless",
+        "description": "Deploy and manage apps, workers, cron jobs, sites and databases on Hostless.",
+        "version": "1.0.0",
+        "website": "https://docs.hostless.cloud/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.hutir/hosting",
+        "title": "hutir",
+        "description": "Hosting in Ukraine that your AI agent runs: apps, Postgres, deploys, logs, S3, VMs. Paid in UAH.",
+        "version": "0.1.0",
+        "website": "https://hutir.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.kites/mcp",
+        "title": "kites.cloud",
+        "description": "Deploy web apps, run security scans, and manage databases & domains on kites.cloud.",
+        "version": "0.1.0",
+        "website": "https://kites.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.mengi/mengi-cloud",
+        "title": "Mengi Cloud",
+        "description": "Manage Kubernetes clusters, deployments, databases, secrets and observability on Mengi Cloud.",
+        "version": "1.0.0",
+        "website": "https://mengi.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.moonbase/moonbase",
+        "title": "moonbase",
+        "description": "Deploy and run AI-built apps on moonbase: hosting, PostgreSQL, domains, rollbacks, analytics.",
+        "version": "1.0.0",
+        "website": "https://moonbase.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.redu/mcp",
+        "title": null,
+        "description": "Agent-native cloud built for speed: 28 ms sandboxes, VMs, databases, networks. Generous free tier.",
+        "version": "0.2.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.zeroconfig/zeroconfig",
+        "title": "zeroconfig cloud",
+        "description": "Cloud hosting your AI can use: deploy apps and databases; free site analysis and pricing advice.",
+        "version": "1.1.1",
+        "website": "https://zeroconfig.cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.cmopartners/studio",
+        "title": "CMO Studio",
+        "description": "Hosting, Postgres, file storage and email that your AI agent deploys and runs. EU or US data.",
+        "version": "1.0.1",
+        "website": "https://studio.cmopartners.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "t8y2/dbx",
         "title": "dbx",
         "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
@@ -781,7 +1123,7 @@
         "website": "https://github.com/t8y2/dbx",
         "source": "GitHub",
         "repository": "https://github.com/t8y2/dbx",
-        "stars": 34514,
+        "stars": 34606,
         "language": "Rust"
     },
     {
@@ -792,7 +1134,7 @@
         "website": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
         "source": "GitHub",
         "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-        "stars": 22145,
+        "stars": 22168,
         "language": "Python"
     },
     {
@@ -803,7 +1145,7 @@
         "website": "https://github.com/googleapis/mcp-toolbox",
         "source": "GitHub",
         "repository": "https://github.com/googleapis/mcp-toolbox",
-        "stars": 17353,
+        "stars": 17362,
         "language": "Go"
     },
     {
@@ -814,7 +1156,7 @@
         "website": "https://github.com/ccfos/nightingale",
         "source": "GitHub",
         "repository": "https://github.com/ccfos/nightingale",
-        "stars": 13605,
+        "stars": 13608,
         "language": "Go"
     },
     {
@@ -825,7 +1167,7 @@
         "website": "https://github.com/qybaihe/bla",
         "source": "GitHub",
         "repository": "https://github.com/qybaihe/bla",
-        "stars": 9223,
+        "stars": 9261,
         "language": "TypeScript"
     },
     {
@@ -836,7 +1178,7 @@
         "website": "https://github.com/Gentleman-Programming/engram",
         "source": "GitHub",
         "repository": "https://github.com/Gentleman-Programming/engram",
-        "stars": 8675,
+        "stars": 8684,
         "language": "Go"
     },
     {
@@ -847,7 +1189,7 @@
         "website": "https://github.com/TabularisDB/tabularis",
         "source": "GitHub",
         "repository": "https://github.com/TabularisDB/tabularis",
-        "stars": 5837,
+        "stars": 5842,
         "language": "TypeScript"
     },
     {
@@ -858,18 +1200,18 @@
         "website": "https://github.com/CodeGraphContext/CodeGraphContext",
         "source": "GitHub",
         "repository": "https://github.com/CodeGraphContext/CodeGraphContext",
-        "stars": 4507,
+        "stars": 4512,
         "language": "Python"
     },
     {
         "name": "bytebase/dbhub",
         "title": "dbhub",
-        "description": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB",
+        "description": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB, MongoDB",
         "version": null,
         "website": "https://github.com/bytebase/dbhub",
         "source": "GitHub",
         "repository": "https://github.com/bytebase/dbhub",
-        "stars": 4189,
+        "stars": 4194,
         "language": "TypeScript"
     },
     {
@@ -880,7 +1222,7 @@
         "website": "https://github.com/xpf0000/FlyEnv",
         "source": "GitHub",
         "repository": "https://github.com/xpf0000/FlyEnv",
-        "stars": 3428,
+        "stars": 3431,
         "language": "TypeScript"
     },
     {
@@ -891,7 +1233,7 @@
         "website": "https://github.com/aoci-spec/aoci-code",
         "source": "GitHub",
         "repository": "https://github.com/aoci-spec/aoci-code",
-        "stars": 3412,
+        "stars": 3418,
         "language": "Go"
     },
     {
@@ -924,7 +1266,7 @@
         "website": "https://github.com/timescale/pg-aiguide",
         "source": "GitHub",
         "repository": "https://github.com/timescale/pg-aiguide",
-        "stars": 1898,
+        "stars": 1899,
         "language": "Python"
     },
     {
@@ -946,7 +1288,7 @@
         "website": "https://github.com/sirixdb/sirix",
         "source": "GitHub",
         "repository": "https://github.com/sirixdb/sirix",
-        "stars": 1223,
+        "stars": 1224,
         "language": "Java"
     },
     {
@@ -990,7 +1332,7 @@
         "website": "https://github.com/okf-memory/okf-agent-memory",
         "source": "GitHub",
         "repository": "https://github.com/okf-memory/okf-agent-memory",
-        "stars": 907,
+        "stars": 908,
         "language": "Go"
     },
     {
@@ -1023,7 +1365,7 @@
         "website": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
         "source": "GitHub",
         "repository": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
-        "stars": 800,
+        "stars": 817,
         "language": "TypeScript"
     },
     {
@@ -1045,7 +1387,7 @@
         "website": "https://github.com/Env-Kit/envkit-releases",
         "source": "GitHub",
         "repository": "https://github.com/Env-Kit/envkit-releases",
-        "stars": 767,
+        "stars": 769,
         "language": "Python"
     },
     {
@@ -1056,7 +1398,7 @@
         "website": "https://github.com/pdovhomilja/nextcrm-app",
         "source": "GitHub",
         "repository": "https://github.com/pdovhomilja/nextcrm-app",
-        "stars": 762,
+        "stars": 764,
         "language": "TypeScript"
     },
     {
@@ -1078,7 +1420,7 @@
         "website": "https://github.com/redis/mcp-redis",
         "source": "GitHub",
         "repository": "https://github.com/redis/mcp-redis",
-        "stars": 653,
+        "stars": 654,
         "language": "Python"
     },
     {
@@ -1122,7 +1464,7 @@
         "website": "https://github.com/subnetmarco/pgmcp",
         "source": "GitHub",
         "repository": "https://github.com/subnetmarco/pgmcp",
-        "stars": 542,
+        "stars": 543,
         "language": "Go"
     },
     {
@@ -1144,7 +1486,7 @@
         "website": "https://github.com/Higangssh/homebutler",
         "source": "GitHub",
         "repository": "https://github.com/Higangssh/homebutler",
-        "stars": 444,
+        "stars": 445,
         "language": "Go"
     },
     {
@@ -1177,7 +1519,7 @@
         "website": "https://github.com/executeautomation/mcp-database-server",
         "source": "GitHub",
         "repository": "https://github.com/executeautomation/mcp-database-server",
-        "stars": 411,
+        "stars": 412,
         "language": "TypeScript"
     },
     {
@@ -1210,7 +1552,7 @@
         "website": "https://github.com/Mistgate/mistgate",
         "source": "GitHub",
         "repository": "https://github.com/Mistgate/mistgate",
-        "stars": 358,
+        "stars": 359,
         "language": "Go"
     },
     {
@@ -1243,7 +1585,7 @@
         "website": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust",
         "source": "GitHub",
         "repository": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust",
-        "stars": 345,
+        "stars": 349,
         "language": "Rust"
     },
     {
@@ -1254,7 +1596,7 @@
         "website": "https://github.com/lyonzin/knowledge-rag",
         "source": "GitHub",
         "repository": "https://github.com/lyonzin/knowledge-rag",
-        "stars": 319,
+        "stars": 320,
         "language": "Python"
     },
     {
