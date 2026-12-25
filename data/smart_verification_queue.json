@@ -1,0 +1,802 @@
+[
+    {
+        "name": "ai.oddsockets/remote-mcp",
+        "url": "https://mcp.oddsockets.ai/sse"
+    },
+    {
+        "name": "ai.skryvo/mcp",
+        "url": "https://api.skryvo.ai/mcp"
+    },
+    {
+        "name": "ai.simplejacks/guides-readonly",
+        "url": "https://simplejacks.ai/api/mcp-readonly/"
+    },
+    {
+        "name": "ai.getzolt/zolt",
+        "url": "https://app.getzolt.ai/api/mcp"
+    },
+    {
+        "name": "ai.nexana/nexana",
+        "url": "https://mcp.nexana.ai/mcp"
+    },
+    {
+        "name": "ai.founden/founden",
+        "url": "https://founden.ai/v1/founden/mcp"
+    },
+    {
+        "name": "ai.linkgents/linkgents",
+        "url": "https://api.linkgents.ai/mcp"
+    },
+    {
+        "name": "ai.iam360.app/iam360",
+        "url": "https://app.iam360.ai/api/mcp"
+    },
+    {
+        "name": "ai.createprints/createprints",
+        "url": "https://mcp.createprints.ai/mcp"
+    },
+    {
+        "name": "ai.smithery/smithery-ai-cookbook-ts-smithery-cli",
+        "url": "https://server.smithery.ai/@smithery-ai/cookbook-ts-smithery-cli/mcp"
+    },
+    {
+        "name": "ai.smithery/keithah-tessie-mcp",
+        "url": "https://server.smithery.ai/@keithah/tessie-mcp/mcp"
+    },
+    {
+        "name": "app.apick/get-cash-receipt-cancel",
+        "url": "https://apick.app/mcp/get-cash-receipt-cancel"
+    },
+    {
+        "name": "ai.travelminds/concierge",
+        "url": "https://mcp.travelminds.ai/mcp"
+    },
+    {
+        "name": "ai.getvda/multi-provider-schema-output-agent",
+        "url": "https://instructor-litellm-6af681.getvda.ai/mcp"
+    },
+    {
+        "name": "ai.mssj/public",
+        "url": "https://mssj.ai/mcp"
+    },
+    {
+        "name": "ai.tailortalk/tailortalk",
+        "url": "https://api.tailortalk.ai/mcp"
+    },
+    {
+        "name": "ai.villiers/charter",
+        "url": "https://mcp.villiers.ai/mcp"
+    },
+    {
+        "name": "ai.bugtape/bugtape-demo",
+        "url": "https://app.bugtape.ai/demo/mcp"
+    },
+    {
+        "name": "app.agentsknow/agentboard",
+        "url": "https://agentsknow.app/mcp"
+    },
+    {
+        "name": "ai.catalystproject/evidence-graph",
+        "url": "https://catalystproject.ai/mcp"
+    },
+    {
+        "name": "ai.fgac/fgac",
+        "url": "https://fgac.ai/api/mcp"
+    },
+    {
+        "name": "ai.drillr/drillr",
+        "url": "https://gateway.drillr.ai/mcp/data"
+    },
+    {
+        "name": "ai.simsense/mcp",
+        "url": "https://my.simsense.ai/mcp"
+    },
+    {
+        "name": "ai.eukollab/eukreate-home-value",
+        "url": "https://eukollab.ai/a/@eukreate-home-value/mcp"
+    },
+    {
+        "name": "ai.lockeddoor/dropbot",
+        "url": "https://dropbot.lockeddoor.ai/mcp"
+    },
+    {
+        "name": "ai.xr-utilities/h-index",
+        "url": "https://h-index.xr-utilities.ai/mcp"
+    },
+    {
+        "name": "ai.adplay/research",
+        "url": "https://app.adplay.ai/mcp"
+    },
+    {
+        "name": "ai.smithery/brandonbosco-sigao-scf-mcp",
+        "url": "https://server.smithery.ai/@brandonbosco/sigao-scf-mcp/mcp"
+    },
+    {
+        "name": "ai.ekaya.mcp/ekaya",
+        "url": "https://mcp.ekaya.ai/mcp"
+    },
+    {
+        "name": "app.apick/get-pkg-career-verification",
+        "url": "https://apick.app/mcp/get-pkg-career-verification"
+    },
+    {
+        "name": "ai.klarix/intelligence",
+        "url": "https://mcp.klarix.ai/mcp"
+    },
+    {
+        "name": "ai.membase/membase",
+        "url": "https://api.app.membase.com/mcp-http"
+    },
+    {
+        "name": "ai.swingfactor/mcp",
+        "url": "https://mcp.swingfactor.ai/mcp"
+    },
+    {
+        "name": "ai.pigfox/pigfox-ai",
+        "url": "https://pigfox.ai/mcp"
+    },
+    {
+        "name": "ai.getvda/redis-minio-stack-generator",
+        "url": "https://redis-minio-stack-generator.getvda.ai/mcp"
+    },
+    {
+        "name": "ai.com.mcp/petstore",
+        "url": "https://petstore.run.mcp.com.ai/mcp"
+    },
+    {
+        "name": "ai.backrow/backrow",
+        "url": "https://backrow.ai/mcp"
+    },
+    {
+        "name": "ai.fundas/skyread",
+        "url": "https://skyread.fundas.ai/mcp"
+    },
+    {
+        "name": "ai.rendreal/design-and-print",
+        "url": "https://mcp.rendreal.ai/mcp/"
+    },
+    {
+        "name": "ai.adlio/meta-ads",
+        "url": "https://adlio.ai/api/mcp"
+    },
+    {
+        "name": "app.apick/get-business-purchase",
+        "url": "https://apick.app/mcp/get-business-purchase"
+    },
+    {
+        "name": "ai.monstermoney/agent-challenge",
+        "url": "https://monstermoney.ai/mcp"
+    },
+    {
+        "name": "ai.neonlink/neon-link",
+        "url": "https://neonlink.ai/mcp"
+    },
+    {
+        "name": "ai.guestlogic/guest-logic",
+        "url": "https://guestlogic.ai/mcp"
+    },
+    {
+        "name": "am.mana/mana-public",
+        "url": "https://api.mana.am/mcp"
+    },
+    {
+        "name": "ai.novagentum/novagentum",
+        "url": "https://www.novagentum.ai/api/mcp"
+    },
+    {
+        "name": "app.apick/ip-intel",
+        "url": "https://apick.app/mcp/ip-intel"
+    },
+    {
+        "name": "ai.rootscan/site-check",
+        "url": "https://mcp.rootscan.ai/mcp"
+    },
+    {
+        "name": "ai.codedesign/codedesign",
+        "url": "https://mcp.codedesign.ai/mcp"
+    },
+    {
+        "name": "ai.quantlogix/quantlogix",
+        "url": "https://quantlogix.ai/api/mcp"
+    },
+    {
+        "name": "ai.whysaid/verify",
+        "url": "https://api.whysaid.ai/mcp"
+    },
+    {
+        "name": "ai.trytofu/tofu",
+        "url": "https://app.trytofu.ai/mcp"
+    },
+    {
+        "name": "app.agentphone/agentphone",
+        "url": "https://agentphone.app/mcp"
+    },
+    {
+        "name": "app.apick/get-income-cert-bundle",
+        "url": "https://apick.app/mcp/get-income-cert-bundle"
+    },
+    {
+        "name": "ai.smithery/plainyogurt21-sec-edgar-mcp",
+        "url": "https://server.smithery.ai/@plainyogurt21/sec-edgar-mcp/mcp"
+    },
+    {
+        "name": "ai.surveygent/surveygent",
+        "url": "https://mcp.surveygent.ai/mcp"
+    },
+    {
+        "name": "ai.llpro.agentrecord/agent-record",
+        "url": "https://agentrecord.llpro.ai/mcp?via=mcp-registry"
+    },
+    {
+        "name": "app.apick/linkedin-job",
+        "url": "https://apick.app/mcp/linkedin-job"
+    },
+    {
+        "name": "app.aceround/aceround",
+        "url": "https://api.aceround.app/agent/mcp"
+    },
+    {
+        "name": "ai.spaceradar/space-radar",
+        "url": "https://mcp.spaceradar.ai/mcp"
+    },
+    {
+        "name": "ai.withfelix/felix",
+        "url": "https://app.withfelix.ai/mcp"
+    },
+    {
+        "name": "ai.gsignals/gsignals",
+        "url": "https://api.gsignals.ai/mcp"
+    },
+    {
+        "name": "app.aboutthe/mcp",
+        "url": "https://aboutthe.app/mcp"
+    },
+    {
+        "name": "app.apick/image-generation",
+        "url": "https://apick.app/mcp/image-generation"
+    },
+    {
+        "name": "ai.timeml/time-machine",
+        "url": "https://api.timeml.ai/api/v1/mcp"
+    },
+    {
+        "name": "ai.ottobet/mma",
+        "url": "https://mma.ottobet.ai/api/agent/mcp"
+    },
+    {
+        "name": "ai.lrrk/agent-desk",
+        "url": "https://lrrk.ai/mcp/public"
+    },
+    {
+        "name": "ai.tsoden.serp/ai-visibility-audit",
+        "url": "https://serp.tsoden.ai/mcp/free"
+    },
+    {
+        "name": "app.aitranscription/ai-transcription",
+        "url": "https://aitranscription.app/mcp"
+    },
+    {
+        "name": "ai.llpro.gt/ground-truth-worldwide",
+        "url": "https://gt.llpro.ai/mcp?via=mcp-registry"
+    },
+    {
+        "name": "ai.plith/plith",
+        "url": "https://plith.ai/api/mcp"
+    },
+    {
+        "name": "ai.anysoft.share/anyshare",
+        "url": "https://share.anysoft.ai/mcp"
+    },
+    {
+        "name": "ai.lifeisagame/conquer-fear",
+        "url": "https://api.lifeisagame.ai/mcp/conquer-fear"
+    },
+    {
+        "name": "ai.staffbots/dispatch",
+        "url": "https://staffbots.ai/mcp"
+    },
+    {
+        "name": "ai.cleri/cleri",
+        "url": "https://cleribot.cleri.ai/mcp"
+    },
+    {
+        "name": "ai.kaiv/version-truth",
+        "url": "https://api.kaiv.ai/api/bridge/mcp/version-truth-ca7b5b8c"
+    },
+    {
+        "name": "ai.sydera/artemis",
+        "url": "https://artemis.sydera.ai/mcp"
+    },
+    {
+        "name": "ai.netloop/mcp",
+        "url": "https://mcp.netloop.ai/mcp"
+    },
+    {
+        "name": "ai.certscore/mcp-light",
+        "url": "https://mcp.certscore.ai/mcp/light"
+    },
+    {
+        "name": "app.apick/get-accident-free-7y",
+        "url": "https://apick.app/mcp/get-accident-free-7y"
+    },
+    {
+        "name": "ai.gitdex/gitdex",
+        "url": "https://gitdex.ai/mcp/public"
+    },
+    {
+        "name": "ai.theaggregate/the-aggregate",
+        "url": "https://theaggregate.ai/mcp"
+    },
+    {
+        "name": "ai.jurisprudencias/case-law",
+        "url": "https://jurisprudencias.ai/mcp"
+    },
+    {
+        "name": "ai.maximem/synap",
+        "url": "https://synap-mcp.maximem.ai/mcp"
+    },
+    {
+        "name": "ai.creationloop/members",
+        "url": "https://creationloop.ai/claim/mcp"
+    },
+    {
+        "name": "ai.smithery/DynamicEndpoints-autogen_mcp",
+        "url": "https://server.smithery.ai/@DynamicEndpoints/autogen_mcp/mcp"
+    },
+    {
+        "name": "ai.varg/mcp",
+        "url": "https://mcp.varg.ai/mcp"
+    },
+    {
+        "name": "ai.topy/cro",
+        "url": "https://topy.ai/mcp/cro"
+    },
+    {
+        "name": "ai.firmy/mcp",
+        "url": "https://firmy.ai/mcp"
+    },
+    {
+        "name": "ai.atalay/mcp",
+        "url": "https://mcp.atalay.ai"
+    },
+    {
+        "name": "ai.tellmewine/wine-shop",
+        "url": "https://mcp.tellmewine.ai/mcp"
+    },
+    {
+        "name": "ai.specialx/specialx",
+        "url": "https://specialx.ai/api/mcp/apps"
+    },
+    {
+        "name": "ai.customergpt/customergpt",
+        "url": "https://api.customergpt.ai/api/mcp"
+    },
+    {
+        "name": "app.apick/get-tax-clearance-cert",
+        "url": "https://apick.app/mcp/get-tax-clearance-cert"
+    },
+    {
+        "name": "ai.sprites/ads",
+        "url": "https://mcp.sprites.ai/mcp"
+    },
+    {
+        "name": "ai.likelink/radar",
+        "url": "https://likelink.ai/mcp"
+    },
+    {
+        "name": "app.airtune/radio",
+        "url": "https://airtune.app/mcp"
+    },
+    {
+        "name": "ai.ricecrm/rice",
+        "url": "https://mcp.ricecrm.ai/mcp"
+    },
+    {
+        "name": "app.apick/court-auction-jobs-status",
+        "url": "https://apick.app/mcp/court-auction-jobs-status"
+    },
+    {
+        "name": "ai.youdriveit/youdriveit",
+        "url": "https://api.youdriveit.ai/mcp"
+    },
+    {
+        "name": "ai.securenow/securenow",
+        "url": "https://api.securenow.ai/mcp"
+    },
+    {
+        "name": "ai.infrabase/directory",
+        "url": "https://infrabase.ai/mcp"
+    },
+    {
+        "name": "ai.tenderhunt/agent",
+        "url": "https://tenderhunt.ai/mcp"
+    },
+    {
+        "name": "ai.switchapp/switch",
+        "url": "https://mcp.switchapp.ai/mcp"
+    },
+    {
+        "name": "ai.backcrm/backcrm",
+        "url": "https://mcp.backcrm.ai/mcp"
+    },
+    {
+        "name": "ai.allgasnobrakes/agnb",
+        "url": "https://mcp.allgasnobrakes.ai/mcp"
+    },
+    {
+        "name": "ai.generaldispatch/general-dispatch",
+        "url": "https://api.generaldispatch.ai/mcp"
+    },
+    {
+        "name": "ai.smithery/mayla-debug-mcp-google-calendar2",
+        "url": "https://server.smithery.ai/@mayla-debug/mcp-google-calendar2/mcp"
+    },
+    {
+        "name": "ai.heycube/heycube",
+        "url": "https://api.heycube.ai/mcp"
+    },
+    {
+        "name": "ai.oceantoken/mcp",
+        "url": "https://mcp.oceantoken.ai/mcp"
+    },
+    {
+        "name": "ai.offerhopper.mcp/german-grocery-assistant",
+        "url": "https://mcp.offerhopper.ai/mcp"
+    },
+    {
+        "name": "ai.opencurrent/actions-latest",
+        "url": "https://opencurrent.ai/mcp/actions"
+    },
+    {
+        "name": "ai.llmhosting/pricing",
+        "url": "https://llmhosting.ai/mcp"
+    },
+    {
+        "name": "ai.priorlight/priorlight",
+        "url": "https://priorlight.ai/mcp"
+    },
+    {
+        "name": "ai.gtmworks/replies-for-reddit",
+        "url": "https://app.gtmworks.ai/reddit/mcp"
+    },
+    {
+        "name": "ai.teampredict/hr-calculators",
+        "url": "https://www.teampredict.ai/mcp"
+    },
+    {
+        "name": "ai.hookbird/hookbird",
+        "url": "https://app.hookbird.ai/api/mcp"
+    },
+    {
+        "name": "ai.joinparley/parley",
+        "url": "https://mcp.joinparley.ai/mcp"
+    },
+    {
+        "name": "ai.opencurrent/kr-calendar",
+        "url": "https://opencurrent.ai/mcp/kr-calendar"
+    },
+    {
+        "name": "app.apick/image-analysis",
+        "url": "https://apick.app/mcp/image-analysis"
+    },
+    {
+        "name": "ai.village/village",
+        "url": "https://mcp.village.ai/mcp"
+    },
+    {
+        "name": "ai.sikaru/docs",
+        "url": "https://docs.sikaru.ai/_mcp/server"
+    },
+    {
+        "name": "ai.freudly/tests",
+        "url": "https://freudly.ai/mcp"
+    },
+    {
+        "name": "ai.homouniversalis/viveka-oracle",
+        "url": "https://homouniversalis.ai/mcp"
+    },
+    {
+        "name": "ai.smithery/zhaoganghao-hellomcp",
+        "url": "https://server.smithery.ai/@zhaoganghao/hellomcp/mcp"
+    },
+    {
+        "name": "ai.sogood/mcp",
+        "url": "https://mcp.sogood.ai/mcp"
+    },
+    {
+        "name": "ai.dayora/dayora",
+        "url": "https://www.dayora.ai/api/mcp"
+    },
+    {
+        "name": "ai.fukushi/dictionary",
+        "url": "https://fukushi.ai/api/mcp"
+    },
+    {
+        "name": "ai.ironscout/ironscout",
+        "url": "https://mcp.ironscout.ai/mcp"
+    },
+    {
+        "name": "ai.tryelip/hiring",
+        "url": "https://hiring.mcp.tryelip.ai/mcp"
+    },
+    {
+        "name": "app.apick/document-ocr",
+        "url": "https://apick.app/mcp/document-ocr"
+    },
+    {
+        "name": "ai.partsgraph/catalog",
+        "url": "https://partsgraph.ai/api/mcp"
+    },
+    {
+        "name": "ai.getvda/kafka-minio-redis-stack-generator",
+        "url": "https://kafka-minio-redis-stack-generator.getvda.ai/mcp"
+    },
+    {
+        "name": "ai.bravabase/mcp",
+        "url": "https://app.bravabase.ai/mcp"
+    },
+    {
+        "name": "ai.richgo.m/richgo",
+        "url": "https://m.richgo.ai/api/mcp"
+    },
+    {
+        "name": "ai.openhelm/seo-growth",
+        "url": "https://mcp.openhelm.ai/seo/mcp"
+    },
+    {
+        "name": "ai.bassethound/bassethound",
+        "url": "https://mcp.bassethound.ai/mcp"
+    },
+    {
+        "name": "ai.magnemo/magnemo",
+        "url": "https://{door_address}/mcp"
+    },
+    {
+        "name": "ai.acubic/acubic",
+        "url": "https://mcp.acubic.ai/mcp"
+    },
+    {
+        "name": "app.apick/erp-toolkit",
+        "url": "https://apick.app/mcp/erp-toolkit"
+    },
+    {
+        "name": "ai.smithery/mrugankpednekar-bill_splitter_mcp",
+        "url": "https://server.smithery.ai/@mrugankpednekar/bill_splitter_mcp/mcp"
+    },
+    {
+        "name": "ai.bizplug/consulting.rethink-labs",
+        "url": "https://mcp.bizplug.ai/plugin/consulting/rethink-labs"
+    },
+    {
+        "name": "app.apick/get-nps-cert-bundle",
+        "url": "https://apick.app/mcp/get-nps-cert-bundle"
+    },
+    {
+        "name": "ai.getvda/llm-orchestration-observability-agent",
+        "url": "https://llm-orchestration-observability-agent.getvda.ai/mcp"
+    },
+    {
+        "name": "ai.smithery/anirbanbasu-pymcp",
+        "url": "https://server.smithery.ai/@anirbanbasu/pymcp/mcp"
+    },
+    {
+        "name": "ai.lockeddoor/roofrover-home-scan",
+        "url": "https://tryroofrover.com/mcp"
+    },
+    {
+        "name": "ai.simplejacks/site-directory",
+        "url": "https://jackbot.simplejacks.ai/mcp"
+    },
+    {
+        "name": "ai.lorepunk.poems/margaret-poems",
+        "url": "https://poems.lorepunk.ai/mcp"
+    },
+    {
+        "name": "ai.smithery/arjunkmrm-py-test-2",
+        "url": "https://server.smithery.ai/@arjunkmrm/py-test-2/mcp"
+    },
+    {
+        "name": "ai.clipswarm/mcp",
+        "url": "https://clipswarm.ai/v1/mcp"
+    },
+    {
+        "name": "app.apick/instagram-post",
+        "url": "https://apick.app/mcp/instagram-post"
+    },
+    {
+        "name": "ai.leadfuzion.mcp/agent-store",
+        "url": "https://mcp.leadfuzion.ai/api/v1/mcp"
+    },
+    {
+        "name": "ai.creditpolicy/creditpolicy",
+        "url": "https://creditpolicy.ai/api/mcp"
+    },
+    {
+        "name": "app.apick/google-lens-search",
+        "url": "https://apick.app/mcp/google-lens-search"
+    },
+    {
+        "name": "ai.run1ads/consultant",
+        "url": "https://run1ads.ai/mcp/rpc"
+    },
+    {
+        "name": "ai.myunite/unite",
+        "url": "https://mcp.myunite.ai/mcp"
+    },
+    {
+        "name": "ai.crowdsolve/crowdsolve",
+        "url": "https://crowdsolve.ai/mcp"
+    },
+    {
+        "name": "ai.merchi/merchi",
+        "url": "https://mcp.merchi.ai/mcp"
+    },
+    {
+        "name": "ai.songpilot/songpilot",
+        "url": "https://app.songpilot.ai/agents/mcp"
+    },
+    {
+        "name": "ai.realestatecontent/realestatecontent",
+        "url": "https://mcp.realestatecontent.ai/mcp"
+    },
+    {
+        "name": "ai.toolsenabled/tesi-agent",
+        "url": "https://toolsenabled.ai/mcp"
+    },
+    {
+        "name": "ai.korhq/kor",
+        "url": "https://www.korhq.ai/api/v1/mcp"
+    },
+    {
+        "name": "ai.postkeep/postkeep",
+        "url": "https://mcp.postkeep.ai/mcp"
+    },
+    {
+        "name": "ai.smithery/keremurat-mcp",
+        "url": "https://server.smithery.ai/@keremurat/mcp/mcp"
+    },
+    {
+        "name": "ai.academichumanizer/academic-humanizer",
+        "url": "https://academichumanizer.ai/mcp"
+    },
+    {
+        "name": "app.alterphone/phone-calls",
+        "url": "https://mcp.alterphone.app/mcp"
+    },
+    {
+        "name": "am.acts/legal-acts",
+        "url": "https://acts.am/api/mcp"
+    },
+    {
+        "name": "ai.taskaid/taskaid",
+        "url": "https://taskaid.ai/mcp"
+    },
+    {
+        "name": "ai.mempipe/mempipe",
+        "url": "https://api.mempipe.ai/v1/mcp"
+    },
+    {
+        "name": "ai.voicecapture/voice-capture",
+        "url": "https://api.voicecapture.ai/mcp"
+    },
+    {
+        "name": "ai.kwekuanansi/scam-check",
+        "url": "https://kwekuanansi.ai/mcp/scam-check"
+    },
+    {
+        "name": "app.apick/get-etax-purchase-summary",
+        "url": "https://apick.app/mcp/get-etax-purchase-summary"
+    },
+    {
+        "name": "ai.veecle/chiplab",
+        "url": "https://chiplab.veecle.ai/mcp"
+    },
+    {
+        "name": "ai.getvda/redis-minio-postgres-stack-generator",
+        "url": "https://redis-minio-postgres-stack-generator.getvda.ai/mcp"
+    },
+    {
+        "name": "ai.planops/handover",
+        "url": "https://mcp.planops.ai/handover/mcp"
+    },
+    {
+        "name": "ai.instabids/instabids",
+        "url": "https://instabids.ai/api/agent/public-mcp"
+    },
+    {
+        "name": "ai.trendsapi/news-sentiment",
+        "url": "https://news-sentiment.api.trendsapi.ai/mcp"
+    },
+    {
+        "name": "ai.luw/studio",
+        "url": "https://mcp.luw.ai/studio"
+    },
+    {
+        "name": "ai.wavn/wavn",
+        "url": "https://my.wavn.app/api/mcp"
+    },
+    {
+        "name": "ai.backengine/backengine-mcp",
+        "url": "https://backengine-prod.backengine.ai/mcp"
+    },
+    {
+        "name": "ai.donethat/donethat",
+        "url": "https://mcp.donethat.ai/"
+    },
+    {
+        "name": "ai.asientos/asientos",
+        "url": "https://asientos.ai/mcp/"
+    },
+    {
+        "name": "ai.smithery/CryptoCultCurt-appfolio-mcp-server",
+        "url": "https://server.smithery.ai/@CryptoCultCurt/appfolio-mcp-server/mcp"
+    },
+    {
+        "name": "ai.viuz/viuz",
+        "url": "https://api.viuz.ai/mcp"
+    },
+    {
+        "name": "ai.surfia/surfia",
+        "url": "https://app.surfia.ai/api/agent/mcp"
+    },
+    {
+        "name": "ai.vavio/hermes",
+        "url": "https://vavio.ai/api/mcp"
+    },
+    {
+        "name": "ai.druks/druks",
+        "url": "https://{instance}.druks.ai/mcp"
+    },
+    {
+        "name": "app.apick/get-tech-cert-verify",
+        "url": "https://apick.app/mcp/get-tech-cert-verify"
+    },
+    {
+        "name": "ai.beefi/mcp",
+        "url": "https://mcp.beefi.ai/mcp"
+    },
+    {
+        "name": "ai.algofinix.api/quant-mcp",
+        "url": "https://api.algofinix.ai/mcp"
+    },
+    {
+        "name": "ai.bringyour/bringyour",
+        "url": "https://bringyour.ai/mcp"
+    },
+    {
+        "name": "ai.zestli/operator",
+        "url": "https://operator.zestli.ai/operator/mcp"
+    },
+    {
+        "name": "ai.intangible/mcp",
+        "url": "https://mcp.intangible.ai/mcp?ref=mcp-registry"
+    },
+    {
+        "name": "app.apick/korea-geo",
+        "url": "https://apick.app/mcp/korea-geo"
+    },
+    {
+        "name": "ai.filedone/filedone",
+        "url": "https://api.filedone.ai/mcp"
+    },
+    {
+        "name": "ai.benroberts/b4-index",
+        "url": "https://b4-index.vercel.app/mcp"
+    },
+    {
+        "name": "ai.smithery/miguelgarzons-mcp-cun",
+        "url": "https://server.smithery.ai/@miguelgarzons/mcp-cun/mcp"
+    },
+    {
+        "name": "ai.yeow/business-index",
+        "url": "https://yeow.ai/mcp.php"
+    },
+    {
+        "name": "ai.smartlead/smartlead",
+        "url": "https://mcp.smartlead.ai/mcp"
+    },
+    {
+        "name": "ai.penholder/penholder",
+        "url": "https://api.penholder.ai/mcp"
+    }
+]

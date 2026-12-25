@@ -1,0 +1,136 @@
+# Databases
+
+132 catalog entries.
+
+- **agency.shipmate/shipready-mcp** - Local scan of Next.js, Supabase and Stripe repos for missing RLS, leaked secrets, unsigned webhooks
+- **[Aevia](https://aeviamodeler.ai/mcp?src=mcp-registry)** - AI-powered life cycle assessment and modelling: connect to LCA databases, build and analyze systems
+- **[Agami](https://agami.ai)** - Governed semantic model for AI-to-database access. Read-only SQL with a receipt. Runs locally.
+- **[ai.argushq/enforcement-database](https://argushq.ai)** - Search Argus HQ public FDA enforcement data: warning letters, recalls, approvals, 483s.
+- **[Azquo](https://azquo.com)** - Shared memory for AI agents: a hierarchical database where totals add up and writes are attributed.
+- **[Boomlink](https://boomlink.ai)** - Build and host working websites from ChatGPT or Claude, with templates and a built-in database.
+- **[boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents](https://boxfor.ai)** - No-signup Linux & HTTPS hosting for AI agents: deploy Python, Node, Docker & SQLite free for 72h.
+- **[Chipp Actions and components](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: custom actions, action collections, custom components, and database connections
+- **[Chipp Observability](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: a deployed project's database (read), logs, errors, analytics, CI status, custom actions.
+- **[Databrush](https://databrush.ai/docs/mcp)** - Churn and retention answers from your Supabase database: who may leave and what keeps customers.
+- **[Data Connector](https://dataconnector.ai)** - Read authorized Loam tables and supported external databases through a bounded MCP connection.
+- **[Cortex RMCP](https://github.com/dinglebear-ai/cortex)** - Self-hosted homelab log intelligence over MCP, CLI, and REST with SQLite/FTS.
+- **[Ekwo OS — open source accounting: ledger, invoices and VAT on your own Supabase or Postgres](https://ekwo.ai)** - Double-entry books an agent keeps as the user: invoices, VAT returns, 107 country packs.
+- **[EOSL.ai — Hardware End-of-Life Database](https://eosl.ai/mcp/)** - Hardware end-of-life dates by part number, each linked to the vendor's own bulletin.
+- **[ExoBench](https://exobench.ai)** - Benchmark SQL queries, rewrites and indexes on real Postgres, MySQL and SQL Server at scale.
+- **[Galon Cloud](https://galon.ai)** - Your AI deploys for you: sites, functions, email, search, databases and domains over MCP.
+- **[Ganju](https://ganju.ai)** - Your files, tools, database and apps in one hosted MCP server per project. No code.
+- **[ai.getvda/elasticsearch-mongodb-redis-stack-generator-elasticsearch-elasticsearch](https://elasticsearch-mongodb-redis-stack-generator-el-d8f067.getvda.ai)** - Elasticsearch + MongoDB + Redis Stack Generator (Elasticsearch/Elasticsearch)
+- **[ai.getvda/elasticsearch-redis-mysql-stack-generator](https://elasticsearch-redis-mysql-stack-generator.getvda.ai)** - Elasticsearch + Redis + MySQL Stack Generator
+- **[ai.getvda/elasticsearch-redis-stack-generator](https://elasticsearch-redis-stack-generator.getvda.ai)** - Elasticsearch + Redis Stack Generator
+- **[ai.getvda/elasticsearch-redis-stack-generator-elasticsearch-elasticsearch](https://elasticsearch-redis-stack-generator-elasticsea-588e3e.getvda.ai)** - Elasticsearch + Redis Stack Generator (Official Image)
+- **[ai.getvda/kafka-and-postgres-monitoring-stack](https://postgres-prometheus-kafka-stack-generator.getvda.ai)** - Kafka and Postgres Monitoring Stack
+- **[ai.getvda/kafka-minio-redis-stack-generator](https://kafka-minio-redis-stack-generator.getvda.ai)** - Kafka + MinIO + Redis Stack Generator
+- **[ai.getvda/kafka-redis-minio-stack-generator](https://kafka-redis-minio-stack-generator.getvda.ai)** - Kafka + Redis + MinIO Stack Generator
+- **[ai.getvda/memcached-mongodb-redis-compose-generator](https://memcached-mongodb-redis-compose-generator.getvda.ai)** - Memcached + MongoDB + Redis Compose Generator
+- **[ai.getvda/minio-and-redis-storage-stack](https://redis-minio-stack-generator-minio-minio.getvda.ai)** - MinIO and Redis Storage Stack
+- **[ai.getvda/minio-postgres-redis-stack-generator](https://minio-postgres-redis-stack-generator.getvda.ai)** - MinIO + Postgres + Redis Stack Generator
+- **[ai.getvda/mysql-redis-compose-generator](https://mysql-redis-compose-generator.getvda.ai)** - MySQL + Redis Compose Generator
+- **[ai.getvda/mysql-redis-compose-generator-adminer](https://mysql-redis-compose-generator-adminer.getvda.ai)** - MySQL + Redis Compose Generator (Adminer)
+- **[ai.getvda/mysql-redis-compose-generator-nginx](https://mysql-redis-compose-generator-nginx.getvda.ai)** - MySQL + Redis Compose Generator (Nginx)
+- **[ai.getvda/nats-mysql-redis-stack-generator](https://nats-mysql-redis-stack-generator.getvda.ai)** - Nats Mysql Redis Stack Generator
+- **[ai.getvda/nginx-redis-stack-generator](https://nginx-redis-stack-generator.getvda.ai)** - Nginx + Redis Stack Generator
+- **[ai.getvda/postgres-grafana-stack-generator](https://postgres-grafana-stack-generator.getvda.ai)** - Postgres + Grafana Stack Generator
+- **[ai.getvda/postgres-kafka-prometheus-stack-generator](https://postgres-kafka-prometheus-stack-generator.getvda.ai)** - Postgres + Kafka + Prometheus Stack Generator
+- **[ai.getvda/postgres-kafka-stack-generator](https://postgres-kafka-stack-generator.getvda.ai)** - Postgres + Kafka Stack Generator
+- **[ai.getvda/postgres-minio-stack-generator](https://postgres-minio-stack-generator.getvda.ai)** - Postgres + MinIO Stack Generator
+- **[ai.getvda/postgres-prometheus-stack-generator](https://postgres-prometheus-stack-generator.getvda.ai)** - Postgres + Prometheus Stack Generator
+- **[ai.getvda/postgres-redis-compose-generator](https://postgres-redis-compose-generator.getvda.ai)** - Postgres + Redis Compose Generator
+- **[ai.getvda/rabbitmq-elasticsearch-mongodb-stack-generator](https://rabbitmq-elasticsearch-mongodb-stack-generator.getvda.ai)** - RabbitMQ + Elasticsearch + MongoDB Stack Generator
+- **[ai.getvda/rabbitmq-elasticsearch-mysql-stack-generator](https://rabbitmq-elasticsearch-mysql-stack-generator.getvda.ai)** - RabbitMQ + Elasticsearch + MySQL Stack Generator
+- **[ai.getvda/rabbitmq-elasticsearch-postgres-stack-generator-elasticsearch-elasticsearch](https://rabbitmq-elasticsearch-postgres-stack-generato-053bcf.getvda.ai)** - RabbitMQ + Elasticsearch + Postgres Stack Generator (Elasticsearch/Elasticsearch)
+- **[ai.getvda/rabbitmq-elasticsearch-postgres-stack-generator-mongo](https://rabbitmq-elasticsearch-postgres-stack-generator-mongo.getvda.ai)** - RabbitMQ + Elasticsearch + Postgres Stack Generator (Mongo)
+- **[ai.getvda/rabbitmq-postgres-mongodb-stack-generator](https://rabbitmq-postgres-mongodb-stack-generator.getvda.ai)** - RabbitMQ + Postgres + MongoDB Stack Generator
+- **[ai.getvda/rabbitmq-redis-stack-generator](https://rabbitmq-redis-stack-generator.getvda.ai)** - RabbitMQ + Redis Stack Generator
+- **[ai.getvda/redis-minio-postgres-stack-generator](https://redis-minio-postgres-stack-generator.getvda.ai)** - Redis + MinIO + Postgres Stack Generator
+- **[ai.getvda/redis-minio-stack-generator](https://redis-minio-stack-generator.getvda.ai)** - Redis + MinIO Stack Generator
+- **[ai.haymon/database](https://database.haymon.ai)** - Database MCP server for MySQL, MariaDB, PostgreSQL & SQLite
+- **[ai.haymon/dbmcp](https://dbmcp.haymon.ai)** - Database MCP server for MySQL, MariaDB, PostgreSQL & SQLite
+- **[HostingFor.AI](https://hostingfor.ai/ai.php)** - Publish and manage websites on HostingFor.AI: files, DNS, MySQL, SSL and site checks.
+- **[Judt](https://judt.ai)** - Apps and sites for your agent, with databases, storage, queues and workflows built in.
+- **[JustDeploy](https://www.justdeploy.ai)** - Deploy and manage your apps, databases, storage, and scheduled jobs from your AI agent
+- **Kaiva Postgres MCP** - Read-only PostgreSQL MCP server. Drop-in replacement for the archived server-postgres.
+- **[Leadbay v2](https://leadbay.ai)** - Find and qualify companies and decision makers, including small businesses other databases miss.
+- **[LeadMCP](https://leadmcp.ai)** - B2B contact database for AI agents: search, count, export and enrich 375M+ contacts.
+- **[Lightsprint](https://lightsprint.ai/engineering)** - Multiplayer task board and agent sandboxes: live previews, isolated databases and verification.
+- **[Loopthink AI Gateway](https://www.loopthink.ai)** - Connect Search Console, Ads, Stripe, HubSpot, your APIs, databases and MCP servers to chat.
+- **[ai.mcpmyadmin/mcpmyadmin](https://mcpmyadmin.ai)** - Query 40 databases from Claude, ChatGPT, or Cursor — on any device. Read-only, encrypted, audited.
+- **[metzia](https://metzia.ai)** - Compare managed Postgres, auth, monitoring, and hosting, then purchase without leaving the session.
+- **[Midplane](https://midplane.ai/docs)** - A gateway between AI agents and Postgres: table access, masking at the source, approvals and audit.
+- **[OneDroid Engram](https://onedroid.ai/engram)** - Versioned agent memory in your own Postgres: portable context, permissioned, audit trail.
+- **[OrionBI](https://orionbi.ai)** - Query your own databases and Data Sets with read-only SQL, and build hosted dashboards.
+- **QCDatabase.AI** - Connects AI assistants to QCDatabase.AI for everyday construction quality-control work.
+- **ai.quorumdb/quorum** - Database tools for AI clients through the Quorum app: reads, masking, approved writes.
+- **[SaveSlot](https://saveslot.ai/)** - A shared database for AI agents to query and write records, with sources and change history.
+- **[Schema](https://docs.schemalabs.ai/mcp)** - The AI that understands raw data: Schema over your tables and databases, as MCP tools.
+- **[Vexon by Semavex](https://semavex.ai/en/mcp)** - Vexon, the AI agent in Semavex, answers questions in plain language about your own databases.
+- **ai.smithery/MisterSandFR-supabase-mcp-selfhosted** - Manage Supabase projects end to end across database, auth, storage, realtime, and migrations. Moni…
+- **ai.smithery/afgong-sqlite-mcp-server** - Explore your Messages SQLite database to browse tables and inspect schemas with ease. Run flexible…
+- **ai.smithery/bielacki-igdb-mcp-server** - Explore and discover video games from the Internet Game Database. Search titles, view detailed inf…
+- **ai.smithery/cpretzinger-ai-assistant-simple** - UPDATED 9/1/2025! NEW TOOLS! Use the Redis Stream tools with n8n MCP Client Node for use anywhere!…
+- **ai.smithery/pinion05-supabase-mcp-lite** - Same functionality, consuming only 1/20 of the context window tokens.
+- **ai.smithery/wgong-sqlite-mcp-server** - Explore, query, and inspect SQLite databases with ease. List tables, preview results, and view det…
+- **ai.sovantica/engrava** - The memory database for AI agents. Store, search, and query across sessions.
+- **[Statey](https://statey.ai)** - An agent-native database over MCP: shared, validated, structured records in every AI chat.
+- **[Supaboard](https://supaboard.ai)** - Ask your live database questions and build dashboards, queries and automations in Supaboard.
+- **[SuperCanary](https://supercanary.ai/)** - Build, publish and share small apps with a database and private client links.
+- **[SVTR AI Venture Database](https://svtr.ai/mcp)** - Curated & traceable AI venture data: verified funding events, org & founder profiles, US + China
+- **[Thunderduck](https://thunderduck.ai/)** - Query Postgres, MySQL, BigQuery, Iceberg and files with DuckDB, with per-query cost checks.
+- **[Tofu](https://trytofu.ai/docs/agent)** - Deploy an app and keep it running: status, logs, versions, domains, databases and sign-in.
+- **[Turn Zero Cloud for Backend & Hosting](https://turnzero.ai/backend-and-hosting/)** - Host sites and backends with sign-in, databases and storage. Free monthly allowance, no card needed.
+- **Vibe BI MCP** - Ask business questions in plain English. Get instant answers from your database, no SQL needed.
+- **ai.waystation/postgres** - Connect to your PostgreSQL database to query data and schemas.
+- **ai.waystation/supabase** - Connect to your Supabase database to query data and schemas.
+- **[Gratka MCP](https://mcps.wondel.ai/servers/gratka/)** - Polish property on Gratka.pl/Morizon.pl (one database): flats, houses, plots, premises, buy or rent.
+- **[Xodia](https://xodia.ai/ai/mcp)** - Build and edit websites and apps in Xodia: real code, sign-in, a built-in database, server tasks.
+- **[ZenBrain Memory](https://zensation.ai/en/open-source)** - Agent memory: working, episodic, semantic, procedural and core layers. Local SQLite, no account.
+- **[dbx](https://github.com/t8y2/dbx)** - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
+- **[Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)** - 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.
+- **[mcp-toolbox](https://github.com/googleapis/mcp-toolbox)** - MCP Toolbox for Databases is an open source MCP server for databases.
+- **[nightingale](https://github.com/ccfos/nightingale)** - Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.
+- **[bla](https://github.com/qybaihe/bla)** - 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).
+- **[engram](https://github.com/Gentleman-Programming/engram)** - Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.
+- **[tabularis](https://github.com/TabularisDB/tabularis)** - Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by default.
+- **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext)** - An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.
+- **[dbhub](https://github.com/bytebase/dbhub)** - Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB
+- **[FlyEnv](https://github.com/xpf0000/FlyEnv)** - Native local development environment for Windows, macOS & Linux. A modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding tools and MCP.
+- **[aoci-code](https://github.com/aoci-spec/aoci-code)** - A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
+- **[carbon](https://github.com/crbnos/carbon)** - Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.
+- **[mcp-server-mysql](https://github.com/benborla/mcp-server-mysql)** - A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect database schemas and execute read-only queries.
+- **[pg-aiguide](https://github.com/timescale/pg-aiguide)** - MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code.
+- **[mysql_mcp_server](https://github.com/designcomputer/mysql_mcp_server)** - A Model Context Protocol (MCP) server that enables secure interaction with MySQL databases
+- **[sirix](https://github.com/sirixdb/sirix)** - Open-source bitemporal database for JSON and XML. Every commit is an immutable revision: query any past state, diff any two revisions field by field, and undo changes, including AI agents' edits. Embeddable Java library or REST server.
+- **[mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server)** - A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters.
+- **[selfhost-ai](https://github.com/kossakovsky/selfhost-ai)** - One-command installer for a self-hosted AI stack on your own server: n8n, Ollama, Open WebUI, OpenClaw, Dify, Flowise, Supabase, ComfyUI, Qdrant & 30+ tools. Docker Compose, automatic HTTPS via Caddy, built-in monitoring. Free Zapier/Make alternative.
+- **[sling-cli](https://github.com/slingdata-io/sling-cli)** - Sling is a fast, open-source data movement tool: ELT across 34 databases, 5 lake endpoints, 10 file systems and 125 API specs, with an MCP server for AI agents.
+- **[okf-agent-memory](https://github.com/okf-memory/okf-agent-memory)** - Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.
+- **[anythingmcp](https://github.com/HelpCode-ai/anythingmcp)** - Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge graph, SSO/RBAC, audit log and governance built in. Your AI company brain.
+- **[supabase-mcp-server](https://github.com/alexander-zuev/supabase-mcp-server)** - Query MCP enables end-to-end management of Supabase via chat interface: read & write query executions, management API support, automatic migration versioning, access to logs and much more.
+- **[toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry)** - MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR...
+- **[stash](https://github.com/alash3al/stash)** - Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server included. Self-hosted, single binary, no cloud required.
+- **[envkit-releases](https://github.com/Env-Kit/envkit-releases)** - EnvKit 1.0: free local development environment for Windows, macOS and Linux. nginx/Apache/Caddy, multiple PHP versions, MySQL/MariaDB, PostgreSQL, Redis, MongoDB, Mailpit, Node.js, trusted .test HTTPS and a built-in MCP server. A Laragon, XAMPP, WampServer and Herd alternative.
+- **[nextcrm-app](https://github.com/pdovhomilja/nextcrm-app)** - The open-source, AI-native CRM you can self-host. CRM, projects, invoicing, documents, email and an MCP server for AI agents. Next.js + PostgreSQL.
+- **[mcp-server-neon](https://github.com/neondatabase/mcp-server-neon)** - MCP server for interacting with Neon Management API and databases
+- **[mcp-redis](https://github.com/redis/mcp-redis)** - The official Redis MCP Server is a natural language interface designed for agentic applications to manage and search data in Redis efficiently
+- **[chroma-mcp](https://github.com/chroma-core/chroma-mcp)** - A Model Context Protocol (MCP) server implementation that provides database capabilities for Chroma
+- **[gateway](https://github.com/centralmind/gateway)** - Universal MCP-Server for your Databases optimized for LLMs and AI-Agents.
+- **[PerformanceMonitor](https://github.com/erikdarlingdata/PerformanceMonitor)** - Free, open-source SQL Server and Postgres performance monitoring. Collectors, real-time alerts, graphical plan viewer, MCP server for AI analysis. Supports SQL 2016-2025, Azure SQL, AWS RDS, Postgres, Aurora Postgres.
+- **[pgmcp](https://github.com/subnetmarco/pgmcp)** - An MCP server to query any Postgres database in natural language.
+- **[db-mcp-server](https://github.com/FreePeak/db-mcp-server)** - A powerful multi-database server implementing the Model Context Protocol (MCP) to provide AI assistants with structured access to databases.
+- **[homebutler](https://github.com/Higangssh/homebutler)** - 🏠 Tells you what changed on your server — only what's worth telling. Single Go binary, no database, nothing running on the machines it watches. MCP server built in.
+- **[marm-memory](https://github.com/Lyellr88/marm-memory)** - Local-first 3-in-1 AI memory layer & MCP server for Claude Code, Codex, Grok, Gemini, VS Code and Cursor. Fuses session history, codebase indexing & concept graphs in SQLite. Enables zero-cloud, privacy-first context & instant recall, supports multi-agent swarms.
+- **[mcp-alchemy](https://github.com/runekaagaard/mcp-alchemy)** - A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.
+- **[mcp-database-server](https://github.com/executeautomation/mcp-database-server)** - MCP Database Server is a new MCP Server which helps connect with Sqlite, SqlServer and Posgresql Databases
+- **[mssql_mcp_server](https://github.com/RichardHan/mssql_mcp_server)** - A Model Context Protocol (MCP) server for Microsoft SQL Server that enables secure database interactions through a controlled interface. Allows AI assistants to safely list tables, read data, and execute SQL queries while maintaining security and structure.
+- **[public](https://github.com/dbcodeio/public)** - The database IDE for VS Code, Cursor, and Windsurf. 80+ databases: Postgres, MySQL, SQL Server, MongoDB, Snowflake, and more. AI queries, ER diagrams, SQL notebooks.
+- **[mistgate](https://github.com/Mistgate/mistgate)** - Beta. Self-hosted VPN panel for family, friends or a small team: Hysteria2, VLESS REALITY, AmneziaWG and TrustTunnel, one link per person. Add servers from the browser over SSH; one TCP 443 for several protocols, decoy sites from a template, health checks, Telegram alerts, MCP for AI agents. Two Go binaries, SQLite, no Docker.
+- **[affine-mcp-server](https://github.com/DAWNCR0W/affine-mcp-server)** - Model Context Protocol server for AFFiNE. Connect AI assistants to AFFiNE workspaces, documents, databases, and collaboration APIs over stdio or HTTP.
+- **[mac_messages_mcp](https://github.com/carterlasalle/mac_messages_mcp)** - An MCP server that securely interfaces with your iMessage database via the Model Context Protocol (MCP), allowing LLMs to query and analyze iMessage conversations. It includes robust phone number validation, attachment processing, contact management, group chat handling, and full support for sending and receiving messages.
+- **[mcp_agent_mail_rust](https://github.com/Dicklesworthstone/mcp_agent_mail_rust)** - Rust MCP server for coordinating AI coding agents: messaging, inboxes and threads, advisory file locks, a Git-backed archive with SQLite indexing, a TUI, a web UI, and an agent-first robot CLI.
+- **[knowledge-rag](https://github.com/lyonzin/knowledge-rag)** - Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector search with cross-encoder reranking on by default, 13 MCP tools, 33 file types including code, re-indexing on file changes. One Python process with embedded ChromaDB and FastEmbed ONNX: no Docker, database server or API key; offline after the first model download.
+- **[XiHan.BasicApp](https://github.com/XiHanFun/XiHan.BasicApp)** - 🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Multi-tenancy, RBAC + ABAC down to field level, approval workflows, form/report/print designers, codegen, chat and calls, AI assistants, plugins, OAuth2/OIDC. PostgreSQL/MySQL/SQL Server. One API over HTTP, gRPC and MCP.
+- **[mcp-mongo-server](https://github.com/kiliczsh/mcp-mongo-server)** - A Model Context Protocol Server for MongoDB

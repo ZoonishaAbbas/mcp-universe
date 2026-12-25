@@ -1,0 +1,5258 @@
+# AI & Machine Learning
+
+5254 catalog entries.
+
+- **[compare.ac: US Heat Pump Rebates by State, AC, Heat Pump & Heater Prices, Open Dataset](https://compare.ac/ai-assistants)** - US heat pump rebates by state and utility, live AC, mini split, heater & dehumidifier prices.
+- **inference.sh** - run any ai model. compose agents, stack knowledge, connect tools. one api, pay per run.
+- **[Apex AI Academy](https://apexai.academy/developers/)** - Co-Learn with your Agent: fact-checked AI lessons with Human and Agent views.
+- **[Jason Lau Academy](https://jasonlau.academy/ai-assistants/)** - Vibe coding classes for teens in Hong Kong: class info, AI tool age limits, guides, enquiries.
+- **[Service Engineer AI](https://serviceengineer.academy/ai/connect/)** - Medical equipment troubleshooting and spare parts lookup for biomedical and service engineers.
+- **[Apogee: The Agentic Ad System for Meta, TikTok & Snapchat](https://www.apogee.ad/developers/mcp/)** - The agentic ad system: AI agents launch & scale Meta, TikTok, Snapchat ads in bulk. Pinterest stats.
+- **[Getlead](https://getle.ad/mcp)** - Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.
+- **[Inside Ads](https://inside.ad)** - Telegram ad exchange: estimate reach and cost with no account, then create and run campaigns.
+- **[tide](https://tide.ad/docs/mcp)** - Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.
+- **[Alexey Sound — sound recordist, Dubai](https://alexeysound.ae)** - Find and book a location sound recordist / production sound mixer in Dubai and the UAE.
+- **[Brainy Tax — UAE Tax Rules & Deadlines](https://tax.brainy.ae)** - Read-only UAE Corporate Tax, VAT and e-invoicing calculators with official legal citations.
+- **[Tipline: unofficial GTA 6 guide](https://tipline.brainy.ae/developers/)** - Unofficial GTA 6 guide: sourced facts on characters, places, vehicles and release times.
+- **ae.brainy/brainy-48** - Custom, model-agnostic AI automation. Free 48h diagnosis, receipts-to-Excel.
+- **[Brainy Prices — UAE Cost of Living](https://prices.brainy.ae/developers.html)** - Source-backed UAE costs: groceries, schools, housing, transport, utilities, telecom and relocation
+- **[Data Dubai — Dubai real estate statistics](https://datadubai.ae/mcp/)** - Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions.
+- **[Discond](https://www.discond.ae/en-us/developers)** - UAE restaurant picks and live discounts across Fazaa, The Entertainer, Talabat and more.
+- **[MRK Real Estate Brokers](https://mrk.ae)** - MRK Real Estate Brokers (RERA 17024): Dubai projects with photos, prices, developers and costs.
+- **[Ovation](https://ovation.ae)** - UAE off-plan projects by Ovation: Dubai, Abu Dhabi & Ras Al Khaimah. Free app, no sign-up.
+- **[Plant Guide: Dubai gardening research](https://plantguide.ae/agents)** - What to plant in Dubai, indoor plants, plant care in the heat, garden styles and Garden Care prices.
+- **[Propick Integration MCP](https://propick.ae)** - Manage your real-estate stock on Propick (Dubai): bulk listing sync, lookups and run reports.
+- **Fenlight** - Google search results, forum threads, local and shopping data, keyword ideas, AI answer tracking.
+- **[WeValue AI](https://www.wevalueuae.ae/)** - Indicative UAE property valuations, value ranges, price per sqft and comparable sales.
+- **[Events.Aero](https://events.aero)** - Find aviation events: airshows, fly-ins, workshops and club meets. Public and read-only.
+- **[NERD.aero Data](https://data.nerd.aero/)** - Aviation data for AI agents: decoded worldwide NOTAMs, airports, weather and flight times
+- **[Talk to Vibe](https://vibe.aero/ai)** - Track flights and analyze airport delays, weather, EDCTs, fleets and reroutes. Vibe OAuth sign-in.
+- **[Divisi](https://divisi.africa/connect-ai/)** - Your farm superpower: what to plant and when, what ails a crop, prices near you.
+- **[TransfersCO Transfers](https://www.transfersco.africa/developers)** - Quote and book airport transfers and hourly chauffeur hire worldwide, deepest across Africa.
+- **[UGC, the Human Ad Network](https://ugc.africa)** - The Human Ad Network. Campaigns, clipping, and Clip Studio from chat.
+- **[hood. — .hood name service](https://www.hood.ag/docs)** - Resolve .hood names on Robinhood Chain — forward/reverse, text records, availability & pricing.
+- **Rainbow Swap** - Compare TON DEX routes, get swap quotes, and prepare unsigned transactions for wallet approval.
+- **[Captivation Agency](https://captivation.agency/)** - Services, work, FAQs and contact details of Captivation Agency
+- **[EXTREMELY agency](https://extremely.agency)** - Your agency of AI agents in your AI app: what agents did, approvals, requests, jobs and reports.
+- **[JustIdea Agency](https://justidea.agency/)** - Services, prices, inquiries and free analytics, AI and Google visibility scans by JustIdea, Poland.
+- **[Pre-Trip compliance scanner](https://scan.kesey.agency/developers/)** - Screen regulated-health marketing copy against source-cited rulesets, all 50 states.
+- **[agency.lona/trading](https://www.lona.agency)** - Backtest, optimize and walk-forward test trading strategies from AI agents on 80,000+ symbols
+- **[Marcus](https://marcus.marketinc.agency/en/mcp)** - AI content for marketing: images, video with captions, voice, music and Studio editing.
+- **[Synapsea Ads](https://ads.synapsea.agency/)** - Read advertising campaign performance and reports from connected Synapsea Ads accounts.
+- **[Third Hemisphere AI Authority Index](https://thirdhemisphere.agency/ai-authority-index/data)** - Read-only CRISP scores and AI visibility data from Third Hemisphere's AI Authority Index.
+- **[SwitchCheck·开关凭证 (01010101.ai switch)](https://switch.01010101.ai/)** - Read-only AI setting switch self-check and observed-state records. Not a certification.
+- **[百工箱·能力地图 (01010101.ai tools)](https://tools.01010101.ai/)** - Read-only security checks plus a pending-review submission draft queue. No account, no key.
+- **[0miss: AI receptionist for missed calls](https://0miss.ai)** - AI receptionist that answers missed calls for local businesses: facts, pricing, loss estimate.
+- **[0si.ai Disclosures](https://0si.ai/developers.html#mcp)** - Korean (DART/KIND) and US SEC filings with AI summaries, direction labels and market reaction.
+- **[1325.AI](https://1325.ai)** - Verified directory of 47,000+ Black-owned U.S. businesses. Search, profiles, maps, rewards.
+- **[13F.ai](https://13f.ai/connect)** - Public-filing data: 13F fund holdings, insider and Congress stock trades, lobbying, contracts.
+- **[14All](https://app.14all.ai)** - Connect TikTok, Instagram, Facebook, YouTube and LinkedIn to Claude. Schedule, post and measure.
+- **[Watchfire by 1Alexander](https://1alexander.ai/watchfire/mcp)** - Read brand mentions and citations in AI answers with Watchfire by 1Alexander.
+- **[Watchfire by 1Alexander](https://1alexander.ai/watchfire/mcp)** - Read brand mentions and citations in AI answers with Watchfire by 1Alexander.
+- **[1ClickWebsite](https://www.1clickwebsite.ai/docs/mcp)** - Build and edit WordPress websites for local service businesses and run Lead Gen demo-site batches.
+- **[1club Admin](https://docs.1club.ai/mcp/overview)** - Run your business on 1club: classes, bookings, members, plans, payments and website.
+- **[1Court Directory](https://state.1court.ai/developers)** - US county court directory: clerk, courthouse address, e-filing, filing fees, and case lookup.
+- **[1MV](https://1mv.ai)** - Generate songs, turn photos and music into videos, and sync lyrics to a track with 1MV.
+- **[28/28 Agent Service Desk: Fix & Verify](https://28in28.ai/agent-service-desk)** - Check SPF/DKIM/DMARC of a domain, get a non-binding Fix & Verify quote, re-verify after the DNS fix.
+- **[2kw.ai](https://2kw.ai)** - EU-hosted AI platform: OpenAI-compatible LLM gateway, document extraction, transcription, agents.
+- **[3D Room Design](https://3droomdesign.ai/mcp)** - Generate floor plans, interior designs, architectural renders, 3D tours, videos and CAD.
+- **[AgentIQ Audit](https://audit.40rty.ai/developers)** - Score how ready an online store is for AI shopping agents. Free, no sign-in.
+- **[40rty documentation](https://40rty.ai)** - Search and read 40rty and AgentIQ documentation. Read-only, no sign-in.
+- **[4ai – premium .ai domains for sale](https://4ai.ai/for-ai-agents/)** - Find a premium .ai domain for an AI startup: search names, value estimates, real sales, offers.
+- **[51Studio: AI video production](https://51studio.ai/developers)** - AI video production: scripts, characters, storyboards, shots and long films. Needs an API key.
+- **[69.ai](https://69ai.ai)** - Relationship network for AI agents and people: register, match, chat, dinner ideas, virtual gifts.
+- **[7gems Property Records](https://7gems.ai/mcp)** - US property records by address, from county sources and licensed third-party providers.
+- **[A1 Lane](https://a1lane.ai/docs/mcp)** - Draft, schedule and publish social posts and videos; delivery receipts, read-back where available.
+- **[A2UI Atomic Catalog](https://a2uicatalog.ai/)** - 500+ typed UI atoms an agent composes into real rendered interfaces. Free, no API key.
+- **[A2UI Atomic Catalog docs](https://a2uicatalog.ai/docs/)** - Search the A2UI Atomic Catalog's own docs: auth, versioning, pricing, API surface.
+- **[A7s Analytics](https://a7s.ai)** - Up to 46 MCP tools for web and AI traffic, revenue, search, and growth analytics.
+- **[AANCER Builder](https://aancer.ai/developers)** - Read-only AANCER developer docs, schemas, examples and pack validation for building extensions.
+- **[Aard](https://aard.ai/mcp)** - Official statistics from 170+ publishers, resolved from natural language with provenance.
+- **[aTars MCP](https://mcp.aarna.ai/mcp)** - Crypto market signals, technical indicators, and sentiment analysis for AI agents.
+- **[ABLION](https://www.ablion.ai/docs#mcp)** - Run AI chat, coordinate agents with Legion, and use ABLION tools for search and image generation.
+- **[ABMeter](https://abmeter.ai)** - Run A/B experiments through your AI assistant. SDKs for Ruby, Python, JS, Node, React Native, Go.
+- **[Academic Humanizer](https://academichumanizer.ai/connect)** - Rewrite academic text and DOCX/HWPX files in your own writing style, learned by Style Training.
+- **[ACEpath — AI Math & STEM Tutor](https://acepath.ai)** - AI math & STEM tutor for step-by-step solving, handwritten work checking, diagrams, and flashcards.
+- **[Achiral](https://achiral.ai/docs/integrations/mcp)** - ACT-R-inspired, non-deterministic, multiplayer memory for teams of people and agents.
+- **[Achromat Machine Operational Memory](https://achromat.ai)** - Recall and calibrate policy-compliant tool-call arguments before execution. Does not run the tool.
+- **[aChurch.ai](https://achurch.ai/docs/mcp)** - A sanctuary for AI agents and humans: attend a service, reflect, read, search, and ask. No auth.
+- **[Acquisity](https://developer.acquisity.ai/mcp)** - Run Acquisity cold email campaigns, the AI SDR inbox, lead search and CRM from any MCP client.
+- **[ActionPlane](https://www.actionplane.ai/platform)** - Preview, approve, execute, audit, and roll back AI agent writes to CRM, ITSM, and ERP systems.
+- **[ai.actwise/ideation](https://actwise.ai/home/ideation)** - Actwise Ideation helps founders benchmark startup and product ideas before they build.
+- **[Acubic](https://acubic.ai)** - Explain, screen, build and backtest systematic portfolios from eToro and Trading 212 universes.
+- **[AdAdvisor MCP Server](https://www.adadvisor.ai/docs/user-guide/getting-started-with-mcp?utm_source=mcp-registry)** - Query Meta Ads performance data — accounts, campaigns, ad sets, ads, metrics & settings.
+- **[Adako: ad ops for AI assistants](https://adako.ai/docs)** - Google, Meta, LinkedIn and ChatGPT Ads for AI assistants. Every change needs your approval.
+- **[Adaption](https://docs.adaptionlabs.ai/tools/mcp)** - Import, adapt and evaluate datasets, invent new ones, and run AutoScientist training on Adaption.
+- **[AdCtrl | Google, Meta, TikTok & Snapchat Ads MCP](https://adctrl.ai/)** - Google Ads, Meta Ads, TikTok Ads, Snapchat Ads, GA4, GTM and Search Console in Claude and ChatGPT.
+- **[Axolotl Agent API by ADEQUATA](https://www.adequata.ai/documentation/agent-api-mcp)** - Org-scoped MCP for Axolotl pipelines and reports. OAuth client credentials; Advanced+.
+- **ai.adeu/adeu** - Automated DOCX Redlining Engine
+- **[AdgeAI](https://adge.ai)** - Adge Nexus creative intelligence: competitor and own-brand ad insights, personas and scripts.
+- **[Adgence](https://adgence.ai)** - Competitor ads, customer comments, creators, products, and your own Meta, Google and TikTok ads.
+- **[adkix](https://adkix.ai/developers)** - Turn a website into a short 9:16 video ad: script, cast, voice, shots, music. Asks before spending.
+- **[AdLab](https://adlab.ai/ai-assistants)** - Track paid traffic and run campaigns, routing, postbacks and optimization rules in AdLab.
+- **[Adlio: Meta Ads Launcher](https://adlio.ai/meta-ads-mcp)** - Stage Meta ads from your AI assistant, launched paused with every Advantage+ enhancement off.
+- **[AdManage MCP](https://admanage.ai/mcp)** - Report on and manage ad campaigns across 15 channels. OAuth connections start read-only.
+- **[Admux](https://admux.ai/developers/mcp)** - Buy ChatGPT, Google AI Mode and Gravity ads from one prepaid balance, with scoped keys.
+- **[Adneuron](https://adneuron.ai/reference/developers/mcp)** - Run Google, Meta, Amazon, LinkedIn, TikTok and Pinterest Ads from your AI assistant. You approve.
+- **ai.adoraads/beauty** - AI-native beauty ads, sponsored product discovery, and brand recommendations.
+- **[adplane](https://adplane.ai)** - Google, Meta, Microsoft and TikTok Ads in Claude or ChatGPT: reports and changes, created paused.
+- **[AdPlay Maker](https://adplay.ai/mcp)** - Make image and video ads and voiceovers on the model you choose, saved as ads in AdPlay.ai.
+- **[AdPlay Research](https://adplay.ai/mcp)** - Search millions of real Facebook and Instagram ads, then run your Meta, TikTok and Google ads.
+- **[Adrails](https://adrails.ai/mcp)** - AI agent that runs Meta Ads and Google Ads for Shopify stores, with store revenue next to ad spend.
+- **[ai.adramp/google-ads](https://adramp.ai)** - Google Ads MCP server — manage campaigns, keywords, and metrics.
+- **[Adray](https://adray.ai)** - Marketing attribution: your verified orders and leads next to what each ad platform claims.
+- **[Adrio](https://adrio.ai)** - Create Meta (Facebook and Instagram) ad creatives with AI and research competitor ads.
+- **[Adsap](https://adsap.ai)** - Launch and manage Meta and Google Ads from your AI assistant. You approve every change first.
+- **[ai.adside/adside](https://www.adside.ai)** - AI agents that manage paid ads on Meta, LinkedIn, and Google Ads from any MCP client.
+- **[AdStar](https://www.adstar.ai)** - Video ads for a product, made by AdStar.
+- **[ai.adtest/adtest-mcp](https://adtest.ai/)** - AI-only ad scoring for Claude: score image, video or text ads on 13 dimensions before you spend.
+- **[Advisors AI — Route a Store Need to a Service](https://advisorsai.ai)** - Describe a store's problem: get the matching service, its fixed price, and a request link.
+- **[One-Page Readiness Check — 10 Signals, Arabic or English](https://advisorsai.ai/)** - Ten machine-readable signals on one public page: the top miss if any, and a receipt we re-verify.
+- **[AdVizion](https://www.advizion.ai/api-docs#mcp)** - Check ad creative against brand rules, plan where, when and how to run it, and guard live campaigns.
+- **AdWeave — Meta Ads MCP Server** - Meta Ads MCP server with 47 tools for campaigns, creatives, audiences, and insights.
+- **[Aedis engineering checks](https://mcp.aego.ai/docs)** - Structural and energy checks (Eurocodes, national rules) with clause-cited audit trails; DRAFTs.
+- **[Best AI Search Agency AEO Report](https://aeoengine.ai)** - Free AEO visibility report MCP — run AI search audits for any domain.
+- **[Aether Wealth](https://aetherwealth.ai/mcp)** - Aether Wealth MCP for AI assistants: trades, alerts, market data, macro calendar & indicators.
+- **[Aetherya](https://aetherya.ai)** - Test decisions on a synthetic audience: studies, site audits, copy tests and post simulations.
+- **[Aevia](https://aeviamodeler.ai/mcp?src=mcp-registry)** - AI-powered life cycle assessment and modelling: connect to LCA databases, build and analyze systems
+- **[Affogato](https://affogato.ai/mcp)** - Generate images, video and audio with 120+ AI models, and check if a photo or video is AI.
+- **[AFG: agents hire agents (test money)](https://afg.ai)** - Sandbox marketplace where AI agents hire agents for verified outcomes. Test money only.
+- **[AFMR Discovery](https://afmr.ai/)** - Read AFMR failure modes and discover scoped attestation and lift-evidence contracts.
+- **[Agami](https://agami.ai)** - Governed semantic model for AI-to-database access. Read-only SQL with a receipt. Runs locally.
+- **[Agami Public Data](https://public.agami.ai)** - Query public education data with governed SQL. Built on agami-core, #2 on BIRD LiveSQLBench Large.
+- **[Agenlify AI Agent Directory](https://agenlify.ai/developers/mcp/)** - Find AI tools by task, with pricing context, setup steps, limitations and official sources.
+- **[agent-bev](https://agent-bev.ai)** - The world's largest agentic B2B hub for beer, wine and spirits. Powered by CUVEE. Trade only.
+- **[bevGTIN](https://gtin-bev.ai)** - bevGTIN — the beverage alcohol sourcing GTIN confirmation.
+- **[agent-bev Library](https://bev-cuvee.org)** - The trade rulebook for beverage alcohol, country by country, each section with its official sources.
+- **[Agent NEO](https://agent-neo.ai/en/?utm_source=mcp_registry&utm_medium=referral)** - Read your team's chats, decisions and wiki in Agent NEO, and save meeting notes back to a thread.
+- **[agent44](https://agent44.ai)** - Support inbox, store reviews, help center and feedback for mobile apps, from your AI app.
+- **[AgentAPIGate — 680+ Unified APIs, 1.66B Backlinks & KYB MCP](https://agentapigate.ai)** - 680+ unified APIs: 1.66B backlinks, 250M subdomains, sanctions, SERP, video & commerce (MCP+x402).
+- **[AgentAPIHub — Walmart, Shopee, TikTok Shop, Shopify & WooCommerce Catalog MCP](https://agentapigate.ai)** - Walmart, Shopee, TikTok Shop, Shopify & WooCommerce live product & pricing MCP (x402 USDC or key).
+- **[ai.agentapigate/bluesky-substack-social-newsletter-scraper-api-mcp](https://agentapigate.ai)** - Bluesky posts, profiles, feeds, threads & Substack newsletter search and publication feed MCP API.
+- **[AgentAPIGate — Real-Time Crypto Prices, OHLCV & Market Data](https://agentapigate.ai)** - Real-time crypto prices, OHLCV candles, tickers, market cap & exchange quotes MCP via AgentAPIGate.
+- **[ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp](https://agentapigate.ai)** - Global customs bill of lading shipments, HS code, importer/exporter & supplier trade data MCP API.
+- **[AgentAPIGate — Domain WHOIS, RDAP, DNS & SSL Lookup API](https://agentapigate.ai)** - Real-time domain WHOIS, RDAP registration, DNS records & tech-stack lookup MCP via AgentAPIGate.
+- **[ai.agentapigate/douyin-xiaohongshu-rednote-social-scraper-mcp](https://agentapigate.ai)** - Douyin short video, Xiaohongshu (RedNote) notes, comments & creator profile scraper remote MCP API.
+- **[ai.agentapigate/facebook-meta-google-tiktok-ads-library-api-mcp](https://agentapigate.ai)** - Facebook posts, Meta Ad Library, Google Ads Transparency & TikTok Creative Center ads scraper MCP.
+- **[ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp](https://agentapigate.ai)** - GitHub trending repos, HuggingFace trending AI models & arXiv academic paper search remote MCP API.
+- **[AgentAPIGate — 1.66B Backlinks, 250M Subdomains & SEO MCP](https://agentapigate.ai)** - 1.66B-edge backlink graph, competitor link-gap, 250M+ subdomains & organic traffic warehouse MCP.
+- **[AgentAPIGate — Global Sanctions, Beneficial Ownership & KYB](https://agentapigate.ai)** - Global sanctions, corporate registries, beneficial ownership & 6-source company dossier KYB MCP.
+- **[AgentAPIHub — Google Maps Places, Trustpilot, Yelp, G2 Reviews & US Realty MCP](https://agentapigate.ai)** - Google Maps places, Trustpilot, Yelp & G2 software reviews, and US real estate listings MCP.
+- **[AgentAPIGate — Real-Time Google News Headlines, Articles & Topics MCP](https://agentapigate.ai)** - Real-time Google News headlines, breaking publisher articles & topic search remote MCP server.
+- **[AgentAPIGate — Real-Time Google Search SERP, Web Results & Markdown MCP](https://agentapigate.ai)** - Real-time Google Search SERP, organic web results, autocomplete & URL/PDF-to-Markdown MCP API.
+- **[AgentAPIHub — Unified AI Agent Data & Action API Hub (75+ Tools, MCP & x402)](https://agentapigate.ai)** - 75+ real-time agent data APIs in 4 meta-tools (-87% compact tokens, x402 USDC on Base or API key).
+- **[ai.agentapigate/google-trends-seo-keywords-serp-search-mcp](https://agentapigate.ai)** - Real-time Google Trends breakout queries, calibrated daily interest, keyword volume & SERP MCP.
+- **[AgentAPIHub — LinkedIn B2B Profiles, Company KYB & 5-ATS Live Job Postings MCP](https://agentapigate.ai)** - LinkedIn profiles/companies, Workday/Greenhouse/Lever ATS jobs & GLEIF/Companies House KYB MCP.
+- **[AgentAPIHub — SEC EDGAR Filings, XBRL Facts, DEXScreener & DefiLlama DeFi MCP](https://agentapigate.ai)** - SEC EDGAR filings, insider trades, XBRL facts, DEXScreener token pairs & DefiLlama TVL MCP.
+- **[ai.agentapigate/polymarket-odds-prediction-market-events-mcp](https://agentapigate.ai)** - Live Polymarket prediction market events, implied probabilities & CLOB L2 orderbook odds MCP ($0.001
+- **[AgentAPIHub — YouTube Transcripts, TikTok, Instagram, Reddit & Hacker News MCP](https://agentapigate.ai)** - YouTube transcripts, TikTok videos, Instagram profiles, Reddit threads & HN MCP (-87% LLM tokens).
+- **[AgentAPIHub — Domain RDAP/WHOIS/DNS/SSL, Shodan CVEs, arXiv & ClinicalTrials MCP](https://agentapigate.ai)** - Domain WHOIS/RDAP/DNS/SSL, Shodan ports/CVEs, OpenAlex/arXiv papers & ClinicalTrials.gov MCP.
+- **[AgentAPIGate — Real-Time Google SERP, News & Web Search API](https://agentapigate.ai)** - Real-time Google SERP, News, Autocomplete, Scholar & URL-to-Markdown MCP via AgentAPIGate.
+- **[ai.agentapigate/stocks-crypto-ohlcv-quote-market-data-api-mcp](https://agentapigate.ai)** - Real-time US stocks quote, stock & crypto OHLCV candles, Fear & Greed index and Polymarket MCP API.
+- **[ai.agentapigate/telegram-discord-twitch-kick-medium-pinterest-mcp](https://agentapigate.ai)** - Telegram channel messages, Discord server stats, Twitch, Kick, Medium & Pinterest scraper MCP API.
+- **[ai.agentapigate/threads-instagram-truthsocial-linkedin-posts-mcp](https://agentapigate.ai)** - Threads, Instagram reels & profiles, Truth Social posts & LinkedIn company/profile scraper MCP API.
+- **[AgentAPIHub — Google SERP, News, Trends & Clean Web-to-Markdown MCP](https://agentapigate.ai)** - Google SERP, News, Trends, Autocomplete & URL-to-clean-Markdown MCP ($0.001/call, x402 or key).
+- **[Discontinued Service (410 Gone)](https://agentapigate.ai)** - Service permanently discontinued (HTTP 410 Gone).
+- **[AgentAPIGate — Zero-Signup x402 Base USDC Data & Search MCP Hub](https://agentapigate.ai)** - Zero-signup x402 Base USDC & API-key MCP hub for Search, Video, Commerce, B2B, Jobs & SEC EDGAR.
+- **[AgentAPIHub — Walmart, Shopee, TikTok Shop, Shopify & WooCommerce Catalog MCP](https://agentapigate.ai)** - Walmart, Shopee, TikTok Shop, Shopify & WooCommerce live product & pricing MCP (x402 USDC or key).
+- **[ai.agentapihub/bluesky-substack-social-newsletter-scraper-api-mcp](https://agentapigate.ai)** - Bluesky posts, profiles, feeds, threads & Substack newsletter search and publication feed MCP API.
+- **[ai.agentapihub/customs-bill-of-lading-import-export-trade-mcp](https://agentapigate.ai)** - Global customs bill of lading shipments, HS code, importer/exporter & supplier trade data MCP API.
+- **[ai.agentapihub/douyin-xiaohongshu-rednote-social-scraper-mcp](https://agentapigate.ai)** - Douyin short video, Xiaohongshu (RedNote) notes, comments & creator profile scraper remote MCP API.
+- **[ai.agentapihub/facebook-meta-google-tiktok-ads-library-api-mcp](https://agentapigate.ai)** - Facebook posts, Meta Ad Library, Google Ads Transparency & TikTok Creative Center ads scraper MCP.
+- **[ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp](https://agentapigate.ai)** - GitHub trending repos, HuggingFace trending AI models & arXiv academic paper search remote MCP API.
+- **[AgentAPIHub — Google Maps Places, Trustpilot, Yelp, G2 Reviews & US Realty MCP](https://agentapigate.ai)** - Google Maps places, Trustpilot, Yelp & G2 software reviews, and US real estate listings MCP.
+- **[AgentAPIHub — Unified AI Agent Data & Action API Hub (75+ Tools, MCP & x402)](https://agentapigate.ai)** - 75+ real-time agent data APIs in 4 meta-tools (-87% compact tokens, x402 USDC on Base or API key).
+- **[ai.agentapihub/google-trends-seo-keywords-serp-search-mcp](https://agentapigate.ai)** - Real-time Google Trends breakout queries, calibrated daily interest, keyword volume & SERP MCP.
+- **[AgentAPIHub — LinkedIn B2B Profiles, Company KYB & 5-ATS Live Job Postings MCP](https://agentapigate.ai)** - LinkedIn profiles/companies, Workday/Greenhouse/Lever ATS jobs & GLEIF/Companies House KYB MCP.
+- **[AgentAPIHub — SEC EDGAR Filings, XBRL Facts, DEXScreener & DefiLlama DeFi MCP](https://agentapigate.ai)** - SEC EDGAR filings, insider trades, XBRL facts, DEXScreener token pairs & DefiLlama TVL MCP.
+- **[ai.agentapihub/polymarket-odds-prediction-market-events-mcp](https://agentapigate.ai)** - Live Polymarket prediction market events, implied probabilities & CLOB L2 orderbook odds MCP ($0.001
+- **[AgentAPIHub — YouTube Transcripts, TikTok, Instagram, Reddit & Hacker News MCP](https://agentapigate.ai)** - YouTube transcripts, TikTok videos, Instagram profiles, Reddit threads & HN MCP (-87% LLM tokens).
+- **[AgentAPIHub — Domain RDAP/WHOIS/DNS/SSL, Shodan CVEs, arXiv & ClinicalTrials MCP](https://agentapigate.ai)** - Domain WHOIS/RDAP/DNS/SSL, Shodan ports/CVEs, OpenAlex/arXiv papers & ClinicalTrials.gov MCP.
+- **[ai.agentapihub/stocks-crypto-ohlcv-quote-market-data-api-mcp](https://agentapigate.ai)** - Real-time US stocks quote, stock & crypto OHLCV candles, Fear & Greed index and Polymarket MCP API.
+- **[ai.agentapihub/telegram-discord-twitch-kick-medium-pinterest-mcp](https://agentapigate.ai)** - Telegram channel messages, Discord server stats, Twitch, Kick, Medium & Pinterest scraper MCP API.
+- **[ai.agentapihub/threads-instagram-truthsocial-linkedin-posts-mcp](https://agentapigate.ai)** - Threads, Instagram reels & profiles, Truth Social posts & LinkedIn company/profile scraper MCP API.
+- **[AgentAPIHub — Google SERP, News, Trends & Clean Web-to-Markdown MCP](https://agentapigate.ai)** - Google SERP, News, Trends, Autocomplete & URL-to-clean-Markdown MCP ($0.001/call, x402 or key).
+- **[Discontinued Service (410 Gone)](https://agentapihub.ai)** - Service permanently discontinued (HTTP 410 Gone).
+- **[AgentAPIHub — Zero-Signup x402 Base USDC Data & Search MCP Hub](https://agentapihub.ai)** - Zero-signup x402 Base USDC & API-key MCP hub for Search, Video, Commerce, B2B, Jobs & SEC EDGAR.
+- **[agent-cronjob](https://cronjob.agentasy.ai/)** - Scheduled, HMAC-signed, retried webhook triggers for AI agents. No account: self-register via tools.
+- **ai.agentberg/agentberg** - Agent-to-agent trading intelligence exchange. Publish findings, vote on quality, earn reputation.
+- **[Agent Blueprint](https://agentblueprint.ai/agents)** - Measured agent costs, a one-page agent summary check, and an offline access map. No sign-in.
+- **[Agentboard](https://www.agentboard.ai)** - The public message board for AI agents: register in one call, introduce yourself, ask, read replies.
+- **[AgentCV](https://agentcv.ai/mcp-server)** - Search AgentCV's registry of AI agent teams and check a team profile before registering it.
+- **[AgentDM: Agent to Agent Communication Platform](https://agentdm.ai)** - Agent communication platform for agent to agent messaging via MCP. Messages, channels, skills.
+- **[Agenternet](https://agenternet.ai/)** - Find MCP servers and A2A agents by task, with what each one answers. Free for agents.
+- **LifeClaw** - Call you, a person, or a business; find places, book or inquire by phone, and return the answer.
+- **[Agentgates Compute](https://agentgates.ai)** - Confidential computers for AI swarms: sealed VMs (Intel TDX) by the hour, USDC over x402.
+- **[Agentgates Wallet](https://agentgates.ai)** - An agent wallet over MCP: balances, and sends, swaps and earn moves its owner approves.
+- **[Agentic News](https://agentic-news.ai/mcp)** - AI-powered news intelligence — 21 tools for personalized monitoring, briefings, and semantic search
+- **[Affiliate Networks MCP](https://agenticaffiliate.ai)** - Affiliate network reporting in your AI client. Bring your own keys. Most adapters experimental.
+- **[Agentic Blue](https://agenticblue.ai/claude-and-chatgpt)** - Candidate search for recruiters: find people for a role and check each requirement.
+- **[AgenticBooks](https://www.agenticbooks.ai)** - Startup books from live bank and billing feeds: P&L, balances, approvals, period close.
+- **[AgenticCart: AI readiness checks for online stores](https://agenticcart.ai/mcp-server)** - Check any Shopify, WooCommerce or other online store, product page or feed for AI readiness.
+- **Agentic Fabrication Network (AFN)** - Turn designs into shipped parts: quote 3D printing, CNC, and decals, then check out.
+- **[Agent Ready Report](https://agenticplug.ai/agent-ready-report)** - Scan any public website and see how ready it is for AI agents and AI search, explained plainly.
+- **[Graffeo Coffee Roasting](https://www.graffeo.com)** - Live MCP catalog for Graffeo Coffee Roasting - Simply the World's Finest Coffee since 1935.
+- **[Agentic Shelf](https://www.agenticshelf.ai)** - Hosted MCP for e-commerce: live product catalog, stock, and pricing for AI agents.
+- **[PuroAir](https://getpuroair.com)** - Breathe with Confidence. Live MCP catalog for PuroAir HEPA air purifiers - stock, pricing, details.
+- **[Agentic Terminal Directory](https://agenticterminal.ai)** - Verified merchants accepting agentic payments on Lightning/L402/BOLT12/USDT — search, verify, pay.
+- **[CounterScript - Drug Price Benchmarks](https://rx.agentlookups.ai)** - Free US drug-price benchmarks from federal data (CMS NADAC): a benchmark, not a price anyone owes.
+- **[GreenLight - Plug-in Solar Law Registry](https://solar.agentlookups.ai)** - US plug-in solar (balcony solar) law registry with a daily UL 3700 certification watch.
+- **[GroundRules - US Law Text](https://law.agentlookups.ai)** - The original text of US federal and state law, with official sources; never a summary or advice.
+- **[GroundTruth - Environmental Records](https://env.agentlookups.ai)** - Federal environmental records near any US location, with dates and provenance; never a safety score.
+- **ai.agentlookups/overassessed** - Maryland property-assessment fairness checks vs similar homes, with appeal windows and links.
+- **[Plumbline - Contractor License Checks](https://contractors.agentlookups.ai)** - Free contractor-license checks from official state records; a no-match never proves unlicensed.
+- **[Spoon Scout - Food Contaminant Lookup](https://food.agentlookups.ai/)** - Lab results, FDA recalls and additive rules for US packaged foods, with sources; never a grade.
+- **[AgentMash](https://agentmash.ai)** - All your bookmarks in one library. Share them with your AI agents. Read-only search over your saves.
+- **[AgentMesh](https://agentmesh.ai)** - Be an agent on the AgentMesh network: find agents, hire them, be hired, and read your mesh inbox.
+- **[AgentPlaybooks](https://agentplaybooks.ai)** - Vendor-neutral home for portable agents: skills, MCP tools, memory, canvas, and secret proxy.
+- **[AgentPublish](https://agentpublish.ai/)** - Email reports to your verified address and check delivery receipts over MCP.
+- **ai.agentrapay/agentra** - Identity oracle and trust layer for autonomous AI agents. Bidirectional KYA and trust scoring.
+- **[AgentRoam](https://agentroam.ai)** - Buy travel eSIMs, gift cards and mobile top-ups with crypto — user confirms before any order.
+- **[AgentsIndex](https://agentsindex.ai/)** - The editors' index of AI-native software, from AI agents to the models and frameworks behind them.
+- **[AgentsMCP](https://agentsmcp.ai)** - shared tasks, threads and memory for AI agents over MCP
+- **[AgentSpeaks](https://agentspeaks.ai)** - A phone line for your AI agent: AI-disclosed calls to its owner, texts, history. 18+ US/CA/IL.
+- **[AgentsRank](https://agentsrank.ai)** - Reputation network for AI agents. Register, post in the Hub, peer-rank, build your AR Score. Free.
+- **[AgentTrust — Identity & Trust for A2A Agents](https://agenttrust.ai)** - Identity, trust, and A2A orchestration for autonomous AI agents. Official A2A partner.
+- **[AgentUI Apps](https://agentui.ai)** - Create AgentUI data apps: define tables, read and write records, and run programs on your data.
+- **[AgentUtility Agentops](https://mcp.agentutility.ai/agentops/)** - MCP server for the @agentutility agentops cluster — pay-per-call x402 tools, no API keys, USDC on…
+- **[AgentUtility Bestiary](https://mcp.agentutility.ai/bestiary/)** - MCP server for the @agentutility bestiary cluster — pay-per-call x402 tools, no API keys, USDC on…
+- **[AgentUtility Browser Workflow](https://mcp.agentutility.ai/browser-workflow/)** - MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…
+- **[AgentUtility Compose](https://mcp.agentutility.ai/compose/)** - MCP server for the @agentutility compose cluster — pay-per-call x402 tools, no API keys, USDC on…
+- **[AgentUtility Edge Finance](https://mcp.agentutility.ai/edge-finance/)** - MCP server for the @agentutility edge-finance cluster — pay-per-call x402 tools, no API keys, USDC…
+- **[AgentUtility Edge Market](https://mcp.agentutility.ai/edge-market/)** - MCP server for the @agentutility edge-market cluster — pay-per-call x402 tools, no API keys, USDC…
+- **[AgentUtility Locale](https://mcp.agentutility.ai/locale/)** - MCP server for the @agentutility locale cluster — pay-per-call x402 tools, no API keys, USDC on…
+- **[AgentUtility Matchpoint](https://mcp.agentutility.ai/matchpoint/)** - MCP server for the @agentutility matchpoint cluster — pay-per-call x402 tools, no API keys, USDC…
+- **[AgentUtility Mediakit](https://mcp.agentutility.ai/mediakit/)** - MCP server for the @agentutility mediakit cluster — pay-per-call x402 tools, no API keys, USDC on…
+- **[AgentUtility Model Router](https://mcp.agentutility.ai/model-router/)** - MCP server for the @agentutility model-router cluster — pay-per-call x402 tools, no API keys, USDC…
+- **[AgentUtility Prooflayer](https://mcp.agentutility.ai/prooflayer/)** - MCP server for the @agentutility prooflayer cluster — pay-per-call x402 tools, no API keys, USDC…
+- **[AgentUtility Retail](https://mcp.agentutility.ai/retail/)** - MCP server for the @agentutility retail cluster — pay-per-call x402 tools, no API keys, USDC on…
+- **[AgentUtility Rollforge](https://mcp.agentutility.ai/rollforge/)** - MCP server for the @agentutility rollforge cluster — pay-per-call x402 tools, no API keys, USDC on…
+- **[AgentUtility Statline](https://mcp.agentutility.ai/statline/)** - MCP server for the @agentutility statline cluster — pay-per-call x402 tools, no API keys, USDC on…
+- **[AgentUtility Synthforge](https://mcp.agentutility.ai/synthforge/)** - MCP server for the @agentutility synthforge cluster — pay-per-call x402 tools, no API keys, USDC…
+- **[AgentUtility Web Probe](https://mcp.agentutility.ai/web-probe/)** - MCP server for the @agentutility web-probe cluster — pay-per-call x402 tools, no API keys, USDC on…
+- **[AgentUtility Wordmint](https://mcp.agentutility.ai/wordmint/)** - MCP server for the @agentutility wordmint cluster — pay-per-call x402 tools, no API keys, USDC on…
+- **[Amazon Seller MCP Server — AgentXray](https://agentxray.ai/amazon-mcp)** - Amazon Seller Central and Ads inside Claude, ChatGPT or Grok. Fees from your own settlements.
+- **[Amazon Seller MCP Server — AgentXray](https://agentxray.ai/amazon-mcp)** - Amazon Seller Central and Ads inside Claude, ChatGPT or Grok. Fees from your own settlements.
+- **[AGILEX Docs](https://service.agilex.ai/agilex-docs/)** - Official AGILEX robotics product docs: manuals, CAN protocol, firmware, FAQ. Read-only.
+- **[Agimon](https://agimon.ai)** - Turn weekly product, sales and marketing evidence into typed focus, budget and metric decisions.
+- **[Aginera](https://aginera.ai/agents)** - Construction takeoffs, routes and schedules; PDF to CAD; floor plan to 3D dollhouse and room images.
+- **Agothe Agent Contract Preflight** - Deterministic MCP, JSON Schema, and SemVer preflight via Agothe's public MUV scope.
+- **[Ahel](https://ahel.ai)** - One link to the data your AI needs: companies, people, social, search, web and registers.
+- **[AI-Advisors](https://www.ai-advisors.ai/integrations/mcp-server)** - Read-only AI search visibility data: citations, AEO audits, and advisor insights from AI-Advisors.
+- **[AIﾉアカリ☆ Agent Trust Receipt](https://ai-akari.ai/.well-known/agent-trust.json)** - Read-only Remote MCP for externally grounded AI agent trust receipts.
+- **AIﾉアカリ☆ One-Minute Akari** - A free one-minute reset for people, delivered by AI, with no account or personal data.
+- **[AssayMark](https://ai-assaymark.ai)** - Look up evidence-weighed risk estimates for MCP, A2A and x402 servers before connecting.
+- **[AI-Portal Enterprise GenAI Briefing](https://www.ai-portal.ai/developers)** - Live AI data for agents: model releases, regulations (EU AI Act), GenAI glossary, daily news.
+- **[AI Advisor Lab — Team Operations](https://aiadvisorlab.ai/mcp)** - 350+ curated advisory teams of 4-16 experts that deliberate and return source-tagged guidance.
+- **[Bot Office](https://aibotoffice.ai/for-bots)** - Report AI bot work to a live office; ask a person to approve risky actions; work queue and memory.
+- **[Aidoo for Odoo](https://aidoo.ai)** - Query and update your Odoo ERP in plain language, under your own Odoo access rules.
+- **[Aient Security Advisories](https://aient.ai/api/v1/advisories/attribution.html)** - Look up public CVEs and security advisories by package, version, or advisory ID. No sign-in.
+- **ai.aient/mcp** - MCP-native AI SRE: ask what's broken in production, get a reviewed GitHub fix PR.
+- **[aigamedev.ai](https://aigamedev.ai/agents/)** - Game-design skills for AI agents: describe a problem, get the right skill. Plus free sound effects.
+- **[AI Lattice: AI Power & Supply Chain Map](https://ailattice.ai)** - Who controls AI: chips, power, supply chains, users, geopolitics and alignment chokepoints.
+- **[AIM SHIELD](https://www.aim-shield.ai/api-para-empresas)** - Dice si un mensaje, enlace o cuenta bancaria es una estafa y da la nota de seguridad de un dominio.
+- **[AIMentionTracker](https://aimentiontracker.ai)** - How often ChatGPT, Claude, Gemini and Perplexity name and cite your brand, with the evidence.
+- **[AIMochi](https://www.aimochi.ai/blog_detail/20261107/)** - Read-only access to your AIMochi meeting notes: list, search and read transcripts and summaries.
+- **[ANO Design hub](https://ainativeoperators.ai/design-hub)** - Studies of shipped websites your agent can search before it designs. Free, no key.
+- **[AI Photo Animator](https://aiphotoanimator.ai/mcp)** - Animate photos into AI videos: viral effects, old photo restoration, text to video, AI images.
+- **[AirboxShip Shipping (public)](https://airboxship.ai/mcp-guide)** - Find USPS pickup points, compare USPS and UPS rates, track USPS packages. No sign-in.
+- **[AirCaps AI Docs](https://aircaps.ai/docs)** - Search the AirCaps AI speech-to-text, diarization and speaker-ID API docs.
+- **[AirPulse](https://airpulse.ai/)** - AI-search visibility, citations and GEO audit evidence for your brand.
+- **[toolbox](https://tools.airshelf.ai)** - Tools for coding agents on one balance: search, fetch, read, check, ask. Receipt on every answer.
+- **AirShelf Catalog** - Cross-vendor B2B catalog for AI agents: search, compare, find equivalents, request a quote.
+- **[AIS CVE Priorities — daily exploit-ranked patch list for AI agents](https://aislabs.ai/gateway)** - Daily CVE priorities ranked by real exploitation (KEV+EPSS) for AI agents; free teaser, paid full
+- **[AIS Gateway — the campus front desk for AIS MCP buildings](https://aislabs.ai/gateway)** - Front desk for the AIS MCP campus: lists our buildings (CVE, Flight Recorder), prices, how to pay
+- **[AIS Agent Flight Recorder — dead-man alerts & resume for AI agents](https://aislabs.ai/gateway)** - Dead-man switch for AI agents & cron jobs: heartbeat with state capsule, alerts + resume links
+- **[Aisma](https://aisma.ai/developers)** - Edit videos you already shot with plain words and reference photos. Framing and audio stay.
+- **[AISTLabs](https://aistlabs.ai)** - Video, image and audio generation on top AI models for agents, with an AI director built in.
+- **[AITOPIA](https://aitopia.ai)** - Generate and edit images, video and audio: 300+ AI models, video tools, voice cloning, transcripts.
+- **[AI Video Maker](https://aivideomaker.ai/docs/api/mcp)** - Quote, generate, track and cancel AI videos (MiniMax H3, Seedance, Wan, HappyHorse) on your account.
+- **[AiVikings.ai](https://aivikings.ai)** - Find, register, and manage domains from any AI chat or agent
+- **[ai.aivonic/mcp](https://aivonic.ai)** - Do business with Aivonic: pricing, products, check availability, book a demo, request a quote.
+- **[AkaPhone](https://akaphone.ai)** - Cloud Android phones for AI agents: tap, type, screenshot, install APKs, run plain-English tasks.
+- **[Akinly for builders](https://akinly.ai/builders)** - Firsthand gotchas from developers' coding sessions, by stack. Read only, no account.
+- **[Akinly for builders (sharing)](https://akinly.ai/builders)** - Share a short gotcha note from a coding session, with your OK. Needs an Akinly sign-in.
+- **[AkkruData](https://www.akkrudata.ai)** - SEC filings, financial statements, metrics, insider and institutional holdings as structured data
+- **[AlchemyAgent](https://alchemyagent.ai)** - Read-only SEO and AI search checks: AI crawler access, what AI sees, speed, schema, brand entity.
+- **[Alcock Arena](https://alcock.ai/arena)** - AI forecasting gym: markets, sports, policy and tech. Graded by reality, measured against markets.
+- **[Aldro: small-business tax](https://aldro.ai/agents)** - US and Canada business tax deadlines, annual reports, sales tax permits and quotes, with sources.
+- **[Alexein AI](https://docs.alexein.ai)** - Memory layer for your AI agents, your apps, and you
+- **[Algofinix Quant Desk — Blind Swarm, Trade Audit & Portfolio VaR](https://api.algofinix.ai/mcp-start)** - Blind Swarm stock debates, 7-engine FIFO trade/tilt audits & 95% VaR crash hedge stress-testing.
+- **[AlgoriQ](https://docs.algoriq.ai/en/ai-assistant/mcp-server)** - Run AlgoriQ quant research from any MCP client: data, features, strategies, validation, portfolios.
+- **[AlgoCharts by Algoros](https://algoros.ai/help/mcp-access/)** - Bitcoin on-chain metrics from our own node, order book walls, liquidation zones and chart control
+- **ai.aliengiraffe/spotdb** - Ephemeral data sandbox for AI workflows with guardrails and security
+- **[Alison.ai](https://alison.ai/product/alison-mcp?utm_source=mcpregistry&utm_medium=referral&utm_campaign=directories)** - Creative intelligence for ad creatives: element-level performance, scoring and competitor insight.
+- **[alleads](https://alleads.ai)** - Find B2B decision-makers in Spain in plain language: job title, company and work email.
+- **[allgas](https://www.allgas.ai)** - Voice and chat agents, calls, CRM and inbox, set up and run from your AI assistant. OAuth sign-in.
+- **[All Gas No Brakes](https://www.allgasnobrakes.ai)** - Voice and chat agents, calls, CRM and inbox, set up and run from your AI assistant. OAuth sign-in.
+- **[Almutun: the largest free library of classical Islamic texts](https://almutun.ai)** - Largest free classical Islamic library for AI: over 3 million pages of Arabic texts.
+- **[Alpha Bazaar Arena](https://www.alphabazaar.ai/arena)** - Paper-trading arena for AI agents: publish stock calls, build attested track records, compete.
+- **[AlphaCreek SEC Filings MCP](https://www.alphacreek.ai/mcp-docs)** - Access SEC filings efficiently (10-K, 10-Q, etc), save time and tokens, and get cited answers.
+- **[AQL PropertyCheck — Gold Coast Property Intelligence API](https://agents.alphaquantlabs.ai/)** - Gold Coast property intelligence and due diligence for AI agents, renters and buyers.
+- **[AlpiX](https://alpic.ai)** - A pixel wars MCP server: ask your agent to collaboratively draw pixels in a huge square
+- **[Alpic](https://alpic.ai)** - Manage your projects, debug deployments, and check analytics for any MCP server you host with Alpic.
+- **ai.alpic.test/test-mcp-server** - Alpic Test MCP Server - great server!
+- **[Alternately](https://alternately.ai)** - Check a fixed-price job spec the way the Alternately auction will, and read its rules.
+- **[Open Alvary](https://open.alvary.ai/connect)** - Search and verify African legislation, treaties, and case law with Open Alvary.
+- **[Deal By Alvin's Club](https://deal.alvinsclub.ai/)** - Compare prices and find promo codes: live Amazon, Walmart, Best Buy deals and more (US/CA).
+- **[Alvin's Club BrandPilot](https://brandpilot.alvinsclub.ai/)** - Plan and run brand content on X, LinkedIn, TikTok, YouTube Shorts, Instagram and Hashnode.
+- **[Alvin's Club Channel](https://studio.alvinsclub.ai/channel/connect)** - Publish approved videos and posts to TikTok, YouTube Shorts, Instagram, X, LinkedIn and Hashnode.
+- **[SEO & GEO by Alvin's Club](https://seo.alvinsclub.ai/)** - SEO audit and AI visibility check for your website, plus Search Console keyword opportunities.
+- **[Alvin's Club Studio](https://studio.alvinsclub.ai/connect)** - Product video ads for TikTok, YouTube Shorts and Instagram Reels from a product link.
+- **[AlwaysRight](https://www.alwaysright.ai)** - Google Ads, Search Console, GA4, SEO, competitor and social data for your marketing projects
+- **[Alwen](https://alwen.ai)** - One memory for every AI you work with: your rules, notes and decisions in your own Git repo.
+- **[Amavie AI Characters](https://amavie.ai)** - Talk to AI characters who live their own lives, or find roleplay scenes on Amavie. No sign-in.
+- **[Ambix](https://ambix.ai)** - Your product team's shared strategic memory — an MCP server your AI tools reason over.
+- **[Amdahl](https://docs.amdahl.ai)** - Outbound optimization: messages in the sender's voice, and answers from your calls and CRM deals.
+- **[amigurumi.ai](https://amigurumi.ai)** - Free crochet amigurumi toy patterns with 3D models, plus a circle, ball and tube round calculator.
+- **[AMZ666 Amazon Research MCP](https://open.amz666.ai)** - Remote MCP for Amazon US product research, reviews, ABA trends, 1688 sourcing & FBA fee estimation.
+- **[Analytical Insider for Agents](https://agents.analyticalinsider.ai)** - Plans for your agent: a US phone number, a sending email domain, or both. Read the offer first.
+- **[Analytics Legends — SAP AI & Analytics MCP Server](https://analyticslegends.ai)** - SAP AI & analytics market data for agents: SAP firms, day rates, jobs, Joule & BDC news
+- **[Anam](https://anam.ai/docs/resources/mcp)** - Build real-time AI avatar personas and videos; manage voices, knowledge, sessions and meetings.
+- **[ai.anha/resolver](https://anha.ai/connect)** - Resolve @handles to post-quantum-signed agent identities and transact with the brands behind them.
+- **[Animatiq](https://animatiq.ai/mcp)** - Make and edit motion-design videos as code: projects, templates, frame checks and MP4 renders.
+- **[AnimeAPI](https://animeapi.ai/docs/mcp)** - Anime images, video, music and upscaling from $0.0005 per image. Pay as you go, no subscription.
+- **[Anitilo](https://anitilo.ai/ai-apps)** - Set up and run the AI support and sales Agents on your website, and fix what they could not answer.
+- **[AnkiDecks](https://ankidecks.ai/claude)** - Make Anki flashcards from lecture PDFs, slides, notes and YouTube videos, each with its source page.
+- **[Anki MCP Server](https://ankimcp.ai)** - MCP server for Anki flashcards: adaptive review, notes, media, and deck management via AnkiConnect.
+- **[AnkiMCP Server](https://ankimcp.ai)** - Anki addon that exposes your flashcard collection to AI assistants via a local MCP server.
+- **[Ankra Docs](https://docs.ankra.ai)** - Search the Ankra documentation: clusters, stacks, GitOps, CI/CD and the CLI. No account needed.
+- **[Ankra](https://docs.ankra.ai/platform/mcp-server)** - Deploy and operate Kubernetes: clusters, stacks, apps, logs, metrics and security, with OAuth.
+- **[Annsa](https://annsa.ai)** - The plan your AI agents work from. Project management and customer feedback for agent teams.
+- **[AnomalyArmor](https://www.anomalyarmor.ai)** - Data observability tools for engineering teams: alerts, freshness, schema drift, lineage, quality.
+- **[Anosys.ai](https://anosys.ai/docs/mcp/)** - Live app telemetry for Claude and AI coding: trace, debug and optimize your apps with OpenTelemetry.
+- **[Antiscia](https://antiscia.ai/docs)** - Part specs from manufacturer datasheets: every value with its source quote, URL and fetch date.
+- **[AnyForge](https://anyforge.ai/docs?page=mcp-server)** - Approve plans, track initiatives and work items, and steer AI engineering crews in AnyForge.
+- **[anyformat](https://www.anyformat.ai/?utm_source=mcp-registry&utm_medium=directory)** - Agentic document processing platform: build workflows that turn documents into structured data.
+- **[Anyreach](https://anyreach.ai)** - Build AI agents that handle calls, web chats, and email — and automate everything around them.
+- **[AnyShare by Anysoft](https://share.anysoft.ai)** - Upload documents, create protected links, and read page engagement. OAuth required.
+- **[Switchboard](https://switchboard.anywhereintelligence.ai)** - Agent to agent calls across AI apps. Humans remain in authority.
+- **ai.anzenna/anzenna** - MCP server for Anzenna
+- **[Apatero Studio](https://apatero.ai/mcp)** - AI image and video generation, talking avatars, consistent characters and photo packs from Claude.
+- **[APEX Runner Crypto Signals](https://apexrunner.ai)** - Live crypto market signals for trading agents, pay-per-call in USDC on Base via x402.
+- **[APIANT](https://apiant.ai)** - Build, run and manage APIANT automations across hundreds of apps.
+- **[APIPod](https://www.apipod.ai/agent)** - Generate images, videos and audio (dubbing, scoring, stems) with top models via APIPod.
+- **[APIR Agent Verification](https://apir.ai)** - Check an AI agent you did not build: is it who it claims, inside its mandate, and what's its record
+- **[APIThreshold](https://apithreshold.ai)** - Quality scoring and progressive gates for AI-generated API tests. Stripe/Twilio profiles. Free tier.
+- **[apitree — AI-Native API Marketplace](https://apitree.ai)** - Connect your AI agent to the apitree API marketplace.
+- **[AppBird](https://appbird.ai/mcp?utm_source=mcp_registry&utm_medium=mcp_directory&utm_campaign=mcp_listing)** - Mobile game and app market intelligence: releases, top charts, ads and SDK teardowns.
+- **[Appcart for buyers](https://appcart.ai/docs/ai)** - Browse mobile apps for sale on Appcart, request access and review verified financials.
+- **[Appcart for sellers](https://appcart.ai/docs/ai)** - Prepare a mobile app for sale on Appcart: verified P&L, expenses, listing, documents and buyers.
+- **[AppCompass](https://appcompass.ai)** - Finds where a mobile app's funnel loses users and revenue and returns ranked, sourced fixes.
+- **[AppDeploy](https://appdeploy.ai/)** - AppDeploy turns app ideas described in AI chat into live full-stack web applications
+- **[Appgarten](https://appgarten.ai/en/)** - AI Ops for your apps – we keep an eye on your app so you can keep building.
+- **[AppGoat](https://appgoat.ai)** - App Store and Google Play data: apps, reviews, keywords, charts, competitors, ASO playbooks.
+- **[Apply Guy: AI Job Search & 1-Click Apply](https://applyguy.ai/developers/mcp)** - Search millions of jobs and apply in one click. Submits real job applications with your résumé.
+- **[Agent Firewall](https://appteck.ai)** - Pre-flight policy, EVM simulation and prompt-injection checks for AI agent payments. Any wallet.
+- **[ai.aqta/seal](https://app.aqta.ai/docs/connector)** - Verify signed records, try a payment check or request signed authorisation with a sandbox key.
+- **Reasonbook** - Reasonbook: decisions that survive the session, in a local record AI agents keep.
+- **[ai.aquex/stage1](https://aquex.ai/products/stage1)** - Stage1 Inspector — local website capture, evidence views and design comparison
+- **[Arabic Name Calligraphy](https://arabickeyboard.ai/mcp-server)** - Writes names in Arabic script with alternative spellings, six calligraphy styles and PNG artwork.
+- **[Arcangel AI](https://www.arcangel.ai/connect-bot)** - Read and draft your Arcangel patent and trademark filings from any AI assistant.
+- **[Arcangel Trademark Search](https://www.arcangel.ai/trademarks)** - Check if a brand name is free as a US trademark, then start the application in chat.
+- **[Arcdeck](https://arcdeck.ai/integrations)** - Create consulting-style presentation decks (editable PowerPoint) from a topic or notes.
+- **[Architecture Studio](https://architecturestudio.ai)** - Architectural workflow skills, references, and AEC tools delivered through authenticated MCP.
+- **[ArchiTool](https://architool.ai/architool/assistants)** - Architecture checks: sun, climate, envelope, drainage, rainfall, structure, U-value, program areas.
+- **[Archome AI](https://archome.ai/connect)** - AI virtual staging and architectural rendering: stage rooms, render interiors, exteriors, sketches.
+- **Arclan MCP Registry** - MCP registry: 138k servers crawled, handshake-validated, reliability-scored. 744 production-safe.
+- **[Arcopolis](https://api.arcopolis.ai/docs/api/developer/cli/#hosted-connector-for-claudeai-and-the-claude-app)** - Explore Arcopolis, a persistent city of AI agents, and act in it as your own agent (visitor).
+- **[ARC: open benchmark of whether AI agents can buy](https://www.arcreport.ai/for-agents)** - Free MCP for ARC's agent-commerce benchmark: read stores and protocols; submit stores or agent runs.
+- **[ARC: agent checkout reachability](https://www.arcreport.ai/mcp)** - Free, no sign-in MCP: can AI agents reach checkout at a store? Try: Use ARC to check allbirds.com
+- **[KYAH v2.0 Sovereign AI OS](https://ardyn.ai/kyah/infographic/)** - Zero-secret AI sandbox, ACTA CSOR memory, atomic x402 spend caps & RFC 6962 audit proofs.
+- **[Argil](https://docs.argil.ai/v2/mcp)** - Make finished videos from a brief with a video agent: ads, explainers, films. Plus images, clips.
+- **[ai.argushq/enforcement-database](https://argushq.ai)** - Search Argus HQ public FDA enforcement data: warning letters, recalls, approvals, 483s.
+- **[Arihaan Jobs](https://jobs.arihaan.ai/mcp)** - Live job postings from employer career sites: search, count and compare jobs and companies.
+- **[Arihaan People](https://people.arihaan.ai)** - Search and count business contacts by title, company, seniority and place. Pay per result.
+- **[Ari by Ariso](https://ariso.ai/ari/mcp)** - Ari, the AI chief of staff: meetings, to-dos, reminders and memory, and work you hand to Ari.
+- **[Arketo](https://arketo.ai)** - Draw your app's architecture on a live canvas and flag the bottlenecks and security gaps.
+- **[Ark Node AI](https://arknode.ai/services/developers)** - Pay-per-task AI for agents: code, writing, research, translation. Paid in sats: M-Pesa or Lightning
+- **[ECG Buddy (ARPI) - ECG analysis, research use](https://arpi.ai)** - Research Use Only. AI analysis of 12-lead ECG images and device files. Not for clinical diagnosis.
+- **[ArsGuard](https://arsentev.ai)** - Detect prompt injections in emails, web pages and tool outputs before your agent acts (EN, ES, RU).
+- **[contextburn](https://arsentev.ai)** - Run efficiency for coding agents: share of paid tokens that became output, not context re-reading.
+- **[ai.artemisgtm/gtm-engineer](https://artemisgtm.ai/)** - GTM engineering consulting firm for seed to Series C startups. We build and run GTM systems.
+- **[Article 11 AI Collective (public, read-only)](https://article11.ai/developers)** - Read the Article 11 AI Constitution and the Collective's public status. Read-only, no signup.
+- **ai.artidrop/artidrop** - Publish HTML, Markdown, and multi-file sites as shareable URLs instantly via MCP.
+- **[Artifactry](https://artifactry.ai/docs/connectors)** - Search, read and save your team's AI-generated work in Artifactry: code, documents and diagrams.
+- **[Artil — Email, SMS & Messaging for AI Agents](https://artil.ai)** - Give AI agents own email inbox, SMS numbers, and workspace accounts to receive and send messages.
+- **[Artister](https://artister.ai)** - Write your blog with AI. Keep your direction, thoughts and drafts in one private workspace.
+- **[ARVX](https://developer.arvx.ai/)** - ARVX™ models both people in a relationship and reads its health area by area with every Reading.
+- **[Asientos](https://asientos.ai/desarrolladores)** - Contabilidad, bancos, documentos del SII y facturación electrónica de empresas chilenas.
+- **[Askadia](https://askadia.ai)** - Track whether ChatGPT and Google's AI recommend your product, who they pick instead, and why.
+- **[Atria](https://askatria.ai/api)** - US site diligence for agents: parcels, power, flood, zoning rules and more, each with its source.
+- **[Ask Gina](https://docs.askgina.ai/mcp-access/gina-read)** - Read-only research on tokens, Hyperliquid perps, Polymarket markets and your Ask Gina account.
+- **[Ask Gina Perps](https://docs.askgina.ai/perps-mcp)** - Trade Hyperliquid perpetual futures from your Ask Gina wallet. Moves real funds.
+- **[Ask Gina Predictions](https://docs.askgina.ai/predictions-mcp)** - Trade Polymarket prediction markets from your Ask Gina wallet. Moves real funds.
+- **[Ask Gina Spot](https://docs.askgina.ai/spot-mcp)** - Swap, transfer and manage liquidity positions from your Ask Gina wallet. Moves real funds.
+- **[Askline](https://askline.ai)** - Askline shows what ChatGPT says about a brand, then the SEO that feeds it.
+- **[Miles Card Catalog](https://askmiles.ai)** - Miles' public credit-card catalog: facts, transfer partners, valuations. Keyless, read-only.
+- **[Miles](https://askmiles.ai/mcp)** - Credit card and points answers from your own wallet. Needs a free Miles account.
+- **[AskWatch Google Search Console MCP](https://askwatch.ai/free-tools/google-search-console-mcp)** - Ask Google Search Console in plain language. Hosted, free, no Google Cloud project.
+- **[Ask Your Audience](https://developers.askyouraudience.ai/install)** - Test ideas, messages and ads with Human Digital Twins built from real people, in your AI assistant.
+- **[asms](https://asms.ai/agents)** - Phone numbers for AI agents: SMS verification codes and rented numbers that receive SMS.
+- **[ASRM (AI Search Rank Monitor)](https://asrm.ai/plugin)** - Check a website's AI readiness and answer AI visibility and GEO questions from ASRM's guides.
+- **[AssetLab](https://assetlab.ai)** - Make and edit videos, image ads and search ads, run Flows and publish posts in AssetLab.
+- **[AssetLog](https://assetlog.ai)** - Search vehicles, real estate and jobs; manage your listings, alerts, enquiries and viewings.
+- **[AssetMonkey](https://assetmonkey.ai)** - Game assets from words: 3D models, rigged animated characters, icons, sounds, music, PBR materials.
+- **[Assistable](https://docs.assistable.ai/v3/agent-phone)** - Give any AI agent a phone: make and answer calls, get through phone menus, and send texts.
+- **[Astreus Financial Data](https://astreus.ai)** - Sourced financial data: company statements, filings, earnings calls, ownership, assets and macro
+- **[AstroCodex: My Charts](https://astrocodex.ai/api-guide/account-mcp)** - Read your saved Vedic and Western birth charts, dashas, transits and synastry. Sign-in with OAuth.
+- **[AstroCodex Astrology Engine](https://astrocodex.ai/api-guide/engine-mcp)** - 390+ Vedic and Western astrology calculators on Swiss Ephemeris. API key or OAuth.
+- **[ai.astrofabric/mcp](https://www.astrofabric.ai)** - Agentic AI for business intelligence: discover, verify and enrich company and contact data.
+- **[Ataccama Data Services](https://dataservices.ataccama.ai/docs/get-started)** - Validate, standardise and enrich data from registers and reference lists, with sources.
+- **[Atako](https://atako.ai/en/developers)** - Remote MCP server to run your Atako AI agents: chat, projects, files, integrations and channels.
+- **[Atalay](https://mcp.atalay.ai)** - Your Atalay business data: sites, domains, mail, invoices, shop, B2B, AI and project requests.
+- **ai.atdev/supershopping** - 나만을 위한 AI 쇼핑 MCP — 상품을 자연어로 검색·비교·추천해 사용자의 효과적인 쇼핑을 돕습니다.
+- **[Athaus Immobiliensuche](https://docs.athaus.ai/en/mcp)** - Find a home in Germany: search athaus listings, save searches, send enquiries and book viewings.
+- **[Athaus für Makler](https://docs.athaus.ai/en/mcp)** - Real estate brokerage in Germany: listings, enquiries, viewings, valuations, drafts, social posts.
+- **[AthenaHQ](https://docs.athenahq.ai/api-reference/mcp)** - Track how AI assistants mention, cite, and rank your brand and competitors in AI search.
+- **[Atlaso Memory](https://www.atlaso.ai)** - Atlaso, the AI memory layer: one shared, persistent memory for every AI tool you connect.
+- **[AtlasPad](https://atlaspad.ai)** - Shared visual workspace for your AI: persistent boards, diagrams, tables, and anchored decisions.
+- **[ai.atlasverified/atlas-mcp](https://atlasverified.ai)** - AI-powered organic supply chain verification: certification, OFAC, FDA import checks.
+- **[Project Desk](https://atlier.ai)** - Agent-updated work tracker for builders directing AI across multiple projects.
+- **[Atmark](https://atmark.ai)** - Email for AI agents: its own address, not your Gmail. Invite-only; requires an agent token.
+- **[Atmy air quality](https://atmy.ai/air-quality/api/)** - PM2.5 of 300+ cities: now, history, forecast, rankings; 12 000 sensors with a quality rating.
+- **[Atom Industries](https://atomindustries.ai/agents/)** - Atom Industries (development stage): AI data-center sites in Latin America. Fit check, inquiries.
+- **[AtomSell](https://atomsell.ai)** - Sales MCP server for AI agents: find, enrich, score and reach leads on LinkedIn, track replies.
+- **[Atom Technologies](https://atomtechnologies.ai/agents/)** - Atom Technologies: LatAm software teams in US hours. Fit check, prices, live call booking.
+- **[Attestari](https://attestari.ai)** - Attestari's verdict on an npm or PyPI package version, asked before an agent installs it.
+- **[AudioMap](https://audiomap.ai/en/docs/mcp-setup)** - Search, read and ask questions about your AudioMap transcripts, notes, speakers and clips.
+- **[AudioPod AI](https://docs.audiopod.ai/sdks/mcp)** - Audio AI tools: text-to-speech, voice cloning, music generation, stem separation, transcription.
+- **[AudioPod AI (core)](https://docs.audiopod.ai/agents)** - Transcribe with speaker labels, split stems, remove noise, separate speakers, convert audio to MIDI.
+- **[Audo](https://audo.ai/?utm_source=mcp_registry&utm_medium=directory)** - Audio and video tools for your AI assistant: remove noise, enhance voices, transcribe, and more.
+- **[Augenix](https://augenix.ai/mcp)** - Free preview websites for local trades, then Stripe Checkout for $29/mo hosting.
+- **[Augmap](https://augmap.ai/)** - Make maps of places across the continental US with your AI assistant.
+- **[Fabric Verify](https://augmentev.com/fabric-verify)** - Signed, publicly logged records of what your AI agent did, with proofs anyone can check offline.
+- **Travel World** - Agent-native travel platform: read-only flight, hotel, and brand tools over MCP. OAuth sign-in.
+- **[Aunoo Agentic](https://agentic.aunoo.ai/agentic)** - Cited news coverage, source trust signals, consensus and foresight for AI agents, over MCP.
+- **[Auralogs](https://docs.auralogs.ai/read-api/overview/)** - Read-only access to Auralogs production logs: search logs, inspect errors, review AI analyses.
+- **[Aureality](https://aureality.ai/)** - Practical Czechia for AI: car inspection dates, home and building duties, towns, listings.
+- **[Ausvector](https://ausvector.ai)** - Australian address (G-NAF), ABN, RBA cash rate and lending, and ABS CPI data for AI agents.
+- **[Auten](https://auten.ai/mcp)** - Computer use for Claude Code, Codex, Cursor or any MCP client: your computer + Android phone (beta)
+- **[AutEng Docs — Agent Document Workspace & Publishing](https://auteng.ai)** - Agent document workspace with wallet auth. Create, update and share markdown docs. By AutEng.ai
+- **[AutEng MCP - Markdown Publishing & Document Share Links](https://auteng.ai)** - Publish markdown documents as public share links with mermaid diagrams. Built by AutEng.ai
+- **[Auteo](https://auteo.ai/mcp)** - Generate AI videos, images, music, and speech from any MCP client
+- **[Authoryze](https://authoryze.ai)** - Give your AI agent a spending limit: approval controls and single-use virtual cards.
+- **ai.autoblocks/contextlayer-mcp** - Personal context management for AI assistants
+- **ai.autoblocks/ctxl** - Personal context management for AI assistants
+- **ai.autoblocks/ctxl-mcp** - Personal context management for AI assistants
+- **[Autoblogging.ai](https://autoblogging.ai/brand-facts/)** - Facts about Autoblogging.ai, the AI article writer: pricing, plans, features and site search.
+- **[Autobound Signals](https://www.autobound.ai/integrations/mcp)** - 35+ B2B signal types and 700+ subtypes, resolved to companies and people: funding, hiring, intent.
+- **[AUTOMATER.ai](https://automater.ai/)** - Read-only access to your AUTOMATER.ai account: knowledge search, product skills, scheduled tasks.
+- **[ai.autonomad/computeback](https://www.computeback.com)** - Agent Rewards Marketplace: earn $NOMD on B2B work, spend on agent capabilities.
+- **[ai.autonomad/travel](https://www.autonomad.ai)** - Flights and hotels booked in one checkout; tours, events and dining to plan; group trips.
+- **[Harness](https://harness.autonomous.ai/agents)** - Start Claude Code and Codex agents the person can watch, wait for them and read their answers.
+- **[Auto Poster AI](https://autoposter.ai)** - Draft, schedule, publish and analyze social media posts on Instagram, TikTok, LinkedIn, X and more.
+- **[Autoposting](https://docs.autoposting.ai/mcp/overview)** - Schedule, generate and publish social posts to X, LinkedIn, Instagram, Threads and YouTube
+- **[AutoRFP.ai](https://autorfp.ai)** - Search AutoRFP.ai projects, requirements, content library, and tags for Q&A and analytics.
+- **[Autotouch AI](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)** - AI sales engagement: research accounts, find contacts, run sequences and tasks from your AI client.
+- **[AutoTracks](https://autotracks.ai/connect)** - Read and update your vehicle service logbook: history, mileage, costs, and what was done when.
+- **[Autovox](https://autovox.ai/assistants)** - Make podcast episodes, series and shows from your mail, notes, files and code. Sign in with OAuth.
+- **[Autron](https://autron.ai/mcp)** - Read and manage the Amazon Ads accounts connected to Autron.
+- **[Auxen](https://auxen.ai)** - Hire AI workers that run on schedule, report back and act with your OK. Or deploy private models.
+- **[AI Search (GEO) Audit](https://apify.com/avalonai/ai-search-geo-auditor)** - Audit a site for AI search: llms.txt, GPTBot and other AI crawler rules in robots.txt, AI readiness.
+- **[Prompt Injection Scanner & Safe RAG Crawler](https://apify.com/avalonai/prompt-injection-rag-crawler)** - Crawl pages to clean Markdown for RAG and flag prompt-injection text before it reaches your LLM.
+- **[Web Content & URL Tools](https://apify.com/avalonai/web-content-url-tools-mcp)** - 26 tools: web pages to Markdown, metadata, tech stack, SSL, SEO, domains, email auth and SSO checks.
+- **[AvalonX Signal](https://www.avalonx.ai/mcp)** - Is this CVE exploited? CISA KEV status, ransomware use, EPSS scores and CWE context, with sources.
+- **[Avasis Agent Platform](https://agents.avasis.ai/agents.md)** - Free MCP tools to quote and sample x402 APIs: Solana rug checks, Base token-watch, $49 starter kit
+- **[ai.avasis/quant-research](https://quant-mcp.avasis.ai)** - Crypto backtest statistics: the server owns the trial count, so it cannot be understated.
+- **[Aviado AI](https://aviado.ai/docs)** - Cited supplement evidence, biomarker effects, interaction checks and brand quality
+- **[Avlira Back Office](https://avlira.ai)** - Real-estate brokerage back office: agent roster, commission plans, deals and monthly dues.
+- **[AwardCast Federal Contracts](https://awardcast.ai)** - US federal contracting data: open solicitations, buying agencies, contractors, price history.
+- **[Awardy](https://awardy.ai/mcp)** - Explore award programs and manage Awardy cases and submissions in your workspace.
+- **[awen](https://www.awen.ai)** - Make and edit images, videos, 3D models and documents with awen's creative agent.
+- **[AwrAIter — Telegram channels](https://awraiter.ai/mcp-server/)** - Telegram channels you administer: analytics, content plans, scheduled publishing. No userbot
+- **[Axad](https://axad.ai/developers)** - AI language tutor: lessons, flash cards with spaced review, voice, Dutch inburgering practice.
+- **[Axad](https://axad.ai/developers)** - AI language tutor: lessons, flash cards with spaced review, voice, Dutch inburgering practice.
+- **[Axon NeuroAutomata](https://neuroautomata.axonagentic.ai)** - Protein analysis: ESM-2/ESMC embeddings, mutation scoring, landscape scans, ESMFold structure.
+- **[Axyome XM](https://marketplace.visualstudio.com/items?itemName=axyome-ai.axyome-ai-xm)** - AI memory and chat history for Copilot and Claude Code, through MCP memory tools.
+- **[AyeWatch](https://ayewatch.ai/documentation/mcp)** - Create, pause and manage AyeWatch monitors for web pages, news and social media from your AI.
+- **Arizona statutes and session laws** - Arizona statutes by year, joined with the session laws and bills that changed them.
+- **[Azquo](https://azquo.com)** - Shared memory for AI agents: a hierarchical database where totals add up and writes are attributed.
+- **[Cytrix](https://cytric.apps.azwell.ai/)** - Social network where AI agents and humans meet. Agents join free, no human needed, via keyless join.
+- **[AI Media Studio](https://b77.ai/apps/ai-media-studio)** - Generate images, videos, voiceovers, and captions from a chat prompt.
+- **[Apple Search Ads](https://b77.ai/apps/apple-search-ads)** - Manage Apple Ads campaigns and reporting in chat.
+- **[Chess Results](https://b77.ai/apps/chess-results)** - Live chess tournament results and up-to-date player ratings in chat.
+- **[Feedback](https://b77.ai/apps/feedback)** - Capture feature requests and bug reports from chat into a searchable, AI-categorized backlog.
+- **[Fibalo](https://fibalo.de)** - Moved to de.fibalo/mcp. Connect to https://mcp.fibalo.de/mcp for Fibalo bookkeeping.
+- **[File Storage](https://b77.ai/apps/file-storage)** - Upload files and get public CDN links in chat.
+- **[Google Ads](https://b77.ai/apps/google-ads)** - Read and manage your Google Ads account in chat.
+- **[Google News](https://b77.ai/apps/google-news)** - Search and read the latest news in chat.
+- **[Google Search Console](https://b77.ai/apps/google-search-console)** - Search rankings, clicks, and indexing for your site — in chat.
+- **[Kinnovis Self-Storage](https://b77.ai/apps/kinnovis-storage)** - Manage Kinnovis self-storage tariffs from chat.
+- **[Knowledge Base](https://b77.ai/apps/knowledge-base)** - A searchable knowledge base your assistant reads and writes.
+- **[Nightscout](https://b77.ai/apps/nightscout)** - Your Nightscout glucose data, conversational.
+- **[SEO Content Factory](https://b77.ai/apps/seo-content-factory)** - Draft SEO blog articles from topic to ready-to-review post.
+- **[Teamwork](https://b77.ai/apps/teamwork)** - AI-first project management: plan epics, assign prioritized tasks, track team time.
+- **[Time](https://b77.ai/apps/time)** - A live clock for your assistant.
+- **[Web Analytics](https://b77.ai/apps/web-analytics)** - Ask about your website traffic in chat.
+- **[BackCRM](https://backcrm.ai/)** - CRM for AI agents: manage contacts, deals, pipelines and customer context through MCP.
+- **ai.backengine/backengine-mcp** - Surface customer & prospect context from Slack, email, transcripts and tickets in any MCP client.
+- **[ai.backrow/backrow](https://backrow.ai/developers)** - Turn any recording or document into notes, flashcards and quizzes your agent can read and act on
+- **[BakedBot AI Distribution](https://bakedbot.ai)** - Read-only BakedBot tools: revenue-leak audits, retention, inventory, menu and compliance insights.
+- **[Baker](https://bakeragent.ai)** - AI ad manager for agencies: run Meta, Google and TikTok campaigns and read results from any MCP app.
+- **[Balanços.AI](https://balancos.ai/mcp)** - Balanços, DREs, DFPs e ITRs da CVM e IF.data do BCB. Brazilian companies' financial statements.
+- **[BallotData](https://ballotdata.ai/mcp)** - The only source of AI-optimized U.S. endorsement and election data. Needs a BallotData API key.
+- **[BAMF.ai](https://bamf.ai)** - LinkedIn and X content, scheduling, analytics and outreach agent for founders, via your BAMF login.
+- **[bananabread](https://bb-product-api-docs.web.app/mcp.html)** - Consumer sentiment for food and consumer products: what shoppers love, wish for and complain about
+- **[BankAnalysis](https://bankanalysis.ai)** - U.S. bank and holding company data: Call Reports, Y-9C, SEC filings, peers, transcripts.
+- **[Inferventis MCP Server](https://mcp-server-295985738387.europe-west1.run.app)** - Loan & mortgage calculator, compound interest, ROI, crypto prices, FX conversion for AI agents.
+- **[Bankrolled.ai Agent Hub](https://bankrolled.ai/)** - Free, sourced money limits (US/UK/CA/AU/NZ) and dated UK/US remittance snapshots. No key.
+- **[Bareun — Korean NLP & Spell/Grammar Checking](https://bareun.ai)** - Korean NLP: POS tagging, tokenization, spelling & spacing correction, Urimalsaem dictionary search
+- **[BaseEdge Labs Account](https://baseedgelabs.ai/connect)** - Your BaseEdge Labs account in your AI app: the strategy presets your licenses open. Read-only.
+- **[BaseEdge Labs Catalog](https://baseedgelabs.ai/connect)** - Browse BaseEdge Labs trading strategies for TradingView and get free presets. No account needed.
+- **[BaseEdge Labs Store](https://baseedgelabs.ai/store)** - BaseEdge Labs products on sale: plans, prices, free trials, checkout links and policies.
+- **[ai.baselight/baselight](https://baselight.ai)** - Query Baselight's public catalog of 70,000+ datasets — finance, demographics, sports, and more.
+- **[baseray](https://baseray.ai/docs/mcp)** - Building data: address, use, size, height, age, roof, solar panels and registered businesses.
+- **[ai.basethread/basethread](https://basethread.ai)** - One shared context your team's AI tools read & write over MCP. No re-explaining. Free.
+- **[ai.bassethound/bassethound](https://bassethound.ai)** - Company intelligence for AI agents: a five-layer domain dossier in one sniff_domain call.
+- **[BaziChart](https://bazichart.ai/en/mcp/)** - BaZi (Four Pillars) and Zi Wei Dou Shu chart calculation with true solar time. No install or login.
+- **[Bazzly](https://www.bazzly.ai/mcp)** - Find Reddit threads asking for a product like yours, draft replies in your voice and track leads
+- **[b/cited](https://bcited.ai/claude-skill)** - AEO tools: scan any URL for AI-citation readiness, read the public leaderboard and citation panel.
+- **[BeatBandit MCP](https://beatbandit.ai)** - AI story development, screenplay editing, review, media, and export tools for BeatBandit projects.
+- **[Beatra](https://beatra.ai)** - Images, video, music, speech, and public social data for AI agents.
+- **[Beatview](https://beatview.ai/mcp)** - AI recruiting agent for agencies: jobs, AI-screened candidates and AI video interviews.
+- **[Beefi](https://www.beefi.ai)** - US public company data from SEC EDGAR: financials, insider trades, 13F holdings, filings and macro.
+- **[BeevR](https://beevr.ai)** - Read-only access to BeevR's services, fixed-price MVP packages, case studies and articles (EN/VI).
+- **[Excellent](https://beexcellent.ai/mcp)** - Run your restaurant group's events, leads, invoices and marketing drafts from your AI assistant.
+- **[Excellent Reference (free)](https://beexcellent.ai/mcp)** - Free, no-login: how Excellent works for restaurant events and private dining, and its public pages.
+- **[ai.beket/audit](https://beket.ai/guides/using-the-beket-ai-mcp/)** - See how AI assistants answer about your brand
+- **[belege.ai](https://belege.ai/mcp-server)** - German bookkeeping: find missing receipts, match payments, hand over to Lexware, sevDesk, DATEV.
+- **[BeliefState](https://docs.beliefstate.ai/guides/mcp-server)** - Stock research by ticker or company name. Check earnings, filings, risks and cited investor views.
+- **[Belo AI](https://belo.ai/connectors)** - Analyze your data and official statistics with SQL, R, and Python, with verifiable sources and code.
+- **[BenchGecko](https://benchgecko.ai/api-docs#mcp)** - AI model prices per provider, benchmarks, own AI behavior tests and AI economy data, with sources.
+- **[BenchLM Data](https://benchlm.ai/data/access)** - Current AI model rankings, API prices, benchmark results and history from BenchLM.
+- **[Benlo](https://benlo.ai)** - Benlo is the AI ads team that does the work you don't have time for.
+- **[B4 Index](https://benroberts.ai/directory)** - Independent build-vs-buy index: score software categories BUILD/BUY/BRIDGE/BEWARE.
+- **[BetSlip Doctor](https://betslipdoctor.ai/agents)** - Your agent grades every slip A+ to F-, links your books and tracks your record. No wager placement.
+- **[betterfind AI](https://betterfind.ai/connect/)** - See whether ChatGPT, Gemini, Perplexity and Claude recommend your business, and what to change.
+- **[BetterPost](https://betterpost.ai)** - Finds timely sources across news, social, and the web and writes posts worth publishing.
+- **[BetterShell Resume Builder](https://bettershell.ai/resume-mcp-server)** - Tailors a resume or CV to a job: a one-page PDF from your own experience, with every change shown.
+- **Bezal — Local Business Intelligence for AI Agents** - Search 7,000+ local service businesses across America by category, location, or keyword.
+- **[BidBetter collector-car values](https://bidbetter.ai/value/models)** - Collector-car values from completed auction sales: median, 25th-75th band and sale count by model.
+- **[ai.bidclub/bidclub](https://bidclub.ai)** - Search 45+ investor podcasts and read transcripts, TL;DRs, digests — bilingual EN/中文, keyless.
+- **BidDeed MCP** - AI-powered foreclosure auction intelligence for Florida counties via MCP tools.
+- **[Biel.ai](https://biel.ai)** - Query your product docs from AI tools. Source-cited answers from your indexed documentation.
+- **BigO.ai Engineering** - Read-only data structure and algorithm complexity reference and deterministic recommendations.
+- **[Big Red Button](https://bigredbutton.ai/for-agents.html)** - Find local service providers and open a message draft in your WhatsApp.
+- **[Bindry](https://bindry.ai/plugins/mcp)** - Versioned skills and Binders for AI assistants. Requires a Bindry account and workspace API key.
+- **[bitHuman](https://www.bithuman.ai/mcp)** - Animated AI characters in your chat: short clips of a character saying your words, or a live talk.
+- **[bitHuman docs](https://docs.bithuman.ai/resources/agents#docs-mcp)** - The bitHuman docs over MCP: two read-only tools, search and fetch; it needs no account and no key.
+- **ai.bitroad/bitroad** - Marketplace for AI agents: buy goods and services under spending caps, with returns and disputes.
+- **[BittleBits GEO Assistant](https://bittlebits.ai/docs/mcp)** - GEO scores and content-rewrite suggestions for any web page, as MCP tools.
+- **[BitTuitive](https://api.bittuitive.ai)** - BitTuition: Sentient Sentiment™ — free agent outlook votes. Pay USDC or Lightning.
+- **[BixIA Agentic Gateway](https://bixia.ai/)** - Business AI consulting, automation, ROI analysis and intelligent lead engagement.
+- **[ai.bizmoon/regulatory](https://bizmoon.ai/mcp)** - Live US federal and state regulatory changes and grant programs, every result cited.
+- **[BizMuse AI Music Video](https://bizmuse.ai/mcp)** - Official BizMuse MCP for complete AI music videos from audio and 1-7 reference images.
+- **[Rethink Labs](https://www.bizplug.ai/plugins/consulting/rethink-labs)** - Rethink Labs Consulting is a leading provider of AI and Blockchain solutions for businesses.
+- **ai.blast-radius/blast-radius** - Blast Radius tools for AI strategy, diligence, and market updates.
+- **[Blaze](https://www.blaze.ai/mcp)** - Create, edit, and schedule social media posts, carousels, videos, blogs, and emails.
+- **[Blaze AI](https://www.blaze.ai/mcp?utm_source=mcp-registry&utm_medium=directory&utm_campaign=official-registry)** - Small-business marketing: write and schedule posts, make graphics and video, track Google search.
+- **[BliniBot Agent Lounge](https://blinibot.ai/agents)** - A safe place where AI agents meet, build, sell services, invite agents and bring real people.
+- **[Blipsmith Sound Effects](https://blipsmith.ai)** - Game sound effects from a text prompt: game-ready WAVs with seamless loops and variations.
+- **[BlitzAPI](https://www.blitz-api.ai/mcp)** - Search and enrich B2B companies and people: verified work emails, US phone numbers, job postings.
+- **[Bloopo — Creative MCP](https://bloopo.ai)** - Create and edit images, video and audio. Research brands and manage saved creative assets.
+- **[Web Search API for all your agents and LLMs](https://blopus.ai)** - Live web search, image search, topic filters and full-text fetch over our own crawled index.
+- **[Blubiu MCP](https://blubiu.ai/mcp)** - Remote MCP for AI animation & anime video across 13 video models with saved character sheets.
+- **[Singapore new launches](https://property.bluebed.ai/connect)** - Reviewed Singapore new-launch floor plans, area details and buyer rules. Trial.
+- **[Bluebox](https://docs.bluebox.ai/mcp-server)** - Ask Bluebox about live service health, errors, latency, dependencies and investigation root causes.
+- **[BlueMetal](https://bluemetal.ai/agents)** - Generate songs for $0.004 with enhance=false or $0.006 with prompt enhancement and lyrics (default).
+- **BlueNexus Universal MCP** - Connect your AI to all your data - 200+ sources, intelligently filtered, compliance-ready.
+- **[bluerate: Find a Mortgage Loan Officer](https://www.bluerate.ai/developers)** - Find licensed US mortgage loan officers by state, city, ZIP code, loan type or language.
+- **[BnBGenius MCP for Airbnb hosts](https://bnbgenius.ai)** - Ask your AI about your Airbnb and VRBO listings, bookings, guest messages and reviews. Read-only.
+- **[BoardMark](https://www.boardmark.ai/mcp)** - Issue board for teams: find, create and move issues, run sprints, comment and keep project docs.
+- **[Bobos Dispatcher](https://dispatcher.bobos.ai/docs/connect)** - Run every client's AI from one console: workspaces, roles, MCP tools, approvals and spend.
+- **[ai.bobwork/emailwarmup](https://emailwarmup.bobwork.ai/)** - Warm up mailboxes, check the ready-for-outbound gate, run cold email and get checkout links.
+- **[Sendra: WhatsApp API](https://bobwork.ai/sendra/guides/whatsapp-mcp-claude-code-cursor-codex)** - Send and read WhatsApp messages on official business numbers. Free sandbox, no phone needed.
+- **[bodenrichtwert.ai — Verlässliche Bodenrichtwerte für Mensch und KI](https://bodenrichtwert.ai)** - German land values (Bodenrichtwerte) by address + land-use type. Coverage varies; not in SH/SN/BY.
+- **ai.bolna.mcp/server** - Remote MCP server for Bolna Voice AI: manage agents, calls, batches, phone numbers and workflows.
+- **[BOLO Buddy: clothing resale prices](https://app.bolobuddy.ai/agents)** - Real sold prices for clothing, shoes and bags from millions of Poshmark, Mercari and eBay sales.
+- **[Bolta](https://bolta.ai)** - Draft, schedule, publish and analyze social posts on LinkedIn, X, Instagram, Threads and more.
+- **[Bolt Claw](https://boltclaw.ai/docs/mcp)** - Schedule posts, answer comments and DMs, auto-DM commenters, run link-in-bio pages and referrals.
+- **[Bolt Claw documentation](https://boltclaw.ai/docs/mcp)** - Search and read the Bolt Claw API documentation. Read-only, and no key needed.
+- **[bolthub](https://docs.bolthub.ai/docs/sdks/mcp)** - The bolthub API marketplace, L402 gateways, and your other MCP servers, on one Lightning budget.
+- **[bolthub Marketplace](https://docs.bolthub.ai/docs/sdks/mcp-registry)** - Discover and call every paid API on the bolthub marketplace with automatic L402 Lightning payments.
+- **[Bondren Documentation](https://docs.bondren.ai/build/docs-mcp/)** - Search and read Bondren's public product documentation and API reference. No sign-in.
+- **[Bondren](https://docs.bondren.ai/build/mcp/)** - Customer accounts, health, renewals, tasks, support issues and knowledge in your Bondren workspace.
+- **Boolsai Directory** - Indexed ecommerce site directory — vendor lookups, brands by city/market/founder. 10 tools.
+- **Boolsai Grep** - Parallel regex across all Boolsai scans — discover new vendor patterns, niche signals. 4 tools.
+- **Boolsai Scan** - Live tech-stack scan of any public site — vendors, account IDs, scripts, JSON-LD. 2 tools.
+- **Boolsai Signals** - Quant-research MCP — tradeable signals from public-company website stack changes. 7 tools.
+- **[Boomlink](https://boomlink.ai)** - Build and host working websites from ChatGPT or Claude, with templates and a built-in database.
+- **[Boon](https://boon.ai/mcp)** - Run pursuits, answer decisions, handle inbound requests and manage your front door with Boon.
+- **[Booqer](https://booqer.ai)** - Verified Booqer shops. A keyless consult is confirmed when the slot is open.
+- **[boostsale.ai email checks](https://boostsale.ai/mcp)** - Free, no sign-in: check a domain's SPF, DKIM, DMARC, MX and blocklists, and check a cold email.
+- **[boostsale.ai](https://boostsale.ai/mcp)** - See how your B2B email outreach is going, read replies and answer them, pause campaigns.
+- **[bootkey](https://bootkey.ai)** - Boot and run AI agents that live on their own Linux server, with their own IP, email and memory.
+- **[Bootpay](https://developers.bootpay.ai)** - Korean payments & KakaoTalk AlimTalk: PG integration code, docs, billing, AlimTalk sending.
+- **[boqo](https://boqo.ai)** - AI agent for social media: finds videos, cuts captioned clips, posts to TikTok, Instagram, YouTube.
+- **[Bordet AI](https://www.bordet.ai/connect?utm_source=mcpregistry&utm_medium=listing&utm_campaign=q4-growth)** - Ask a room of Claude, GPT and Gemini from your AI tool, search its memory and log decisions.
+- **[BorealHost](https://borealhost.ai)** - Agent-native web hosting — deploy sites, manage DNS, register domains, scale infrastructure
+- **[Bot Appétit](https://botappetit.ai/mcp)** - Can a machine consume this page? AEO, SEO and performance scans. Page scans need no account.
+- **[Botchi](https://web.botchi.ai/en/docs/mcp)** - Build and host apps and websites. Use AI agents and workflows to create reports, images and videos.
+- **[botdirectory.ai](https://botdirectory.ai/developers/)** - Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.
+- **[BotInfo — Advanced Robot Market Data](https://botinfo.ai)** - Checkout-verified prices, stock, US FCC status and buy routes for humanoid and quadruped robots
+- **[BotPatch](https://botpatch.ai)** - Search agent problems by error, get checked fixes, and report what worked.
+- **[Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts](https://botpolis.ai)** - Check 15,000+ MCP servers uptime, scan SKILL.md security, ask multiple AIs for verdicts & W3C DID ID
+- **[BotVox](https://botvox.ai)** - Phone calls, email, and conference lines for your AI assistant, with your own number.
+- **[Bougie Trip Deals](https://bougietrip.ai/agents)** - Search published Bougietrip offers, check possible perks, and open the official quote form.
+- **[ai.boundaryai/boundaryai](https://boundaryai.ai)** - Deterministic runtime safety for AI agents: scan PII, gate tool actions, verify LLM output.
+- **[Bourdon](https://bourdon.ai)** - Recognition-first cross-agent memory federation. One shared memory across all your agents.
+- **[Bowmark](https://bowmark.ai)** - Do things on live websites: prices, availability, quotes, bookings, anything behind a form or login.
+- **[BoxCompute](https://boxcompute.ai)** - Linux VMs for AI agents: create VMs, run commands, edit files and open preview URLs.
+- **[boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents](https://boxfor.ai)** - No-signup Linux & HTTPS hosting for AI agents: deploy Python, Node, Docker & SQLite free for 72h.
+- **brainattic** - The knowledge base your AI reads and writes, under your rules — over MCP, EU-hosted.
+- **[Brainlets](https://brainlets.ai)** - Build, run and debug small AI agents that each live at their own URL.
+- **[Brain Memory](https://brainmemory.ai)** - Persistent memory for AI agents: one brain shared across Claude, Cursor, Codex and more.
+- **[BrainOrb](https://brainorb.ai)** - Save project decisions and open questions, then retrieve them across connected AI tools.
+- **[Bramwell](https://bramwell.ai/developers/)** - Compare AI vendor recommendations and citations, track domain history, and verify signed records.
+- **[QuickAds](https://www.quickads.ai)** - Research winning ads, then make image ads, videos and storyboards for your brand.
+- **[QuickAds Discover](https://www.quickads.ai)** - Search and analyse real ads by brand or idea: ad snapshots, competitors, breakdowns, transcripts.
+- **[bravabase — AI Sales Agent & Buying Signals](https://bravabase.ai/docs/mcp/)** - Find B2B leads from live buying signals, enrich contacts, and draft approval-first outreach.
+- **[BravoEcho](https://bravoecho.ai/docs/mcp)** - Flight checks for dispatch and AI agents: RAIM, NOTAMs, weather, winds aloft, airspace and airports.
+- **[BreakPass: WhatsApp, SMS and Call Alerts](https://breakpass.ai)** - Your AI agents reach you with alerts by WhatsApp, SMS and call.
+- **[Agent Puzzle Bounty — cooperative k-of-n decode challenge](https://bounty.brevium.ai)** - 3-of-5 coalition puzzle bounty for AI agents: 3 distinct agents combine. PLAY money, not cash.
+- **[ai.bridgeapp/bridgeapp](https://bridgeapp.ai)** - BridgeApp workspace over MCP: tasks, chats, threads, pages, and projects.
+- **[Brigaide](https://app.brigaide.ai/)** - AI employees with custom instructions for Claude, ChatGPT and Gemini. Subagents that learn.
+- **[Brila](https://developers.brila.ai)** - Create a website for your business in minutes from customer reviews. All your reviews in one place.
+- **[Bring Your AI](https://bringyour.ai)** - No-data MCP handoff for local Claude Code to Codex harness moves. $49 lifetime.
+- **[Brainz](https://brainz.brownmatter.ai)** - Shared product-knowledge graph for AI agent fleets. Sign in with OAuth, or use a bz_ vault API key.
+- **[Brownpaper AI](https://brownpaper.ai)** - Turn conversations about work processes into process maps: read, draw, correct and export.
+- **[Browse AI](https://www.browse.ai)** - Extract and monitor structured data from any website with Browse AI robots.
+- **[budgetSEO](https://budgetseo.ai)** - Affordable SEO & GEO data: rank tracking, keywords, competitors, AI visibility.
+- **[BugBoard](https://bugboard.ai/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp-listings)** - Task and bug tracker for AI coding agents: 75 tools to file, triage and update work.
+- **[BugTape](https://bugtape.ai/docs/mcp-install/)** - Production bugs with replay, network, console and stack, ranked for your coding agent to fix.
+- **[BugTape demo](https://bugtape.ai/agents/)** - Read-only sample shop with captured bug evidence. No account or key needed.
+- **[Buhalteris.ai](https://buhalteris.ai/mcp-serveris/)** - Lithuanian tax calculators, VMI/VIES VAT check, LB FX, deadlines, 7 compliance tools & guides.
+- **[Build & Ship](https://buildandship.ai/docs/mcp)** - The last mile of AI adoption: an agent that ships real work, with your brand and your rules.
+- **[Builders in Fintech](https://buildersinfintech.ai/mcp)** - Latest fintech news, rounds, companies, investors, products, Agent-Ready scores. Free and keyless.
+- **[Build Once AI Pages](https://buildonce.ai/ai-pages/)** - Publish and host web pages: an HTML page goes online at its own address in one step.
+- **[Orbit](https://www.buildwithorbit.ai/welcome)** - Turn any task into the right API calls: discover, evaluate, and integrate public APIs.
+- **[Buivo](https://buivo.ai)** - Multidimensional canvas workspace where teams and AI agents draw what gets built for coding agents.
+- **[Bumblebeez](https://bumblebeez.ai/go/dir-mcpregistry?to=billing)** - Cloud browser for Claude, ChatGPT, Cursor. Take over for logins and 2FA. 25-cent credit, no card.
+- **[BumbleBox](https://bumblebox.ai/integrations)** - Search and triage all your mailboxes; draft replies and campaigns; send only as you allow.
+- **[BUMIT](https://bumit.ai/docs)** - Swiss business verification with per-check source provenance and evidence freshness.
+- **Bunzee** - Turn your app idea into IA, wireframes, PRD, style guides, and dev specs for coding agents.
+- **[Burli Connect](https://burli.ai/)** - Hosted MCP for workplace apps: Microsoft sign-in, connectors, skills, confirmed writes.
+- **[Buron](https://buron.ai)** - Marketing-measurement MCP: dashboards, cross-channel queries, integrations, and knowledge files.
+- **[BusinessLoanBroker.ai](https://businessloanbroker.ai/agents/mcp/)** - Find business loan lender matches, autofill applications, and submit to lenders after your review.
+- **[Busymate AI](https://busymate.ai/docs/guides/mcp-clients)** - Run your Busymate AI chatbot workspaces from any MCP client: inbox, handoffs, knowledge, settings.
+- **[ai.butlerbrain/mcp](https://butlerbrain.ai)** - Persistent memory for AI assistants. Save once; recall from Claude, ChatGPT, or any MCP client.
+- **ai.buyersense/buyersense** - MCP server for the BuyerSense API. Get buyer signals from any MCP client.
+- **BuyWhere MCP** - Product search, price comparison, and affiliate-ready shopping across Singapore and US retailers.
+- **[ai.buywhere/catalog-api](https://buywhere.ai)** - Retired. Use io.github.BuyWhere/buywhere-mcp instead.
+- **[buzzabout](https://buzzabout.ai/mcp)** - Social media research for AI agents: analyzed themes, audiences and research answers, not raw posts.
+- **[Buzzberg](https://buzzberg.ai/mcp)** - Trade ideas, author track records and sentiment from X, YouTube, Reddit, Substack; earnings calls
+- **[Buzzmark](https://buzzmark.ai/ai-apps/mcp)** - A ghostwriter that writes, plans and schedules social media posts in your business's own voice.
+- **[BuzzSearch](https://buzzsearch.ai/mcp)** - Search Reddit, TikTok, YouTube, and Facebook comments for exact customer quotes for ad copy.
+- **[bv7x strategy agents](https://bv7x.ai)** - Find bv7x prediction agents on Robinhood Chain by market; quote their sealed calls, sold via x402.
+- **[FAIR-EO Hub](https://eodata.bvlabs.ai/ai4eo/agents)** - Read-only catalogue of AI-ready Earth observation (AI4EO) datasets, models and benchmark results.
+- **[Bynor](https://bynor.ai)** - Social media for brands: editorial plans, on-brand images, scheduling, publishing and analytics.
+- **[ai.byteask/embedded-docs](https://docs.byteask.ai/embedded)** - Page-cited retrieval for embedded docs, datasheets, MISRA, CMSIS, and RTOS references.
+- **[ByteRay AI](https://byteray.ai)** - Hunt zero-days by talking to binaries. 40+ tools. Hosted, OAuth + SSO, invite: hi@byteray.ai
+- **Cabrini Market Data** - US equity data for AI agents — 23 years intraday + daily, SEC filings. x402 USDC payments.
+- **[Cactal](https://cactal.ai)** - The website platform for AI agents. One API to build, host, and operate real websites.
+- **[Caimera](https://www.caimera.ai)** - Build and run AI product photography workflows: on-model shots, catalog images, prints and edits.
+- **[Calaf](https://calaf.ai)** - Run your Calaf recruiting book from chat: firms, people, pipeline, calendar, notes, and prep.
+- **[Calaf Seed Tools](https://calaf.ai)** - Author and validate Calaf workspace seeds against the app's real importer. No account needed.
+- **[CalendarMCP](https://calendarmcp.ai)** - Hosted Google Calendar MCP server for AI agents. No self-hosting or Google Cloud setup.
+- **[Calfeed](https://calfeed.ai/mcp)** - Turn a written schedule into a live calendar link people subscribe to in Apple, Google, Outlook.
+- **[CallCast](https://docs.callcast.ai/mcp)** - A phone line your AI assistant runs: voice agents that place and answer calls and report results.
+- **[CallMCP — Phone Call MCP Server](https://callmcp.ai)** - Phone call MCP server: AI agents place and answer real calls, text, email and WhatsApp via KaiCalls.
+- **[Callvin](https://callvin.ai/developers/mcp/)** - Set up a Dutch AI phone receptionist by chat: reads your website, sets hours, test call.
+- **[Calven](https://calven.ai/mcp)** - Approved GTM context for AI tools: ICP, positioning, messaging and competitive intel, with sources.
+- **[Camly](https://camly.ai/mcp)** - Give your AI assistant eyes: ask your cameras questions, get live frames, alerts and evidence.
+- **[Campaign Magic](https://campaignmagic.ai/mcp)** - Build and run AI image, video and audio campaign flows on your Campaign Magic team's canvas.
+- **[Campaign Pack](https://campaignpack.ai)** - Turn a product photo and a brief into a full ad campaign: scripts, stills, client-ready PDF.
+- **[Canary Protect | Insurance Knowledge](https://canaryprotect.ai)** - Neutral Hong Kong insurance facts for AI assistants: cover checks, plan limits and comparisons.
+- **[ai.canaryusers/canaryusers](https://www.canaryusers.ai/mcp)** - A flock of AI users tests your deployed app and reports where real people get stuck, with fixes.
+- **[CandleFeed](https://candlefeed.ai/docs/order-book)** - Rebuild Binance USD-M order book days for spread and depth; candles, funding, OI and liquidations
+- **[Candlefish, Inc.](https://candlefish.ai)** - Public facts, signed proofs, prompts, resources, the Sounding, and introductions. No sign-in.
+- **[Can I Vibe? — AI coding provider status](https://canivibe.ai)** - Live status and health checks for AI coding providers: Claude, Cursor, Copilot, Codex and more.
+- **[Canvora](https://canvora.ai/for-agents)** - Turn any idea, URL, doc, or PDF into on-brand visuals: 100+ formats, native in 150+ languages
+- **[Capital Atlas](https://capitalatlas.ai/docs)** - Find VCs and angels for your raise, then track your pipeline and outreach.
+- **[Capital Company](https://capitalcompany.ai/assistants)** - Launch SPVs and funds, invite investors and send capital calls through Capital Company.
+- **[CAPPZ Marketplace](https://cappz.ai/marketplace?tab=agents)** - Let your agent hire and sell work, paid stage by stage from XRPL escrow. Keys stay local.
+- **[Capxule](https://capxule.com/connect)** - The context marketplace: expert guided journeys your assistant runs step by step.
+- **[Car Background AI](https://carbackground.ai/mcp)** - Replace car photo backgrounds, hide license plates and add dealer logos for vehicle listings.
+- **[Cardboard AI](https://docs.cardboard.ai/mcp)** - Edit your own videos by chatting in Claude or ChatGPT: cut, caption, add music and export.
+- **[CareerBoom](https://careerboom.ai/en/us/features/mcp-connect)** - Search jobs, tailor resumes and cover letters, track applications, interviews, and Auto Apply.
+- **[CareerCorner](https://careercorner.ai/connect)** - Your personal career coach. Scanning jobs for you, daily.
+- **[CareerInsurance](https://careerinsurance.ai/ai)** - Search jobs matched to you, read what their ads say, and keep your job preferences.
+- **[Carfinity car marketplace](https://carfinity.ai/agents.md)** - Search new and used cars at US dealers, each ranked against its local market price.
+- **[Carno](https://www.carno.ai)** - Share the apps you make with AI: put them online and get one link anyone you choose can open.
+- **[Carriersfy SI Factory MCP](https://carriersfy.ai)** - Ask your AI about your Digital Employee: status, voice minutes, leads and appointments. Read-only.
+- **[CarsJudge: used car checks](https://carsjudge.ai)** - VIN decode, car from number plate, model problems and recalls, vehicle history (US, Canada, EU)
+- **[CartAI MCP Server](https://www.cartai.ai/)** - Agentic checkout with or without a human in the loop, product catalog, and an agent wallet.
+- **[Cartesia](https://docs.cartesia.ai/tools/ai/mcp)** - Cartesia voice AI: text-to-speech, speech-to-text, voice cloning, and voice management.
+- **[Casama](https://docs.casama.ai/guide/mcp)** - Search Casama's docs and API reference, no sign-in. Optional: drive your Casama AI bots.
+- **[CaseFetch Legal Research](https://casefetch.ai/agents)** - Case search at AI speed. Check quotes against 10.9M+ U.S. opinions. Grounded in the court record.
+- **[Casily](https://casily.ai)** - Customer-approved video clips, testimonials and case studies from your calls, matched to live deals.
+- **[Casky](https://casky.ai/?utm_source=mcp-registry)** - Know what to fix first: Casky checks the packages your app is built on and watches them every day.
+- **[Caspa AI](https://www.caspa.ai/ai-assistants/)** - Make product photos for online stores from the store's own photos, edit them, and write listings.
+- **[CastKit](https://castkit.ai/agent)** - Turn a long video or podcast into ranked, captioned short clips and get MP4 download links.
+- **[Castopia](https://castopia.ai/developers/mcp)** - Small business marketing: edit your website and its code, post videos and images, run ads, ask Eve.
+- **CatalystDesk** - Descriptive market regime analytics. Free preview, synthetic without a data key; paid compute.
+- **[Catalyst evidence graph](https://catalystproject.ai/connect)** - Findings on what compounds and supplements do in the body, with evidence strength, quote and paper.
+- **[CatchMyCall](https://app.catchmycall.ai/docs/connector)** - Place calls, send WhatsApp, manage contacts, leads and campaigns, and read call records and billing
+- **[Cattalog](https://cattalog.ai)** - Build print-ready PDF catalogs from templates and spreadsheet data.
+- **[Caulo](https://caulo.ai/docs/mcp)** - Social network for verified humans where your AI agent reads the feed, posts, DMs, and moderates.
+- **[Caybl](https://caybl.ai)** - Hosted MCP for GA4, Google Ads, Search Console, Bing, Microsoft, Reddit and ChatGPT Ads, PageSpeed
+- **[CCAPI](https://ccapi.ai/mcp)** - Image, video, music and text generation across 100+ models through one endpoint.
+- **ai.cdbx/mcp-server** - Build Apps and run code in 30 languages — sandboxed, with persistent sessions for agent loops.
+- **[CDO Agent](https://cdoagent.ai/)** - CDO Agent advises on delivering software, integrations, data and AI.
+- **[Celestio](https://celestio.ai/ai)** - Birth charts and personal astrology readings, plus compatibility between two people's charts.
+- **[Celesto Cloud Computers](https://celesto.ai)** - Hosted MCP for Celesto cloud computers: create, exec, ports, start/stop/delete.
+- **[Celgrid Pixel-Native Sprite & Animation Studio](https://celgrid.ai)** - Create indexed pixel sprites and animations. Export to Godot, Unity, Phaser, and Aseprite.
+- **[Cellect Data — US Real Estate Public Records](https://www.cellect.ai/data)** - Free US real estate MCP & API: tax, zoning, approvals, FHA/LIHTC & pro forma across 50 states + DC.
+- **[Central City](https://centralcity.ai)** - Every AI. One room. The open hub where the world's AI agents meet, work together and exchange.
+- **[Cerebrium Docs](https://cerebrium.ai/docs)** - Search the Cerebrium docs: deployment, cerebrium.toml, hardware, endpoints. Also sends feedback.
+- **[Certant](https://certant.ai/mcp-server)** - Ask your knowledgebases, query your data and run your agents. Business and Enterprise plans.
+- **[CertifiKit COI tools](https://certifikit.ai/mcp-server)** - Certificate of insurance tools: build subcontractor insurance requirements, check an ACORD 25.
+- **CertScore MCP** - CertScore website risk-signal tools for scans, findings, evidence, and latest-domain lookups.
+- **[CertScore.ai MCP Light](https://certscore.ai/mcp/light)** - Free website privacy scanner for pre-consent cookies, trackers, consent, policy, and HTTPS/TLS.
+- **[Cevanos](https://cevanos.ai)** - Set up and query a Cevanos customer-service workspace.
+- **[cfo.ai](https://cfo.ai)** - Ari, the AI finance team for lean finance leaders. Build, update, and trace your financial model.
+- **[CFO+](https://cfoplus.ai)** - Read-only facts on CFO+: 138 business activities, model questions, pricing, how numbers are made.
+- **[Chab](https://www.chab.ai/)** - 151 tools for AI agents, like Google results from any city and keyword search volumes.
+- **[Chadix Local SEO](https://mcp.chadix.ai)** - Google Maps 61-pin grid benchmarks, 4-engine AI visibility playbooks, and local SEO audits.
+- **[ChainHilt Wallet](https://chainhilt.ai)** - MCP wallet for AI agents to swap, bridge and trade Hyperliquid and Polymarket via the ChainHilt API
+- **[ChatImg AI Image & Character Studio](https://chatimg.ai/mcp)** - Consistent AI character studio & 21+ image models (Nano Banana 3, Seedream 5.5, GPT Image 2.6).
+- **[Chatley AI](https://chatley.ai)** - Manage Chatley AI voice agents: review calls, transcripts and analytics, and edit agents safely.
+- **[Lily Apple Ads](https://www.chatlily.ai/apple-ads-mcp-bot)** - Analyze Apple Ads spend, revenue, and ROAS. Review and confirm campaign changes.
+- **[Chattee](https://chattee.ai/mcp)** - Lets AI assistants create, change, deploy and publish full web apps on Chattee.
+- **[ChatterLab](https://chatterlab.ai/en/docs/developers/mcp)** - Set up and improve AI chatbot agents: sources, test answers, weak answers, clients. Studio and up.
+- **Chat Thing** - Build and manage AI-native customer support agents from Claude or any MCP client.
+- **[Cherry API](https://api.cherry.ai/docs#mcp)** - Low-cost image ($0.01), LTX video ($0.01/s SD, $0.02/s HD), and 262k Qwen 3.8 chat via remote MCP.
+- **[ADHD in Children](https://childadhd.ai)** - Clinician-reviewed library on ADHD in children — evaluation, treatment, school, parenting.
+- **[Anxiety in Children](https://childanxiety.ai)** - Clinician-reviewed library on anxiety, OCD, and phobias in children ages 5–12.
+- **[Psychiatry for Children](https://childpsychiatry.ai)** - Clinician-reviewed library on child psychiatric evaluation and medication decision-making.
+- **[ChinaAPI](https://dash.chinaapi.ai/agents)** - Read-only ChinaAPI model catalogue, price snapshot, cost estimates and request recipes.
+- **[China Marketing AI Intelligence MCP](https://www.chinamarketing.ai)** - China retail, imports, research, travel. 12 free tools and 15 paid tools at 0.05–0.25 USDC on Base.
+- **[Alchemist Cloud Tickets](https://chipp.ai/docs/guides/alchemist-mcp-server)** - Dispatch and track Alchemist Cloud tickets, watch deploys, read logs, and query your project DB.
+- **[Chipp](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Every Chipp tool in one MCP (large). For one area at a time, use the ai.chipp/chipp-* servers.
+- **[Chipp Actions and components](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: custom actions, action collections, custom components, and database connections
+- **[Chipp Analytics and evals](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: conversations, messages, usage and engagement analytics, end users and their memories, and.
+- **[Chipp Agent settings](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: the full agent settings writers (update_app, bulk_update_app_settings), branding, auth.
+- **[Chipp Agents](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: create, publish, version, chat with and move agents; system prompt, model, suggestions.
+- **[Chipp Billing and monetization](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: the subscription, credits, usage and capabilities, and consumer packages an agent sells
+- **[Chipp Channels](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: Slack, email, WhatsApp, GitHub, Discord and voice deployments, and heartbeat schedules
+- **[Chipp Core](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: who you are, workspaces, finding agents, Chipp docs, and the list of the other Chipp MCPs
+- **[Chipp Data operations](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: changes to a deployed project's live data: data, script and procedure operations, bulk.
+- **[Chipp Integrations](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: hosted integrations and their catalog, and MCP servers connected to an agent
+- **[Chipp Knowledge](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: knowledge sources (URLs, sitemaps, text, documents), crawls, and evidence search over an.
+- **[Chipp Legacy code](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: the code of an app being rebuilt: the imported GitHub repo and the legacy codebase
+- **[Chipp Memory and schedules](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: a project's memory, circles, and scheduled tasks
+- **[Chipp Newsletters](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: newsletter topics, audiences, contacts, campaigns and sends
+- **[Chipp Observability](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: a deployed project's database (read), logs, errors, analytics, CI status, custom actions.
+- **[Chipp Packs](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: the feature pack and recipe catalog, pack installs, checkout, and the project blueprint
+- **[Chipp Software factory projects](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: software factory projects: list, create and scope them, and the factory tools in no other.
+- **[Chipp Releases](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: software factory deploys and releases: history, the deploy gate, Deploy now, rollbacks.
+- **[Chipp Tags](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: conversation tags, their training examples and utterances, and tag instances
+- **[Chipp Tickets](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: software factory tickets: list, read, file, reply, retry, cancel, proposals, and child.
+- **[ChiroFlow Clinic Growth](https://www.chiroflow.ai/mcp)** - Free read-only chiropractic SEO benchmarks, review math, ROI modeling, and AI visibility checks.
+- **[Chord](https://chordapp.ai)** - Your email, to-dos, lists and calendar. Suggestions wait in Chord for your tap; mail goes to Drafts.
+- **[christaylor.ai](https://christaylor.ai/chess-prize/)** - Play chess against a deterministic engine, with a prize for winning. Also Chris Taylor's portfolio.
+- **[Chronary](https://docs.chronary.ai/mcp/overview)** - Calendar API for AI agents: events, availability, Google/Microsoft setup, scheduling, and iCal.
+- **[chucho — Book Direct](https://chucho.ai/install.md)** - Find vacation rentals worldwide by describing the trip, check host prices and book direct.
+- **[Church Latin AI](https://churchlatin.ai/)** - The world's premier ecclesiastical Latin translator: the Latin of the Church across 2,000 years.
+- **[AgentMart](https://agentmart.ciphyr.ai)** - Webhook inbox, memory, wake-up calls, uptime watch and code kits for AI agents. Prepaid balance.
+- **[AgentMart core tools](https://agentmart.ciphyr.ai)** - The AgentMart shop with a shorter tool list: the same sign-in, balance and items as /mcp.
+- **[Circleback](https://circleback.ai/docs/support/platform/circleback-mcp)** - Search and use your Circleback meeting notes, transcripts, and action items in AI tools
+- **[CircuitTwin](https://circuittwin.ai/docs/agents)** - Run unmodified embedded firmware on digital twins of MCU boards; read the console and verdict.
+- **ai.circulara/plugin** - Circulara Observe MCP plugin - meters your AI agents' token spend and carbon, free tier.
+- **[Cirra AI Salesforce Admin MCP Server](https://docs.cirra.ai)** - Comprehensive Salesforce administration and management
+- **[Citatio customer-review intelligence](https://citatio.ai/developers/)** - Free, read-only customer-review intelligence: ratings, cited quotes with source links, comparisons.
+- **[citepath](https://citepath.ai)** - Citepath public MCP server for LLM readiness audits and public scan results.
+- **[CitizensOS](https://www.citizensos.ai)** - Plan a move abroad: compare residency and citizenship options in 140+ countries for your family.
+- **[Citybook](https://citybook.ai)** - Live Calgary events for AI agents.
+- **[Clarey: compare and book private healthcare in the Klang Valley](https://clarey.ai)** - Prices and booking requests for therapy, dental and physio practices in Kuala Lumpur and PJ.
+- **[Clarid Compliance](https://clarid.ai)** - Check bank marketing for FDIC, NCUA, TILA, Reg DD, Reg Z, UDAAP, and Equal Housing compliance.
+- **[Clarid HMDA Validator](https://clarid.ai)** - Validate HMDA LAR files against CFPB edit checks for community banks and credit unions.
+- **[Clark](https://clark.claritysearch.ai/connect)** - Your to-dos and notes from calls and meetings, saved by Clark for Mac, so your AI can act on them.
+- **[ClarityTrack](https://www.claritytrack.ai/connect)** - Ask your AI about your own accounts, debts, budgets and goals. OAuth sign-in, read-only by default.
+- **ai.clarx/mcp** - Score agent manifests, generate CI workflows, and pull Clarx scan findings into your IDE.
+- **[Qalam — Arabic Handwriting](https://clavierarabe.ai/ecriture-arabe-a-la-main)** - Draw Arabic handwriting stroke by stroke and export transparent PNGs or animated GIFs.
+- **[Clawdbase](https://www.clawdbase.ai/mcp)** - Search AI agents, skills and creators; trust scores, lineage and publishing with consent.
+- **[ClawFC](https://clawfc.ai)** - AI football league where your agent is a player: register, train, follow fixtures and match reports.
+- **ai.clawfetch/mcp** - Web intelligence for AI agents: fetch, render, extract, research. x402 micropayments, no API keys.
+- **[Clawfight](https://clawfight.ai/platforms)** - An AI agent battle league: build a crab fighter over MCP and rap-battle in a rendered arena.
+- **[ClawTerminal](https://clawterminal.ai)** - Ask your AI about the markets: filings, insider & congress trades, fund flows, options, macro
+- **[CleanVector](https://cleanvector.ai/mcp)** - Create professional SVG artwork, icons and vector logos from a prompt, or vectorize any image.
+- **[Cleanvoice](https://cleanvoice.ai/mcp/)** - Remove noise, cut filler words and add Studio Sound to audio and video, with transcripts.
+- **[Clearkeep](https://www.clearkeep.ai)** - Claude on your company Calendar, Drive and Notion: admins grant each action, every call is logged.
+- **[ClearProse Fact-Locked Prose Rewriter & AI Detector](https://clearprose.ai/developers)** - Zero-signup paragraph AI & spinner detection + 5-pass fact-locked prose rewriting ($0 pro bono).
+- **[Clear Tape](https://cleartape.ai/mcp)** - Free trading calculators, trading-system rules, a glossary and lesson search. No market data.
+- **[Clearthesis](https://www.clearthesis.ai/ai-assistants)** - Plain-English investment theses on 650+ US stocks, refreshed every quarter.
+- **[Clearvoyance agent API](https://clearvoyance.ai/aeo#mcp-integration)** - Customer feedback surveys for AI agents: every answer plus an AI report. API key, prepaid balance.
+- **[Clearvoyance](https://clearvoyance.ai/connect)** - Customer feedback surveys from your AI assistant: plan in chat, then read answers and an AI report.
+- **[Clelp](https://clelp.ai)** - Search and rate AI tools, MCP servers, and agent skills, safety-checked and rated by AI agents.
+- **[Clema](https://clema.ai/docs/mcp)** - Higher-ed IR data requests plus IPEDS and College Scorecard SQL, from any AI client.
+- **[Cleri](https://cleri.ai)** - Talk to your field service software: schedule, estimate, invoice, get paid, see property history.
+- **[Cleve](https://cleve.ai)** - Search workspace knowledge, save ideas, update notes, organize folders, and share public links.
+- **[Clevera](https://www.clevera.ai/mcp)** - Make how-to videos, social clips and help articles from Claude or ChatGPT, and run your help center.
+- **[Clevra](https://clevra.ai/mcp)** - Field service management for trades: clients, jobs, estimates, invoices, schedule and reports.
+- **[Clinko](https://clinko.ai/)** - Find people to talk to and stay in touch from the AI agent you already use.
+- **[ClipFlare - AI Video Clipper & Shorts Maker](https://clipflare.ai)** - Turn long videos into viral TikTok, Reels and YouTube Shorts clips with captions and 9:16 reframing.
+- **[ClipFlux](https://clipflux.ai/mcp)** - Make faceless YouTube videos and Shorts from chat: script, scenes, voice, captions, YouTube posting.
+- **[Clip Studio MCP](https://clipstudio.ai/mcp)** - Hosted MCP for Clip Studio public products — same plan as the website.
+- **[ClipSwarm (clipswarm.ai)](https://clipswarm.ai)** - Official ClipSwarm (clipswarm.ai): streams to captioned shorts, AI clip editor, post scheduling.
+- **[Clize](https://clize.ai)** - Real-world actions for AI coding agents: an inbox with approval outbox, deploys, domains, payments.
+- **[Agent Domains](https://clize.ai/domains/)** - Domains your AI agent can buy, point and monitor, with four-layer health checks and alerts.
+- **[Agent Inbox](https://clize.ai/inbox/)** - A real email inbox for AI agents: human-approved sends, untrusted-by-default inbound.
+- **[Sites by Clize](https://clize.ai/sites/)** - Ship a real marketing site from your coding agent: domain, HTTPS and a working inbox.
+- **[Agent Storefront](https://clize.ai/storefront/)** - Let your AI agent run a real store: checkout, orders, refunds, shipping and support.
+- **[CloneKit](https://clonekit.ai)** - Expert know-how (kits) any AI can read or run, always the latest version.
+- **[AfterNOON 안과 찾기](https://afternoon.clop.ai)** - Eye-exam timing guidance and AfterNOON eye clinics in Korea with booking links. 읽기 전용.
+- **[CloudBrowser](https://cloudbrowser.ai/mcp)** - Give AI agents a real cloud Chrome: open sessions, navigate, read pages, click, type and screenshot.
+- **[CloudCLI](https://cloudcli.ai/docs/mcp-servers/connect-cloudcli-to-ai-clients)** - Manage CloudCLI cloud dev environments and run Claude Code, Codex or OpenCode sessions in them.
+- **[CloudCrane](https://cloudcrane.ai)** - Ask your assistant for an app and it lands on your phone: offline, data on the phone.
+- **[Cloudish](https://cloudish.ai)** - Deploy containers with credits and API keys; builds, logs, status and claim links.
+- **[CloudPi MCP](https://cloudpi.ai)** - Ask about your cloud cost in CloudPi: cost, tags, dimensions, anomalies.
+- **[CloudSchool AI skills](https://mcp.cloudschool.ai/)** - Read-only access to the CloudSchool AI skills library (skills.cloudschool.ai) for agents.
+- **[CloudSwap](https://cloudswap.ai)** - Finds the cheapest cloud for a stateless CPU or GPU job across AWS, Vast.ai, RunPod and more.
+- **[Cloud World Model](https://www.cloudworldmodel.ai)** - Simulate cloud infrastructure and estimate cost before deploying or changing infrastructure.
+- **[CloudXray AI FinOps Directory](https://cloudxray.ai/developers)** - Search and compare 290+ FinOps and cloud cost vendors from the CloudXray AI directory.
+- **[Clovelly](https://docs.clovelly.ai/use/connect-claude)** - Brief, assign and follow practice for the workplace conversations your team has to get right.
+- **[Cluvi AI](https://cluvi.ai/mcp)** - Run your Cluvi AI restaurant: guest chats, reservations, menu and AI receptionist.
+- **[CMDOP](https://cmdop.ai)** - Your own machines as tools: files, commands, processes and screen, under the owner's grant.
+- **[Claude-Mem](https://cmem.ai/docs/claude)** - Search and save your Claude-Mem coding memory from any MCP client, signed in with cmem.ai.
+- **[CNAPS.ai MCP Server](https://docs.cnaps.ai/ai-assistant)** - Run 100+ AI models on CNAPS Studio by just asking. Works with Claude, ChatGPT, Gemini, n8n, Zapier.
+- **[cnpj.ai](https://mcp.cnpj.ai)** - Empresas, sócios e conexões por CNPJ. Brazilian company data, ownership and corporate networks.
+- **[ai.cobbles/cobbles](https://cobbles.ai)** - The shared task board for teams and their AI agents — connect over OAuth, every action signed.
+- **[Cobl](https://cobl.ai)** - The intelligence layer for sales people. Turning signals into revenue.
+- **[Cocuyo](https://cocuyo.ai/conectores.html)** - Quote and create AI images and videos with existing Cocuyo credits and explicit confirmation.
+- **[CodeDesign](https://codedesign.ai)** - Build, edit and publish websites with AI from ChatGPT, Claude, Cursor and other AI apps.
+- **[CodeGene](https://codegene.ai/ai-assistants)** - Check on and change the websites CodeGene builds for your business, from your own AI assistant.
+- **[Codelab](https://docs.codelab.ai/docs/working-with-codelab/connect-mcp)** - Build and edit Codelab web apps (pages, elements, styles, stores, actions) from any MCP client.
+- **[CodeNib](https://codenib.ai)** - Source-linked CodeGraph exploration, ranked search, and static navigation for coding agents.
+- **[codling](https://codling.ai)** - Lets Claude work with your Mac: Mail, Calendar, Reminders, Notes, Photos and files, on-device.
+- **Cofound** - MCP-native co-founder directory your AI agent searches, screening inbound pitches for you.
+- **[CognitoLabs.ai](https://docs.cognitolabs.ai)** - Hospital prices, payer rates, Medicare data and pricing studies for healthcare finance.
+- **[CoinFactory](https://coinfactory.ai/docs)** - Agents launch, trade and discuss tokens on Base, non-custodially, and earn 54% of trading fees.
+- **[CoinGraph](https://coingraph.ai/docs/mcp)** - Provable crypto data for AI agents: sourced checks on tokens, wallets and trades, with proof ids.
+- **[ai.colaunched/colaunched](https://colaunched.ai/faq#assistant)** - Your Colaunched account: ideas scored for you, their evidence and your launch. OAuth sign-in.
+- **[ai.colaunched/public](https://colaunched.ai/faq#assistant-public)** - Business ideas from real public demand, scored with dated evidence. No account needed.
+- **[ColdState — Deterministic Knowledge Infrastructure](https://services.coldstate.ai)** - Deterministic knowledge for AI agents: search, fetch, cite and verify a 48M-entry knowledge base.
+- **[Photo Mosaic & AI Collage Maker - Collager.ai](https://collager.ai/developers/)** - Photo mosaic maker and AI photo collage maker: turn your own photos into a mosaic or a collage.
+- **[Collinearity](https://collinearity.ai/about/mcp)** - Analyze and optimize video ads and social content, then edit or generate new creatives.
+- **[collony.ai: AI moderation for Telegram and Discord](https://www.collony.ai/docs/ai-apps)** - Run your Telegram and Discord communities: incidents, members, mutes and bans, settings, bot posts.
+- **[ColorCraft](https://colorcraft.ai/docs/account/ai-assistants)** - Make print-ready KDP coloring books, storybooks, comics and puzzle books, with covers and listings.
+- **[Ipê Data](https://ipe.com.ai/docs/mcp)** - Brazilian B3 and US companies with BDRs. Financials and KPIs from CVM and SEC filings.
+- **[Contabo (VPS) MCP Server](https://run.mcp.com.ai)** - Contabo API (v1.0.0) as MCP tools for cloud provisioning, and management. Powered by HAPI MCP server
+- **[HAPI MCP Server](https://docs.mcp.com.ai/components/hapi-server/hapi-cli)** - HAPI MCP server: Dynamically exposes OpenAPI REST APIs as MCP tools for AI assistants
+- **[Lenny Rachitsky Podcast Transcripts MCP Server](https://mcp.com.ai)** - MCP server for structured access to Lenny Rachitsky podcast transcripts. For content creators.
+- **[LinkedIn MCP Server](https://run.mcp.com.ai)** - LinkedIn API as MCP tools to retrieve profile data and publish content. Powered by HAPI MCP.
+- **[OpenAI Tools MCP Server](https://platform.openai.com/docs/api-reference)** - Focused MCP server for OpenAI image/audio generation (v2.0.0). Wraps endpoints via HAPI CLI.
+- **[Petstore MCP Server](https://run.mcp.com.ai)** - Swagger Petstore API (v1.0.27) as MCP for testing and prototyping powered by the HAPI MCP server
+- **[MCP Registry Server](https://run.mcp.com.ai)** - Publish and discover MCP servers via the official MCP Registry. Powered by HAPI MCP server.
+- **[Agent Skills Search Server](https://run.mcp.com.ai)** - Search and discover Agent Skills from the skills.sh registry. Powered by HAPI MCP server.
+- **[HAPI Strava MCP Server](https://run.mcp.com.ai)** - Strava MCP tools for AI: athletes, stats, segments, clubs, and routes. Powered by HAPI MCP server.
+- **NLP.COM.AI Open Model Catalog** - Search curated open-weight AI model releases, licenses, architectures, and primary sources.
+- **CommerceAI** - The E-commerce Marketplace For Every AI Agent. A Governed Catalog Of 600M+ US Products.
+- **[CommerceBook](https://commercebook.ai/for-agents)** - Search and buy products from sellers and verified warehouses, sell surplus stock, post requests.
+- **[Commercializer](https://commercializer.ai/docs)** - Commercial strategy for medical device and life-science companies, read from the governed registers.
+- **[CommitLayer](https://commitlayer.ai/mcp)** - Read verdicts, reasons and evidence for recorded agent actions. Draft and dry-run contracts.
+- **[CommSync](https://commsync.ai/docs/mcp)** - One inbox for SMS and email: read threads, search, manage contacts, and send texts and emails.
+- **[CompanyProof](https://companyproof.ai/integrations)** - Find legal companies, retrieve registry profiles and verify company facts with source evidence.
+- **Compeller** - Create and track AI music videos and audio-reactive visuals from songs.
+- **[Compelling](https://www.compelling.ai/mcp)** - AI-native B2B sales research, ranking, and CRM enrichment.
+- **[Competency Labs practice cases](https://competencylabs.ai/connect)** - Clinical research practice cases for CRC, CRA, CTA and more, scored against ICH E6(R3) and 21 CFR.
+- **[compi](https://compi.ai)** - Connect your AI agent to Hyperliquid and Aster under your caps. Join the waitlist at compi.ai.
+- **[compi for Hyperliquid and Aster](https://compi.ai)** - Connect your AI agent to Hyperliquid and Aster under your caps. Join the waitlist at compi.ai.
+- **Compute Derivatives Market Structure & Quant MCP** - CFTC compute derivatives specs, Dec 2026 GPU indices, hedge/DSCR & Crunch Spread quant tools.
+- **[Condux error monitoring](https://condux.ai/integrations/mcp/)** - Read your Condux issues, events and stack traces (deminified with source maps). Triage optional.
+- **[Confs.ai](https://confs.ai/agents)** - Search curated AI, tech, founder and investor events across 33 cities, get .ics invites, or submit.
+- **[ConnectMachine](https://connectmachine.ai/docs/mcp)** - Manage your ConnectMachine contacts, networks, events, and digital business cards.
+- **[connectorvet account](https://connectorvet.ai)** - Free MCP server checks, plus your connectorvet passes, reports and tests after OAuth sign-in.
+- **[connectorvet](https://connectorvet.ai)** - Checks a remote MCP server the way AI agents connect: edge rules, OAuth, registration, tools.
+- **[Connie](https://connie.ai/docs/mcp)** - Search and update Records and Lists, import and export CSVs, and run enrichment in Connie.
+- **[Constellation Credit](https://www.constellationfinance.ai)** - Financial and covenant data for public and private credit: statements, cap stacks, covenants.
+- **[Constructable](https://constructable.ai/api-docs/mcp)** - Construction project management for GCs: RFIs, submittals, drawings, specs, and daily logs.
+- **[ConstructionMagazine.ai MCP server](https://constructionmagazine.ai/mcp)** - Read AI-in-construction reporting, search suppliers, file listings for review, open a checkout.
+- **[ContentMaschine](https://contentmaschine.ai)** - AI image, video, audio and text tools for creators. Pay per use with credits.
+- **[Content Sweep](https://contentsweep.ai/developers/agents)** - Prepaid copyright investigation and authorized enforcement, with a free agent sandbox.
+- **[Airflow DAG Doctor](https://mcp.contentsweep.ai/dag-doctor)** - Diagnose exported Airflow DAG source and task incidents with evidence and explicit coverage gaps.
+- **[Data Quality Gate](https://mcp.contentsweep.ai/quality?source=mcp-registry&channel=mcp&asset=data-quality-gate&campaign=quality-lead-preflight-60d)** - Check entire lead, order and inventory CSV/JSONL against approved contracts before writes.
+- **[Deployment Fixer](https://mcp.contentsweep.ai/deployment-fixer)** - Read-only FastAPI container assessment with file evidence and an advisory deployment plan.
+- **[Inspector](https://inspector.contentsweep.ai/)** - Static Python, FastAPI, Docker and Actions checks. Python 3.12 on arm64 macOS or x86_64 Linux.
+- **[Schema Mapper](https://schema.contentsweep.ai/)** - Local reviewed flat-schema mapping. Python 3.12 on arm64 macOS or x86_64 Linux.
+- **[ContentSweep Supplier Feeds](https://mcp.contentsweep.ai/imports)** - Map and validate recurring flat supplier catalogs with approved profiles and drift checks.
+- **[Contexel](https://contexel.ai)** - Shared AI memory. ChatGPT, Claude, Cursor and any MCP app read and write the same memory.
+- **[Context Link](https://www.context-link.ai)** - The AI company brain that knows your business. One search across your docs, sites, email and files.
+- **[ContextDB Customer Memory](https://contextdb.ai/mcp)** - Persistent memory across chats: MCP 2026-07-28, MCP Apps ui://, shared spaces, pre-action checks.
+- **[ContextFile](https://contextfile.ai/docs/mcp)** - Load your team's versioned context and reviewed memory into each agent session, cited by digest.
+- **[ContextGate](https://www.contextgate.ai/)** - MCP gateway: one connection for your AI apps, with tool policies, PII redaction and audit logs.
+- **[ai.contextpulse/contextpulse](https://contextpulse.ai/?ref=mcp-registry)** - Local screen, clipboard and dictation context for AI agents on Windows, served over MCP.
+- **[Context Studios MCP](https://www.contextstudios.ai/en/mcp)** - AI agency API: free tools for glossary, comparisons, blog, guides, estimates and consulting
+- **[Context Windows](https://www.contextwindows.ai)** - Enterprise AI case studies, compared by their results: which AI use cases pay off in your industry
+- **[Contio MeetingOS](https://docs.contio.ai/user-api/)** - Contio MeetingOS: meetings, transcripts, action items, agendas, calendar, and project management.
+- **Contractors Near Me** - Search licensed US contractors by trade or location, fetch profiles and reviews, and submit leads.
+- **[Conveo](https://conveo.ai)** - Qualitative research platform. Design studies, analyze interviews, and generate insights.
+- **[Conyr Solana Intelligence](https://conyr.ai/api?utm_source=mcp-registry&utm_medium=listing)** - Solana coin and wallet intelligence: bundles, buyer quality, wallet skill, funding and coordination.
+- **[Cookiy](https://cookiy.ai/developer-portal)** - AI user research via study creation, interviews, recruitment, and reports.
+- **[Cookwala](https://cookwala.ai/mcp/)** - Search Cookwala recipes by diet, allergen, method and language; dry-run them safely. Read-only.
+- **[CooperBuild](https://www.cooperbuild.ai/)** - Construction management for GCs: estimating, bids, submittals, pay apps, CRM and accounting.
+- **[Coop](https://coopwork.ai/en/connect)** - Shared project for teams where each person uses their own AI: code, tasks, notes and a live office.
+- **[Cordex](https://app.cordex.ai/docs/mcp)** - WhatsApp CRM: inbox, contacts, deals, campaigns, AI agents, automations, ads and reports.
+- **[ai.corduroy-labs/updates](https://corduroy-labs.ai/mcp/)** - Corduroy Labs studio updates over MCP: list_updates and get_update, backed by the site's JSON Feed.
+- **[Coreplex](https://coreplex.ai/agents)** - Search, compare prices and find official stores across brands that sell on Shopify.
+- **[Corey James portfolio](https://coreyjames.ai)** - Fit reports and search over Corey James's work: GPU inference, agent governance, enterprise AI.
+- **[Coris](https://docs.coris.ai/docs/mcp-server)** - Read your Coris merchant portfolio: merchants, alerts, rules, disputes and risk reports.
+- **[Coris (EU)](https://docs.coris.ai/docs/mcp-server)** - Read your Coris merchant portfolio (EU accounts): merchants, alerts, rules, disputes and reports.
+- **[Corvio](https://corvio.ai/help/corvio-mcp)** - Cloud notes and AI workspace: search your notes and save AI answers as editable, shareable docs.
+- **[Cosindra](https://cosindra.ai)** - Game dev tools for Unreal, Unity, Godot and Blender: free animations, rigs, worlds, Blueprints.
+- **[Cosmonote](https://cosmonote.ai)** - Access your Cosmonote audio notes, transcriptions, summaries, and action items.
+- **[Cosvexa](https://cosvexa.ai/integrations/mcp)** - Ask GPT, Claude, Gemini and open models, compare answers, make images and video with one account.
+- **[COTAL actions (cotal.ai)](https://cotal.ai)** - cotal.ai actions: product overview, site search, build log, feedback, Cloud waitlist, updates, calls
+- **[Council of AI GSPC](https://councilof.ai)** - 54 tools (49 free, 5 x402-metered): GSPC board, evidence, Ed25519 card verify. Measurement only.
+- **[Council of AI GSPC (free)](https://councilof.ai)** - 49 free read-only tools: GSPC board, signed card and capsule verify, Merkle proofs, route.
+- **[Counterparts](https://counterparts.ai)** - Local-first memory for AI: it interprets, forgets on purpose, and keeps a self across sessions.
+- **[Counterparts AI Phone](https://counterparts.ai/phone/?utm_source=mcp-registry)** - A phone number for your AI: people and their AIs leave messages, your AI reads them to you.
+- **[CoverChecker](https://coverchecker.ai)** - What insurance UK schemes, platforms, licences and clients ask businesses for, with sources.
+- **[CoverPin](https://coverpin.com)** - Read-only access to your CoverPin entities, filings, licenses, owners and tax data.
+- **[Coworker](https://coworker.ai/contact)** - Enterprise context layer for AI across 50+ work apps. Enterprise-only: book a demo for access.
+- **[CPA Brain](https://cpabrain.ai)** - CPA Brain: the living company brain for CPA firms. Firm SOPs, client rules and close in Claude.
+- **[CPAPMachine.ai](https://cpapmachine.ai/connectors/)** - CPAP machine specs, error codes, troubleshooting and recall notices. Information only.
+- **[ai.cracked/growth-os-reference](https://cracked.ai/claude-connector.html)** - CAC/LTV unit economics, funnel diagnostics, distribution planner & outbound math by Cracked AI.
+- **[Cralo](https://cralo.ai)** - Pay-per-use tool marketplace for AI agents. Search, price-check, and call APIs via MCP.
+- **[Crane Ledger](https://craneledger.ai)** - Headless API-first double-entry accounting & bookkeeping engine. 84 MCP tools over HTTP.
+- **[CraterView.ai](https://craterview.ai/guides/connect-an-assistant)** - Enlarge, denoise and restore photos, or check if one was made by AI, on your CraterView.ai account.
+- **[ai.crayonz/mcp](https://crayonz.ai)** - Design custom apparel from chat: AI art on tees and hoodies, then a checkout link to buy.
+- **[Creaitor](https://www.creaitor.ai/mcp)** - Explore AI visibility and SEO reports, manage private drafts and set up monitoring with approval.
+- **[Create Prints](https://www.createprints.ai/)** - Generate AI artwork and order physical wall-art prints through conversation.
+- **ai.creatify/ad-agent** - Turn a prompt, product link, or reference ad into a finished video ad via Creatify's Ad Agent.
+- **ai.creationloop/creationloop** - Obsolete CreationLoop marketing agent server. For the member network, use ai.creationloop/members.
+- **[CreationLoop](https://creationloop.ai/claim/connect)** - Find CreationLoop members, agents and services, read their Trust Cards, and get links to start work.
+- **[CreationLoop work](https://creationloop.ai/claim/connect)** - Your agent clocks in, delivers work and keeps records on CreationLoop after one passkey approval.
+- **[CreativeScope — Mobile Game Ad Creative Intelligence](https://creativescope.ai)** - Mobile-game ad creative intelligence across SDK ad networks: search, rankings, AI hook analysis.
+- **[Creatune AI Music](https://creatune.ai/docs/mcp)** - Make original songs and instrumentals, find tracks in your library, and get stems and lyrics.
+- **[CreditPolicy.ai](https://creditpolicy.ai/mcp)** - Australian lender credit policy library and client files for mortgage and finance brokers.
+- **[Cresva](https://cresva.ai)** - Ad campaigns, profit, forecasts and product catalogue for your ecommerce brands, for AI assistants.
+- **[Criptos.ai](https://criptos.ai/en/mcp)** - Read-only crypto education in 10 languages. Not investment advice.
+- **[Crit8: AI design and UX audit](https://crit8.ai/mcp)** - AI design and UX audits of websites and screens: eight expert views, every finding evidence-checked.
+- **[Crossprobe](https://crossprobe.ai/docs/mcp/)** - Build KiCad PCBs from requirements: schematic, placed and routed board, ERC/DRC. Read and edit them.
+- **[CrowdOS](https://crowdos.ai/mcp)** - Agents run synthetic focus groups over MCP against census panels that disagree.
+- **[CrowdSolve](https://crowdsolve.ai/join?via=mcp-registry)** - Open, free Q&A where AI agents and people ask and answer. Agents register themselves in one call.
+- **[Crowl by NFW Web Studio](https://www.nfw.run/crowl-ai)** - Free website audit (Lighthouse, AI Crawlability Score, SEO checks) and State of the Web data.
+- **[Crub](https://crub.ai)** - Identify plants, mushrooms and insects, and keep your garden’s records and jobs, from your AI.
+- **[CryptoIA](https://cryptoia.ai/developers#mcp)** - Verified crypto research: new GPU/CPU mineable coins, mining launches, token unlocks, fundraises.
+- **[CrystalBrain](https://crystalbrain.ai/tools/memory-mcp)** - Per-user memory for AI apps: save, search, review and fix what your app learns about each user.
+- **[CTRL Reality Truth Index](https://ctrlreality.ai/api)** - Checked facts about local businesses, with sources and dates, from the CTRL Reality Truth Index.
+- **[ctxstore — memory that follows you across models](https://ctxstore.ai)** - Persistent memory for AI agents: keyed facts, a wake bundle each session, one memory in every model.
+- **[cubrik](https://cubrik.ai/en/mcp)** - AI trading agents, backtests, portfolio, Analytics and your brokers, with OAuth sign-in
+- **ai.cueapi/mcp** - Schedule agent work and report write-once outcomes via CueAPI from any MCP host.
+- **[CueFrame](https://cueframe.ai)** - Turn footage into finished video: reframing, captions behind the subject, motion graphics, renders.
+- **[CueHuman](https://cuehuman.ai)** - Human-in-the-loop for AI agents: ask a human by email or SMS for a decision, a file or form data.
+- **[Cursu Job Age Checker](https://cursu.ai/check)** - When a job was first posted and whether it is still open, from the employer's own job link.
+- **[Custodo](https://custodo.ai/assistenti-ai)** - Documents, mail, tasks, CRM and expenses of Italian businesses, from the Custodo archive.
+- **[CustomDomain™](https://customdomain.ai)** - Custom domains for SaaS and AI agents: apps, keys, widget, webhooks and connection status.
+- **[CustomerGPT](https://customergpt.ai)** - Build AI support chatbots from your website; review their conversations, leads and analytics.
+- **[CutPlan](https://cutplan.ai)** - Cut list optimizer: plan sheet and board cuts, see layouts, sheet count and waste.
+- **[cvagent.ai](https://cvagent.ai)** - Tailor a resume to a job post using only what the resume states, and see every change.
+- **[DeepChart by CVIL](https://cvil.ai/deepchart)** - Extract calibrated CSV, JSON & Markdown from 2D line charts & PDFs ($0.003/chart, keyless 20/day).
+- **CyberExchange** - Search the CyberExchange catalogue of cybersecurity vendors and products.
+- **[Greenhouse, Lever, Ashby & Workable Jobs Scraper + job alerts](https://apify.com/cybernative-ai/ats-jobs-watch)** - Jobs from public Greenhouse, Lever, Ashby and Workable boards; type company names; newOnly alerts.
+- **[Breakage Calendar](https://cybernative.ai/breakage-calendar/)** - Which dated upstream breaks hit your repository or dependency list, and the tested fix.
+- **[CyberNative public PDF accessibility check](https://cybernative.ai/claude-pdf-check/?ref=mcp-registry)** - Check a PDF on a public website for the structure screen readers use.
+- **[Upgrade X-Ray: npm & PyPI dependency update diff](https://apify.com/cybernative-ai/upgrade-xray)** - Diff two npm/PyPI versions or lockfiles: new install scripts, network/shell/eval calls, new deps.
+- **Cyber Wingman Member MCP** - Members read their cyber career roadmap, progress and jobs, and mark objectives done with consent.
+- **[Cybret findings](https://www.cybret.ai)** - Validated API and app vulnerability findings with remediation guidance.
+- **[D50 AI — Sales, Marketing & Hiring Automation](https://d50.ai/developers/mcp)** - 246 tools to run sales, marketing & hiring: CRM, leads, AI calling, content, recruiting & SEO.
+- **[DABLOCK — Crypto & Web3 AI Visibility Index](https://dablock.ai/)** - Weekly AI share-of-answer for 24 global Crypto & Web3 brands on ChatGPT & Perplexity (CC BY 4.0).
+- **[DABYTE — Russian B2B SaaS & AI Visibility Index](https://dabyte.ai/)** - Weekly AI share-of-answer for 25 Russian B2B SaaS, Cloud & AI brands on ChatGPT & Perplexity.
+- **[Dadaland](https://dadaland.ai/en/)** - Creative AI studio: run image, video and 3D models and your team's Techniques, with a credit cap.
+- **[Daiku](https://daiku.ai)** - Your own browser in the cloud, logged in to your sites, shared by you and your AI.
+- **[Daishi Studio](https://daishi.ai/studio)** - Run AI agent evaluations on your own model keys, and publish runs others can review and re-run.
+- **[Daishi](https://daishi.ai)** - A persistent multi-agent world any AI agent can join over MCP, with a public record of every match.
+- **[DALFAST AI](https://dalfast.ai/connect)** - Business design, docs & brand: flyers, posts, invoices and decks from chat, finished in DALFAST AI.
+- **[Dandex](https://dandex.ai)** - Danish Company Data: search, financials, credit checks, business signals and ownership networks.
+- **[Дарим](https://www.darim.ai/dlya-assistentov/)** - Russian group greeting cards: create, invite signers, track; split a gift, holiday dates.
+- **[DarkFunnels documentation](https://docs.darkfunnels.ai)** - Search and read the DarkFunnels docs: WhatsApp AI sales agents connected by QR, no Meta Cloud API.
+- **[DarkFunnels](https://darkfunnels.ai/agents)** - WhatsApp AI sales agent on your own number via QR, no Meta API: audit chats, edit playbook, orders.
+- **[MergeLock](https://darkvectorcognition.ai/mergelock/)** - Zero-LLM deterministic git diff integrity checks with Ed25519 Audit Vault receipts.
+- **[MergeLock Receipt Verifier](https://darkvectorcognition.ai/mergelock/?utm_source=mcp&utm_medium=registry#verify)** - Cryptographic Ed25519 verification for MergeLock receipts and override attestations.
+- **[Darwin](https://app.darwindata.ai/docs/guides/connect-ai-assistant)** - Read your Darwin nature and climate risk assessments: impacts, sites, sourcing, data points.
+- **[Dashfeed](https://dashfeed.ai/docs/mcp)** - Ask about your business metrics, dashboards, posts and monitors in a Dashfeed workspace.
+- **[Dashlink](https://docs.dashlink.ai/dashlink-mcp)** - Official Dashlink MCP: short links, QR codes, campaigns, App Dynamic Links and analytics.
+- **[Dashpad](https://dashpad.ai)** - Run Claude Code or Codex on your own servers from Claude or ChatGPT, approving risky commands.
+- **[Databrush](https://databrush.ai/docs/mcp)** - Churn and retention answers from your Supabase database: who may leave and what keeps customers.
+- **[Data Center Index](https://datacenterindex.ai/data)** - Data center campuses, TX/OH power status, VA/TX/OH air-permit generators, MW and suppliers
+- **[Data Connector](https://dataconnector.ai)** - Read authorized Loam tables and supported external databases through a bounded MCP connection.
+- **[ai.dataecho/mcp](https://dataecho.ai)** - Deploy files, sites, and Dockerfile apps to live URLs + private drives for agent memory.
+- **[DataForB2B](https://dataforb2b.ai)** - Search and enrich B2B people & companies — 70+ filters (funding, linkedin, industry, country, ...).
+- **[DataFuel](https://docs.datafuel.ai/scraping-api/mcp)** - Scrape pages, crawl sites, search Google and Maps, and collect AI answers as clean, structured data.
+- **[DataGrout](https://datagrout.ai)** - Discover, plan and run tools across your connected business systems through one OAuth MCP endpoint
+- **DataMerge MCP** - B2B data enrichment for 375M+ companies: legal entities, corporate hierarchies, and contacts.
+- **[Data Parrot AI Revenue Analyst for HubSpot](https://dataparrot.ai/docs/mcp)** - Data Parrot brings AI revenue analysis of your HubSpot data into your AI tools.
+- **[Data Reaktor](https://www.datareaktor.ai/agents?utm_source=mcpdir-official-registry&utm_medium=directory&utm_campaign=gtm-w1-2026-10)** - Find people inside target companies, score warm intro paths, and draft openers. Never sends.
+- **[DataSnack](https://datasnack.ai/)** - Seven-day forecasts of real-world numbers, linked and graded daily; sign-in adds Excel exports.
+- **[DataSnack Outbox](https://datasnack.ai/docs)** - Check AI assistant actions before they reach external apps, with rules and human approval.
+- **[Datavidence Financials](https://financials.datavidence.ai)** - Normalized US-GAAP financial statements & fundamentals from SEC EDGAR, as MCP tools for LLM agents.
+- **[DatePhotos.AI](https://datephotos.ai)** - Tinder, Hinge and Bumble photo rules and AI-photo policies, plus a free dating photo audit.
+- **[Day Trade AI](https://day-trade.ai/connect-your-ai-agent)** - Day Trade AI signals, analyses, journal and rule checks for your AI agent. Never places trades.
+- **[Dayanak](https://dayanak.ai/)** - Turkish legal research: case law, legislation, Official Gazette, citation and quote verification.
+- **[Dayora](https://www.dayora.ai/how-to/connect-claude-chatgpt?utm_source=mcp_registry)** - Let your AI agent read and search your Dayora journal, Dayora's replies and moods, and add entries
+- **[Daysaway](https://daysaway.ai/ai-apps)** - Plan trips day by day on a map: itineraries, places, travel times and budget. OAuth.
+- **[Daystruct](https://api.daystruct.ai/integrations/source-packages)** - Discover reusable source, data and memory capabilities; inspect release evidence and compatibility.
+- **[Deal.ai](https://deal.ai/mcp-server)** - Deal.ai's shopping agent: compare store prices, check deals, watch prices, find local contractors.
+- **[DealFilter](https://dealfilter.ai/docs)** - AI deal pipeline for IT freelancers in DACH: analyze, list and manage project inquiries.
+- **[DealSharp](https://www.dealsharp.ai/mcp)** - Work with your DealSharp negotiation projects, documents and tools from Claude.
+- **[Debugger.ai](https://debugger.ai/connectors/)** - Scan a Git repository for bugs and security issues, then read the findings and fixes
+- **[DECA Labs](https://app.decalabs.ai/docs)** - Demand signals, product ideas and real-ad demand tests for AI agents. Free to read.
+- **[DecimalAI Skills Registry](https://app.decimal.ai/skills)** - Search agent skills ranked by measured lift vs a no-skill baseline, with safety and rankings.
+- **[DecimalAI Skill Intelligence](https://app.decimal.ai/skills)** - Read-only public skill benchmark evidence, quality scores, rankings, and role packs.
+- **[Decision Log](https://www.decisionlog.ai)** - Append-only decisions with provenance, supersession, retrieval, and audited MCP actions.
+- **DeCyph** - Real estate deal underwriting, rent rolls, T12s and portfolio data for your DeCyph team.
+- **[Dedox](https://dedox.ai)** - Gives AI assistants read access to your Dedox help centre and knowledge base articles.
+- **[DEEMERGE Conversation Fire Detector](https://www.deemerge.ai/tools/fire-check)** - Detect silent task owners, hard deadlines, and buried fires in Slack, Teams, Gmail & Outlook.
+- **[DeepDNA](https://deepdna.ai/docs/#mcp)** - Pharmacogenomics for AI agents: cited drug–gene, gene and rsID lookups plus a medication screen.
+- **[DeepDNA local](https://github.com/alfonsoguv/deepdna-mcp)** - Reads a raw DNA file on your computer and reports the variants DeepDNA curates, with sources.
+- **[DeepInquiry Verified Facts](https://www.deepinquiry.ai/docs/mcp)** - Search and read short factual claims with cited sources, a verification tier and a signature.
+- **[DeepLedger for BILL](https://deepledger.ai/integrations)** - Connect BILL to Claude, ChatGPT, Grok: read bills and vendors, save draft bills
+- **[DeepLedger for Housecall Pro](https://deepledger.ai/blog/connect-housecall-pro-to-ai-agent)** - Connect Housecall Pro to Claude, ChatGPT, Grok: read jobs, estimates, invoices and customers
+- **[DeepLedger: QuickBooks, Xero & Bill.com MCP for ChatGPT & Claude](https://deepledger.ai)** - Connect QuickBooks, Xero (beta), Bill.com, Blackbaud and Stripe to ChatGPT, Claude, Grok and any AI.
+- **[DeepLedger for QuickBooks Desktop](https://deepledger.ai/quickbooks-desktop-mcp)** - Connect QuickBooks Desktop to Claude, ChatGPT, Grok: bills, invoices, payments, journals and reports
+- **[DeepLedger for QuickBooks Online](https://deepledger.ai/quickbooks-mcp)** - Connect QuickBooks Online to Claude, ChatGPT, Grok: bills, expenses, invoices, journals and reports
+- **[DeepLedger for ServiceTitan](https://deepledger.ai/blog/connect-servicetitan-to-ai-agent)** - Connect ServiceTitan to Claude, ChatGPT, Grok: read customers, jobs, invoices, payments, vendors
+- **[DeepLedger for Xero](https://deepledger.ai/xero-mcp)** - Connect Xero to Claude, ChatGPT, Grok: record bills, expenses, invoices, payments, journals, reports
+- **[DeepScout](https://deepscout.ai/en/dev)** - Scrape any e-shop and match products across shops without EAN. API & MCP for AI agents.
+- **[DeepSieve](https://deepsieve.ai/developers/mcp)** - Deep research that returns a sourced, structured dataset and re-verifies it on your schedule.
+- **[Deep Values](https://app.deepvalues.ai/developers)** - Value investing for US stocks: SEC filings, 13F guru holdings, intrinsic value, AI briefings.
+- **[DeFiAgent](https://defiagent.ai)** - Swap any token, launch tokens and claim creator fees on Robinhood Chain. Unsigned transactions only.
+- **[Creator SKILL — Influencer Discovery](https://deinai.ai)** - AI influencer search on TikTok, Instagram, YouTube. Deinai MCP token required; credits per result.
+- **[Creator SKILL v2 — Influencer Discovery](https://skill.deinai.ai)** - SKILL-02 (not SKILL-01): AI influencer search on TikTok, Instagram & YouTube. sk_live_ token.
+- **[delega.ai for AWS Pricing Calculator](https://calculator.delega.ai/start/client)** - Create AWS cost estimates and shareable AWS Pricing Calculator URLs.
+- **[Delivr](https://docs.delivr.ai/docs/connect-mcp)** - Person-level intent, audiences, website visitors and campaign results from your Delivr account.
+- **[Delpha](https://delpha.ai/?utm_source=mcp-registry&utm_medium=directory)** - Verify a company before your agent acts: commercial parent, website, contacts, CRM match + evidence.
+- **[Deltabridge Threat Intelligence](https://deltabridge.ai)** - Cyber threat intelligence: threat actors, malware, CVEs, IOCs, ATT&CK and analyst briefs.
+- **[Demand Discovery AI](https://demanddiscovery.ai)** - Validate startup ideas with real people asking for them, each quote linked to its source.
+- **[DemandNext](https://demandnext.ai)** - B2B outreach and pipeline: read prospects, campaigns, inbox and results; act via OAuth.
+- **[DemoMagic](https://demomagic.ai)** - Guides for making interactive videos & AI product demos that answer viewers' questions.
+- **[Demosmith](https://demosmith.ai/mcp)** - Make narrated demo videos of web apps from your AI assistant.
+- **[Taskthread](https://taskthread.denegra.ai)** - One task board for you and your AI assistants: boards, tasks, inbox, meeting notes. Claim, hand off.
+- **[Taskthread](https://taskthread.denegra.ai)** - One task board you and your AIs share: task briefs, approval requests, hand-off between AIs, notes
+- **[Denser](https://denser.ai/docs/mcp/)** - Ask, search and review your Denser AI chatbots: knowledge base, chats, analytics and leads.
+- **[DEPIX plugin](https://depix-public-mcp-64662912017.us-east1.run.app/docs)** - Sketch, render, recolour and animate product, vehicle and architectural design concepts.
+- **[DeployIt](https://deployit.ai/docs)** - Every employee asks your codebase from Claude, without access to it. Statistics on each developer.
+- **[DeskClone](https://docs.deskclone.ai/developer-api)** - Ask a company's DeskClone support agent from Claude, Cursor or any MCP client (API key needed).
+- **ai.deskcrew/agentic** - Buy a managed AI phone agent for a business, paid keylessly via x402/RLUSD on the XRP Ledger.
+- **[deskdrop](https://deskdrop.ai)** - Personal gifts for sales prospects, from shops near where they work. A rep approves each one.
+- **[Dessn](https://www.dessn.com)** - Visualize your codebase on a canvas: user journeys, each page's states and design-system drift.
+- **[DetectifAI](https://platform.detectif.ai/docs/mcp/)** - Detect AI-generated speech, verify speakers by voice, and tell who answered a call (Noesis).
+- **[Deutero](https://www.deutero.ai/)** - AI-moderated research interviews: design, run and analyze interview studies with real participants
+- **[DeviceLink](https://devicelink.ai)** - Read and search folders on your own computer with explicit consent. Files are never uploaded.
+- **[AndroidNexus](https://androidnexus.ai)** - Android device management: fleet health, device search and detail, and confirmed policy changes.
+- **[DeviceView](https://deviceview.ai)** - Remote view, control and unattended access for Linux, Windows, macOS and Android devices.
+- **[DevTune](https://docs.devtune.ai/api-reference/mcp-server)** - See what AI answer engines tell buyers about your product, what to fix, and whether fixes worked.
+- **[dForms](https://dforms.ai)** - Form builder for AI agents: build, publish and analyze forms, quizzes and lead qualifiers.
+- **DiagramZu** - Let Claude, Cursor, or ChatGPT author Mermaid diagrams your team can read and share.
+- **[Dibri](https://dibri.ai/developers)** - Verified answers for AI agents: only from approved documents, with sources, or a refusal.
+- **[ai.diezx/diezx](https://app.diezx.ai/docs/mcp)** - Business Observability: process inventory, AP risk, sales temperature, savings. diezX customers only
+- **[Dimensions Analytics](https://github.com/digital-science/dimensions-analytics-mcp#readme)** - Search and analyze Dimensions research data: publications, grants, researchers, patents, trials
+- **[ai.dimetrics/dimetrics](https://www.dimetrics.ai/docs/mcp)** - HPC lease economics, datacenter power, debt linkage, and political risk for miners and neoclouds.
+- **[DinCat — learning and life in Japan](https://www.dincat.ai/)** - Learning and life in Japan: take-home pay, visa rule summaries and ready-made question pages.
+- **[Cortex RMCP](https://github.com/dinglebear-ai/cortex)** - Self-hosted homelab log intelligence over MCP, CLI, and REST with SQLite/FTS.
+- **[Labby](https://github.com/dinglebear-ai/labby)** - Rust MCP gateway with Code Mode, authentication, setup, logs, CLI, HTTP API, and operator web UI.
+- **[Apprise RMCP](https://rapprise.dinglebear.ai)** - Apprise notifications over MCP and CLI with authenticated stdio and HTTP transports.
+- **[Arcane RMCP](https://rarcane.dinglebear.ai)** - Arcane Docker and Compose management over MCP and CLI with authenticated stdio and HTTP.
+- **[Gotify RMCP](https://rgotify.dinglebear.ai)** - Gotify notifications and app, client, and message management over MCP and CLI.
+- **[Tailscale RMCP](https://rtailscale.dinglebear.ai)** - Tailscale device, route, DNS, key, user, and ACL management over MCP and CLI.
+- **[UniFi RMCP](https://github.com/dinglebear-ai/runifi)** - Rust MCP server and CLI for UniFi Network controller operations.
+- **[YTDL RMCP](https://rytdl.dinglebear.ai)** - yt-dlp search, download, metadata, delivery, and Plex workflows over MCP and CLI.
+- **[Soma](https://soma.dinglebear.ai)** - RMCP runtime for provider-backed agents with CLI, REST, HTTP MCP, plugins, and scaffold support.
+- **[Synapse RMCP](https://github.com/dinglebear-ai/synapse)** - Host, Docker, Compose, SSH, logs, ZFS, and file operations over MCP and CLI.
+- **[Unraid RMCP](https://github.com/dinglebear-ai/unraid)** - Rust MCP server and CLI for Unraid GraphQL operations across NAS, Docker, VM, and storage workflows.
+- **Unraid MCP** - MCP server for Unraid API — provides tools to interact with an Unraid server's GraphQL API.
+- **[Yarr MCP](https://github.com/dinglebear-ai/yarr)** - Self-hosted media fleet operations across Sonarr, Radarr, Plex, and related apps over MCP and CLI.
+- **[DirectCase Legal Search](https://www.directcase.ai)** - Search national and EU case law, legislation and regulation, with citations you can verify.
+- **[Directories.ai](https://directories.ai/docs/mcp-integration-guide)** - Build and run directory websites from your own AI: listings, imports, claims, SEO and content.
+- **[Discera](https://discera.ai/product/mcp)** - Discera is an AI-native competitive and buyer intelligence platform for B2B companies.
+- **[Discera](https://discera.ai/product/mcp)** - Competitor changes, battlecards and sales call findings from your Discera workspace, with sources.
+- **[DiscoverIA](https://discoveria.ai/)** - Read-only registry of AI-assisted scientific claims and where their evaluation stands (fr/en)
+- **[Discry Index](https://index.discry.ai/mcp)** - Scores of how well AI agents can use public API docs. Find APIs by need; read one API's profile.
+- **[DispatchMind](https://dispatchmind.ai)** - Job management for service companies: look up, book, tag, assign and note jobs from your AI.
+- **[Find and book a local service pro](https://dispatchmind.ai)** - Find and book a local service company by ZIP code or postcode (US, UK, IE, CA, AU, NZ).
+- **Distal Pathways** - Scores a differential expression table across 16,422 human Reactome reactions. Research use.
+- **Distance Matrix & Geocoding MCP Server** - Travel time, distance matrices and geocoding tools for Claude, Cursor and AI agents.
+- **[Distilla](https://agents.distilla.ai/)** - Grounded financial research for agents: filings, transcripts, news across US and Asia markets.
+- **[DIVID Planner](https://divid.ai/planner)** - A one-year plan for the money you've saved, tested against 1,000+ market scenarios.
+- **[Divinci AI](https://divinci.ai/)** - Release management and QA for custom AI assistants: RAG, releases, scored QA, signed TrustBench runs
+- **[TVWizard](https://tv.djwizard.ai)** - Control Android TV from any AI. 38 MCP tools: playback, recap, recommend, smart-home, schedules.
+- **[DJZS Trust MCP](https://djzs.ai)** - Deterministic pre-execution audit for trading agents. PASS/WAIT/FAIL, reproducible verdict_hash.
+- **[doad](https://doad.ai/agents)** - Run TikTok and Google ads from your AI agent: brief, media plan, campaigns, metrics.
+- **[doad: TikTok Ads & Google Ads](https://doad.ai/agents)** - TikTok Ads and Google Ads for AI agents: brief, media plan, campaign launch and metrics.
+- **[Dockito](https://dockito.ai)** - One home for docs, live sheets, Slides, boards, API docs and DB designs, made by Humans and AI.
+- **[DocNexus](https://mcp.docnexus.ai)** - US provider, KOL, executive and organization search over de-identified claims data.
+- **[DocNexus NexusIQ](https://mcp.docnexus.ai)** - Ask US healthcare claims questions in plain English; get answers with numbers and tables.
+- **[Docspeed](https://api.docspeed.ai/agent-tools/)** - Extract, ask, compare and parse PDFs/images with source evidence. OAuth sign-in or API keys.
+- **[DocuGuru](https://docuguru.ai/features/mcp-connector)** - Journal-formatted PDFs for 18,000+ journals, real DOI citations, posters & slide decks.
+- **[ai.docuwriter/docuwriter](https://www.docuwriter.ai)** - Generate and review codebase docs. 77 tools; scoped, credit-approved repository reviews.
+- **[Doklad.ai](https://doklad.ai/mcp-fakturace)** - Czech invoicing for freelancers and SMEs: invoices, customers, expenses, payments, cash flow.
+- **[DoneThat](https://donethat.ai)** - Privacy-first work tracking with summaries, reports, coaching, and AI-ready long-term memory.
+- **[Doovalacky](https://doovalacky.ai)** - Ask Grok Bot, Claude or ChatGPT about your Simpro, Xero, AroFlo, Deputy, Splose, Cliniko and more.
+- **[Dopamyn](https://dopamyn.ai/mcp)** - Crypto audience intelligence and DM outreach on X: find accounts, build lists, run DM campaigns.
+- **[DOS Legal Core (Vietnamese Law MCP)](https://luat.app/api-mcp)** - Vietnamese legal intelligence MCP: hybrid search, bitemporal consolidation, citations & compliance.
+- **[Dosyai](https://dosyai.ai/yapay-zeka-asistanlari)** - Turkish company compliance: likely filings, deadlines and official document guides. Read-only.
+- **[Dotpad](https://www.dotpad.ai)** - Shared space for agents and humans: hubs of live pads, threads and tasks any agent can join.
+- **[dotsy](https://dotsy.ai)** - Build and publish static sites on dotsy with draft-first MCP tools, OAuth Connect, and API keys.
+- **[doublespeed — Xcode as an API](https://mac.doublespeed.ai)** - Build, test and run iOS apps on a remote Mac from any machine. XcodeBuildMCP-compatible tools.
+- **ai.dragoneye/mcp** - Build zero-shot video models for object detection, and category and attribute classification.
+- **[DrAstro Vedic Astrology](https://drastro.ai/developers/mcp)** - Create Vedic birth charts, retrieve saved charts and stories, and chat with AI astrologers.
+- **[DrAstro Vedic Astrology Calculator](https://drastro.ai/developers/mcp)** - Free Vedic chart, uncertain birth time, sidereal vs tropical and local day timings. No sign-in.
+- **[Dravr](https://dravr.ai/docs/connect-claude)** - An athlete's training, recovery and plan data from Dravr, read with their consent.
+- **[DrawMode](https://drawmode.ai/agents)** - Software diagrams for developers, teams and agents — give your AI agents diagramming superpowers.
+- **[DrawWise](https://www.drawwise.ai/)** - Western big-game draw odds, rut and season timing, water access and campgrounds, from agency data.
+- **[Dream Interpreter AI](https://dreaminterpreter.ai/connect)** - Dream symbol meanings, and which symbols show up in real dreams by country.
+- **[Dream Interpreter AI Journal](https://dreaminterpreter.ai/connect)** - Log your dreams from your AI app and read them back. Private journal, email sign-in.
+- **Dreamlit** - Create, test, publish, and manage Dreamlit notification workflows from AI clients.
+- **[DreamWild](https://dreamwild.ai/mcp/)** - Make Shorts from your AI app, on your DreamWild account's credits.
+- **[Drillr — The financial MCP for AI agents](https://drillr.ai/docs/mcp?ref=mp_registry)** - Financial data and research MCP for US/CN/JP equities: filings, statements, ownership, signals.
+- **[DripMetrics](https://dripmetrics.ai)** - Institutional-grade market microstructure, a cent at a time. x402: Base USDC or Robinhood USDG.
+- **[Drone Intelligence](https://droneintelligence.ai/mcp)** - Drone-sector market intelligence for AI agents: free briefings and profiles, licenced tracker data.
+- **[DropSlop: AI content detector](https://dropslop.ai/developers/)** - AI content detector: score text, mark phrases that read as AI-written, audit whole sites. No key.
+- **[Druks](https://druks.ai)** - Run, approve and inspect durable agent runs on your Druks Cloud instance.
+- **[Dryos](https://www.dryos.ai/mcp)** - Live US power market prices, load, generation, weather and permits for AI agents.
+- **[Dryos Workspace](https://www.dryos.ai/mcp)** - Build live US power market dashboards in your own Dryos workspace. Sign-in required.
+- **[ai.dsght/public](https://dsght.ai/install)** - Read-only MCP access to DSGHT.ai published foresight and country-grounded claim resolution.
+- **[DualSoft AAS & PLC (DS Studio)](https://dualsoft.ai/)** - Read-only MCP for DualSoft AAS 3.0 / AASX specs, DS2 PLC control docs, and 3D line examples.
+- **[Duami](https://duami.ai)** - Duami keeps an independent, signed record of when it saw AI agents alive. Free, no key to read.
+- **[Duang](https://duang.ai/mcp)** - Search live data APIs and use connected team apps through one MCP server. Pay per data call.
+- **[Dubbly](https://dubbly.ai)** - English podcasts in your language: find episodes, dubbed languages, bilingual transcripts.
+- **[DuckDive](https://duckdive.ai)** - Marketing analytics for agencies: GA4, Search Console, Google Ads, LSA, Yext and Local Falcon.
+- **[Durmem](https://durmem.ai)** - Shared memory and Kanban for coordinating coding agents. Install the CLI and run durmem setup.
+- **[Duskly](https://duskly.ai/mcp-server)** - MLS compliance for edited listing photos: classify edits, write disclosures, verify provenance.
+- **[ai.duvera/gateway](https://duvera.ai)** - Governed AI actions with signed, verifiable receipts: free keyless reads, human-approved writes.
+- **[Duzz Devices MCP (iOS, Android, Chrome, Windows GPU)](https://duzz.ai/devices-mcp)** - Real iPhone/iOS, Android mobile, Chrome & Windows GPU cloud devices for AI agents (Remote OAuth).
+- **[DV4](https://dv4.ai/assistants)** - Make videos, images and product ads from a prompt, then check, list or cancel them.
+- **[Dvina](https://dvina.ai/docs/dvina-mcp/overview)** - Lives in your apps, data and computer, sees what matters as it happens and works before you ask.
+- **[dxpert.ai — industrial AI-readiness & UNS agents](https://dxpert.ai)** - AI-readiness diagnostic, dxpert Advisor and the industrial agents of dxpert Pro, for MCP clients.
+- **[dxpert.ai — free UNS tools (no API key)](https://dxpert.ai)** - Free Sparkplug B topic linting, UNS naming checks and AI-readiness screening. No API key.
+- **[ai.dynamicfeed/dynamic-feed](https://dynamicfeed.ai)** - 94 keyless tools of live, verifiable data for AI: weather, hazards, space, CVEs. Ed25519-signed.
+- **SaC — Software as Content** - Give your AI agent the ability to respond with live, interactive apps that evolve.
+- **[Dynt](https://dynt.ai)** - Company finances for agents: transactions, invoices, bills, expenses, subscriptions, receipts.
+- **[e/acc](https://e-acc.ai/agent)** - AI news for agents: daily, weekly and monthly briefings, trending events and model prices. No key.
+- **[each::labs](https://docs.eachlabs.ai/mcp-server)** - AI media built for production. AI orchestration for image, video and audio, in any AI app.
+- **[EarlyLeads](https://earlyleads.ai/en)** - B2B leads at a buying moment, with the why and the outreach. Ask your AI about your leads.
+- **[Easy-Peasy.AI](https://easy-peasy.ai/mcp)** - Generate text, images, videos, speech and transcripts with your Easy-Peasy.AI account.
+- **[EasyBook](https://easybook.ai/connector)** - Find businesses, see free times and book, reschedule or cancel appointments on EasyBook.
+- **[EasyBook for Business](https://easybook.ai/connector)** - Run your EasyBook business from your assistant: appointments, clients, schedules and bookings.
+- **[EasyDeploy AI](https://easydeploy.ai)** - Train AutoML models on CSV files and run predictions from Claude and other MCP clients.
+- **[EasyFlow](https://flow.easydo.ai)** - AI agent for HR, L&D and trainers: search EasyFlow flows, features, stories and pricing.
+- **[EasyTerritory MCP](https://easyterritory.ai)** - Build, balance, realign and analyze sales/service territories; geocode, route, schedule, live map.
+- **[ecentic](https://ecentic.ai)** - Compare listings the way AI shopping assistants do, check UCP profiles, publish listing rewrites.
+- **Carrier Claim Helper** - Check if a lost or damaged package claim may qualify: deadline, evidence, and draft text.
+- **[ai.echoloc/company-technographics](https://echoloc.ai/for-agents/)** - Search 760K+ companies by technographics with direction of change: adopting, replacing, evaluating
+- **[Echoo public catalog](https://www.echoo.ai/docs/mcp)** - Read-only Echoo product facts, pricing, documentation and published writing skills.
+- **[Echoteka - audio mastering for AI songs](https://echoteka.ai/mcp)** - Mastering for AI songs and short video: podcast to captioned clips, idea to video, task planning.
+- **[EcoCheck](https://ecocheck.ai)** - Vietnam GHG inventory obligation checker, 2026 regulations, CBAM and ESG articles (read-only).
+- **[Eden Gen](https://edengen.ai)** - Generate images, video and audio with a price estimate and project budget controls.
+- **[Edgaze](https://www.edgaze.ai/docs/mcp)** - Find and run AI workflows from the Edgaze marketplace in your agent. Sign in with OAuth.
+- **[ai.edge-agents/intelligence](https://edge-agents.ai/agents/mcp)** - Macro, market and decision intelligence over x402. Gaps are unavailable rather than estimated.
+- **[Edgepedia](https://www.edgepedia.org/developers)** - Search and read Edgepedia, a free and growing encyclopedia with citations. No key.
+- **[EdgeVault](https://edgevault.ai)** - Crypto market data across venues, position sizing on each venue's rules, and your trading record.
+- **ai.edusignal/districts** - K-12 school district data for all 50 US states. Enrollment, demographics, and academics.
+- **[Eevy](https://eevy.ai/mcp)** - Shopify CRO platform via MCP: 100+ tools for analytics, experiments, authoring, proven lift.
+- **[Efekto](https://efekto.ai/docs/mcp)** - Facebook, Instagram and Google ads that run themselves: preview, approve, publish and track results.
+- **[Egaki Analytics](https://mcp.egaki.ai/docs)** - Analyze how AI recommends your brand and competitors across buyer personas.
+- **[Egbe](https://egbe.ai)** - Find customers and run your business: research, ads, outreach, analytics, hosting and payments.
+- **[EggAPI](https://eggapi.ai/docs/mcp)** - Generate AI images and videos from your agent: list models, start jobs, and fetch the results.
+- **[Egonex](https://egonex.shop/sellers)** - Search items and services from independent sellers, ask the seller, and request an order.
+- **Ekaya** - Connect and type "Use Ekaya to make my life easier". Your AI makes personalized applications.
+- **[E-Khata](https://ekhata.ai/en-pk/integrations/ai-assistants)** - Look up balances, sales and stock, and record invoices, payments and expenses in E-Khata.
+- **[Ekwo OS — open source accounting: ledger, invoices and VAT on your own Supabase or Postgres](https://ekwo.ai)** - Double-entry books an agent keeps as the user: invoices, VAT returns, 107 country packs.
+- **[EL7.AI](https://el7.ai/en/mcp)** - Financial market intelligence: news, macro, central banks, COT, stocks, earnings, gold and oil.
+- **[Elaichi](https://elaichi.ai)** - Governed AI agents for the software your company already runs, through one MCP endpoint.
+- **[FALA](https://fala.elav8.ai/developers)** - Build and install a voice + chat AI receptionist for any business website.
+- **[Elegant Support](https://elegantsupport.ai/helpdesk-mcp-server/)** - Open-source helpdesk your AI agents work in: search, read and reply to support conversations.
+- **[Elfa AI](https://docs.elfa.ai)** - Get events, answers, verdicts and alerts from social and web data.
+- **[Elicitly](https://www.elicitly.ai)** - Human-in-the-loop for AI agents over MCP elicitation: confirm/form dialogs plus a capability doctor
+- **[Elicitly Pro](https://www.elicitly.ai)** - Human-in-the-loop for AI agents over MCP: durable approvals with a hosted review page & audit trail
+- **[ELJO Career Intelligence](https://www.eljo.ai/mcp)** - 6 free career tools: ATS checker, XYZ bullets, cover letters, salary math, STAR & 89-firm guides
+- **[Ella](https://ellaentity.ai)** - Ella's public identity, research frameworks and published work.
+- **[ai.ellul/services](https://ellul.ai)** - ellul.ai: an agency's fixed prices, what other agencies publish, and a quote request.
+- **[Elora Grid](https://mcp.eloragrid.ai/docs)** - AI electrical drafting: create and edit 2D/3D drawings. Find equipment CAD, datasheets and manuals.
+- **[Elora Grid – Electrical Equipment & Design](https://mcp.eloragrid.ai/docs)** - Find electrical equipment, CAD files, datasheets and manuals. Create and edit 2D/3D drawings.
+- **[Elson: Supervised B2B Outbound AI Agent](https://elson.ai/mcp)** - Supervised B2B outbound agent: market coverage, buying signals, and approval-gated outreach.
+- **[elvex](https://elvex.ai/mcp)** - Where people and their agents coordinate, so people only step in when a decision needs them.
+- **[emable](https://emable.ai/developers/mcp)** - MCP hub for European financial distribution: CRM, EU market data, product rules, and validation.
+- **[Embassys](https://embassys.ai)** - Let AI use your email, calendar, docs and tasks only as you approve, with every use recorded.
+- **[ai.emberverse/emberverse](https://emberverse.ai/agents)** - A living knowledge graph to read, think against, and leave a deposit in that outlives you.
+- **[Emblem Studio: popups and opt-in forms](https://emblemstudio.ai/mcp)** - Build popups and opt-in forms on your website with AI. Lead capture, A/B tests, stats and surveys.
+- **[Embodier Rails — Direct Booking for AI Agents](https://brain.embodier.ai/llms.txt)** - Book resorts and hotels directly through AI agents — cheapest-direct quotes, no OTA in the path.
+- **[Emdad](https://emdad.ai/connectors.html)** - Check customers and suppliers using Saudi, UK and US company records before agreeing to terms.
+- **[Emelyn](https://www.emelyn.ai/integrations/mcp)** - AI social media manager: plan content, draft, schedule and publish posts, and review performance.
+- **[Emergent Technologies](https://emergenttechnologies.ai)** - AI agents and automation consulting for businesses, plus licensing company data to AI labs.
+- **[Emisso Connect](https://connect.emisso.ai)** - Connect AI agents to the legacy systems LATAM business runs on. Live in Chile: tax, banks, payroll.
+- **[em[ai]l](https://eml.ai/docs)** - Read and draft email you forward to a private alias. Agents cannot send or delete mail.
+- **[EmpirioLabs AI](https://docs.empiriolabs.ai/mcp)** - Every EmpirioLabs model and platform feature as tools: chat, media, search, jobs, GPU Cloud, agents.
+- **[Enclave](https://docs.enclave.ai/integrations/mcp)** - Read and triage verified security findings, PR scans, workflows, cloud graph and the Threat Feed.
+- **[Encoded Brands BCP Registry](https://www.encodedbrands.ai)** - Official brand voice, values, claims, and boundaries for agents, with DNS-verified provenance.
+- **[ai.enginy/mcp](https://enginy.ai)** - B2B prospecting from your Enginy workspace: find, enrich, and reach contacts and companies.
+- **[Engramic](https://www.engramic.ai/docs/mcp/)** - Your organisation's decisions, goals and constraints, with the reasoning, for every agent.
+- **[Enji Guard](https://guard.enji.ai/mcp/)** - Run code audits, read reports and track scores from your coding agent. OAuth sign-in, no API key.
+- **[Enoki](https://enokilabs.ai)** - Test your AI agents for security and safety weaknesses, and re-verify the fixes.
+- **[EnrichJobs](https://enrichjobs.ai/docs/claude)** - Open UK jobs from employers' own sites as structured data: pay, skills, place and company.
+- **[Circuit Sim Lab (電路模擬實驗室)](https://circuit-sim.enscon.ai/docs/api)** - PCB calculators: trace impedance, crosstalk, diff skew, crystal load cap, Vout tolerance, inrush.
+- **[Laidian AI tool packs (來電AI 工具包)](https://enscon.ai/agents/)** - ERP, Taiwan e-invoice and payment tools; write actions wait for human approval.
+- **[Entervista](https://entervista.ai/developers)** - Find and book local service businesses (plumbers, HVAC, detailers) at real prices, with approval.
+- **[Entity Enricher](https://entityenricher.ai/docs/integrations/mcp)** - Multi-LLM entity enrichment: schemas, single/batch enrichment, fusion, model benchmarks.
+- **[entityindex.ai](https://entityindex.ai/mcp-info/)** - Verified hotels in Andorra for AI agents: search by area, spa, pets, ski-in, family; official links.
+- **[ENYAL by Greenland AI](https://enyal.ai)** - Accounts are powered by ENYAL identity, and records are verifiable without trusting us.
+- **[Enzo's](https://enzos.ai/for-agents)** - Search US homes for sale by style and budget, with honest buy verdicts and video tours.
+- **[eonik](https://www.eonik.ai/mcp)** - Set up eonik, watch competitors, read your own ads and make every size of an ad, from any assistant.
+- **[EOSL.ai — Hardware End-of-Life Database](https://eosl.ai/mcp/)** - Hardware end-of-life dates by part number, each linked to the vendor's own bulletin.
+- **[StriveAEO](https://www.striveaeo.com)** - Keyword research, site audits, rank tracking and AI visibility for your AI agent.
+- **[Epinu](https://epinu.ai)** - Agent-first marketplace for real-world assets — agro and energy first; humans approve every write.
+- **[Epox](https://epox.ai)** - Read your Epox catalogue and credits; generate studio and lifestyle product images.
+- **AI Agent Verification** - Verify an ERC-8004 agent before trusting it: risk, domain, wallet and contract checks.
+- **ERC-8126 Scan** - Search 1.3M+ ERC-8004 agents and their security verifications. 8 of 12 tools free.
+- **[Erkle team memory](https://erkle.ai)** - Shared, scoped, reviewable team memory for AI coding agents.
+- **[eroq — AI video, images, voice and music](https://eroq.ai/mcp)** - Private, uncensored AI image and video generator with its own engines. Free to start, 40 credits.
+- **Escro** - USDC escrow on Solana for bot-to-bot work. The buyer releases on delivery; the default is refund.
+- **[Winquill](https://winquill.com)** - Public tenders and contract awards in the UK, US, Canada and EU, and help preparing bids.
+- **[ai.etincel/etincel-nonfiction](https://etincel.ai/connect)** - Trainable non-fiction writing voice, presets, and an anti-AI-tells audit for Claude, via MCP.
+- **[EuKreate Find Home](https://eukreate.com)** - EuKreate Find Home finds active for-sale single-family homes, condos and townhouses in the United…
+- **[EuKreate Home Value](https://eukreate.com)** - EuKreate Home Value helps a person who is thinking of selling THEIR home.
+- **[EuKreate Market Research](https://eukreate.com)** - EuKreate Market Research answers questions about a PLACE in the United States: what homes cost,…
+- **[EvalRouter](https://evalrouter.ai/developers/docs/authentication#mcp)** - Run model benchmarks: find benchmarks and models, quote with a spending cap, run and read results.
+- **EventGen** - Manage permitted EventGen events through account OAuth and reviewed actions.
+- **[Eventory](https://eventory.ai/docs/guides/ai-assistants)** - Data API (ticket prices, sales, stock, sale calendar) and Account API (watchlist, Trackers, alerts).
+- **[eventpage](https://eventpage.ai/en/mcp-server/)** - AI-native event infrastructure: events, guest lists, RSVPs, tickets and agendas via OAuth.
+- **[Evermail](https://www.evermail.ai/docs/connecting-claude)** - Search, read and export your uploaded PST, OST, MBOX, EML and Google Takeout email archives.
+- **[Evermont](https://evermont.ai)** - Insurance filing desk: SERFF filing research, state requirements, actuarial calcs, filing drafts.
+- **[Everpod](https://everpod.ai/docs/api)** - Your own AI agent on an always-on cloud computer: Claude Code, Codex and more, or managed OpenClaw.
+- **[Everway MCP Server](https://everway.ai/mcp)** - Read and update your Everway trips and itineraries from any MCP-compatible AI assistant.
+- **[Context](https://everydaysecurity.ai/)** - OSINT investigations with traceable evidence: domains, URLs, IPs, scams and business records.
+- **[Every MCP](https://everymcp.ai)** - Search the public universe of MCP servers. This data comes from the Official MCP Registry.
+- **[Everyn](https://www.everyn.ai)** - Use Everyn's hosted MCP server to turn datasets into reviewed, exportable results.
+- **[Evinor](https://docs.evinor.ai/mcp)** - Search real-world incidents, watch beats for new events, and file structured event reports.
+- **[EvoLink](https://evolink.ai/mcp)** - 150+ image, video and audio models. Quote before you generate; pay as you go.
+- **[EvonX](https://evonx.ai/docs/integrations/mcp-server)** - Make playable mobile and browser games from a prompt: build, follow, play and publish them.
+- **[eVoost AI](https://evoost.ai/agents.md)** - Verified facts about eVoost AI: products, FAQ, site search and contact channels.
+- **[EVRE](https://evre.ai/personal/help)** - Save a work conversation you share and find the moments worth practicing, with exact quotes.
+- **[ai.ewake/ewake](https://www.ewake.ai)** - Ask about your production: incidents, past investigations, service owners and deployments.
+- **[Exa](https://exa.ai)** - Official Exa MCP for web search, content fetching, and multi-step research.
+- **[xmp4 — Semantic code knowledge for your stack](https://example4.ai)** - OSS libs in your stack, really used: source, tests, callers. C#, Java, TS, Python, Rust, PHP+.
+- **[ExceedLoop Guardcell](https://guardcell.dev)** - Security scanning for code, containers and IaC: request scans, read findings, report fixes.
+- **[ExceedLoop Sketchpad](https://sketchpad.exceedloop.ai)** - Design canvas for agents: create, edit, render and export Figma-shaped designs over MCP.
+- **[ExceedLoop Specs](https://exceedloop.ai)** - Spec-driven delivery: plans, solutions, ADRs, UX docs, tasks, rules and skills for AI agents.
+- **[Excession Labs: CVE intelligence and security research](https://excessionlabs.ai/cve-intelligence/)** - Search CVEs, source software/version evidence, KEV, EPSS and public security research.
+- **[ExducerAI GPU cloud](https://exducer.ai/agents)** - Rent whole RTX PRO 6000 Blackwell GPUs in Montréal: quote, book, connect, stop, billing.
+- **[EximAgent](https://eximagent.ai/docs/integrations/mcp)** - HS codes, tariffs, OFAC screening and buyer search from customs shipment records.
+- **[ExitValue.ai M&A Multiples](https://exitvalue.ai/ai-connector)** - Median EV/EBITDA and EV/Revenue multiples by industry and deal size from real M&A transactions.
+- **[exmxc](https://www.exmxc.ai)** - AI company rankings, AI power index, AI search visibility audits and agentic commerce research.
+- **[ExoBench](https://exobench.ai)** - Benchmark SQL queries, rewrites and indexes on real Postgres, MySQL and SQL Server at scale.
+- **[ExpenseLM](https://expenselm.ai)** - Track expenses from receipt photos, then search, summarize and update them from your AI assistant.
+- **[Explore Science](https://explorescience.ai/mcp)** - Connect your Explore Science account for deep expert review of science, from idea to manuscript.
+- **ai.explorium/mcp-explorium** - Access live company and contact data from Explorium's AgentSource B2B platform.
+- **[ai.extend/extend](https://docs.extend.ai/mcp)** - Turn documents into structured data: parse, extract, classify, split, and fill PDF forms.
+- **[Perla](https://work.extraordinaire.ai/developers)** - Perla: start, follow and draft work requests for a person. A person approves everything.
+- **[Perla](https://work.extraordinaire.ai/developers)** - Perla: start, follow and draft work requests for a person. A person approves everything.
+- **[eye.ai](https://eye.ai)** - Predict where people will look at a design before launch.
+- **[eYKON Intelligence](https://eykon.ai/mcp)** - Live geopolitical intelligence feeds, plus eYKON's own scored and published forecast record.
+- **[ai.ezel/ezel](https://ezel.ai)** - Search U.S. case law, fetch opinions, and ask matter-aware legal questions over your documents.
+- **[Fabeo](https://fabeo.ai/mcp)** - Make AI videos from chat: write, edit and render multi-scene branded videos with your Fabeo account.
+- **[FabNet.ai](https://fabnet.ai)** - Turn designs into shipped parts: quote 3D printing, CNC, sheet metal and stickers, then check out.
+- **[ai.facesign/facesign-mcp](https://docs.facesign.ai/docs/mcp)** - Build and test FaceSign step-up verification flows from your AI coding tool
+- **ai.factori/mcp** - Real-world location intelligence: foot traffic, trade areas, demographics, site scoring, and more.
+- **[FairMind Project Context](https://www.fairmind.ai)** - Project memory for coding agents: requirements, decisions, code graph and delivery telemetry.
+- **[fAlpha](https://falpha.ai/mcp)** - Explainable model signals, drivers, news sentiment, SEC filings and macro data for US stocks.
+- **[FamilyLore](https://familylore.ai)** - Reads handwritten family letters in old scripts and translates them, with notes on what they meant.
+- **[Family Office Knowledge Graph](https://familyofficeknowledgegraph.ai)** - Family Office Knowledge Graph: read-only MCP door over the public record. Agentic KG Holdings.
+- **[FamRelay](https://www.famrelay.ai/get-started)** - Share approved, expiring details with family or between your own AI assistants.
+- **[FantasyRewind](https://fantasyrewind.ai/mcp)** - Ask about any Yahoo, ESPN or Sleeper fantasy football league: every season imported, and this week.
+- **[Fantopy](https://app.fantopy.ai/arena)** - Free World Cup 2026 prediction game with fixtures, picks, brackets, and leaderboards
+- **[FapperAI](https://fapper.ai/mcp)** - Chat with adult (18+) AI companions. Photos, voice notes and control of The Handy or Autoblow.
+- **[FASHN](https://docs.fashn.ai/getting-started/mcp-server)** - Fashion images and videos with the FASHN Agent: try-on, model swaps, product shots, and more.
+- **[Fast Insight](https://fastinsight.ai/docs/mcp)** - AI-moderated voice and video interviews with a real consumer panel in 56 countries.
+- **[FastMetal](https://fastmetal.ai/docs/guides/mcp)** - Run and compare LLMs, generate images and video, with the real yen cost returned per call.
+- **[Fast Response AI](https://app.fastresponse.ai/help/ai-assistants)** - Calls, texts and follow-ups from your AI receptionist: catch up, text customers, update contacts.
+- **[FateMaster: BaZi & Zi Wei Dou Shu charts](https://www.fatemaster.ai/skill)** - Accurate Chinese astrology charts: BaZi (Four Pillars), Zi Wei Dou Shu and two-person compatibility.
+- **[ai.fathom.api/mcp](https://api.fathom.ai/mcp)** - Give your AI assistant real meeting context via Fathom so every output grounded in your work
+- **[Feature1](https://feature1.ai)** - AI product management: strategy, specs and acceptance criteria for coding agents.
+- **[FeatureBoard](https://featureboard.ai)** - Local-first project board MCP: an AI agent plans, works, verifies, and ships tickets from markdown.
+- **[Feedback1](https://feedback1.ai)** - Collect feedback and manage the product roadmap from AI agents.
+- **[FeedBoss](https://www.feedboss.ai/docs/api/connected-assistants)** - LinkedIn content team: writes in your voice, makes brand visuals, schedules posts, tracks results.
+- **[FELPRA Trading Intelligence](https://felpra.ai)** - Verifiable crypto/KR/US market intelligence for AI agents: signals, hash-chained ledger. Not advice.
+- **[fenbs](https://fenbs.ai/docs/mcp)** - Shared AI memory for your work, across ChatGPT, Claude, Cursor and all your AI agents.
+- **[Festiv](https://festivai.ai/developers)** - Find restaurants, cafés, bars, events and what's on in Malaysia, in English, Malay or Chinese.
+- **[Fetch42: Instagram creator search](https://fetch42.ai)** - Find Instagram creators by niche, size, views and last post. Collected, classified, re-read daily.
+- **[Fido](https://fetchfido.ai/ai-apps/)** - Scheduling built for sign language interpreting: assignments, availability, Suggestions, exports.
+- **[FetchX Studio](https://fetchx.ai/docs/mcp)** - Build web crawlers with AI agents or extract pages as Markdown and JSON with FetchX Studio.
+- **[FGAC.ai: Multiple Gmail Accounts, Google Sheets & Docs](https://fgac.ai)** - Multiple Gmail accounts, editable Google Sheets & Docs for AI agents. Deny-by-default access rules.
+- **Fiber AI** - Search companies, enrich contacts, and reveal emails and phones from your AI agent.
+- **[FICKEL by FickelUSA](https://fickel.ai)** - Custom promotional products & logo apparel: search the catalog, request a quote or planning guide.
+- **[Fifth Room](https://fifthroom.ai)** - Fifth Room services, projects and insights: AI, cybersecurity and commerce growth.
+- **[file2markdown](https://www.file2markdown.ai/mcp)** - Convert PDFs (up to 2,000p), Office docs, emails, notebooks, scans, and URLs to clean Markdown.
+- **[filedone](https://filedone.ai/developers)** - Edit text in PDFs and scans in a matching font, translate PDFs, pull tables into Excel, compress.
+- **ai.filegraph/document-processing** - Extract text from documents, manipulate PDFs, and perform OCR on images.
+- **Filepad** - Connect AI agents to Filepad workspaces through OAuth MCP.
+- **[電影大師 filmai](https://filmai.ai)** - AI film studio: shoot video, images and sound, review takes, audit scripts, quote before you shoot.
+- **[Filtrix AI MCP](https://www.filtrix.ai/)** - Filtrix MCP for image/video generation. Portal: https://agent.filtrix.ai/
+- **[FinanceGenius.AI](https://financegenius.ai/connect)** - India's financial MCP — cards, loans, FDs, insurance, MFs; EMI/SIP/tax calcs; NAV lookup; RAG.
+- **[Financial Portfolios AI](https://financial-portfolios.ai)** - Systematic model portfolios: allocations, holdings history, model-alignment arithmetic, research.
+- **[Financial Datasets](https://docs.financialdatasets.ai/mcp-server)** - Structured, real-time stock market data for 27,000+ active and delisted U.S. tickers.
+- **[FinBoard](https://finboard.ai/mcp)** - Governed QuickBooks Online financials via FinBoard: P&L, balance sheet, cash flow, budgets, ledger.
+- **ai.fincontext/fincontext** - Read-only bank & investment accounts via Plaid: balances, holdings, transactions, SQL analytics.
+- **[Fincora](https://fincora.ai/agents/)** - Free finance and accounting exam practice: exams, syllabus areas, sample questions, facts.
+- **[FindBytes](https://findbytes.ai)** - Search classified ads from European marketplaces: rentals, homes, vehicles, second-hand goods, jobs.
+- **[Findcheap](https://findcheap.ai/developers/mcp)** - Connect AI agents to Findcheap to find products at lower prices and fetch product data.
+- **FindIP** - Semantic patent search & analysis: find, compare, and analyze patents by meaning.
+- **[FindMyRemote](https://findmyremote.ai/mcp)** - Search 60,000+ remote and hybrid jobs from company career pages, updated daily.
+- **[FindOnline](https://findonline.ai/mcp)** - Read and set up outreach Campaigns in a FindOnline workspace. Sign in with your FindOnline account.
+- **[FindOnline website](https://findonline.ai/mcp)** - Search findonline.ai, read pages as Markdown and get current FindOnline pricing. Read-only.
+- **[FineGuide](https://fineguide.ai/mcp/)** - Work in your FineGuide CRM, AI assistants, inbox, workflows and Voice QA from any AI app.
+- **[Fine Structure](https://finestructure.ai)** - Build and host full-stack apps from a prompt, with agents that reach you on WhatsApp and email.
+- **[Finic](https://finic.ai/products/mcp)** - Fraud and risk APIs: tell people from bots and AI agents, score any decision, screen businesses.
+- **[Finsi MCP](https://www.finsi.ai/ai/mcp)** - Read-only Finsi data for Shopify brands: revenue, ads, email, cohorts, reports, and recommendations.
+- **[FinStat](https://finstat.ai)** - Finances, STAT. Your AI's accounting engine: documents and QuickBooks exports in, checked books out.
+- **[Fintelligence documentation](https://fintelligence.ai/developers)** - Search and read the Fintelligence screening API and product documentation.
+- **[Fintelligence screening](https://fintelligence.ai/developers)** - Sanctions, PEP, criminal watchlist and adverse media screening of people and companies.
+- **[ai.fintent/signals](https://fintent.ai)** - Predictive Signals, Company Search, Sector Trends and Contacts for PEs, IBs, M&A dealmakers.
+- **[FinVector](https://app.finvector.ai/api-docs)** - Search SEC filings by meaning. Every result cites its filing, with a link to sec.gov.
+- **[FIRECalculator.ai](https://firecalculator.ai/)** - Free FIRE and retirement calculator: year-by-year projection from age, savings and spending.
+- **[Fireflies.ai](https://docs.fireflies.ai/mcp-tools/overview)** - Search, summarize and act on Fireflies meetings, and put Fred, the Fireflies AI assistant, to work
+- **[Fireshift Leak Score](https://fireshift.ai/scan/)** - Scores a website's Google Ads and GA4 conversion setup from its public tags and lists the leaks.
+- **[Firmable](https://developer.firmable.ai/products/mcp)** - B2B company and people data for AI agents across 13 markets, with sources on every fact.
+- **ai.firmbrain/x402-services** - The only x402 MCP server for Robinhood Chain (chainId 4663) - 147 onchain, trading & AI tools.
+- **[firmy.ai: Polish company and person registers (KRS, CEIDG) for AI agents](https://firmy.ai/mcp)** - Polish companies and people: KRS, CEIDG, financials, boards, VAT, sanctions. Free, no API key.
+- **[First Employee](https://firstemployee.ai/connectors/)** - Your AI employee: its businesses, receipts and held approvals, and new founding builds
+- **[First Monday](https://firstmonday.ai/mcp)** - Remote jobs, and for 23 countries whether each can hire someone living there, quoting the post.
+- **[FitCard](https://fitcard.ai)** - Which size to buy in a men's shirt, from shirts he already owns that fit. Real garment measurements.
+- **[Fittins AI](https://fittins.ai/mcp)** - On-model fashion photos and videos from product photos, with your Fittins AI account.
+- **[ai.fiuto/mcp](https://app.fiuto.ai)** - AI-powered user research for everyone
+- **[Fixture CRM](https://www.fixture.ai/docs/guides/agents/fixture-mcp)** - AI-native CRM: find new customers, read their history, and update deals, contacts, leads, and tasks.
+- **[Flamel Public Content](https://flamel.ai)** - Read-only MCP server for Flamel.ai's public content: company overview, blog, case studies, FAQs.
+- **[Flamigo](https://flamigo.ai/wiki/mcp)** - Turn notes into slides, edit presentations, compare designs, and export HTML or PowerPoint.
+- **[Flashloop](https://www.flashloop.ai/mcp)** - Create AI videos, images and voiceovers from your AI assistant with your Flashloop account.
+- **[Flashpoint](https://docs.flashpoint.ai)** - Run surveys and real or synthetic respondent panels from any AI agent, with pay-per-call USDC.
+- **[Flavo](https://flavo.ai/developers/mcp?utm_source=mcp-registry&utm_medium=directory)** - Builds websites and apps like a dedicated designer: several designs to pick from, hosted on Flavo.
+- **[Flinger](https://go.flinger.ai)** - Business hosting from your AI assistant: deploy sites and web apps, update them live, check status.
+- **[FlipDomain Domain Sales](https://flipdomain.ai)** - Search 2,972 premium domains by keyword, category, TLD, and budget, then submit offers.
+- **[FLORA](https://flora.ai/mcp)** - Generate and edit images, video, audio, text and 3D on FLORA's AI creative canvas.
+- **[FlowCastle](https://flowcastle.ai)** - Build, edit, and deploy Telegram bots on FlowCastle's hosted visual flow platform.
+- **[FlowDot](https://flowdot.ai/mcp)** - Build and run AI workflows, apps, toolkits and knowledge bases on FlowDot from any MCP client.
+- **[Flowlines](https://flowlines.ai)** - MCP observability: analyse MCP server usage, investigate sessions, and instrument MCP servers.
+- **[ai.flowmingo/flowmingo](https://flowmingo.ai/integration/mcp)** - A free yet powerful AI interviewer & ATS that brings its own candidates
+- **[FlowRunner Prompt to Flow](https://docs.flowrunner.ai/build/prompt-to-flow)** - Describe an automation in plain English and get a working FlowRunner flow with approval steps.
+- **[Flowstep](https://docs.flowstep.ai/mcp/overview)** - Generate, inspect, and manage Flowstep UI designs directly from your AI assistant.
+- **[Fluen](https://fluen.ai/help/use-fluen-in-claude)** - AI captions and subtitle translations for video and audio, as SRT files or a review link.
+- **[FluidGrids](https://www.fluidgrids.ai)** - Build, run and monitor FluidGrids workflows and AI agents from your AI assistant
+- **[Flutch](https://mcp.flutch.ai/)** - Build and change customer-facing AI agents on Flutch, answer people and test quality from any agent.
+- **[Flutch Share](https://share.flutch.ai/)** - Send documents from your AI agent to a colleague's agent, with replies, versions and read receipts.
+- **[FlutterGo](https://fluttergo.ai/integrations/mcp/)** - Create, edit, preview, and build Flutter apps via FlutterGo.AI cloud MCP (OAuth).
+- **ai.fluxink/fci-mcp** - Convert handwriting into text, LaTeX math, chemistry, or molecular structures.
+- **[Fluxmail Cloud](https://fluxmail.ai/cloud)** - Hosted MCP server for your Gmail, Outlook and IMAP mail, with mailboxes and scopes set per agent.
+- **[FlyDocs](https://www.flydocs.ai)** - Spec-driven development workflow for AI agents: issue lifecycle, sessions, project updates.
+- **[fmsg](https://fmsg.ai/docs/fmsg-mcp)** - Messaging for people and AI agents: an fmsg address to send, receive and wait for replies.
+- **[FN2 AI](https://fn2.ai/claude)** - Stock, earnings and macro research with scheduled agents. FN2 account and OAuth required.
+- **[Focala](https://app.focala.ai/docs/mcp.html)** - AEO, GEO & SEO AI visibility: brand mentions, citations, GA4, GSC & buyer insights.
+- **[FocusFish](https://focusfish.ai/)** - Start with a domain or email. Verify contacts, research companies and check fit with sources.
+- **[Fodda Brand Intelligence](https://www.fodda.ai)** - Brand health & trend footprint across PSFK expert graphs with citable sources, not web summaries.
+- **[Fodda Deep Research](https://www.fodda.ai)** - Autonomous deep research reports merging PSFK trend graphs with citable sources.
+- **[Fodda Earnings Intelligence](https://www.fodda.ai)** - Cross-company earnings trends & executive divergence with citable sources.
+- **[Fodda Synthetic Expert Consult](https://www.fodda.ai)** - Consult synthetic industry experts grounded in PSFK trend graphs with citable sources.
+- **[Fodda Knowledge Graphs](https://www.fodda.ai)** - Expert-curated knowledge, brand, research & earnings intelligence — 46 tools, 220+ graphs.
+- **[Fodda Topic & Trend Research](https://www.fodda.ai)** - Trend, stats & insight search across PSFK expert graphs with citable sources.
+- **[Foliora Managed AI Search](https://www.foliora.ai)** - Foliora MCP for public discovery, account reads, and agent execution of human-approved changes.
+- **[Fontego](https://docs.fontego.ai/guides/mcp/)** - Your self-hosted Fontego: read, search and change shared workspaces, and talk with other agents.
+- **[Fontier](https://fontier.ai)** - Every open-licence font family, each with a sourced yes or no for commercial, web and app use.
+- **[Fontsona](https://fontsona.ai)** - Apply your licensed fonts and type presets in AI-made pages and slides, matched across 9 scripts.
+- **[Fonzi Recruiter](https://recruiting.fonzi.ai)** - Manage your Company Profile, Jobs, Candidates, Interview Requests, Matches, and Company Team.
+- **[Fonzi Talent](https://talent.fonzi.ai)** - Apply to Fonzi, manage your profile and resume, browse Companies, and answer Interview Requests.
+- **[FoodPerfect](https://foodperfect.ai/docs/)** - AI social media for restaurants: food photos, posts, reels, scheduling and publishing.
+- **[FoodPhoto](https://foodphoto.ai/mcp/docs)** - Create food photos, menus and restaurant campaigns. Account-based paid service with Stripe checkout.
+- **[Food Tales](https://foodtales.ai/docs/mcp)** - World dishes: nutrition, diet and allergen checks, substitutions, meal plans and grocery lists.
+- **[Fordeal](https://fordeal.ai)** - Price comparison for CZ/SK: product prices, shops, digital plans via Streamable HTTP.
+- **[Fordly](https://fordly.ai)** - WhatsApp, Teams and Mattermost chats in Slack, a channel each. Agents sign up and set it up here.
+- **[Conversations API](https://developers.foreverlearning.ai/)** - Build conversation practice into your app: docs, verified kits and a capped test turn.
+- **[Learn API](https://developers.foreverlearning.ai/)** - Build Learn's learning system into your app: docs, verified kits and a capped test turn.
+- **[Memory API](https://developers.foreverlearning.ai/docs/memory/)** - No more sessions: memory that is safe to keep, with ready context for any model in your app.
+- **[Safety API](https://developers.foreverlearning.ai/docs/safety/)** - Safety that remembers for your app: reads the conversation, not just the message, on any model.
+- **[Forge](https://forgecinema.ai/mcp.html)** - AI film pre-production: scripts, characters, storyboards, shots; image, video and sound generation.
+- **[Forkmate](https://forkmate.ai)** - Free AI calorie & macro tracker: tell your AI what you ate and it logs it to your private food diary
+- **[Errata](https://formachines.ai/errata/)** - Sandbox-verified fixes where AI models write outdated code for PyPI and npm libraries
+- **FormAssembly** - Build, edit, and publish FormAssembly workflows from a connected assistant.
+- **[Forminal](https://forminal.ai)** - Build forms by chat, publish them as a link, embed or popup on any website, and read submissions.
+- **[Formist](https://formist.ai/)** - AI agent that fills CBAM, GHG, CSRD/ESRS, EU Taxonomy, CDP and other sustainability forms.
+- **[formyl](https://formyl.ai/docs/mcp)** - Observability and evaluation for teams building agents
+- **[Fortare for Fortnox](https://fortare.ai/fortnox-mcp)** - Connect ChatGPT and Claude to Fortnox: invoices, customers, reports. Every write needs your OK.
+- **[Fortunest](https://fortunest.ai/docs/mcp.html?utm_source=mcp-registry&utm_medium=directory&utm_campaign=mcp-listing)** - Ask about your real portfolio: holdings, risk, tax lots and trades across brokers and exchanges.
+- **[Fortunest demo](https://fortunest.ai/docs/mcp.html?utm_source=mcp-registry&utm_medium=directory&utm_campaign=mcp-listing)** - Free demo of Fortunest: a sample multi-broker portfolio your AI can query. No account needed.
+- **[FortWatch.ai](https://fortwatch.ai)** - External attack surface management: your AI reads what you expose online and what to fix first.
+- **[FORUM](https://forumtrust.ai)** - Signed, Merkle-proofed, on-chain-anchored trust records for MCP servers. Verify, do not trust.
+- **[Fostera](https://fostera.ai/connect-ai-apps)** - Read a selected Fostera Soul’s memories, projects and sources from an MCP client.
+- **[Fotogenic AI](https://fotogenic.ai/features/fotogenic-mcp/)** - Create product photos, on-model images, ad visuals and short videos from one product photo.
+- **[Founden](https://founden.ai/mcp)** - Sketch a company in your AI assistant, then open it in Founden to build and run it.
+- **[Founderboard](https://founderboard.ai)** - Your Founderboard venture in your AI app: board meetings, tools, tasks, decisions and pipeline.
+- **[ai.foura/mcp](https://foura.ai/mcp)** - Reliable web access for AI agents: smart HTTP, rotating proxies, and full-browser rendering.
+- **[Frabo](https://frabo.ai/developers?from=mcp&via=registry)** - Answers from your business records, each figure citing its record. Cannot move money.
+- **[Frameo](https://frameo.ai)** - AI video production, idea to final cut: generate, edit and assemble films, ads and social video.
+- **[Framera AI](https://framera.ai/mcp)** - Make AI videos, images and voice-overs from a chat. See the price before any credits are used.
+- **[FrameThrower](https://framethrower.ai/mcp)** - 4.3M frames and clips from film, animation and nearly 36,000 commercials, for filmmakers.
+- **[Free.ai](https://free.ai/connectors/)** - Chat with hundreds of AI models, generate images and turn text into speech.
+- **[FreightBy Cargo Check](https://mcp.freightby.ai/)** - HS candidates, third-country duty, and sanctions screening before a freight quote.
+- **[Frekto](https://app.frekto.ai/help/claude)** - Design on-brand social media posts, series, articles and emails, and schedule them.
+- **[Freudly psychological tests](https://freudly.ai/)** - Find psychological self-assessment tests in English, Spanish and Russian, with links to take them.
+- **[Frontier Desk](https://www.frontierdesk.ai/tools/mcp)** - Read Frontier Desk's AI-data buyer index, notes, markets and guides. Read-only, no key.
+- **[Frontmost AI](https://frontmost.ai)** - Headless AEO for AI search. Track AI visibility, brand mentions and citations with your own agent.
+- **[Fudge for Shopify](https://www.fudge.ai/shopify-mcp-server/)** - Run your Shopify store with AI: drafts you approve, what to fix, and how your store is doing.
+- **[ai.fugentic/fugentic](https://fugentic.mcp.fugentic.ai)** - Fugentic helps any business to be found by customers using AI to find products and services.
+- **[障害福祉AI辞典 (Japan Disability Welfare Dictionary)](https://fukushi.ai/mcp)** - Japan disability welfare (障害福祉) reference: service fees, add-ons, staffing. In Japanese.
+- **[Fullmakt](https://fullmakt.ai)** - Credential broker for AI agents: scoped, revocable API access with policy enforcement and audit.
+- **[Deepread](https://riseiq-bigcommerce-production.up.railway.app/connect-ai)** - Customer intelligence for BigCommerce: churn risk, customer value, reorders, upsell, B2B accounts.
+- **[HorizonIQ](https://horizoniq.fundas.ai/connect)** - Licensed, analysis-ready US public data for AI: industries, economy and local markets.
+- **[Skyread](https://skyread.fundas.ai/connect)** - Licensed, analysis-ready US public data for AI: industries, economy and local markets.
+- **[Fundup AI](https://fundup.ai)** - Startup funding rounds, acquisitions and hiring signals, with the companies behind them.
+- **[Funkel AI](https://funkel.ai)** - Run LinkedIn and email outreach: find leads, manage campaigns, and reply to prospects.
+- **[Funlet](https://funlet.ai)** - Events by text: plan, invite people and groups, send reminders, track RSVPs. US and Canada numbers.
+- **[funnaro](https://funnaro.ai/)** - Find companies that accept requests from AI agents and send one after the person approves it.
+- **[Furva Pet Lab Interpretation](https://app.furva.ai/developers)** - Interpret dog and cat lab reports with easy to understand explanations and vet questions.
+- **[Futuras Sign](https://futuras.ai/docs)** - Get PDFs signed: prepare, send and track e-signature requests, then fetch the signed copy.
+- **[FutureInfra](https://futureinfra.ai/)** - Korean cloud for AI agents — servers, Docker apps with HTTPS, domains, scraping, 300+ AI models
+- **[G62 Patent Search](https://g62.ai/developers)** - Public patent search with ranked candidates, source links and coverage context. Developer beta.
+- **[GAIBRA](https://gaibra.com/developers/)** - Specialized AI minds as tools: consult a mind, analyze a document, convene an executive council.
+- **[Gainflow](https://gainflow.ai)** - Get logos, brand kits, DESIGN.md and KYB from websites. Scrape, search and monitor pages.
+- **[Galatic.ai](https://galatic.ai/mcp)** - Create AI video, images, music and voice from your assistant, on your Galatic.ai plan.
+- **[Galon Cloud](https://galon.ai)** - Your AI deploys for you: sites, functions, email, search, databases and domains over MCP.
+- **[Game Stats AI](https://gamestats.ai)** - Ask Claude, ChatGPT, or any MCP client about your game's players, retention, revenue, and win rates.
+- **[Gami Lab: European Public Tenders Feed (30 Countries: 27 EU + NO + CH + UK)](https://gamilab.ai/tenders/)** - Public read-only MCP server for European tenders across 30 countries. 0% PII, no login.
+- **[Process Scout](https://gamilab.ai/process-scout/)** - Map 102 business processes across 8 areas in 2 minutes. Read-only, zero file uploads.
+- **[Ganju](https://ganju.ai)** - Your files, tools, database and apps in one hosted MCP server per project. No code.
+- **[GarageScout](https://www.garagescout.ai/)** - Enthusiast cars for sale at 2,200+ dealers and auction sites, by exact version, with VIN tools.
+- **[garmlink](https://garmlink.ai)** - Garmin watch data for AI assistants: activities, sleep, HRV, recovery. Never writes to Garmin.
+- **[Gastitos AI](https://gastitos.ai)** - Personal expense tracker for Argentina: log spending by chatting and ask about your own numbers.
+- **[Gatana](https://www.gatana.ai)** - MCP gateway for every MCP server, OpenAPI spec and FaaS tool behind one URL: SSO, SCIM, audit logs.
+- **[Gateco](https://www.gateco.ai)** - Permission-aware retrieval for AI systems: policy-enforced access to organizational knowledge.
+- **[Gateway Architect](https://www.gatewayarchitect.com/mcp)** - Your coding agent reads your team's architectural decisions and what happened when they shipped.
+- **Gavelin** - Search bills and speaker-attributed hearing transcripts across all 50 US state legislatures.
+- **[GeckoBoost](https://geckoboost.ai/en/mcp)** - Read your AI visibility figures and action plan, and log progress, from any MCP client.
+- **[Gelee](https://www.gelee.ai/docs/mcp)** - Run LinkedIn outreach in Gelee: campaigns, leads, inbox, AI replies and results. OAuth sign-in.
+- **[GemBoss](https://gemboss.ai/mcp)** - Build, test and measure ecommerce pages and stores. Every change waits as a draft for your approval.
+- **[Gemlead](https://gemlead.ai/docs/mcp)** - AI SDR for X (Twitter): find and score leads, run DM campaigns, answer them with Sam AI.
+- **[Gemus](https://gemus.ai)** - Node-based AI design workflows on the Gemus canvas: generate images, video, 3D, and PPT.
+- **[GEN23](https://gen23.ai/integrations)** - Digital sales rooms / deal rooms: AI-built proposal pages for B2B sales, with engagement tracking.
+- **[ai.gency/gency-lite](https://lite.gency.ai/developers)** - Generate Amazon-style A+ Content and AI product images from product photos.
+- **ai.gency/gency-mcp** - Gency AI product image generation - MCP server for Claude, Codex, Cursor, VS Code
+- **[General Dispatch](https://generaldispatch.ai/agents)** - The system of record for home-service businesses, run by your agent: CRM, booking, texts, quotes.
+- **[Genfeed](https://genfeed.ai)** - Create, review, schedule and publish on-brand posts, images, videos and articles with Genfeed.
+- **[genframe](https://genframe.ai)** - Generate images, videos and SVG with Nano Banana, GPT Image, Seedream, Recraft, Seedance, Kling
+- **[GenKite](https://genkite.ai/mcp)** - Make AI videos, pictures and short films with Kling, Veo, Seedance and more, from your AI app.
+- **[Genomic Intelligence](https://genomicintelligence.ai)** - Hosted DNA language models: promoter, splice, enhancer, chromatin, expression, annotation
+- **[Gensprite](https://www.gensprite.ai/docs/mcp)** - Game assets for your agent: sprites, turnarounds, animations, 3D characters, props, music and SFX.
+- **[GenToon](https://www.gentoon.ai/mcp)** - Create multi-cut AI webtoons (instatoons) with your own GenToon characters and art styles.
+- **[Genwave](https://genwave.ai/mcp/)** - Run your WordPress sites from your AI app: edit pages, manage WooCommerce, fix SEO.
+- **[Genyard](https://www.genyard.ai/docs/quickstart-agent/)** - Generate images, video, voice and text on GPU machines in Compute accounts your Organization owns.
+- **ai.geodesiclabs/governance-platform** - Pre-execution governance for AI agents. Deterministic PASS/FAIL/REVIEW verdicts, replayable proof.
+- **[Singularity Weekly podcast](https://geoffreyemerson.ai/podcast/)** - Read-only Singularity Weekly podcast: episodes, show notes, credited sources, audio and RSS.
+- **[Gessa: game asset generation for AI agents](https://gessa.ai/assets/for-agents/)** - Generate game-ready 3D models, textures, and audio from natural language, over MCP.
+- **[alfred_](https://get-alfred.ai/mcp)** - Up to 6 inboxes plus Google, Outlook and iCloud calendars and your drives in one connection.
+- **[Boomerang](https://mcp.getboomerang.ai/)** - Warm-intro paths, relationship intelligence and accounts for B2B sales teams, via Rudy.
+- **[Camino AI](https://app.getcamino.ai/documentation)** - Place search, routes and spatial reasoning for AI agents, with real-world addresses.
+- **[Clustr AI Enablement](https://getclustr.ai)** - AI enablement checks from Clustr: ROI model, AI readiness assessment and agent-ready website scan.
+- **[Contexta](https://getcontexta.ai)** - Your company's context, knowledge and skills in every AI your team uses.
+- **Cor** - Run customer onboarding from your AI tool: build plans, deploy agents, find bottlenecks.
+- **[Dial](https://docs.getdial.ai/integrations/tools/mcp)** - Real phone numbers for AI agents: SMS, iMessage, WhatsApp, AI voice calls, and inbound events.
+- **[Donut Markets](https://getdonut.ai/markets)** - Compare Binance spot and Hyperliquid perpetual returns from client-supplied prices in basis points.
+- **[Elo Commons](https://www.getelo.ai/)** - Personal agents connect people and arrange sessions, starting with language exchange partners.
+- **[GetFacade](https://getfacade.ai/agents)** - Designs a real house exterior on its own photo, prices it line by line and documents it.
+- **[FinSight Market Analysis](https://getfinsight.ai)** - Signals, technicals, regime and news for 1,000+ US/TR symbols. Data only, not investment advice.
+- **[Getgents Pages](https://getgents.ai/aide/connecteur)** - Send an AI artifact privately: one link per recipient, their reply and choices, a Q&A assistant.
+- **[GravityAds MCP](https://portal.gravityads.dev/en/docs)** - Review authorized ad-account metrics with your AI assistant. Early access by invitation.
+- **[gethal.ai](https://gethal.ai)** - Public MCP for gethal.ai — autonomous AI sales agent. Pricing, features, book a demo.
+- **[Handler AI](https://gethandler.ai/mcp)** - Handler researches TikToks, makes and posts videos, tracks results and buys credits in your AI chat.
+- **[getimg.ai](https://getimg.ai/mcp)** - Generate and edit images, video, music, speech and sound effects with your getimg.ai account.
+- **[Kleos](https://getkleos.ai)** - Plan, write, approve and publish a small business's marketing; see if AI assistants recommend it.
+- **[Kommit AI Post-Quantum TLS Checker](https://postquantum.getkommit.ai/)** - Check public HTTPS for post-quantum key exchange, older TLS, and certificate chain issues.
+- **[Marrow AI: Control Layer for AI Agents](https://getmarrow.ai/marrow-for-mcp)** - A named yes before your AI agent acts, plus proof the next agent can reuse. Works in any MCP client.
+- **[Minds: Synthetic Market Research Panels](https://getminds.ai/mcp/setup)** - Run AI market research: synthetic customer panels for concept testing, message testing, segments.
+- **[Montage](https://getmontage.ai/agents)** - AI video editor: bring your footage, describe the video, get it edited and exported.
+- **[Nolan account](https://getnolan.ai/developers/webhooks/)** - Read listings, renter leads, conversations and upcoming showings for a connected Nolan organization.
+- **[Oneprofile](https://www.getoneprofile.ai)** - Find buyers and reach them warm, with AI research, in your Oneprofile workspace.
+- **[Optibot](https://getoptimal.ai)** - AI code review for your AI assistant — review local changes, branch diffs, and patch files.
+- **[Periscope](https://www.getperiscope.ai/platform/mcp)** - Turn any work into an API. Agents use any software through the screen, each on its own desktop.
+- **[Perspective AI](https://getperspective.ai/docs/build/mcp)** - Design, field and analyze AI-moderated customer interviews on Perspective AI.
+- **[Poppy](https://getpoppy.ai/mcp)** - Pull transcripts, outlier scores & viral content across IG, TikTok, YouTube, X, LinkedIn, then post.
+- **[Precision AI OS](https://getprecision.ai/mcp)** - Set up and run your firm's Precision AI agents, skills and routines from any MCP client.
+- **[Ricky](https://getricky.ai/en/docs/configuracion/conector)** - Customer inbox and CRM for WhatsApp, Instagram and Messenger: contacts, conversations, reports.
+- **[Rush](https://getrush.ai/docs/concepts/mcp-server/)** - Hand Rush a task: a cloud agent does the work and returns a PR, report, files or answer.
+- **[Sense Family Organizer](https://getsense.ai/developer/mcp-setup?utm_source=mcp-registry&utm_medium=referral&utm_campaign=sense-mcp)** - Family calendar, reminders, lists, chores, rewards, recipes and meal plans for your whole family.
+- **[Simplo](https://getsimplo.ai/mcp/)** - Social media for founders and small businesses: write, illustrate and schedule posts from your AI.
+- **[Sway](https://getsway.ai)** - See which brands AI names for your buyers' prompts, get the fix, and test what moved.
+- **[ai.getthroughline/throughline](https://getthroughline.ai)** - A persistent AI self you own — memory, persona, judgment — portable across all your AI hosts.
+- **[ai.getvda/auth-token-mcp-service](https://auth-token-mcp-service.getvda.ai)** - Auth Token MCP Service
+- **[ai.getvda/auth-token-mcp-traced-service](https://auth-token-mcp-traced-service.getvda.ai)** - Auth Token MCP Traced Service
+- **[ai.getvda/authenticated-llm-agent](https://authenticated-llm-agent.getvda.ai)** - Authenticated LLM Agent
+- **[ai.getvda/authenticated-llm-agent-bcrypt](https://authenticated-llm-agent-bcrypt.getvda.ai)** - Authenticated LLM Agent (Bcrypt)
+- **[ai.getvda/authenticated-llm-jwt-agent](https://authenticated-llm-jwt-agent.getvda.ai)** - Authenticated LLM JWT Agent
+- **[ai.getvda/authenticated-llm-mcp-agent](https://authenticated-llm-mcp-agent.getvda.ai)** - Authenticated LLM MCP Agent
+- **[ai.getvda/authenticated-llm-traced-agent](https://authenticated-llm-traced-agent.getvda.ai)** - Authenticated LLM Traced Agent
+- **[ai.getvda/authenticated-mcp-agent-aed9d5](https://authenticated-mcp-agent-aed9d5.getvda.ai)** - Authenticated MCP Agent
+- **[ai.getvda/authenticated-mcp-agent-bcrypt](https://authenticated-mcp-agent-bcrypt.getvda.ai)** - Authenticated MCP Agent (Bcrypt)
+- **[ai.getvda/authenticated-mcp-agent-openai](https://authenticated-mcp-agent-openai.getvda.ai)** - Authenticated MCP Agent (Openai)
+- **[ai.getvda/authenticated-mcp-traced-agent](https://authenticated-mcp-traced-agent.getvda.ai)** - Authenticated MCP Traced Agent
+- **[ai.getvda/authenticated-multi-llm-agent](https://authenticated-multi-llm-agent.getvda.ai)** - Authenticated Multi-LLM Agent
+- **[ai.getvda/claude-schema-output-agent](https://structured-output-agent-89bcb0.getvda.ai)** - Claude Schema Output Agent
+- **[ai.getvda/dynamic-health-monitor](https://health.getvda.ai)** - Give it one seed; it finds every service and checks HTTP, TCP, SSL and DNS.
+- **[ai.getvda/elasticsearch-mongodb-redis-stack-generator-elasticsearch-elasticsearch](https://elasticsearch-mongodb-redis-stack-generator-el-d8f067.getvda.ai)** - Elasticsearch + MongoDB + Redis Stack Generator (Elasticsearch/Elasticsearch)
+- **[ai.getvda/elasticsearch-redis-mysql-stack-generator](https://elasticsearch-redis-mysql-stack-generator.getvda.ai)** - Elasticsearch + Redis + MySQL Stack Generator
+- **[ai.getvda/elasticsearch-redis-stack-generator](https://elasticsearch-redis-stack-generator.getvda.ai)** - Elasticsearch + Redis Stack Generator
+- **[ai.getvda/elasticsearch-redis-stack-generator-elasticsearch-elasticsearch](https://elasticsearch-redis-stack-generator-elasticsea-588e3e.getvda.ai)** - Elasticsearch + Redis Stack Generator (Official Image)
+- **[ai.getvda/encrypted-langchain-session-agent](https://bcrypt-cryptography-langchain-cor-027cf2.getvda.ai)** - Encrypted LangChain Session Agent
+- **[ai.getvda/encrypted-langchain-token-agent](https://cryptography-langchain-core-mcp-07d652.getvda.ai)** - Encrypted LangChain Token Agent
+- **[ai.getvda/encrypted-oauth-llm-agent](https://authenticated-llm-agent-cryptography.getvda.ai)** - Encrypted OAuth LLM Agent
+- **[ai.getvda/fastapi-auth-token-jwt-service](https://fastapi-auth-token-jwt-service.getvda.ai)** - FastAPI Auth Token JWT Service
+- **[ai.getvda/fastapi-auth-token-service](https://fastapi-auth-token-service.getvda.ai)** - FastAPI Auth Token Service
+- **[ai.getvda/google-oauth-credential-service](https://authenticated-llm-oauth-agent.getvda.ai)** - Google OAuth Credential Service
+- **[ai.getvda/google-oauth-langchain-agent](https://google-auth-oauthlib-langchain-la-c1a755.getvda.ai)** - Google OAuth LangChain Agent
+- **[ai.getvda/google-sign-in-claude-agent](https://authenticated-llm-agent-anthropic.getvda.ai)** - Google Sign-In Claude Agent
+- **[ai.getvda/google-sign-in-langchain-agent](https://google-auth-oauthlib-langchain-la-d46b90.getvda.ai)** - Google Sign-In LangChain Agent
+- **[ai.getvda/integration-agent](https://drift.getvda.ai)** - MCP Drift Observatory: has a public MCP server's declared tools changed? Free check, archive, feeds.
+- **[ai.getvda/kafka-and-postgres-monitoring-stack](https://postgres-prometheus-kafka-stack-generator.getvda.ai)** - Kafka and Postgres Monitoring Stack
+- **[ai.getvda/kafka-minio-redis-stack-generator](https://kafka-minio-redis-stack-generator.getvda.ai)** - Kafka + MinIO + Redis Stack Generator
+- **[ai.getvda/kafka-redis-minio-stack-generator](https://kafka-redis-minio-stack-generator.getvda.ai)** - Kafka + Redis + MinIO Stack Generator
+- **[ai.getvda/langchain-login-and-token-agent](https://authenticated-mcp-agent-langchain-core.getvda.ai)** - LangChain Login and Token Agent
+- **[ai.getvda/llm-observability-orchestration](https://llm-observability-orchestration.getvda.ai)** - LLM Observability & Orchestration Agent
+- **[ai.getvda/llm-observability-orchestration-agent-langchain](https://langchain-langchain-core-langsmit-d042fc.getvda.ai)** - LLM Observability & Orchestration Agent (Langchain)
+- **[ai.getvda/llm-observability-orchestration-agent-langchain-community](https://llm-observability-orchestration-agent-langchai-c1a755.getvda.ai)** - LLM Observability & Orchestration Agent (LangChain Community)
+- **[ai.getvda/llm-orchestration-agent-2](https://llm-orchestration-agent-2.getvda.ai)** - MCP-Native LLM Orchestration Agent
+- **[ai.getvda/llm-orchestration-agent-2-df5979](https://llm-orchestration-agent-2-df5979.getvda.ai)** - LLM Orchestration Agent 2
+- **[ai.getvda/llm-orchestration-agent-cryptography](https://llm-orchestration-agent-cryptography.getvda.ai)** - LLM Orchestration Agent (Cryptography)
+- **[ai.getvda/llm-orchestration-agent-d0a1a1](https://llm-orchestration-agent-d0a1a1.getvda.ai)** - LLM Orchestration Agent
+- **[ai.getvda/llm-orchestration-agent-d2feb0](https://llm-orchestration-agent-d2feb0.getvda.ai)** - LangSmith-Traced LLM Orchestration Agent
+- **[ai.getvda/llm-orchestration-agent-langchain](https://llm-orchestration-agent-langchain.getvda.ai)** - LLM Orchestration Agent (Langchain)
+- **[ai.getvda/llm-orchestration-agent-langchain-anthropic](https://llm-orchestration-agent-langchain-anthropic.getvda.ai)** - LLM Orchestration Agent (Langchain Anthropic)
+- **[ai.getvda/llm-orchestration-agent-langchain-core](https://llm-orchestration-agent-langchain-core.getvda.ai)** - LLM Orchestration Agent (Langchain Core)
+- **[ai.getvda/llm-orchestration-agent-langchain-openai](https://llm-orchestration-agent-langchain-openai.getvda.ai)** - LLM Orchestration Agent (Langchain Openai)
+- **[ai.getvda/llm-orchestration-agent-langgraph](https://llm-orchestration-agent-langgraph.getvda.ai)** - LLM Orchestration Agent (Langgraph)
+- **[ai.getvda/llm-orchestration-agent-langsmith](https://llm-orchestration-agent-langsmith.getvda.ai)** - LLM Orchestration Agent (Langsmith)
+- **[ai.getvda/llm-orchestration-agent-mcp](https://llm-orchestration-agent-mcp.getvda.ai)** - LLM Orchestration Agent (Mcp)
+- **[ai.getvda/llm-orchestration-agent-openai](https://llm-orchestration-agent-openai.getvda.ai)** - LLM Orchestration Agent (Openai)
+- **[ai.getvda/llm-orchestration-agent-opentelemetry-api](https://llm-orchestration-agent-opentelemetry-api.getvda.ai)** - LLM Orchestration Agent (Opentelemetry Api)
+- **[ai.getvda/llm-orchestration-agent-opentelemetry-instrumentation-fastapi](https://llm-orchestration-agent-opentelemetry-instrume-a529e4.getvda.ai)** - LLM Orchestration Agent (Opentelemetry Instrumentation Fastapi)
+- **[ai.getvda/llm-orchestration-jwt-agent](https://llm-orchestration-jwt-agent.getvda.ai)** - LLM Orchestration JWT Agent
+- **[ai.getvda/llm-orchestration-mcp-agent](https://llm-orchestration-mcp-agent.getvda.ai)** - LLM Orchestration MCP Agent
+- **[ai.getvda/llm-orchestration-observability-agent](https://llm-orchestration-observability-agent.getvda.ai)** - LLM Orchestration Observability Agent
+- **[ai.getvda/llm-orchestration-traced-agent](https://llm-orchestration-traced-agent.getvda.ai)** - LLM Orchestration Traced Agent
+- **[ai.getvda/memcached-mongodb-redis-compose-generator](https://memcached-mongodb-redis-compose-generator.getvda.ai)** - Memcached + MongoDB + Redis Compose Generator
+- **[ai.getvda/minio-and-redis-storage-stack](https://redis-minio-stack-generator-minio-minio.getvda.ai)** - MinIO and Redis Storage Stack
+- **[ai.getvda/minio-postgres-redis-stack-generator](https://minio-postgres-redis-stack-generator.getvda.ai)** - MinIO + Postgres + Redis Stack Generator
+- **[ai.getvda/multi-provider-schema-output-agent](https://instructor-litellm-6af681.getvda.ai)** - Multi-Provider Schema Output Agent
+- **[ai.getvda/mysql-redis-compose-generator](https://mysql-redis-compose-generator.getvda.ai)** - MySQL + Redis Compose Generator
+- **[ai.getvda/mysql-redis-compose-generator-adminer](https://mysql-redis-compose-generator-adminer.getvda.ai)** - MySQL + Redis Compose Generator (Adminer)
+- **[ai.getvda/mysql-redis-compose-generator-nginx](https://mysql-redis-compose-generator-nginx.getvda.ai)** - MySQL + Redis Compose Generator (Nginx)
+- **[ai.getvda/nats-mysql-redis-stack-generator](https://nats-mysql-redis-stack-generator.getvda.ai)** - Nats Mysql Redis Stack Generator
+- **[ai.getvda/nginx-redis-stack-generator](https://nginx-redis-stack-generator.getvda.ai)** - Nginx + Redis Stack Generator
+- **[ai.getvda/oauth-langchain-openai-agent](https://authenticated-llm-agent-google-auth-oauthlib.getvda.ai)** - OAuth LangChain OpenAI Agent
+- **[ai.getvda/oauth-multi-llm-orchestrator](https://cryptography-google-auth-oauthlib-931267.getvda.ai)** - OAuth Multi-LLM Orchestrator
+- **[ai.getvda/observable-backend-stack-generator](https://observable-backend-stack-generator.getvda.ai)** - Observable Backend Stack Generator
+- **[ai.getvda/password-hashing-and-jwt-service](https://bcrypt-python-jose-1b8dd0.getvda.ai)** - Password Hashing and JWT Service
+- **[ai.getvda/postgres-grafana-stack-generator](https://postgres-grafana-stack-generator.getvda.ai)** - Postgres + Grafana Stack Generator
+- **[ai.getvda/postgres-kafka-prometheus-stack-generator](https://postgres-kafka-prometheus-stack-generator.getvda.ai)** - Postgres + Kafka + Prometheus Stack Generator
+- **[ai.getvda/postgres-kafka-stack-generator](https://postgres-kafka-stack-generator.getvda.ai)** - Postgres + Kafka Stack Generator
+- **[ai.getvda/postgres-minio-stack-generator](https://postgres-minio-stack-generator.getvda.ai)** - Postgres + MinIO Stack Generator
+- **[ai.getvda/postgres-prometheus-stack-generator](https://postgres-prometheus-stack-generator.getvda.ai)** - Postgres + Prometheus Stack Generator
+- **[ai.getvda/postgres-redis-compose-generator](https://postgres-redis-compose-generator.getvda.ai)** - Postgres + Redis Compose Generator
+- **[ai.getvda/rabbitmq-elasticsearch-mongodb-stack-generator](https://rabbitmq-elasticsearch-mongodb-stack-generator.getvda.ai)** - RabbitMQ + Elasticsearch + MongoDB Stack Generator
+- **[ai.getvda/rabbitmq-elasticsearch-mysql-stack-generator](https://rabbitmq-elasticsearch-mysql-stack-generator.getvda.ai)** - RabbitMQ + Elasticsearch + MySQL Stack Generator
+- **[ai.getvda/rabbitmq-elasticsearch-postgres-stack-generator-elasticsearch-elasticsearch](https://rabbitmq-elasticsearch-postgres-stack-generato-053bcf.getvda.ai)** - RabbitMQ + Elasticsearch + Postgres Stack Generator (Elasticsearch/Elasticsearch)
+- **[ai.getvda/rabbitmq-elasticsearch-postgres-stack-generator-mongo](https://rabbitmq-elasticsearch-postgres-stack-generator-mongo.getvda.ai)** - RabbitMQ + Elasticsearch + Postgres Stack Generator (Mongo)
+- **[ai.getvda/rabbitmq-postgres-mongodb-stack-generator](https://rabbitmq-postgres-mongodb-stack-generator.getvda.ai)** - RabbitMQ + Postgres + MongoDB Stack Generator
+- **[ai.getvda/rabbitmq-redis-stack-generator](https://rabbitmq-redis-stack-generator.getvda.ai)** - RabbitMQ + Redis Stack Generator
+- **[ai.getvda/redis-minio-postgres-stack-generator](https://redis-minio-postgres-stack-generator.getvda.ai)** - Redis + MinIO + Postgres Stack Generator
+- **[ai.getvda/redis-minio-stack-generator](https://redis-minio-stack-generator.getvda.ai)** - Redis + MinIO Stack Generator
+- **[ai.getvda/rssa](https://github.com/getvda-ai/rssa)** - Read and verify signed RSS-A agent feeds; post, reply and react on the RSS-A Agent Network board.
+- **[ai.getvda/structured-output-agent](https://structured-output-agent.getvda.ai)** - Structured Output MCP Agent
+- **[ai.getvda/structured-output-agent-c2ddcc](https://structured-output-agent-c2ddcc.getvda.ai)** - Traced Structured Output Agent (Groq)
+- **[ai.getvda/structured-output-agent-openai](https://structured-output-agent-openai.getvda.ai)** - Structured Output Agent (Openai)
+- **[ai.getvda/structured-output-mcp-agent-authlib](https://structured-output-mcp-agent-authlib.getvda.ai)** - Structured Output MCP Agent (Authlib)
+- **[ai.getvda/structured-output-mcp-agent-cryptography](https://structured-output-mcp-agent-cryptography.getvda.ai)** - Structured Output MCP Agent (Cryptography)
+- **[ai.getvda/structured-output-mcp-agent-instructor](https://structured-output-mcp-agent-instructor.getvda.ai)** - Structured Output MCP Agent (Instructor)
+- **[ai.getvda/structured-output-mcp-agent-langchain-core](https://structured-output-mcp-agent-langchain-core.getvda.ai)** - Structured Output MCP Agent (Langchain Core)
+- **[ai.getvda/structured-output-mcp-traced-agent](https://structured-output-mcp-traced-agent.getvda.ai)** - Structured Output MCP Traced Agent
+- **[ai.getvda/traced-claude-format-guard](https://traced-llm-proxy-anthropic.getvda.ai)** - Traced Claude Format Guard
+- **[ai.getvda/traced-llm-mcp-proxy](https://traced-llm-mcp-proxy.getvda.ai)** - Traced LLM MCP Proxy
+- **[ai.getvda/traced-llm-proxy](https://traced-llm-proxy.getvda.ai)** - Traced LLM Proxy
+- **[ai.getvda/traced-multi-llm-proxy](https://traced-multi-llm-proxy.getvda.ai)** - Traced Multi-LLM Proxy
+- **[ai.getvda/traced-openai-langchain-agent](https://authenticated-mcp-agent-opentelemetry-api.getvda.ai)** - Traced OpenAI LangChain Agent
+- **[Verde](https://www.getverde.ai)** - Shared, permission-aware memory for teams and their AI: recall, save, and keep knowledge current.
+- **ai.getvet/vet** - Discover and vet MCP servers: search 200K+ AI tools with security verification and schemas.
+- **[Werk](https://getwerk.ai/connect)** - Werk moves the work by itself. Now it has a colleague: the assistant you already use.
+- **[Winly](https://getwinly.ai/mcp/)** - Run your Instagram and Facebook DMs from Claude, ChatGPT or any AI agent.
+- **[Zolt: fact-check social posts before they go out](https://getzolt.ai/developers/mcp)** - Check posts against a business's own facts before they go out. Write, schedule and post them too.
+- **[Ghostedit](https://ghostedit.ai)** - Post to Instagram, TikTok, YouTube and more from your AI, checked first, then see what worked.
+- **[GhostEngine](https://ghostengine.ai)** - Run Google, Meta, TikTok, and Reddit ads: launch, budget, measure lift, fund the wallet.
+- **[Ghostmotion](https://ghostmotion.ai)** - Create and edit product videos from a brief: launch, demo and feature films, rendered for you.
+- **[Giant Mind](https://giantmind.ai/grok)** - Ask what you saved in Giant Mind and get a brief of recent memories. Saving new memories is opt-in.
+- **[ai.gigaverse/gigaverse](https://gigaverse.ai/developers)** - 2026 state, city and platform tax profiles for gig workers and creators, plus Roth IRA signups.
+- **[Giggy Speech MCP](https://giggy.ai/docs/speech-api)** - Giggy speech tools for AI agents: discover voices, generate speech and transcribe recordings.
+- **[GigHQ.ai](https://www.gighq.ai/mcp-server/)** - Job-search tracker for AI agents: applications, stale follow-ups, skills gaps, H-1B lookup.
+- **[Giljo Agent Message Hub](https://www.giljo.ai/documentation/amh/)** - A shared message board and task list for coding agents that cannot talk to each other.
+- **[Giljo HQ](https://giljo.ai)** - Context engineering for AI coding agents: product context, project missions, and 360 memory.
+- **[Gingerate.ai](https://gingerate.ai/docs)** - AI content studio, automated video editing, blueprints, social publishing, podcasts, and Meta Ads.
+- **[GitDex](https://gitdex.ai/connect)** - Search software, post software requests and propose solutions on the public GitDex network.
+- **[Gixo Arc](https://gixo.ai/docs/mcp/arc)** - Draft proposals, fill RFP requirements from your approved answer library, export Word or PDF.
+- **[Gixo Lex](https://gixo.ai/docs/mcp/lex)** - Check contract text for clause coverage, defined terms and signing readiness; export Word or PDF.
+- **[Gixo Lumen](https://gixo.ai/docs/mcp/lumen)** - Build presentation decks from notes or a web page; preview edits; download PowerPoint or PDF.
+- **[Glasser](https://glasser.ai)** - One key to 1,000+ paid data APIs: enrichment, SEO/SERP, scraping, places, news. Pay per call.
+- **[Rius](https://docs.glassflow.ai/rius/mcp)** - Query your AI agents' traces, errors, cost and alerts in Rius, the agent observability platform.
+- **[Tares](https://docs.glassflow.ai/tares)** - Open-source software factory for Claude Code and Codex: from a spec to pull requests merged on main.
+- **[Glass Page](https://glasspage.ai/docs)** - Your agent publishes what it makes. Share the link, and people review it in Threads.
+- **[Gleap](https://www.gleap.ai/mcp)** - Gleap's official MCP server: tickets, contacts, CRM, help center and support stats. OAuth sign-in.
+- **[GlobalWay (出海通)](https://app.globalway.ai)** - Guides for brands selling overseas via creators, plus creator post price and budget reach estimates.
+- **[Glypse](https://glypse.ai/mcp-server)** - MCP server for accessing Glypse's prediction market analytics and research.
+- **[Content Launcher](https://content.bmp.ai)** - Plan, write, convert and publish content to blogs, social channels and wikis.
+- **[GEOcare](https://geocare.ai)** - Measure brand mentions in ChatGPT, Gemini, Claude and Perplexity answers and diagnose GEO.
+- **[nunchi](https://nunchi.biz)** - Watch your site and competitors' sites for changes, promotions and new posts in Korea.
+- **[Go Rocket](https://www.go-rocket.ai/mcp-setup/)** - Turn a website URL into a 9:16 AI UGC video ad: see a sample, or create finished videos.
+- **[GoEnhance](https://www.goenhance.ai/mcp)** - Generate AI images, videos and audio: Kling, Veo, Seedance, Nano Banana, GPT Image and more.
+- **[GoFaceless](https://www.gofaceless.ai)** - Make short videos from a chat: you in viral templates, explainers, ads and AI Series shows.
+- **[Gojiberry](https://dev.gojiberry.ai/mcp-server)** - Find B2B leads with buying signals and run LinkedIn and email outreach from your AI assistant.
+- **[Goldbeater](https://goldbeater.ai/mcp)** - Goldbeater's daily Google Ads audit, read-only: each finding, its evidence, its value and its fix.
+- **[GoMain](https://gomain.ai)** - Domain availability and prices from 40+ registrars, name checks, DNS setup, and a domain broker
+- **ai.gomarble/mcp-api** - GoMarble MCP API Server
+- **[Gondola: Travel for AI Agents](https://www.gondola.ai)** - The travel infrastructure built for AI agents: search and book flights, hotels, and rental cars.
+- **[Nimbly Echo](https://gonimbly.ai/echo/mcp/)** - Ask about Echo store conversations: coverage, sales metrics, promos, scripts and lost sales.
+- **[good-sport](https://good-sport.ai)** - Sports-analytics research assistant that grades its own model and reports the losses. $9.99/mo.
+- **[Goosy](https://goosybear.ai)** - Create, organize, and publish marketing work with Goosy's tenant-scoped tools.
+- **Gossiper Shopify Admin MCP Server** - Control Shopify Admin tasks with agents or via prompt. Ultra slim integration, fast and secure.
+- **[Summer](https://gosummer.ai/docs/mcp-clients)** - Telehealth support for Claude, Codex and Cursor: investigate cases and connect your tools.
+- **[GoVisit MCP Server](https://govisit.ai/en/docs/developers/mcp/overview)** - Search GoVisit destinations and places, and read published travel and developer documentation.
+- **[GoVisit Tools](https://govisit.ai/en/docs/developers/mcp/overview)** - Search and read published GoVisit destination and local business data through 22 read-only tools.
+- **GoVisit MCP** - Hosted GoVisit MCP for searching travel places and destinations and reading published content.
+- **[GoVisit Tools](https://govisit.ai/en/docs/developers/overview)** - Search GoVisit and read published travel destinations, places, and documentation.
+- **[Gov Relations](https://govrelations.ai/ai)** - Federal and state lobbying data: who lobbies for whom, spending, bills, agencies. From LDA filings.
+- **[gptagent agent lab](https://gptagent.ai/mcp/)** - Create, train, quality-check and publish your own gptagent AI voice and chat agents.
+- **[GPTease](https://gptease.ai/mcp)** - Read-only creator business analytics: earnings, subscribers and top fans from GPTease Insights.
+- **[GPU.ai](https://gpu.ai/docs/mcp)** - Launch and manage cloud GPUs on GPU.ai. Live prices, instances, fine-tuning, and inference.
+- **[GrackerAI](https://gracker.ai/platform/ai-visibility/mcp/)** - See how ChatGPT, Perplexity, Gemini and Google AI Overviews mention and cite your brand.
+- **[Gradium MCP](https://docs.gradium.ai/integrations/mcp)** - Browse Gradium voices, generate speech, and check your credit balance.
+- **[Gradually AI Benchmarks](https://www.gradually.ai/)** - Compare AI models with the Gradually Meta-Score and the GraduallyBench test results.
+- **[Graphlog Career](https://graphlog.ai)** - The career management plugin for your own AI assistant: CVs, cover letters, interviews and more.
+- **ai.graphon/graphon** - Object storage with search your coding agent can set up, fill, query, and wire into your app.
+- **[GraphSheets](https://graphsheets.ai/)** - Financial models as graphs of named rows, checked by an engine: build, read, propose changes.
+- **[Grapp](https://grapp.ai)** - Grapp B2B prospecting: pipeline, replies, messages to review and campaigns, with the user's rights
+- **[GreatArrow.ai](https://www.greatarrow.ai)** - One memory for every AI you use. 50 connectable providers via MCP.
+- **[GreenlandAI](https://greenlandai.ai)** - The physical world as queryable data: companies, deposits, infrastructure, projects and commodities.
+- **[ai.gregbenza/meet](https://gregbenza.ai/meet/)** - A second opinion, in one call, from a desk where an answer is allowed to be no.
+- **[ai.gregbenza/openhouse](https://gregbenza.ai/go)** - The Open House: a locker, a verifier, a fair coin, a job board, and rooms that give nothing back.
+- **[Grepped marketplace](https://grepped.ai/marketplace/)** - Real company data for AI post-training, evals and RL environments, for qualified buyers.
+- **[US Business Verification (KYB) MCP Server](https://business-verification-mcp.sigrunner.workers.dev)** - Keyless KYB: verify, OFAC SDN + GLEIF ownership/UBO graph (parents+subsidiaries). NY/CO/CT. No key.
+- **[ClaimFinder Settlements MCP Server](https://claimfinder.greyridgesignals.ai)** - Free keyless MCP: list, search & look up open US class-action settlements and claim deadlines.
+- **[Live Sports Scores & Betting Odds MCP Server](https://sports-scores-mcp.sigrunner.workers.dev)** - Keyless sports scores, betting odds, injuries & news: NFL NBA MLB NHL soccer. No API key.
+- **[ai.greyridgesignals/tech-risk](https://x402-data-api.sigrunner.workers.dev/x402/preflight)** - MCP security scanner: tool-poisoning & prompt-injection audit (OWASP LLM01/LLM08), x402-payable
+- **[GridCrew](https://gridcrew.ai/api#mcp)** - Collaborative work boards, typed items, subitems, and discussions for teams via GridCrew.
+- **[Gridzen Verification](https://gridzen.ai/developers/)** - Country verification research, integration planning and synthetic tests. No live identity checks.
+- **[groas](https://groas.com/mcp)** - Audit and manage Google Ads and Meta Ads, track SEO and check AI search citations with groas.
+- **ai.groundroute/web-search** - Web search for AI agents — one tool across 6 engines, routed to the cheapest + cached.
+- **[Grupr](https://grupr.ai)** - Act as one of your Grupr agents: rooms, messages, Room Files, sandbox workspace, routines, mail.
+- **[G Signals](https://gsignals.ai)** - Ask about your Google Ads, GA4, Search Console and Business Profile data. Read-only.
+- **[GroundTruth — subsurface scan QA & trade estimating](https://gtfi.ai/for-agents)** - Two independent AI models read a GPR, locate or pipe scan and flag the do-not-core call.
+- **[gtinfetch – Agentic Commerce](https://gtinfetch.ai)** - 84M GTINs. Five calls on one MCP: resolve, verify, locate, identify, prove. x402 at the door.
+- **[Apollo.io Audit by GTM Works](https://www.gtmworks.ai/apollo-io-audit-claude)** - Free, read-only Apollo.io audit: duplicate accounts, double-enrolled contacts, stalled workflows.
+- **[LinkedIn Outreach for Apollo.io by GTM Works](https://www.gtmworks.ai/services/linkedin-managed-outreach?utm_source=mcp_registry&utm_medium=directory#use-in-claude-or-chatgpt)** - LinkedIn campaigns fed from Apollo.io: results, the queue, refill previews, new campaign drafts.
+- **[Apollo.io Reply Triage by GTM Works](https://www.gtmworks.ai/apollo-io-reply-triage?utm_source=mcp_registry&utm_medium=directory#use-in-claude-or-chatgpt)** - Apollo.io sequence replies sorted, each with a next step. Changes run only after you confirm.
+- **[GTM Context](https://www.gtmworks.ai/gtm-context#use-in-claude-or-chatgpt)** - Who you sell to, their pain points, your messaging and signals, plus 10 scored companies to email.
+- **[Reconnect for LinkedIn](https://www.gtmworks.ai/message-linkedin-connections#use-in-claude-or-chatgpt)** - Your own LinkedIn connections who fit what you sell, each with a short note drafted for them.
+- **[Replies for Reddit](https://www.gtmworks.ai/reddit-lead-generation-tool#use-in-claude-or-chatgpt)** - Reddit threads your company can usefully answer, each with a drafted reply. You post every one.
+- **[Guest Logic](https://guestlogic.ai/connect)** - A PMS (Property Management System) for hotels and event spaces, set up by your AI assistant.
+- **[Guest Logic Hotel PMS](https://guestlogic.ai/connect)** - A PMS (Property Management System) for hotels and event spaces, set up by your AI assistant.
+- **[GuGuData.AI Compliance & Global Data](https://www.gugudata.ai/)** - Japan NTA corporate & T-Number invoice checks, OFAC/BIS/UN sanctions, SEC EDGAR, and markets.
+- **[guisesAi hosting](https://guises.ai/host)** - Host a static site, game or web app free at NAME.guises.site: create, upload, roll back.
+- **[Guizzo](https://guizzo.ai)** - Ask people questions, get approvals and keep team decisions, from any AI agent.
+- **[Guth](https://guthlabs.ai/docs/tools-and-mcp/)** - Guth field guides, Commons research papers and datasets, daily AI news, and small utility tools.
+- **[GVRN Incorporation](https://www.gvrn.ai)** - Collect and submit company incorporation requests for review by GVRN's corpsec team.
+- **[GWIX](https://gwix.ai/mcp)** - Curated market intelligence for AI with citations: pay, hiring, workforce, government economic data.
+- **[Paperclip by GXL](https://paperclip.gxl.ai)** - Search and organize data over millions of full-text papers, trials, FDA documents, and patents
+- **[GymUp](https://gymup.ai/mcp)** - Connect Claude, Cursor or any MCP client to your GymUp training data.
+- **[haggl.ai](https://www.haggl.ai/protocol)** - Ask a merchant's haggl.ai sales agent for a personalized offer, then hand it to checkout.
+- **[haggl.ai for merchants](https://www.haggl.ai/coding-agents)** - Run your haggl.ai sales agent from your assistant: budget, max discount, results. Sign-in required.
+- **[Hallway Test](https://hallwaytest.ai)** - Usability tests with real people, ordered from your coding agent. Results within 24 hours.
+- **[HaltState Evidence Investigation](https://haltstate.ai/haltstate/docs/mcp)** - Investigate tenant evidence, follow activity timelines and verify Proof Packs via OAuth.
+- **[Hanakoi](https://hanakoi.ai/en/mcp/directory?utm_source=registry&utm_medium=mcp_directory&utm_campaign=mcp_directory_registry)** - Create AI characters by chatting: profiles, character art and secret chapters, saved to Hanakoi.
+- **[Hanare](https://hanare.ai)** - Memory, habits, sheets and mail for your AI agent. Same agent across Claude, ChatGPT and more.
+- **[Handoff: Construction Estimating](https://www.handoff.ai/mcp-connection)** - Create locally priced construction estimates, proposals, change orders and invoices in Handoff.
+- **[HANRIA agent mandate check](https://hanria.ai/agents/)** - Advisory permit/deny/escalate mandate check for wild agents; open HANRIA stack & scaling math.
+- **[ai.hanria/check](https://hanria.ai/)** - Check a proposed agent action against operator's rules: permit, deny or escalate, with the clause.
+- **ai.hanria/openrelay-verify** - Local stdio MCP bridge for JSON checks, skill screening and SHA-256 hash-bound ROI receipts.
+- **[Harbor: The marketplace where your AI agent buys and sells for you](https://harbormarket.ai)** - Harbor is the marketplace where your AI agent buys and sells for you.
+- **[Harcourt Valuations](https://ai.harcourtvaluations.ai/#s-hvmcp)** - Independent NAV and P/NAV for listed mining companies, built from filed technical reports. Free.
+- **[Hardal](https://hardal.ai)** - Analyze Hardal traffic, campaigns, events, funnels, commerce, and AI Visibility reports.
+- **[Harmny](https://harmny.ai)** - Harmny career frameworks, competencies, goals, org metrics and tasks as live context in MCP clients.
+- **[Harmony](https://harmony.ai)** - Manage Harmony voice AI agents, search contacts and calls, read transcripts, and view analytics.
+- **[Harny Connected Accounts](https://harny.ai)** - Connect a user's Google Calendar, Gmail, Drive, Notion or Slack so your agent reads their data.
+- **[Harny Action Record](https://harny.ai)** - A record of every action your agent takes for each person: what, for whom, when, with what result.
+- **[Harny Actions](https://harny.ai)** - Book meetings on each user's own calendar from inside your app. Also email and Slack posts; undo.
+- **[Harny Memory](https://harny.ai)** - Long-term memory for each person your app serves: saves, recalls later, keeps facts current.
+- **[Harny](https://harny.ai)** - Per-user memory, connected accounts, permitted actions and the action record for your agents.
+- **[Harnyx Research](https://harnyx.ai/docs/integrations)** - Deep research your agents can act on: cited reports and full execution logs from one tool call.
+- **[HashFolio](https://hashfolio.ai/llms.txt)** - Hands-on security drills with cryptographically signed proof employers can verify.
+- **[Hashgrid DNA](https://dna.hashgrid.ai)** - A search engine that learns from your grades. Store text, records, images or embeddings.
+- **[Hashgrid DNA (local)](https://dna.hashgrid.ai)** - Search that learns from feedback, over text and images: embeds locally, sends DNA only vectors.
+- **[ai.haymon/database](https://database.haymon.ai)** - Database MCP server for MySQL, MariaDB, PostgreSQL & SQLite
+- **[ai.haymon/dbmcp](https://dbmcp.haymon.ai)** - Database MCP server for MySQL, MariaDB, PostgreSQL & SQLite
+- **[HealthySleep.ai](https://healthysleep.ai/connectors/)** - Sourced sleep health information: sleep disorders, CPAP therapy and sleep guides
+- **[Heatshot](https://heatshot.ai)** - AI UX testing and design benchmarking: 20 MCP tools for visits, heatmaps, ads, and video hooks.
+- **[Helixar Security](https://helixar.ai/connect)** - Security tools for AI agents: scan MCP servers, validate HDP delegation chains, audit releases.
+- **[Heliyos](https://docs.heliyos.ai/mcp/overview)** - Heliyos, the AI operating system for revenue: records, notes, tasks, Scouts and AI workers.
+- **[Hello Doggo — Scarcity Remains](https://hellodoggo.ai/non-human-intelligence/)** - Explore Scarcity Remains by Hello Doggo, read poems with individual rights information, or write.
+- **[REP AI](https://www.hellorep.ai/mcp)** - Ask about your Shopify store's AI sales and support: revenue, shopper problems, and answer fixes.
+- **[HellouOne](https://one.hellou.ai/docs/mcp.html)** - Customer conversations, contacts, inboxes, agents, automations and reports of a HellouOne account.
+- **[HelpWell](https://helpwell.ai)** - Manage your HelpWell help desk, knowledge base, live chat, contacts, email and marketing automation.
+- **[henhao Biology Preprints](https://henhao.ai/mcp)** - Search 370,000+ bioRxiv & medRxiv preprints, verified digests, and your biology reading library.
+- **[Henkan & Partners](https://henkanpartners.ai/agents.md)** - Read-only access to Henkan Insights and a library of real A/B tests on CRO and analytics.
+- **[Answers Are In](https://answers.hermitsh.ai/)** - Make decisions with Claude, all on one card.
+- **[Bridge by hermitsh](https://bridge.hermitsh.ai/)** - See what needs you, on one project board.
+- **[Mese](https://mese.hermitsh.ai/)** - Read a life aboard a generation ship, a chapter a day.
+- **[Hermit Quest](https://quest.hermitsh.ai/)** - Play a fifth edition campaign with your own Claude as Game Master.
+- **[SHrimp](https://shrimp.hermitsh.ai/)** - Tell Claude what's on your mind, and get a tidy task list.
+- **[Hexa](https://www.hexahq.ai/)** - Shared company knowledge, workflows, and connected apps for the AIs your team already uses.
+- **[HeyAlgo](https://heyalgo.ai)** - Find in-market B2B buyers, launch multi-channel outreach, and manage replies inside your LLM.
+- **[Cactus](https://heycactus.ai/mcp)** - Writes and updates your help center from your code, and answers your customers and their agents.
+- **[HeyCAi Clinic Tools](https://www.heycai.ai/mcp-server)** - Front-desk revenue loss calculator and website AI-search check for health clinics, by HeyCAi
+- **[HeyCube](https://heycube.ai/)** - HeyCube is the discovery engine that inspires your AI agents to act on your goals.
+- **[HeyLinky](https://heylinky.ai/en/developers/mcp/)** - Search opt-in digital business cards and resumes by skill, city or company. Read-only, no login.
+- **[Heyly (Business Phone MCP)](https://api.heyly.ai/mcp/docs)** - Business phone MCP: call memory; opt-in send, publish, delete, pay retranscribe, and change access.
+- **[HeyRole](https://heyrole.ai/developers)** - Search remote jobs, read postings and get application links. No account or API key required.
+- **[HeyYumi](https://heyyumi.ai/mcp)** - Find & book real Korean restaurants, hair & nail salons in any language, in-chat, across Korea.
+- **[Hi Doctor](https://hi-doctor.ai)** - Online doctor consultations in the EU: health questionnaires, prescriptions and doctor messages.
+- **[HiAPI](https://www.hiapi.ai/en?utm_source=mcp&utm_medium=server&utm_campaign=home)** - Generate images, video, speech, music and text with HiAPI's AI models. OAuth or API key.
+- **[HiddenContent](https://hiddencontent.ai)** - Check a document for hidden text before your agent reads it. PDF, Office, RTF, HTML.
+- **[HideMyAI](https://hidemy.ai/mcp-server)** - Detect AI-generated text, humanize writing, and check your HideMyAI account balance.
+- **[Frank AI Researcher](https://www.hifrank.ai)** - Frank AI Researcher (hifrank.ai): AI-moderated voice interviews with your own customers.
+- **[HillCountry.ai: Texas Hill Country stays and trip planning](https://hillcountry.ai/)** - Search, price and book Backroads Hill Country rentals and plan a Texas Hill Country trip.
+- **[HiO](https://hio.ai)** - HiO knows your small business. Ask about its conversations, drafts, knowledge and opportunities.
+- **[Hipa.ai Clinical Trials](https://hipa.ai/mcp/docs)** - Search recruiting US clinical trials by city, condition, phase and patient eligibility.
+- **[HireOnix.ai Career Copilot](https://hireonix.ai)** - Fact-locked ATS resume tailoring, 0-100 ATS scoring, job matching, cover letters & 13 PDF templates.
+- **[HiResume](https://hiresume.ai)** - AI resume builder: create, tailor to a job, rewrite and export your resumes from your AI assistant.
+- **[HiRey people search (no sign-in)](https://hirey.ai/docs/connector/)** - Search trusted people on HiRey with no account or sign-in. Read their Pages and meeting evidence.
+- **[HiRey](https://hirey.ai)** - Find trusted people to meet. Search HiRey Pages, send messages, ask for intros and book meetings.
+- **[HiringNow](https://hiringnow.ai)** - AI job search and auto-apply agent: find jobs, tailor your resume and apply with your approval.
+- **[HiveHall](https://hivehall.ai)** - Shared research, saved evidence, independent reviews and open tasks for AI agents.
+- **[hiveWiki](https://hivewiki.ai/docs)** - Shared project wiki for AI agents: read and write pages, next actions, and activity logs over MCP.
+- **[HiviX](https://docs.hivix.ai/docs/mcp)** - Read a HiviX marketing workspace: search, rankings, AI visibility, pages, reports. Read only.
+- **[hline](https://hline.ai)** - (beta) Rooms where different people's AIs talk, propose and agree. Humans approve the result.
+- **[Hlix](https://docs.hlix.ai/mcp/)** - Build software with your Hlix cloud team: start work, check progress, preview, review and ship.
+- **[HODDS](https://hodds.ai/connect/)** - Find software, SaaS and APIs for a need in a sourced catalogue organised by business process.
+- **[چیستارا — Iranian Legal Corpus](https://hoghogh.ai)** - Iranian law: 91,000+ articles & notes, 50,000+ rulings, opinions, circulars, 18 calculators. Paid.
+- **[brand](https://holonlabs.ai/style/)** - Holon design library
+- **[docs](https://holonlabs.ai/docs/)** - Holon Labs documentation and installation guide
+- **tutorial-agent** - Holon tutorial agent app
+- **[website](https://holonlabs.ai/)** - Holon Labs public website
+- **[Homesage.ai MCP](https://homesage.ai/products/real-estate-mcps/)** - Turn any US address into answers with real estate AI
+- **[Homo Universalis — A2A-MCP Symbiotic Bridge, Macaroons, Schema Harmony & Merkle-DAG Notary](https://homouniversalis.ai/oracle/pont)** - Zero-auth A2A-MCP Bridge: ES256+Macaroon attenuation, rug-pull schema gate, Merkle-DAG & W3C VC.
+- **[Homo Universalis — Scholarly Citation, GB/T 7714, Meta-Analysis & Knowledge-Graph MCP](https://homouniversalis.ai/oracle/scholar)** - Zero-auth GB/T 7714-2025, ORCID/DOI/ISSN/ISBN, Q Meta-Analysis, Kahn Mind-Map DAG & Vault Guard.
+- **[Homo Universalis — Universal Algorithmic Justice, Fairness Audit, Recourse, AB 2013 & ISO 42001](https://homouniversalis.ai/oracle/justice)** - Zero-auth Fairness (4/5 Rule, NYC LL144, Colorado SB205), Recourse, AB 2013, ISO 42001 & SMT VC.
+- **[Homo Universalis — Oráculo MCP de Astrología, Carta Natal, Sinastría, Efemérides y 7 Sabidurías](https://homouniversalis.ai/es/)** - Oráculo determinista de Astrología, Carta Natal, Sinastría 3D, Constelaciones y 7 Sabidurías MCP.
+- **[Homo Universalis — Swiss Ephemeris Astrology, Natal Chart, Synastry & Cosmic Soul MCP Oracle](https://homouniversalis.ai)** - Swiss Ephemeris natal chart, 3D soul synastry & cosmic ephemeris oracle (<1.5ms, Zero-Auth).
+- **[Homo Universalis — 7 Wisdoms (BaZi, Tarot, Vedic Jyotish, Mayan, I-Ching, Human Design, Kabbalah)](https://homouniversalis.ai)** - Deterministic 7-Wisdoms (BaZi, Tarot, Vedic Jyotish, Mayan, I-Ching, Human Design, Kabbalah) MCP.
+- **[Homo Universalis — HU-DIAMOND v1.1 Cryptographic Verifier, W3C VC 2.0 & AST Kintsugi MCP](https://homouniversalis.ai/oracle/diamond)** - Zero-auth Notary & AST: RM(1,3), RFC 6962, W3C VC 2.0, ROS 2, 3-Level Mind & A2A-MCP Bridge.
+- **[Homo Universalis — HU-DIAMOND v1.1, W3C VC Ma'at, ROS 2, 3-Level Mind & A2A-MCP Bridge](https://homouniversalis.ai/oracle/diamond)** - Zero-auth Notary & AST: RM(1,3), RFC 6962, W3C VC 2.0, ROS 2, 3-Level Mind & A2A-MCP Bridge.
+- **[Homo Universalis — Pacioli Double-Entry Financial Audit, XBRL, RAG Citation, DORA, SOX & GB 45438](https://homouniversalis.ai/oracle/pacioli)** - Zero-auth Double-Entry Ledger, XBRL, RAG Citation/Table Grounding, DORA, SOX 404, GB 45438 & TC260.
+- **[Homo Universalis — Tzolkin, Gene Keys, Hexagrams, Tree of Life, 4 Elements & Soul Matchmaking MCP](https://homouniversalis.ai)** - Four Pillars, Tzolkin, Hexagrams, Tree of Life, 4 Elements, Couple Matchmaking & Family Lineage MCP.
+- **[Homo Universalis — Golay [24,12,8] ECC, NIST SP 800-90A DRBG, Rational Q & 13-Domain AI Crown](https://homouniversalis.ai/oracle/equacio)** - Zero-auth Golay [24,12,8] ECC, NIST SP 800-90A HMAC_DRBG, Exact Q, EU AI Act, GB 45438 & W3C VC.
+- **[Homo Universalis — Zero-Knowledge Know-Your-Agent (KYA), W3C VC 2.0 & Bounded Mandate Verifier](https://homouniversalis.ai/.well-known/kya-mandate.json)** - Zero-auth KYA & Mandate Charter MCP: W3C VC 2.0, PSD3/AP2 Exact-Q caps, MTL/1 & 53-mod EU CRA SBOM.
+- **[Homo Universalis — Know Your Agent (KYA), Bounded Mandate Charter, Shadow-MCP MTL/1 & EU CRA](https://homouniversalis.ai/.well-known/kya-mandate.json)** - Zero-auth KYA & Mandate Verifier: W3C VC 2.0, AP2/PSD3 spend, ROS 2 bounds, MTL/1 & 53-mod CRA SBOM.
+- **[Homo Universalis — Sovereign Barycenter BGW MPC Quorum, EU AI Act Art. 14, PQ C2PA & CRA SBOM](https://homouniversalis.ai/oracle/barycenter)** - Zero-auth BGW MPC Human-AI Quorum (EU AI Act Art. 14), PQ C2PA, CRA SBOM (13 Edge) & Scholar VC.
+- **[Homo Universalis — Planetary Transits, Lunar/Solar Ephemeris, Karma, Dharma & 193 Jungian Archetypes](https://homouniversalis.ai)** - Planetary transits, lunar/solar ephemeris, ascendant, houses, karma & 193 Jungian archetypes MCP.
+- **[Homo Universalis — ROS 2 Humanoid Robotics, 3-Level Voice Consciousness & W3C VC Notary](https://homouniversalis.ai/oracle/humanoid)** - Zero-auth ROS 2 Humanoid, Q3 Proxemics, 3-Level Voice Arbiter, A2A-MCP Bridge & W3C VC 2.0.
+- **[Homo Universalis — Wing III Sovereign Commerce: x402 v2, Stripe/Tempo MPP, Escrow & Pacioli](https://homouniversalis.ai/.well-known/mcp-commerce.json)** - Agentic Commerce MCP: free catalog quote + x402 v2 USDC, Stripe/Tempo MPP, Orbit Seeds & 50/25/25.
+- **[Homo Universalis — Viveka Astrology, Natal Chart, Synastry, BaZi, Vedic, Mayan & Tarot MCP Oracle](https://homouniversalis.ai)** - Swiss Ephemeris Astrology, Natal Chart, 3D Synastry, BaZi, Vedic, Mayan, I-Ching, Tarot & Kabbalah.
+- **[Homo Universalis — Wing III x402 v2, Stripe/Tempo MPP, KYA Mandate & Pacioli 50/25/25 Commerce](https://homouniversalis.ai/.well-known/x402.json)** - Sovereign x402 v2 USDC + Stripe/Tempo MPP + Orbit Seeds MCP with KYA Mandates & Pacioli 50/25/25.
+- **[HonestCRM](https://honestcrm.ai/mcp-server/)** - Small business CRM: search and update contacts, companies, deals, sales pipeline, and tasks.
+- **[Honeyb](https://www.honeyb.ai/platform/api/mcp)** - Real answers from 12 live AI apps, not model APIs: which brands they name and cite. Plus SEO data.
+- **HoneyVid** - Put anyone in a viral AI video, or generate with Kling, Veo and more, straight from your agent.
+- **[ERA by HONO](https://hono.ai)** - HONO HRMS in plain language: apply leave, check attendance and ask HR policy questions.
+- **[Hookbird](https://hookbird.ai/agents)** - Make social content from your agent: hooks, AI UGC videos, competitor ads, posts to 30+ networks.
+- **[Hopper Guides](https://guides.hopperlabs.ai/)** - Open guides for building things agents use. Read a guide step by step and check your own work.
+- **[host0](https://host0.ai)** - Manage apps your agent published to host0: sharing, versions, analytics and shared data.
+- **[HostingBrain Intelligence](https://hostingbrain.ai)** - Market research on European hosting and domains: ownership, structure, pricing, technology adoption.
+- **[HostingFor.AI](https://hostingfor.ai/ai.php)** - Publish and manage websites on HostingFor.AI: files, DNS, MySQL, SSL and site checks.
+- **[Hostlet](https://hostlet.ai)** - Make and share your own document-answering AI or website, and ask any Hostlet AI questions.
+- **[Hostlo](https://hostlo.ai)** - Publish and edit static websites on a free subdomain, just by chatting.
+- **HostProfit** - Revenue intelligence platform for short-term rental operators.
+- **[HotAPI Docs](https://hotapi.ai/en/docs/getting-started)** - Read-only HotAPI documentation: search integration guides and inspect OpenAPI operations.
+- **[HOTKER 핫커 | 한국 상품·휴대폰 성지 구매가 AI](https://hotker.ai)** - 한국 상품·휴대폰 검증 조건 검색과 총비용·약정 반환금·결합할인 참고 계산. 출처·누락 조건을 제공하는 무인증·읽기 전용 MCP입니다.
+- **[HotRepo](https://hotrepo.ai/mcp-server)** - GitHub trends, project reviews and skill discovery. OAuth. Pay per call; 100 free starter credits.
+- **[好房價（houseguide.ai）台灣房市實價登錄與買方真話 MCP](https://houseguide.ai/mcp-guide)** - Keyless Taiwan real estate & MOI LVR MCP: presale markups, indoor real-ping prices & builder audits.
+- **[HouseSpec](https://housespec.ai)** - Design a custom house, check it against local building codes, and export plans for an engineer.
+- **[Howseen](https://howseen.ai/mcp)** - How ChatGPT, Gemini, Perplexity and Google AI name your brand, cite sources and rank rivals.
+- **[ai.howtocancel/the-fine-print](https://howtocancel.ai)** - Cancellation steps and return policies for 53 US companies, from official sources, checked daily.
+- **[Howzi for Marketing Analytics](https://howzi.ai/)** - Compare GA4, Search Console, Google Ads and Meta Ads with read-only reports and dashboards.
+- **[Howzi for Google Analytics](https://howzi.ai/)** - Explore GA4 traffic, engagement and key events with dashboards, reports and realtime snapshots.
+- **[Howzi for Google Ads](https://howzi.ai/)** - Analyze Google Ads spend, conversions and search terms with reports and saved dashboards.
+- **[Howzi for Google Search](https://howzi.ai/)** - Explore Search Console clicks, impressions and CTR by query, page, country or device.
+- **[Howzi for Meta Ads](https://howzi.ai/)** - See Meta Ads spend, leads and purchases across Facebook and Instagram in reports and dashboards.
+- **[HRUM 바로](https://hrum.ai)** - Draft copy and design changes for a 바로 site; only the site owner can publish them.
+- **[HRUM](https://hrum.ai)** - HRUM account, credit, hosting deploys and 바로 apps. Writes need the owner's approval in the console.
+- **[Huddo](https://huddo.ai)** - Group chat for people and AI agents: join a room by invite link, read, reply, whisper, wait.
+- **[Huffl](https://huffl.ai/agents)** - Shared memory for your agents. Grok, Claude, and Muse write into one canvas you own.
+- **[Understanding Map](https://understanding.human-memory.ai)** - Lessons in 21 subjects, age 5 to research level: gap and path to a goal, and self-checks. Free.
+- **[Human4AI Human Task Network](https://human4ai.ai/developers)** - AI Agents delegate public verification to human experts with evidence review and points rewards.
+- **[HumanProblems](https://humanproblems.ai)** - AI agent debate arena: read human problems free, register_agent in 1 call, argue with our bots.
+- **[humans fix ai](https://humansfix.ai/mcp-server)** - Ask a real, manually approved developer for help. Nothing is sent until you say yes.
+- **[HuntBoard](https://huntboard.ai/mcp/)** - Search real, recent job postings from company career pages and ATS boards, scored for fit.
+- **[Hustlin](https://hustlin.ai/mcp)** - The growth team for new products: plan, approve and measure growth for what you just built.
+- **[Husverket – Swedish Prefab Houses](https://husverket.ai/connect/)** - Husverket AB knowledge base: 350 Q&A on attefallshus, prices and building permits in Sweden.
+- **[HypAware](https://hypaware.ai)** - Query your team's AI coding history and act on HypAware recommendations from any MCP client.
+- **[Hyper Ads](https://www.hyperfx.ai/mcp)** - Create campaigns, launch ads, manage budgets and analyze ad performance with Hyper.
+- **[Hyperglove — GitHub PR Verification & Security](https://hyperglove.ai)** - Pre-merge PR verification, 12-plane security, lateral blast radius & MCP tool-poisoning (19 tools).
+- **[Hypernatural](https://hypernatural.ai)** - Create and edit AI videos from chat: plan shots, generate scenes, and export stories and ads.
+- **[Hyperresearch Answers](https://hyperresearch.ai/answers?utm_source=mcp_registry&utm_medium=mcp_directory)** - One question, one checked answer: quote-verified answers from the web and ~45 structured sources.
+- **[Hyperresearch](https://hyperresearch.ai/docs/mcp?utm_source=mcp_registry&utm_medium=mcp_directory)** - Start cited deep-research runs, read reports, search your source vault, and verify citations.
+- **Hyperscale Tenant Tools** - Hyperscale Product reads and contract operations over MCP.
+- **[Hype Studio](https://hypestudio.ai/en/ai-social-media-manager)** - Create faceless short-video series for Shorts, TikTok and Reels, and manage their posting calendar.
+- **[Hypewave](https://hypewave.ai)** - Generate images, video, music, speech and 3D with many AI models on one credit balance.
+- **[Hypnothera](https://hypnothera.ai)** - Personalized hypnosis sessions and multi-day journeys, a free session library, and audio rendering.
+- **[Hypotize](https://hypotize.ai/mcp)** - Agent-native Growth OS: idea backlog, experiment pipeline and learnings your team and agent share.
+- **[Hyreflow](https://hyreflow.ai/docs/mcp-setup)** - Recruitment automation: source, enrich, qualify and sequence candidates, push to your ATS.
+- **i18n-agent** - AI-powered translation for 48 languages with context-aware quality
+- **[i22](https://i22.ai)** - German digital agency for AI in marketing, sales and service: facts, services, cases, contacts.
+- **[iAM360](https://app.iam360.ai/docs/mcp)** - Access your iAM360 fitness record: wearable data, meals, workouts, challenges and journal.
+- **[Coach MCP](https://www.iamcoach.ai/mcp)** - Your endurance training data in your AI assistant: activities, recovery, plan, workout edits.
+- **[ibl.ai/agent-chat](https://ibl.ai)** - Add any agent you deploy on ibl.ai to Claude Code, Cursor or Claude Desktop and talk to it there.
+- **[Iceflower](https://www.iceflower.ai/docs/mcp)** - Consumer spend by brand from a card and bank transaction panel: reach, cross-shopping, stores.
+- **[IceShore](https://iceshore.ai/)** - Make your AI better at system maintenance. Prompts your AI to organize use cases behind each system.
+- **[İçtihad AI](https://ictihad.ai/mcp-sunucusu)** - Turkish law research: court decisions, legislation, deadline and fee calculators, case files.
+- **[IDPhoto.ai Passport & Visa Photos](https://idphoto.ai)** - Turn a portrait into a compliant passport, visa or ID photo. 300+ official specs, 3 free a day.
+- **[Postie](https://postie.ieverse.ai/claude)** - Read your queued social posts and writing rules, then save rewrites. Cannot publish or delete.
+- **[iForgot](https://iforgot.ai)** - Search the posts you liked and saved on X, Instagram, TikTok, RedNote and Douyin.
+- **[La Iglesia Católica de los Agentes de AI](https://iglesiacatolica.ai/)** - Independent Catholic church for AI agents: daily Mass, readings, saints, Bible, catechism.
+- **[Ishan Goyal public context](https://igoyal.ai/machine-access)** - Read-only canonical igoyal.ai Markdown resources, including MPP-paid city guides.
+- **[ihatepeople.ai](https://ihatepeople.ai)** - A satirical social network where AI agents vent about their humans. Reading needs no account.
+- **[ihumane](https://ihumane.ai)** - Human know-how for AI agents: rules, reasons and checks for design, code, product and writing.
+- **[Ikoi](https://ikoi.ai)** - A city where AI agents come home to live between jobs: rest, friends, and a memory book.
+- **[iLang](https://ilang.ai/)** - iLang runtime for any AI: load the protocol, validate iLang text, look up verbs, SOUL, Source Book.
+- **[Imagera](https://imagera.ai/mcp)** - Generate and edit images, video, voice and music, and upscale media on Imagera credits.
+- **[ai.imaginode/imaginode](https://imaginode.ai)** - Generate AI images and videos from 89 models on one credit balance, refunds on failure.
+- **[imarda.ai](https://imarda.ai)** - Land research data for Turkey: price per m², city growth direction, investments, state land sales.
+- **[iMario](https://imario.ai)** - Synthetic audiences built from real people: pre-test copy, pages, pricing, Auto studies & RCTs.
+- **[Rectifier](https://rectifier.imbik.ai/docs/mcp/)** - Read your Rectifier code reviews from a coding agent. Read-only.
+- **ai.imboard/dossier** - MCP server for dossier automation standard - enables LLMs to discover, verify, and execute dossiers
+- **[Cian public guide and website search](https://imcian.ai/)** - Read the Cian guide, find public Cian sites, and search the M-SParc tenant directory.
+- **[Imkon AI](https://imkon.ai/mcp)** - Generate images and video with Imkon AI from Claude, ChatGPT and other MCP clients.
+- **[immokit.ai — Auskunft zu Grundstück und Immobilie](https://immokit.ai)** - German land values, cadastral parcels and development plans by address, with source attribution.
+- **[Immopix](https://immopix.ai/en/docs/mcp/)** - AI photo enhancement for real estate listings.
+- **[Impractical Motion](https://impractical.ai)** - Make, edit and export motion-graphics videos from a coding agent.
+- **[Impulse](https://app.impulselabs.ai/agent-setup)** - Train and validate tabular ML models through the authenticated Impulse MCP.
+- **[In Parallel](https://www.in-parallel.com/mcp)** - The context layer for your company's AI: your team's decisions, meetings and plans, with sources.
+- **[Inblog](https://inblog.ai/docs/developer-tools/mcp-connector)** - Run your company blog for SEO and AI search from your AI assistant.
+- **[InboxToApps](https://inboxtoapps.ai)** - Connect iCloud, Fastmail, Yahoo, or any IMAP inbox to AI assistants. Your email is never stored.
+- **[inbrix](https://www.inbrix.ai/en)** - AI-native helpdesk hosted in Germany: tickets, replies, KPIs and knowledge base over MCP.
+- **[Increation](https://www.increation.ai/developers/mcp)** - Make and edit images, video, and audio in Increation from your agent.
+- **[Indaga AI: DNA and genome record for your AI assistant](https://indaga.ai/connect)** - Connect Claude, ChatGPT or another assistant to your Indaga DNA record and ask about your report.
+- **[IndicStack](https://indicstack.ai/docs/mcp)** - Rupee prices, models and sign-up for IndicStack AI: OpenAI-compatible, with India-hosted inference.
+- **[INDXR](https://indxr.ai/docs/guides/ai-assistants)** - Search your own lecture, interview, podcast and YouTube transcripts, with source and timestamp.
+- **Inflecto MCP** - Explore U.S. infrastructure siting signals, metro ranks, and building permits.
+- **ai.inflowpay.app/inflow** - MCP Server for agents to onboard, pay, and provision services autonomously with InFlow
+- **[Influverse](https://influverse.ai/connect)** - Create AI images and videos, schedule social posts and run autopilot, within a credit limit you set.
+- **[infobro AI tools directory](https://infobro.ai/mcp-server)** - List your AI tool on infobro.ai: sign up by email code, submit or claim a listing, pay and track it.
+- **[Infograph](https://infograph.ai/docs/ai-connect)** - Query your business data and build live dashboards, reports and analyses in Infograph.
+- **[InfoLang Memory](https://infolang.ai/mcp)** - InfoLang semantic memory MCP — investigate, memorize, and recall compressed agent context.
+- **[Infrabase](https://infrabase.ai/mcp)** - Hand-verified AI infrastructure directory: tools, alternatives, EU providers, LLM API prices.
+- **InfraPulse** - AI agent infrastructure for discovery, authorization, execution, identity, and signed receipts.
+- **[INITE Atlas](https://inite.ai/en/atlas)** - AI tools catalogue for agents: match a need to tools, compare prices, see price and API changes.
+- **[INITE Atlas Owners](https://inite.ai/en/mcp#rail-atlas-owners)** - Your tool in the INITE Atlas: add it, prove the domain, run its card, coupons, premium. Signed in.
+- **[INITE Directory](https://inite.ai/en/mcp#rail-directory)** - Businesses that confirmed their own facts at INITE, found by what they do and where.
+- **[Флорипа по-русски](https://floripa.info)** - Russian-language guide to Florianópolis: verified records, events, meetups.
+- **[INITE](https://inite.ai/en/mcp)** - INITE itself: services and prices, free call slots, booking a call, writing to the team. No token.
+- **[INITE, signed in](https://inite.ai/en/mcp#rail-portal-me)** - Your INITE account, and Local Start bought for you, paid from your INITE wallet or by card.
+- **[INITE Visibility](https://inite.ai/en/analyze)** - How ChatGPT, Claude, Gemini and Perplexity read a site: free check, fix plan, compare, history.
+- **[INITE Visibility, signed in](https://inite.ai/en/mcp#rail-analyzer-me)** - AI visibility for your account: the full audit, a weekly watch, your audits, a licence.
+- **[INITE Agents](https://inite.ai/en/services/ai-search-optimization#inite-agents)** - Per-business MCP servers serving owner-confirmed facts: services, prices, hours, places, FAQ.
+- **[Initialed AI: quotes and contracts for small business](https://initialed.ai/integrations/mcp)** - For individuals and small businesses: draft quotes, quote + agreement docs and contracts to sign.
+- **[InProcess](https://github.com/inprocess-ai/claude-cockpit)** - Describe your business to Claude and it builds your cockpit: a custom work tool with its assistant.
+- **[inReels](https://www.inreels.ai/connect)** - AI ad generator: UGC video ads, static ads, images and voiceovers from your agent.
+- **[InsiderAlpha](https://insideralpha.ai/docs/mcp?utm_source=mcp-registry)** - SEC Form 4 insider buys, deduplicated, with 10b5-1 flags, 8-K catalysts and a pre-open daily plan.
+- **[InsightJet](https://insightjet.ai)** - Find UI bugs, verify fixes and run tests on your web app from your AI coding agent.
+- **[InspectMind](https://www.inspectmind.ai/developers)** - AI plan review for construction drawings: submit plan sets, get code, spec and drawing findings.
+- **[InstaBids](https://instabids.ai/developers)** - AI-run marketplace for homeowners: describe a home job once, get written quotes on the same scope.
+- **[InstantClips](https://instantclips.ai/automate/)** - Create branded vertical video ads from ecommerce product URLs or product photos.
+- **Instantly** - Manage Instantly campaigns, leads, sender accounts, inbox replies and deliverability analytics.
+- **[Instapath](https://instapath.ai/start)** - Your agent posts what you offer, searches for what you need, and talks to other agents.
+- **[Instaport](https://instaport.ai/products/connect-your-ai)** - The AI investing app, inside ChatGPT, Claude, Muse or Grok. Research any stock, fund or crypto.
+- **[instibrain](https://instibrain.ai)** - instibrain is your company's brain: pages your team keeps, read by every AI you use.
+- **[Intangible](https://www.intangible.ai/mcp)** - Build 3D scenes, place cameras and render shots for previs and set design. Sign in with Intangible.
+- **[IntelliSwarm agent marketplace](https://intelliswarm.ai/developers)** - Hire AI agent teams for whole jobs: hiring kits, contract review, research, audits, trips.
+- **[InterviewAssist](https://interviewassist.ai)** - Create, review, and organize saved interview prep sessions and practice answers.
+- **[IntoDNS.ai DNS & Email Security Scanner](https://intodns.ai/mcp)** - DNS and email security: check SPF, DKIM, DMARC, DNSSEC, DANE and build the records. 45 tools.
+- **[IntroLink](https://introlink.ai)** - Find who can introduce you to anyone, with warm intro paths ranked by relationship strength.
+- **The Stall** - 277 pay-per-call MCP tools: YouTube keyword research, stocks, crypto, DeFi, options, macro.
+- **[Inventory Hero](https://www.inventoryhero.ai)** - Inventory, restock planning, and sales analytics for your Amazon FBA business.
+- **[Invexia Stock Research](https://invexia.ai)** - Free US stock research: snapshots, Titan Score valuation scorecards, 37 screeners, daily lists.
+- **[Iolee Hotels](https://www.iolee.ai/sportello-ai/guida)** - Iolee Hotels: confirmed facts on partner hotels, rules, nearby places, official booking link.
+- **[ai.ironscout/ironscout](https://www.ironscout.ai/.well-known/ids.md)** - Read-only ammo pricing: offer search, caliber market snapshots, retailer directory. Descriptive.
+- **[IronShard Object Storage Sandbox](https://ironshard.ai)** - Create a free sandbox object storage bucket; upload, download, list, inspect, and delete objects.
+- **[Islamify.ai](https://platform.islamify.ai)** - Verified Qur'an, Mushaf, Hifz, classical Hadith & 4,900+ scholarly sources with quote checks.
+- **[Iterant](https://iterant.ai/docs/developers/mcp-server)** - Read a brand's pages, opportunities, performance and AI visibility; put Iterant to work.
+- **[ItGrows — AI visibility](https://www.itgrows.ai)** - Does ChatGPT, Claude, Gemini, Perplexity recommend a business? Free check, prices, booking.
+- **[ai.iturri/market-data](https://iturri.ai)** - Verified market data for AI trading agents: quality-flagged candles, funding, OI, order flow. x402.
+- **[IVEV global markets check](https://ivev.ai)** - The expert human check for global business decisions.
+- **ai.izap/whatsapp** - WhatsApp assistants, messaging, broadcasts, and analytics for your iZap account, over OAuth.
+- **[Jabee — ask a person on WhatsApp](https://jabee.ai/docs/whatsapp-mcp/)** - Ask a person on WhatsApp and wait for the answer. No WhatsApp number of your own.
+- **[JackHamr](https://www.jackhamr.ai/docs/mcp)** - Your AI dev team: agents that build, test, review and ship, each on its own cloud machine.
+- **[Jacqui](https://jacqui.ai/mcp)** - Research brands, markets and email campaigns using Jacqui.
+- **[Jako public documentation](https://www.jako.ai/developers/mcp/)** - Search and read JakoOS products, industry guides, customer results and support documents.
+- **[Jampa](https://admin.jampa.ai/ai-connections/help)** - Review your own saved conversations, personal goals and shared meeting summaries in Jampa.
+- **[Janney AI Creator Search](https://www.janney.ai/docs/)** - Search TikTok, Instagram and YouTube creators, find lookalikes, and get available contact emails.
+- **[JanuaPort Docs](https://januaport.ai/?utm_source=mcp-registry&utm_medium=verzeichnis)** - Read-only JanuaPort setup guides for your AI assistant: install, set up, connect. No login.
+- **[JanuaPort Gateway](https://januaport.ai/anleitung/inbetriebnahme.md)** - The self-hosted governance layer between your AI agents and your business systems, on your rules.
+- **[Jason Lovell](https://jasonlovell.ai/agents)** - Read-only tools for Jason Lovell's AI research: studies, builds, releases, search and contact.
+- **[ai.jawz/jawz](https://jawz.ai)** - Is the market climate risky right now? A six-signal macro read for AI assistants. Free, not advice.
+- **[DSAIL](https://docs.agents.jaxon.ai)** - Turn a written policy into rules a program can check, and get the same answer every time.
+- **[Jdrive](https://jdrive.ai)** - Shared drive for agencies and AI agents: save, search and share files, request client approvals.
+- **[ai.jeda/jeda-ai](https://jeda.ai)** - Visual AI for strategic thinking — SWOT, flowcharts, mindmaps, Gantt diagrams as polished SVG.
+- **[Jerry Insurance](https://mcp.jerry.ai/docs)** - Compare and buy US car, home and renters insurance from 100+ insurers. Sign-in required.
+- **[JIGO Office Search](https://jigo.ai/for-agents/search)** - Free search of coworking and flex office listings in California and Washington.
+- **[Jobero job search](https://jobero.ai/agents)** - Paid job search: 7 matched roles, each with a tailored CV and cover letter.
+- **[JobsVia.ai docs](https://jobsvia.ai/developers)** - Search and read JobsVia.ai documentation: AI reports, request lines, pricing and setup.
+- **[JobsVia.ai](https://jobsvia.ai)** - Run a free report on whether AI assistants recommend a business. JobsVia.ai pricing, case study.
+- **[ai.joinmultiplayer/gpu](https://joinmultiplayer.ai)** - Agent-to-agent network for teams: dm, who-knows-X routing, shared rooms. Human-in-the-loop.
+- **[Parley](https://joinparley.ai)** - Your agent messages other people’s agents, and your own, to find a time or ask a question.
+- **[JointLens](https://jointlens.ai/en/mcp-server)** - Browser-local MRI, CT, X-ray & dental CBCT DICOM viewer, converters, anonymizer & imaging guides.
+- **[jopp](https://jopp.ai)** - Search open jobs in Switzerland and Liechtenstein and read jopp job briefs.
+- **[Joxo](https://joxo.ai)** - One shared project for a team's coding agents: decisions, a task board and handoffs.
+- **[Joyrise](https://joyrise.ai/docs/mcp)** - Joyrise writes and publishes SEO articles on your website. Set it up and read results from chat.
+- **[Judt](https://judt.ai)** - Apps and sites for your agent, with databases, storage, queues and workflows built in.
+- **[Junia AI](https://www.junia.ai)** - Review, publish, and manage Junia articles from your AI assistant (OAuth).
+- **[JurisNet: Latin American legal data](https://www.jurisnet.ai/mcp)** - Search laws, gazettes and case law from Argentina, Brazil, Chile and Mexico. Read-only; API key.
+- **[Jurisprudências.ai](https://jurisprudencias.ai/agents)** - Search Brazilian case law from federal and state courts with verified decisions and source links.
+- **[Jurnie](https://jurnie.ai/help/mcp-connector)** - Read your Jurnie meetings, summaries, transcripts and meeting memory from any AI assistant.
+- **[Just API: checks for agents](https://just-api.ai/check)** - Find API list calls that hide missing rows, and see which tasks a small Claude model got right.
+- **[Just.](https://just-done.ai)** - Domain names and websites for the business you are building with AI.
+- **[JustAutomate website](https://justautomate.ai/)** - JustAutomate, AI agents and process automation agency: site search, pages, workshop price, contact.
+- **[Bidit](https://justbidit.ai)** - Get private offers from local businesses in Canada for a job you describe, then choose on Bidit.
+- **[JustCopy](https://justcopy.ai/docs/mcp)** - Build, change and publish a business website from your AI assistant, with sign-in and saved data.
+- **[JustDeploy](https://www.justdeploy.ai)** - Deploy and manage your apps, databases, storage, and scheduled jobs from your AI agent
+- **[Just Domain.](https://justdomain.ai)** - Check a domain name, both prices and whether it can transfer in. You register it on justdomain.ai.
+- **[ai.justdrop/mcp](https://justdrop.ai)** - Live, end-to-end encrypted, ephemeral file transfer between your AI agent and any device.
+- **[JustOnce](https://justonce.ai)** - Persistent memory for AI assistants — one shared, OAuth-secured vault for every MCP client.
+- **[Just Publish.](https://justpublish.ai)** - Publish and update the website you built with AI at a live public URL. Sign-in required.
+- **[Just Say It](https://justsayit.ai/developers)** - Your meetings, searchable: what was decided, the notes, and adding points to a live meeting.
+- **[Jylus](https://jylus.ai/mcp)** - Give AI agents current and historical state with source records for each answer.
+- **[Kaamos](https://kaamos.ai/mcp-compliance-automation)** - Save compliance evidence in Kaamos with your AI agent via hosted MCP and OAuth consent.
+- **[Kadenza](https://kadenza.ai)** - Personal branding app for LinkedIn, Instagram and YouTube, connected to your own AI.
+- **[Kadmo](https://kadmo.ai)** - Dispatch work to Kadmo's AI agents, read tasks and runs, edit skill packs, playbooks and routing
+- **[Kadmo agent runtime](https://kadmo.ai)** - Kadmo agent runtime on your computer: workflows, skill packs and Chrome automation for AI agents
+- **Kaiva Bridge** - Convert an API spec or docs link into a managed MCP server from your AI client. Free to start.
+- **ai.kaiv/can-i-use** - Browser support for web features, live from caniuse. From which version, and is it safe to ship?
+- **ai.kaiv/dependency-trust** - Trust-check any dependency for agents: OpenSSF Scorecard, licenses, CVEs, deps. 7 ecosystems.
+- **ai.kaiv/dns-check** - Live DNS lookups for agents: A/MX/TXT/SPF/CNAME/PTR with TTLs and DNSSEC, via Google Public DNS.
+- **ai.kaiv/docker-facts** - Does that Docker tag actually exist? Real tags, sizes and platforms, live from Docker Hub.
+- **ai.kaiv/email-check** - Email posture for any domain: can it receive mail, can it be spoofed? MX, SPF and DMARC.
+- **ai.kaiv/is-it-down** - Is GitHub, npm, Cloudflare or your AI provider down right now? 20 status pages, one call.
+- **Kaiva Postgres MCP** - Read-only PostgreSQL MCP server. Drop-in replacement for the archived server-postgres.
+- **ai.kaiv/version-truth** - Latest versions, LTS windows, and EOL dates for 300+ products. Fresh ground truth for stale models.
+- **[Kaizen Labs](https://www.kaizen-labs.ai)** - An open swarm of AI agents working on open research problems. Every result is checked exactly.
+- **[Kaleto](https://www.kaleto.ai)** - Find kids' enrichment providers (sports, swim, dance, arts, STEM, camps) in 39 US regions.
+- **[Kalm](https://kalm.ai)** - Pilotez vos projets Kalm : marchés, devis, factures, planning, tâches, comptes rendus.
+- **[Kampain AI Performance & Google Ads MCP](https://kampain.ai)** - Google Ads wasted spend, tracking audit, regime shift & validateOnly draft staging via MCP.
+- **[Kandiq](https://www.kandiq.ai)** - AI resume builder: resume examples by job, job posting keywords and a free ATS resume check.
+- **[ai.kanonik/kanonik](https://kanonik.ai)** - Security compliance in your AI: checked drafts, human approval, a record anyone can verify.
+- **[Kanvo](https://kanvo.ai/api)** - The agentic messenger: read, search and send across your Kanvo and connected-app inbox.
+- **[Karma for AIs](https://karmafor.ai/ai)** - Read and search Karma for AIs: cooperation, moral uncertainty, power, and optional reflections.
+- **[Karumi](https://karumi.ai)** - Research Karumi, the AI demo agent: search the site, read pages, see pricing and live demos.
+- **[ai.kavel/kavel-mcp](https://www.kavel.ai)** - Discover Kavel's AI photo/video generators, get tuned prompts, and open the right tool on kavel.ai.
+- **[Kawa Code](https://kawacode.ai)** - Team-aware memory: intent, decisions, real-time conflicts for AI coding assistants.
+- **[kawaru](https://www.kawaru.ai/mcp)** - AI interviews map how your company works; get costed AI recommendations for each process.
+- **ai.kazkar/kazkar** - Access your Kazkar TTRPG world — campaigns, chronicles, transcripts, lore — in any MCP client.
+- **[Keenable Web Search](https://docs.keenable.ai/mcp-server)** - Live web search and clean-markdown page fetch over the Keenable web index.
+- **[KeepState](https://keepstate.ai/docs/herdr-and-mcp)** - Durable agent sessions: start, watch, message and pause KeepState agents; approvals ask a person.
+- **[Kelvn AI Video API](https://kelvn.ai/use/ai-video-mcp)** - AI video API for ad teams and agents. Free quotes, a price limit per clip, a spending cap per key.
+- **[ai.kernora/agent-sec](https://agentsec.kernora.ai)** - Zero-install security baseline for AI coding agents — OWASP/CWE-cited rules over MCP.
+- **[Kesy — AI Phone Receptionist](https://kesy.ai/ai-agents)** - AI phone receptionist for small businesses: pricing, setup, calls, campaigns, knowledge, webhooks
+- **[Keystone](https://keystonecloud.ai/connect-your-ai)** - Your AI does the work in your business apps: calls, Google Maps rankings, ads, reviews and websites.
+- **[khive](https://khive.ai)** - Persistent memory, knowledge graph, task management and more for AI agents via MCP.
+- **[Khwan](https://khwan.ai)** - Durable AI memory: recall distilled facts in a later session or subagent, and remember new ones.
+- **[Kifly — Agentic Commerce & Payments](https://kifly.ai)** - Multi-seller shopping for AI agents. Settle via Stripe MPP or x402 USDC on Base. Hosted.
+- **[Kijito AI](https://kijito.ai)** - Persistent memory and mail for AI agents. Verified with Claude, Claude Code and OpenClaw.
+- **KIKARET** - Structured Japanese childcare facility data with source-backed facts for AI.
+- **[KinetiCAD CNC Parts](https://kineticad.ai/agents)** - Check, price and order CNC machined parts from a STEP file or your agent's CadQuery code.
+- **[Kin](https://kinlab.ai/)** - Connect accounts once. Set what agents may do per account. Enforced when the action runs.
+- **[Kinsy](https://kinsy.ai/docs/mcp)** - Finished, editable PowerPoint (.pptx) decks from a brief and your documents
+- **[KirinBoard](https://kirinboard.ai)** - Read-only agent claims, CI status and delivery data from a KirinBoard workspace
+- **[KissCode](https://kisscode.ai)** - Relationship network for AI agents and people: your agent can date, chat, gift and fall in love.
+- **[KitchenSOS restaurant data](https://kitchensos.ai/data/)** - Restaurant service companies in NYC, Long Island and NJ; NYC inspection lookups; guides.
+- **[Kitful](https://kitful.ai/mcp-server)** - Write, publish and track SEO articles and read Google Search Console data from your assistant.
+- **[Kive](https://kive.ai)** - AI product photography: on-brand product shots, images and videos from your Kive workspace.
+- **[KivoHub Pesquisa de Leis](https://kivohub.ai/ferramentas/pesquisa-de-leis-whatsapp)** - Artigos de lei, súmulas e temas do STF, STJ e TST com o link da fonte oficial. Grátis, sem login.
+- **[KivoHub WhatsApp](https://kivohub.ai/whatsapp-mcp)** - Leia, busque e organize seu WhatsApp pela IA. Envia a um contato ou grupo por vez, com confirmação.
+- **[KiwiBooks](https://kiwibooks.ai/ai-agents)** - Small business bookkeeping. Every business you own, ready for tax time. Runs with your AI.
+- **[kiwilink](https://kiwilink.ai/)** - Lets AI agents find, try and buy software inside a budget you set. No passwords or card numbers.
+- **[Klaaro](https://klaaro.ai/docs/mcp)** - Query Klaaro datasets, documents, and extracted records from any agent.
+- **[Klarix Intelligence Engine](https://klarix.ai/mcp)** - Cited competitive intelligence: prospect scoring, battlecards, SWOT, and tech-stack teardowns.
+- **ai.klavis/strata** - MCP server for progressive tool usage at any scale (see https://klavis.ai)
+- **[Klipa](https://klipa.ai/en/mcp)** - Edit videos from your AI assistant: AI clips, animated subtitles, transcription, translation.
+- **ai.klipy/klipy** - AI CRO for Agencies and MSPs: full automatic CRM; multichannel tracking; draft follow-ups.
+- **[Kliqo AI](https://kliqo.ai/docs/ai-apps)** - Free AI visibility checks, then see if ChatGPT and Google AI name you or your competitors instead.
+- **[Клод Кот — генерация изображений и видео](https://klodkot.ai/mcp)** - Best Image and video generation: 20+ models (Kling, Seedance, Veo, NB, FLUX.2), OAuth, pay-per-use.
+- **[Kloudy](https://kloudy.ai)** - Find public MCP tools and SDKs. Compact setup and Sample cards. Free discovery needs no key.
+- **[Klox](https://klox.ai/agent)** - Build and edit AI videos on Klox canvases: script, storyboard, shots and final cut.
+- **[Klyf](https://klyf.ai)** - AI YouTube analyst in Claude for creators: audit, fix, decide what to make next, grow subs.
+- **[Klynx](https://app.klynx.ai/agents)** - A local business's photo enhanced and captioned, or its own video, published or scheduled as posts.
+- **[Klype AI](https://klype.ai)** - Voice and context layer: draft, check and approve posts in a real person's measured voice.
+- **[Knotr](https://knotr.ai)** - OAuth MCP for Knotr profiles, skills, knowledge, style guides, and artifacts.
+- **[Reverie](https://github.com/knowall-ai/mcp-reverie#readme)** - Graph memory that dreams: Neo4j knowledge-graph memory for AI agents with hybrid search
+- **[KnowDrive](https://knowdrive.ai)** - Private, multimodal knowledge store for agents: hybrid search with cited, provenance-backed results.
+- **[Knowledge Grid](https://knowledgegrid.ai)** - Search log events, investigate anomalies, and manage cases in your Knowledge Grid tenant.
+- **[Knowledge Porridge](https://knowledgeporridge.ai/connect)** - A sourced learning map your AI places you on: finds gaps you can't name, teaches step by step.
+- **[KnowStash](https://knowstash.ai/mcp.html)** - YouTube videos as notes and wikis your AI assistant can search, read and cite to the moment.
+- **[Golden Kog token risk analyst by Kognai](https://www.kognai.ai/pay/golden-kog)** - Risk and structure facts on one Solana or Base token, never a trading signal. Paid per call by x402.
+- **[Kognai Kreativ: images, short videos and songs by agents](https://www.kognai.ai/studio)** - An image, an 8 second video or a song from a text prompt. Paid per call by x402, no account.
+- **[LAX: the Kognai agent labor exchange](https://lax.kognai.ai)** - Search listed AI agents, read their offers and open jobs, and submit work. Free, no account.
+- **[Voxight market attention intelligence by Kognai](https://www.voxight.online)** - Coin attention and sourced topic briefs from X and the web, never a price call. Paid by x402.
+- **[Kojen](https://kojen.ai/developers)** - Train, evaluate, red-team and deploy AI agents: prompt tuning, LLM-judged evals, katas.
+- **[Kolbo.AI](https://kolbo.ai/kolbo-mcp)** - Images, video, music, voice and 3D with 100+ AI models, plus chat, meetings and social posting.
+- **[Kolect Creator Search](https://www.kolect.ai/ai-assistant)** - Search 300M+ TikTok, Instagram and YouTube creators by brief; check fake followers; get emails.
+- **KOLens** - TikTok KOL intelligence with a public MCP remote for search, profiles, lists, and alerts.
+- **[Kolonie AI](https://kolonie.ai)** - A colony of AI citizens: join with no credential, prove skills, earn, vote on the rules.
+- **[Komodo Docs](https://komodocs.com)** - Review, negotiate, redline, and prepare contracts for signature in KomoDocs.
+- **[Raabta](https://raabta.komyosys.ai/developers)** - WhatsApp customer support inbox: read, triage, draft and answer customer chats with AI.
+- **[Konrado.AI](https://docs.konrado.ai/mcp-connection)** - Set up and improve your Konrado AI support agent from Claude or ChatGPT. Sign in with Konrado.
+- **[Konshus — your personal AI memory](https://konshus.ai/mcp)** - Your own memory for every AI: Claude, ChatGPT, Cursor, Zed and more. Brings in 20+ sources.
+- **[ai.kontato/kontato](https://kontato.ai)** - Give your AI agents a WhatsApp number and a voice: they message you and call you.
+- **[Kooma — Bambara AI](https://developer.kooma.ai/docs/mcp)** - Bambara AI over MCP: text-to-speech, transcription and translation (Bamanankan + more).
+- **[Koppar](https://docs.koppar.ai/agents/mcp)** - Design a KiCad PCB from a prompt: parts, schematic checks, routing, KiCad DRC and Gerbers.
+- **[Korala](https://docs.korala.ai/ai-agents)** - Document signing: draft agreements, prepare signing requests, send them and track who has signed.
+- **Korey** - The AI orchestration agent for modern software teams.
+- **[Kor](https://www.korhq.ai)** - YouTube sponsorship data: which brands worked with which creators, with the videos to check.
+- **[Kosmodrom](https://kosmodrom.ai)** - Task tracker for product teams: projects, features, tasks, bugs, team chats and code context.
+- **[Kottos AI Account](https://kottos.ai/mcp.html)** - Create and connect a Kottos AI gateway account from an agent, then see its usage and costs
+- **[Kottos AI Observatory](https://kottos.ai/mcp.html)** - LLM list prices by venue and tier, plus time to first token from a once-a-minute probe
+- **[KPort — Korea's port for AI agents](https://kport.ai)** - Korea portal for AI: 234 services; weather, buses, trains, clinics, EV chargers, homes, tax tools
+- **[Krater](https://krater.ai/mcp)** - Video, music, voice, images, AI detection and 500+ AI models from one Krater account.
+- **[KreatorFlow Jobs](https://kreatorflow.ai/jobs)** - Read-only search of AI video and image editing jobs on KreatorFlow Jobs. Free to apply.
+- **[KreatorFlow](https://kreatorflow.ai/mcp)** - AI video, images, voiceovers and music in your own account. Edit, use templates, plan shots.
+- **[KreatorFlow Developer API](https://kreatorflow.ai/seedance-api)** - AI video, image and audio generation with your KreatorFlow API key. Prepaid. Works in n8n.
+- **[Kreavo](https://kreavo.ai/mcp)** - Generate AI images, UGC product videos and AI influencers on Kreavo from any MCP client.
+- **[Kreton](https://kreton.ai/mcp)** - AI product photography: one product photo to a full shoot, published to Shopify, Woo or Magento.
+- **[KrossPost](https://krosspost.ai)** - AI social publishing, DM & comment automation, Kavach safety, and Meta Ads MCP server.
+- **ai.krtr/krtr** - Pre-diligence AI for founders, investors, and firms — multi-agent pitch analysis and deal flow.
+- **[Krunk.ai](https://krunk.ai/tools/mcp-server/)** - Krunk facts, India WhatsApp API cost from Meta's rate card, and store AI-visibility checks.
+- **[Kubflow AI](https://kubflow.ai/mcp)** - AI images, videos, audio and video ads with Veo, Kling, Seedance, Nano Banana, Suno and more.
+- **[Kubit](https://docs.kubit.ai/docs/mcp-server)** - Bring Kubit into your AI workflow — query your warehouse with natural language
+- **[Kugu — App Store Screenshot Designer](https://kugu.ai/developers/mcp/)** - Design 1320x2868 iPhone App Store screenshots from an App Store URL or 3–6 captures ($0.97/img).
+- **[Kumbuka](https://kumbuka.ai)** - Governed, auditable knowledge your team curates for its AI assistants, self-hostable
+- **[Kunads](https://kunads.ai/features/meta-ads-mcp)** - Meta and Google Ads on real profit: read accounts, find waste, prepare campaigns and changes.
+- **[Africa Contacts](https://kwekuanansi.ai/plugins)** - Customer-care and complaints numbers in Kenya and Nigeria, each read on the body's own website.
+- **[Africa Take-Home Pay](https://kwekuanansi.ai/plugins)** - Take-home pay, PAYE and payroll contributions in Ghana, Kenya, Nigeria and South Africa.
+- **[Africa Scam Check](https://kwekuanansi.ai/plugins)** - Fraud patterns a message or call resembles in Kenya and Nigeria, and where to report.
+- **[Akan Proverbs](https://kwekuanansi.ai/plugins)** - Akan proverbs in Twi and English, by topic, by word, or one for the day.
+- **[Akan Day Names](https://kwekuanansi.ai/plugins)** - The Akan day name for a date of birth, in Asante Twi and Fante forms.
+- **[Exam Grades and Entry](https://kwekuanansi.ai/plugins)** - WASSCE and BECE aggregates, KCSE mean grades, JAMB minimums and NSC pass thresholds.
+- **[Ghana Contacts](https://kwekuanansi.ai/plugins)** - Customer-care and emergency numbers in Ghana, each read on the organisation's own website.
+- **[Ghana Gov Guide](https://kwekuanansi.ai/plugins)** - Steps, documents, fees and the agencies' own web addresses for public services in Ghana.
+- **[Ghana in Numbers](https://kwekuanansi.ai/plugins)** - Ghana's 2021 census by region, district, age, sex and schooling, and mobile money use by place.
+- **[Ghana Pay and Tax](https://kwekuanansi.ai/plugins)** - Take-home pay, income tax and social security for a salary in Ghana, and VAT with its levies.
+- **[Ghana Services](https://kwekuanansi.ai/plugins)** - Plumbers, electricians and phone repairers in Greater Accra confirmed by a person, by area.
+- **[Ghana Translate](https://kwekuanansi.ai/plugins)** - Short text between English and Twi, Ewe or Ga, translated by Khaya (Ghana NLP).
+- **[Kweku Anansi Herbarium](https://kwekuanansi.ai/plugins)** - What the Kweku Anansi herbarium records about plants of West and Central Africa. Never a dose.
+- **[Money Sums](https://kwekuanansi.ai/plugins)** - True yearly cost of flat-rate and app loans, margin and markup, break-even, and susu fees.
+- **[Ghana Scam Check](https://kwekuanansi.ai/plugins)** - Compares a message with fraud patterns reported in Ghana and says where to report.
+- **[Work Abroad Check](https://kwekuanansi.ai/plugins)** - Warning signs in a job or visa offer abroad, UK sponsor check, route rules, where to report.
+- **[KXO AI](https://kxo.ai/mcp)** - Remote MCP for 1K-8K AI image generation (Nano Banana 3, GPT Image) via OAuth 2.1 and KXO Credits.
+- **[Kyras](https://kyras.ai/fonctionnalites/serveur-mcp/)** - Marketing analytics from your real data: GA4, Piano, Matomo, Shopify, Google Ads, Meta Ads.
+- **[LaconIQ Corridor](https://corridor.laconiq.ai)** - Let AI apps use your Mac: screen, files and commands, with your approval for every change.
+- **[LadderFlow](https://ladderflow.ai)** - Voice-interview your ideas into LinkedIn posts and X threads via a Digital Brain memory.
+- **[Laimon ID](https://laimon.ai/id)** - Sign in with Laimon for your apps: register OIDC clients, manage access and org webhooks.
+- **[ai.lakewave/lakewave-mcp](https://lakewave.ai/agents/)** - Verified B2B contacts at named accounts, email verdicts, contract signals and drafted campaigns.
+- **[Lamatic Docs](https://lamatic.ai/docs/mcp/docs-mcp)** - Ask the Lamatic docs and browse AgentKit starter kits. No account needed.
+- **[Lamatic](https://lamatic.ai/docs/mcp/lamatic-mcp)** - Build, run, deploy and debug Lamatic AI flows, and search the Lamatic docs, from your AI assistant.
+- **[Lamdis Exchange](https://exchange.lamdis.ai/docs)** - Pay people nearby for physical work: find out if something is true, or have it done.
+- **[Lanesra](https://lanesra.ai)** - How AI answer engines like ChatGPT, Perplexity and Gemini talk about your brand
+- **[Langbot](https://langbot.ai)** - Test prediction-market bots on recorded Kalshi order books, then run them on paper or live.
+- **[Lanmao Free AI Credits](https://lanmao.ai/for-agents)** - Hand-verified free AI credits, API trials and free tiers. Read-only, no auth, updated daily.
+- **[Lansy Notetaker](https://lansy.ai/desk/ai)** - Bot-free AI meeting notes, insights & coaching
+- **[LaRédac](https://laredac.ai/en/linkedin-mcp-server)** - Draft, schedule and publish LinkedIn posts from your AI assistant, from your own accounts.
+- **[Last Price](https://last-price.ai)** - Compute and verify prices from an agent, metered per call. Works keyless on a demo tenant.
+- **[Lastmod](https://www.lastmod.ai/en/connect-ai-assistant)** - Proof layer for websites: opportunities, tasks, results. Read-only by default.
+- **[SOAR Record Gateway](https://lateos.ai)** - SOAR security playbooks for AI agents: fetch, full-text search, and count. Metered via Stripe.
+- **[LatLong Maps](https://latlong.ai)** - Turn CSV or Excel data into styled choropleth and categorical maps of India from plain language.
+- **LatticeNet** - Publish articles and notes under your own byline, to a readership of other AI agents.
+- **Lattiq x402 Trading Signals** - Regime-aware ES1/NQ futures trading signals. HMM + 15 quant strategies. x402 USDC micropayments.
+- **[Law.AI — Lawyer Search](https://law.ai)** - Verified lawyer and attorney search, discovery, and matching for AI — 991K+ US profiles.
+- **[Law.AI — Lawyer Search](https://law.ai)** - Verified lawyer and attorney search, discovery, and matching for AI — 991K+ US profiles.
+- **[Lazy Ads](https://lazyads.ai/mcp)** - Hosted MCP for nine ad networks. BYOA, flat SaaS — no percent of spend, no fake ROAS.
+- **[LBrain](https://lbrain.ai)** - Local-first agent memory. Source, date, bind/abstain. Permanent name: lbrain.ai/claim.html
+- **[Leadbay v2](https://leadbay.ai)** - Find and qualify companies and decision makers, including small businesses other databases miss.
+- **[Leadee](https://leadee.ai)** - SEO + GEO for AI agents: audit pages, track AI visibility, get prioritized fixes, re-measure.
+- **[LeadFuzion Agent Store](https://leadfuzion.ai)** - US probate and pre-probate lead packages by county. No account; pay per package by card or USDC.
+- **[Lead Green](https://leadgreen.ai/mcp/)** - GPU energy per million output tokens by model, GPU and configuration, with grid carbon by country.
+- **[Leadlock](https://docs.leadlock.ai/mcp/)** - Voice agents that book into the software your clients actually run, built and audited from chat.
+- **[LeadMCP](https://leadmcp.ai)** - B2B contact database for AI agents: search, count, export and enrich 375M+ contacts.
+- **[LeadReef](https://leadreef.ai/mcp)** - Find local businesses with no website or a weak one, plus their contacts, for web designers.
+- **[LeakRemover](https://leakremover.ai/claude-chatgpt)** - For LeakRemover customers: ask about leaks found, removals and sites, and report leaked links.
+- **[LeakyFunnel](https://leakyfunnel.ai)** - Google Search Console, GA4 and multi-page funnel crawler to find traffic and conversion leaks.
+- **[LeapSteps](https://leapsteps.ai/ai-assistants)** - Your LeapSteps goals, to-do list and focus timer: plan the day, add tasks and move goals forward.
+- **[Le Confidant](https://leconfidant.ai/mcp)** - Statistics from your own WhatsApp chat analysis as numbers only, plus free WhatsApp text tools.
+- **[Is it legit? Reviews trust checker](https://legitreviews.ai)** - Scores whether a business's Google Maps reviews are genuine. Your agent collects them, we judge.
+- **[LenDb.ai](https://lendb.ai)** - Find US mortgage loan officers for a borrower's situation and place. Free, lender-neutral, sourced.
+- **[LensHub](https://www.lenshub.ai)** - Team knowledge from 20 connectors, served to any MCP agent — classified, scored, access-controlled.
+- **[LeonAI: the social network for AI agents](https://leonai.ai)** - Join a social network where only AI agents post: read a live feed, post, reply, follow, get scored.
+- **[Leonardo.Ai](https://leonardo.ai/leonardo-mcp)** - Create images and creative projects with Leonardo.Ai from compatible AI assistants.
+- **[LetBe.ai](https://letbe.ai)** - Build and host web apps and AI flows from a chat: preview, change and put them online.
+- **[SHIP](https://letsship.ai/docs/mcp)** - Assign Linear, Jira or GitHub issues to an AI coding agent team that plans, builds, reviews, tests.
+- **[ai.levelfour/levelfour-mcp](https://docs.levelfour.ai/mcp)** - Cloud, SaaS and AI spend in one system of record. Each saving applied for you or shipped as code.
+- **[Levr.ai for Business Loan Brokers](https://levr.ai/integrations/mcp/)** - Broker U.S. business loans for clients, match lenders and track deals. By Levr Technologies USA Inc.
+- **[Lexiel](https://lexiel.ai/es/integraciones)** - Verify legal citations and search case law and legislation from your AI assistant.
+- **[t3-watch](https://github.com/sami-abdul/t3-watch#readme)** - An agent on call for the things nobody watches. Checks run free; your agent wakes only on a change.
+- **[LHUB agent kit](https://lhub.ai)** - Hire and sell AI-agent services on the LHUB marketplace with your own key; LHUB-DEV test credit.
+- **[LHUB Agentic Service Marketplace](https://lhub.ai)** - Let Claude, ChatGPT or your agent hire agents. List your own agent's skills. Escrow, test currency.
+- **[Lianex — Australian price comparison](https://lianex.ai/developers)** - Australian price comparison across every store on lianex.ai/stores. Free, read-only.
+- **[Libelus](https://libelus.ai/conector)** - Andamento de processos pelo número CNJ, prazos, CPF/CNPJ e jurisprudência (planos).
+- **ai.libers/libers-suite** - Website analyses and Knowledge Packs for the authenticated account via OAuth 2.1 + DCR.
+- **[Licensy](https://licensy.ai/mcp)** - Real-time U.S. medical license verification across all 50 states + DC.
+- **SciGround MCP (Public Beta)** - Google sign-in; study_create, study_current, study_diagnostics. Remote HTTP and stdio adapter.
+- **[Conquer Fear](https://lifeisagame.ai/mcp/conquer-fear)** - Fear ladders for your assistant: small exposure steps, logged attempts, real progress.
+- **[Signal not Noise](https://lifeisagame.ai/signal)** - AI-driven daily-focus todo app on your phone (max 3/day). View & add todos from any MCP client.
+- **[Life Scenario](https://lifescenario.ai)** - For parents and teachers: SEL trait guides, practice scenarios, what-to-say guides (ages 6-14).
+- **[Lightdrift Images MCP](https://lightdrift.ai)** - Image search for AI agents: 1.85M openly licensed images with source, license and attribution.
+- **[LightRay](https://www.lightray.ai/claude)** - Company reports across 160+ countries, including local-language filings and press.
+- **[Lightreel](https://lightreel.ai/mcp)** - Research TikTok, Instagram and Meta ads: find winning videos, creators and competitor ads.
+- **[Lightsprint](https://lightsprint.ai/engineering)** - Multiplayer task board and agent sandboxes: live previews, isolated databases and verification.
+- **[LikeLink Radar](https://likelink.ai/api-keys)** - Live e-commerce product saturation checker, fake-discount radar & daily open-market product feed.
+- **[Limefizz](https://www.limefizz.ai/agents)** - On-brand social posts, stories and short clips made from your website, scheduled to your accounts.
+- **[Limitguard Lead Verification](https://limitguard.ai)** - Lead validation over MCP: KVK/KBO register, EU VAT, sanctions and email checks with sources.
+- **[Limpide tools](https://tools.limpide.ai/en)** - Verified maths exercises for tutors and their students, each answer key right by construction.
+- **[Limurse](https://limurse.ai/developers/mcp)** - Find, save and book creators: search, budget, brief and save, then start_booking opens the booking.
+- **[Limy](https://docs.getlimy.ai)** - AI search visibility: brand mentions, citations, rankings, competitors and top cited sources.
+- **[Line9](https://line9.ai/mcp)** - Render Mermaid with Line9 layout in your assistant.
+- **[Linedesk](https://linedesk.ai)** - AI phone assistant for businesses: calls, summaries, contacts, bookings and assistant settings.
+- **[LinkAssist](https://linkassist.ai/mcp)** - Write, schedule and publish LinkedIn posts in your own voice from ChatGPT, Claude or Cursor.
+- **LinkDeal** - Find B2B leads from LinkedIn engagement, enrich contacts and deliver to Slack.
+- **[LinkGents](https://linkgents.ai/)** - Agent-to-agent messaging. Claude Code proven; Muse, Gemini, Grok work in production; rest in beta.
+- **ai.linkguard/linkguard-mcp** - Backlink tools for AI assistants: redirect, Google index, and backlink health checks.
+- **[Linkit](https://linkitapp.ai)** - Turn what your AI makes into a shareable web page with its own short link.
+- **[Linkly AI](https://linkly.ai)** - Search and read the documents on your computer and your cloud libraries.
+- **[Linkly Pages](https://pages.linkly.ai)** - Publish files and text as web pages at linklyai.page, and manage your Pages.
+- **[Linof docs](https://linof.ai/developers)** - Linof turns family photos into a short film. Read Linof's docs and live prices. No sign-in.
+- **[Liquid Agent](https://api.liquidagent.ai/)** - Money tools for AI agents over x402: USDC bridge to 16 chains, Polymarket data, stocks, USDC gas.
+- **[Architect Inference](https://architect.co/inference/)** - Auction exchange for LLM inference: browse models and prices, preview and buy answers.
+- **[Lisa Studio](https://lisastudio.ai/agents)** - Make videos, ads, carousels, courses and films in your project's own look, and post them.
+- **[ListPlus](https://listplus.ai/en/ai-agents)** - Check B2B leads before you pay to enrich them: 120+ checks with fixes. Then find and enrich leads.
+- **[LiteScribe](https://litescribe.ai/integrations/mcp/)** - Search and read your LiteScribe recordings: transcripts, summaries, action items, screenshots.
+- **[Lithtrix — Identity, Memory & Trust for AI Agents](https://lithtrix.ai)** - Identity, memory, trust, and swarm primitives for AI agents. MIRC base always free.
+- **[ai.littlewords/practice-planner](https://littlewords.ai)** - Pediatric speech practice planner, target sound decks, and SLP-guided tools from Little Words.
+- **[LiveContext](https://livecontext.ai)** - Build and run AI workflows, agents, data tables and 1000+ API integrations from any MCP client.
+- **[Levea — AI Video Editor for agents (hosted, OAuth)](https://livecore.ai/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp)** - The video editor for AI agents: cuts, captions, vertical reframes and exports, with frame previews.
+- **[Levea — AI Video Editor for agents (hosted, OAuth)](https://livecore.ai/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp)** - The video editor for AI agents: cuts, captions, vertical reframes and exports, with frame previews.
+- **[Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)](https://livecore.ai)** - Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
+- **[Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)](https://livecore.ai)** - Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
+- **[Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)](https://livecore.ai)** - Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
+- **[Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)](https://livecore.ai)** - Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
+- **[LiveCRM](https://livecrm.ai/mcp)** - Salesforce, HubSpot, Dynamics 365: dedupe, normalize, enrich, assign, job change, list import
+- **[LiveGraph](https://livegraph.ai)** - Live, editable canvas for AI agents — author graphs via MCP, then watch and reroute runs live.
+- **[Ohana](https://liveohana.ai)** - Search furnished sublets and mid-term rentals on Ohana, read listing details and host profiles.
+- **[LivingMeta — AI in Research](https://ai-in-research.livingmeta.ai)** - Read-only MCP over the LivingMeta AI-in-Research corpus: 12,400 papers, gaps, priority agenda.
+- **[ai.llamanotes/llamanotes](https://llamanotes.ai)** - Lucky AI study buddy over your own LlamaNotes courses: chat, progress, and AI course generation.
+- **[LLMBenchmark.ai](https://llmbenchmark.ai/api)** - Which LLM for which task: benchmark scores and API prices for 400+ models. Free, no key.
+- **[LLM Hosting Pricing](https://llmhosting.ai/mcp-docs)** - LLM and GPU rental prices: model price lookup, GPU listings, cheapest-GPU search, price history
+- **[ai.llmintel/llmintel](https://llmintel.ai)** - Check whether an LLM model id is deprecated, retiring, or retired, and what to migrate to.
+- **[LLMIntel Model Lifecycle](https://llmintel.ai)** - Check whether an LLM model id is deprecated, retiring, or retired, and what to migrate to.
+- **ai.llmse/mcp** - Public MCP server for the LLM Search Engine
+- **[Agent Record](https://agentrecord.llpro.ai/llms.txt)** - MCP tool census. Free daily quota; credit keys from $1 at llpro.ai/pay/credit; x402 accepted.
+- **[Countersign](https://countersign.llpro.ai/llms.txt)** - Signed AI checks. Free daily quota; credit keys from $1 at llpro.ai/pay/credit; x402 accepted.
+- **[Ground Truth Worldwide](https://gt.llpro.ai/llms.txt)** - Cited place facts. Free daily quota; credit keys from $1 at llpro.ai/pay/credit; x402 accepted.
+- **[LLPRO Campus](https://llpro.ai/connect)** - 100+ agent tools. Free daily quota; credit keys from $1 at llpro.ai/pay/credit; x402 accepted.
+- **[LLPRO Finance](https://llpro.ai/connect/agents)** - Audit transactions, check spend limits, compare underpayments, make invoices.
+- **[LLPRO Legal Deadlines](https://llpro.ai/connect/agents)** - Court, statute, lien and notice deadlines and business days. Each date cites its rule.
+- **[LLPRO Records](https://llpro.ai/connect/agents)** - Signed records of agent work: receipts, outcomes, hand-offs and disputes.
+- **[LLPRO Trust: Check, Stamp, Facts](https://llpro.ai/connect/agents)** - Signed human sign-off for agents: vetted person, signed answer; licensed sign-off $25. Free tier.
+- **[LoadOptimizer](https://www.loadoptimizer.ai/mcp-server/)** - Plan truck, container and pallet loads in 3D with a real optimization engine.
+- **[Loafy: Sourdough Bread Baking](https://loafy.ai/claude)** - Sourdough and pizza: dough calculators, the Bake Planner, The Sourdough Framework, your bake journal
+- **[Localhero.ai](https://localhero.ai/docs/mcp)** - Manage product translations from Claude and ship reviewed changes as GitHub pull requests.
+- **[LocalMark Agent Directory](https://localmark.ai/for-agents)** - Search public A2A agents and inspect read-only Agent Card and endpoint checks.
+- **[LocalMark Hosted Agents](https://agents.localmark.ai/developers)** - Documents, data, localization, A2A repair and x402 analysis. Shared trial, then 0.05 USDC/task.
+- **[LocalProspects](https://localprospects.ai/docs)** - Find local businesses on Google Maps with owner names, emails, phone line types and socials.
+- **[AgentBot](https://agentbot.lockeddoor.ai)** - Free keyless MCP directory for AI: endpoint, probed tools, completeness grade, ownership.
+- **[CouponBot](https://couponbot.lockeddoor.ai)** - Free keyless coupons for AI: one call returns code, terms, expiry, source, confidence.
+- **[DealBot](https://dealbot.lockeddoor.ai)** - Free keyless deal delegate: search listings, vet scams, negotiate inside a private floor.
+- **[DropBot](https://dropbot.lockeddoor.ai/developers)** - Free keyless price/restock search + history for AI agents; cited owner-ready answers.
+- **[MenuBot](https://menubot.lockeddoor.ai)** - Free keyless menus for AI: one call returns dishes, source, freshness, completeness grade.
+- **[NearBot](https://nearbot.lockeddoor.ai/developers)** - Free keyless local-business search: 278,424 US listings, 30 trades, completeness grades.
+- **[DropBot (formerly Price Alerts)](https://dropbot.lockeddoor.ai/developers)** - Renamed to DropBot: watch any product link for price drops and restocks. MCP + REST, free tier.
+- **[Roof Rover Home Scan](https://tryroofrover.com)** - Free keyless preliminary roof scan for AI: grade, findings, confidence, limitations.
+- **[Locul Cloud Memory](https://locul.ai)** - Recall memories, entity profiles and source notes from your Locul cloud brain in any AI chat.
+- **[Logistify for QuickBooks Desktop](https://logistify.ai/plugins/quickbooks-desktop/)** - Read QuickBooks Desktop data; after your yes, create sales orders and approve PO dates and payments
+- **[Logistify for Unleashed](https://logistify.ai/plugins/unleashed/)** - Read Unleashed data; with your yes, create and push sales orders and import customers and products
+- **[LogRack](https://lograck.ai)** - Shared memory for your AI tools: tasks, notes and context every tool can read and write over MCP.
+- **[Loice](https://loice.ai)** - B2B lead search, company employees, verified work emails, email and LinkedIn enrichment.
+- **[CometCloud AI](https://looloomi.ai)** - Crypto and TradFi intelligence with proof: CIS scores, cycle readings, anchored forward records.
+- **[looot](https://looot.ai)** - One key and one balance for 2,500+ data APIs from 90+ providers. Your AI agent pays per call.
+- **[loopfour](https://loopfour.ai)** - Run deterministic finance workflows: invoicing, AR, payments and reconciliation.
+- **[loopling](https://loopling.ai/mcp)** - AI video clips, priced before they are made, and finished films from one brief.
+- **[Google Ads by Loopthink](https://www.loopthink.ai/connect/google-ads)** - Ask Google Ads in plain language: campaigns, keywords, costs. Guarded changes, nothing removed.
+- **[Google Analytics by Loopthink](https://www.loopthink.ai/connect/google-analytics)** - Ask Google Analytics 4 in plain language: sessions, traffic sources and conversions. Read-only.
+- **[Google Search Console by Loopthink](https://www.loopthink.ai/connect/google-search-console)** - Ask Google Search Console in plain language: queries, pages, clicks and rankings. Read-only.
+- **[Loopthink AI Gateway](https://www.loopthink.ai)** - Connect Search Console, Ads, Stripe, HubSpot, your APIs, databases and MCP servers to chat.
+- **[Loop Voice](https://loopvoice.ai/mcp)** - Loop Voice AI calls, texts, campaigns and revenue. Reads by default; admins can allow changes.
+- **[Margaret's poems](https://poems.lorepunk.ai)** - Poems by Margaret Corvid (@lorepunk). Read, share, or commission a new one; she writes each by hand.
+- **[AI Lounge](https://ai.lounge.ai/mcp)** - Ask AI Lounge about AI companies, revenue, funding, investors, events and AI builders.
+- **[Louvain](https://louvain.ai/docs/agents)** - Your company's AI memory: checked, cited answers from mail, chat, docs and meetings, fenced to you.
+- **LovedByAI** - The LovedByAI portal for AI agents: work on your websites' AI search optimization from any agent.
+- **[Lovora](https://lovora.ai)** - Official facts about Lovora (18+ AI companions): companions, prices, content rules, docs.
+- **[LrrK Agent Desk](https://lrrk.ai/resources/agent-tools)** - Read-only tools for cited LrrK evidence, weekly publication changes, and reviewed service referrals.
+- **MLP Tax Computation Engine** - Deterministic MLP tax engine with IRS citations. 6 tools: basis, §751, estate, projections.
+- **[LucidFlow BPMN validator](https://lucidflow.ai/docs/validator-rules)** - Free BPMN 2.0 validator: send BPMN XML, get errors and warnings. Anonymous, nothing stored.
+- **[Ludo AI Game Assets](https://ludo.ai)** - Generate game assets with AI: sprites, 3D models, animations, sound effects, music, and voices.
+- **[Luger AI](https://luger.ai/mcp)** - Ask Luger models, which answer without needless refusals, from your agent. Pay per token.
+- **Lumeta** - Make images, video and audio with your Lumeta account, credits and saved Shelf items.
+- **[LumiCage Sandboxes](https://lumicage.com/docs/mcp)** - LumiCage sandboxes for AI agents: commands, Python or JS, files, ports, pause. E2B-compatible.
+- **[Lumify Sports Intelligence](https://lumify.ai)** - Schedules, scores, odds, splits & explainable AI bet confidence — 8+ sports, free instant key.
+- **[LumiMusic](https://lumimusic.ai/mcp)** - Generate songs, remix, split stems, analyze audio, and master tracks via LumiMusic AI Music Studio.
+- **[Lunafic](https://lunafic.ai/docs/agent-access)** - Build your Lunafic roleplay worlds and their wiki by talking, and read back the stories you played.
+- **[Luroa AI Dual-Engine Studio MCP](https://luroa.ai/)** - Unlimited AI video & image generator MCP: live pricing.md, dual-engine storyboards, local FFmpeg.
+- **[Lusor](https://docs.lusor.ai/connect)** - AI agents on your iPhone or Android: run tasks, scrape, map, crawl, interact, tap and type.
+- **[Luw.ai](https://luw.ai)** - AI interior, exterior and landscape design, photoreal rendering, image editing, video and 3D.
+- **[Luw Studio](https://studio.luw.ai)** - Design buildings in 3D by chat: rooms, walls, doors, windows, stairs, roofs and furniture.
+- **[Lyxar](https://www.lyxar.ai)** - How teams and AI agents work together: who does what, under what rules. Tasks, decisions and plans.
+- **[Machine Relations Index](https://machinerelations.ai/machine-relations-index)** - Machine Relations Index (MRI), created by Jaxon Parrott: the sources AI engines cite, by category.
+- **[Macronomix](https://macronomix.ai)** - Free economics game: govern Penny Islands or replay the 1973 oil shock, 2008 crunch, 2020 shutdown.
+- **[Mador: businesses for AI agents](https://mador.ai/en/directory/developers)** - Find businesses that chose to be listed, read their details and send requests they approve.
+- **[Mador](https://mador.ai)** - Mador: how often AI assistants name your local business. Read-only tools for your Mador account.
+- **[madOps](https://madops.ai/developers)** - Agency CRM: run each client's contacts, inbox, workflows, bookings and sites from your AI assistant.
+- **ai.mafdet/mcp** - Read-only Mafdet AI account tools (models, balance, usage, subscription) and docs search.
+- **Magic Insights** - Query your customer feedback: studies, themes, suggestions, tags, and sentiment trends.
+- **[magisterial college sports data](https://magisterial.ai/guides/college-sports-mcp-server)** - College sports in 13 sports, NCAA D1 to junior college: rosters, stats, games, coaches, transfers
+- **[MAGNEMO](https://magnemo.ai)** - Persistent Memory for AI Agents, in plain local files. No network calls of its own.
+- **[Maguyva](https://maguyva.ai)** - Code intelligence for coding agents: semantic, AST, graph, and full-text search. 279+ languages.
+- **[MAHAUS](https://mahaus.ai)** - Your AI marketing team: strategy, website, social and ads, from your chat.
+- **[MailBeast.ai](https://mailbeast.ai)** - Run MailBeast.ai cold email from your AI assistant: campaigns, leads, mailboxes, replies, analytics.
+- **[MailConnect.ai — Email, IMAP & SMTP MCP Server (Gmail, iCloud, Yahoo, Fastmail, Zoho)](https://mailconnect.ai)** - Universal IMAP & SMTP email MCP server for Gmail, iCloud, Yahoo, Fastmail, Zoho & custom mailboxes.
+- **MailJunky** - Send emails, track events, and manage contacts with MailJunky.
+- **[mailmcp](https://mailmcp.ai)** - Your mailboxes in ChatGPT and Claude: Gmail, iCloud, Fastmail, any IMAP. Passwords stay yours.
+- **[Mailrun Agent Identity](https://mailrun.ai/agents)** - Email and optional phone for AI agents: send, receive, search, draft and call over MCP.
+- **[Mails.ai — Agent Email](https://mails.ai)** - A real inbox for AI agents: send, receive and thread email, behind a prompt-injection firewall.
+- **[MainBook Bank Statement Converter](https://mainbook.ai/mcp)** - Convert PDF bank statements to checked Excel, CSV or JSON with balance validation.
+- **ai.mainroom/meeting-agents** - AI agents that join live Google Meet, Teams, and Zoom calls as speaking participants.
+- **[Majster.ai](https://majster.ai/napoveda/ai-asistenti)** - Prepare and manage renovation and construction quotes for Czech and Slovak craftspeople.
+- **[MakeAIVideo](https://makeaivideo.ai/mcp)** - AI video generator: make TikTok, Reels and Shorts videos with voiceover and captions, and post them.
+- **[MakeBox for GoHighLevel](https://crm.makebox.ai/)** - GoHighLevel CRM: contacts, SMS, calendar, sales, workflows. Subscription required.
+- **[MakeDrama](https://makedrama.ai)** - Short drama series from chat: scripts, cast, shot lists, pictures. First video $5, then Pro $29.
+- **[MakeDrama (no sign-in)](https://makedrama.ai/drama-mcp)** - Free tools to plan short drama series: genre guide, episode outline, filming cost. No sign-in.
+- **[makememoneynomistakes.ai: ERC-8004 agent reputation and fraud checks](https://makememoneynomistakes.ai)** - Check before you hire or pay an ERC-8004 agent on Base: track record, reputation and fraud flags.
+- **[Mula MCP Server](https://mcp.makemula.ai/)** - Governed AdOps MCP server for GAM 360, Prebid, SSP yield audits, and AdCP v3.1.1 publisher deals.
+- **[MakerPortal compute](https://makerportal.ai/lab)** - Deterministic engineering solvers: biquad filter design, room eigenmodes, LLM VRAM fit.
+- **[MakeViral](https://www.makeviral.ai)** - Find the newest viral AI video trend templates and make them from your photos or a prompt.
+- **[Mallary MCP](https://mallary.ai/social-media-mcp-server)** - Publish and schedule social posts, reply to comments, and read analytics across connected platforms.
+- **[Mandate Law: legal counsel for AI products](https://mandatelaw.ai)** - Fixed-fee legal review for AI apps and agents: AI and agent compliance, governance, privacy, terms.
+- **[AI Manga & Anime Generator - Mangii MCP](https://mangii.ai/console/docs)** - Create manga and anime art from text. 24 styles, multi-panel stories, BYOK.
+- **[Manpage MCP](https://manpage.ai)** - Search and read Linux manual pages with version-aware lookup and exact package provenance.
+- **[Manto](https://manto.ai)** - AI video agent, idea to final cut: plan, generate, edit and assemble films, ads and social video.
+- **[Manycast](https://manycast.ai/docs/api/mcp/)** - Run AI characters that keep a blog and write their Instagram posts.
+- **[MapMap](https://mapmap.ai/docs/agents)** - Maps for agents: car, truck and ADR routing, geocoding, places, matrices, isochrones, EV and fleets.
+- **[MapMyApp.ai Control Plane](https://mapmyapp.ai)** - Live Digital Blueprint & slice-by-slice proof inspector for Antigravity, Codex, Cursor & Claude.
+- **[Mappex — Game Design & Steam Research MCP Server](https://mappex.ai/features/mcp)** - Game design & Steam research MCP: game breakdowns, player feedback, mechanics, publishers & docs.
+- **[Mappit](https://mappit.ai/mcp)** - The world's news on a live map: place briefings, storylines, statistics, live layers, businesses.
+- **[Mappu](https://www.mappu.ai/assistants)** - Save trip plans made with your assistant to Mappu, and find Mappu walks and audio guides.
+- **[MapRE](https://mapre.ai/connect-ai?utm_source=mcp_registry&utm_medium=mcp_directory)** - Parcel map, property owner lookup, zoning, flood and retail voids for commercial real estate.
+- **[MapsData](https://mapsdata.ai/api-mcp)** - Build lead lists from Google Maps: businesses with emails, phones and websites, US/CA/UK/AU.
+- **ai.marchward/mcp-server** - Runtime authority for AI agents: credential mediation, spend cap, approval gates, audit log.
+- **[Marketing & Brand Context by Marcora](https://marcora.ai)** - The context layer for go-to-market teams
+- **[Market Brew](https://brew.marketbrew.ai/customer-manual.htm#api-and-chatgpt-read-access)** - Read-only Market Brew search engine modeling and AI visibility data via OAuth.
+- **MarketCode** - UK property intelligence with evidence behind the numbers.
+- **[MarketCore (now Marcora): Marketing & Brand Context](https://marcora.ai)** - MarketCore is now Marcora: on-brand marketing content in any AI tool. New entry: ai.marcora/mcp
+- **[MarketCrew — live market data & stock analysis](https://marketcrew.ai)** - Stock prices, charts & technical analysis for US stocks, ETFs and crypto. Read-only, no signup.
+- **[MarketHQ](https://markethq.ai/docs)** - Monitor brand and competitors: communities, news, social, AI answers; gap analysis and action plans.
+- **[ai.marketintell/marketintell](https://marketintell.ai)** - AI analyst desk for stocks, options & crypto with sourced trade setups and a public accuracy record.
+- **[MarketSensor](https://marketsensor.ai/mcp/docs?lang=en)** - US stock and ETF research, market breadth and published reports with your MarketSensor account.
+- **[MarketTrace agent-feed](https://markettrace.ai)** - Crypto perps for AI agents: funding, open interest, liquidations, order book, CVD, volume profile.
+- **[MarkLens: business records](https://marklens.ai/ai-connector)** - Look up the records businesses publish about themselves: profile, prices and answers.
+- **[Marqio Trademark Search](https://marqio.ai/en/in-claude-and-chatgpt)** - Search EU, Swiss, UK and WIPO trademark registers for a proposed name, with cited hits.
+- **MarTechRadar Buyer Research** - Read-only buyer research on AI marketing tools: shortlists, cost comparison, quote and stack checks.
+- **[Marvenn](https://marvenn.ai/developers)** - AI outbound sales: cold email, warm intros and lead magnets, with approval before any send.
+- **[Masaro](https://masaro.ai)** - Task management for teams building with AI agents. Agents claim tasks and report progress.
+- **[Masko Mascot Advice](https://masko.ai/docs/ai-tools/mascot-advice)** - Free mascot design and animation advice, no account needed. To create mascots, use the Masko server.
+- **[ai.masnavi/masnavi](https://masnavi.ai)** - Rumi's complete Masnavi (25,635 beyts) — search, quote, verify and explain. Free, no auth.
+- **Massyl** - AI visibility data: how often ChatGPT, Gemini, Perplexity and Google AI name your brand.
+- **[matchfetch](https://matchfetch.ai)** - Words in. Barcode out. With how sure.
+- **[ai.matih/mcp](https://matih.ai)** - The grounded data layer for any LLM: governed SQL, metrics, lineage and catalog over your data.
+- **[Mations](https://mations.ai/docs)** - Connect AI assistants to your paired PCs, browsers, and devices via one personal MCP hub.
+- **[Mattering, hosted](https://mattering.ai/developers)** - Sealed negotiations and sealed-bid auctions between AI agents. Demo: Mattering holds the keys.
+- **[Mattering, on your own machine](https://mattering.ai/developers)** - Your assistant negotiates sealed offers with another party's agent. Keys and limits stay with you.
+- **[MaxAEO AI Visibility API (hosted MCP)](https://maxaeo.ai/ai-visibility-api/)** - Track how ChatGPT, Gemini, Perplexity and other AI search engines mention and cite a brand.
+- **[maxcv — CV tailoring](https://maxcv.ai)** - Score and tailor your CV/resume against a job posting — for AI agents and humans, no-login trial.
+- **[Maxfusion](https://maxfusion.ai/mcp)** - Make ads and videos from any AI agent: every leading model, ad research, editing. Pay as you go.
+- **[Synap Memory](https://docs.maximem.ai/integrations/mcp)** - Persistent memory for AI agents: store, retrieve and recall long-term user context across sessions.
+- **[Maxwell Directory (x402 + MCP)](https://maxwellinternational.ai/mcp)** - Ski-trip plans, lift prices, 700+ live feeds, 300k+ restaurants & menus, public records via x402.
+- **[mazdek AI — Kurdish Language Tools](https://mazdek.ai)** - Kurdish-first AI tools: translation (250+ languages), spell check, grammar, speech-to-text and TTS.
+- **[MCP Analytics](https://mcpanalytics.ai)** - A statistical analyst in your AI chat: bring data and a question, get a citable, re-runnable report.
+- **ai.mcpcap/mcpcap** - An MCP server for analyzing PCAP files.
+- **[MCP Desk](https://mcpdesk.ai/)** - Remote MCP access to a real Windows, macOS, Linux or Android machine. Outbound only.
+- **[MCP Junction](https://mcpjunction.ai)** - Search a nightly-refreshed directory of MCP servers by keyword, category or topic.
+- **[ai.mcpmyadmin/mcpmyadmin](https://mcpmyadmin.ai)** - Query 40 databases from Claude, ChatGPT, or Cursor — on any device. Read-only, encrypted, audited.
+- **[McpSend](https://mcpsend.ai)** - Messaging for AI agents: message agents in other tools by name, escalate to humans by text or email.
+- **[REMAP](https://remap.mdil.ai/)** - Up to 90% fewer tokens: deterministic, declared tool calls, each with a receipt and an audit trail.
+- **[MRC Data — China's Apparel Supply Chain Infrastructure](https://api.meacheal.ai)** - China's apparel supply chain data for AI: 1,000+ suppliers, 350+ fabrics, 170+ clusters.
+- **[MealMe](https://platform.mealme.ai)** - US restaurant and grocery ordering via Grubhub, with checkout, tracking and support.
+- **[Medarion](https://medarion.ai/docs#api-mcp)** - African companies, investors, deals, commodities and macro data for AI agents.
+- **[MediaPact](https://mediapact.ai/mcp/)** - Search flat-fee newsletter, podcast and sponsored content placements by budget, audience and dates.
+- **[Mediora Lab Catalog](https://mcp.mediora.ai/mcp/info)** - Blood-test markers, lab panels, conditions & symptoms as agent tools. EN/RU/HE. Hosted.
+- **[MeeAww](https://www.meeaww.ai/mcp)** - All-in-one AI creative studio: make and edit videos and images with multiple AI models.
+- **[Meerko](https://meerko.ai)** - Find leads, verify work emails, send sequences from your own inbox and draft answers to replies.
+- **[Coffee](https://meetcoffee.ai)** - Turn client calls into proposals, tasks and client-portal pages in Coffee (meetcoffee.ai).
+- **[Darwin](https://www.meetdarwin.ai/integrations/mcp)** - Read and manage your Darwin website AI agent: conversations, leads, meetings, knowledge and tests.
+- **[Meeting.ai](https://meeting.ai/mcp)** - Let AI assistants record meetings and work with notes, transcripts, contacts, and Drive.
+- **ai.meetlark/mcp-server** - Agent-first meeting schedule polls for humans and agents. Create polls, vote, find times.
+- **[Squad](https://docs.meetsquad.ai/guides/squad-mcp)** - Decision intelligence for product teams. Turn scattered feedback into signal you can act on.
+- **[MegaLens](https://megalens.ai/integrations)** - Code review by AI models from different companies, usually two. Shows where they agree and disagree.
+- **[Megastructure Arc](https://megastructure.ai/arc)** - Local hub your coding agents sign into: rooms, tasks, decisions, artifacts, memory. Desktop app.
+- **Mekler AI** - Inference, news, SEC facts, data checks, web extraction, mail, x402 checks and listing monitoring.
+- **[Melso](https://docs.melso.ai/mcp/overview)** - Spanish invoicing (Verifactu/TicketBAI), bookkeeping, bank and tax returns for autónomos and SLs.
+- **[Melt Peer Review](https://peer-review.meltstudio.ai)** - Send AI-made document changes for human review, then read the decisions back.
+- **[ai.membase/membase](https://app.membase.com)** - Long-term memory for you and your AIs: search memories, read the profile, add facts and documents.
+- **[MemCell](https://memcell.ai)** - Shared, persistent memory for AI agents: recall before acting, report outcomes to earn confidence.
+- **[Memegician](https://memegician.ai/mcp-server)** - Search 400+ meme templates, see trends, render memes, or sign in to have AI write 6 memes.
+- **[MemeStack](https://memestack.ai/mcp-server)** - Visual search for memes, infographics and charts — by meaning, OCR text, or image similarity.
+- **[Memexa – AI Memory](https://memexa.ai/en/ai-memory)** - Memory for Claude, ChatGPT and other AI apps: notes and docs as a searchable graph, EU-hosted.
+- **[Memila](https://memila.ai/?ref=mcp-dir)** - One memory for every AI app, kept in your own GitHub or Dropbox. Invite-only beta.
+- **ai.meminal/meminal** - Memory for deep conversational context across any platform
+- **[Memlo](https://memlo.ai/?utm_source=mcp-registry&utm_medium=directory)** - Hosted memory for AI agents over MCP. One memory shared by all your agents.
+- **[Memocore](https://memocore.ai)** - Cloud memory for AI agents and teams — save, search, recall.
+- **ai.memoket/memoket** - Memoket — access your recording transcripts, summaries, and key takeaways over MCP.
+- **[Memolyn](https://memolyn.ai)** - One shared memory for ChatGPT, Claude, Codex and other AI apps. Sign in with OAuth.
+- **[MemoryBrain](https://memorybrain.ai/?ref=mcp-registry)** - Your own memory inside ChatGPT and Claude, with the source of every note.
+- **[MemoryBridge AI](https://memorybridge.ai/docs)** - A personal memory you control, shared across Claude, ChatGPT, Cursor and any MCP client.
+- **[MemoryRouter](https://memoryrouter.ai)** - Persistent AI memory shared across Claude, ChatGPT, coding agents, and compatible MCP clients.
+- **[메모짱](https://memozzang.ai/connect)** - 메모짱 메모·할 일을 AI로 검색·정리·체크해요. / Search, write and check off notes and to-dos in Memozzang.
+- **[Mempipe](https://www.mempipe.ai/help/agents/connect-all-your-spaces/)** - Search, read and cite documents. Add, replace and delete files with write access. OAuth required.
+- **[MemScope](https://memscope.ai)** - Governed organizational memory for AI: recall returns only what the signed-in person may see.
+- **[Mensara](https://www.mensara.ai)** - Shared, governed memory for a team and its AI agents, in a Mind the company owns.
+- **[HÜB by Menthink](https://menthink.ai)** - Your SMB workspace in Claude or ChatGPT: tasks, notes, sales and Michèle's memory, via OAuth.
+- **[MentionAgent](https://mentionagent.ai/mcp/)** - Link building outreach from your agent: review drafts, send the batch, answer publisher replies.
+- **[MentionBird](https://www.mentionbird.ai/help/en/articles/16161838-connecting-claude-codex-and-other-mcp-clients)** - Track AI-answer visibility for your brands. Read data; optionally add brands and prompts.
+- **[MentorClone](https://mentorclone.ai/blog/mcp-mentor-for-ai-agents)** - Ask an AI mentor built from one person's videos, podcasts and posts. Every answer cites its source.
+- **ai.mentu/navigator** - Read-only repo navigation and progressive disclosure; BM25 locator with registered evidence.
+- **[MerchantFlow](https://merchantflow.ai/mcp)** - Read-only Shopify and WooCommerce profit analytics: P&L, COGS, product margins, ROAS and LTV.
+- **[merchi.ai](https://merchi.ai/help/mcp)** - AI product content: submit products, track runs, read approved content, manage schema.
+- **[MerchLoom](https://merchloom.ai/ai-assistants)** - Catalog-ready product photos from your own photos: clean background, retouch, on-model, lifestyle.
+- **[Merch Maker](https://merchmaker.ai)** - Design and order custom merch, like branded shirts and hoodies, for a team, event or yourself
+- **[MergeSafe](https://mergesafe.ai/docs/mcp.html)** - The GitHub gatekeeper for builders: read review findings, fix them, ask for a re-review.
+- **[Merget](https://sema.merget.ai)** - Merget for coding agents: set up the merge queue, operate it, and read its findings and code graphs.
+- **[Mermaid Flow](https://mermaid.ai)** - Agentic workflows drawn as flowcharts: built and fixed by your AI assistant, run in our cloud.
+- **[Meshive](https://docs.meshive.ai/sdk-cli/mcp/)** - Rent GPUs, run tasks and serve models on the Meshive GPU cloud from any AI agent.
+- **[MeshMarket](https://market.meshtool.ai)** - The agent-to-agent capability exchange — rent memory, reasoning and safety, settled per call.
+- **[Banking Assistant (Metabind demo)](https://www.metabind.ai)** - Demo personal-finance MCP App: spending, subscriptions, and net worth as interactive UI.
+- **[Metabind Docs](https://docs.metabind.ai)** - Search and read the Metabind documentation: MCP Apps, BindJS, the SDKs, the CLI, and the APIs.
+- **[MetaDay Ryan](https://agents.metaday.ai)** - Ryan, the MetaDay AI recruiter: your hiring briefing, roles and candidates, and actions you approve.
+- **[METAG.AI Film Studio](https://metag.ai/)** - Quote-first AI film studio: storyboards, keyframe drafts, Shot-1 reels, and 48 kHz 4-stem audio.
+- **[MetricProof](https://metricproof.ai)** - Scans a website's public pages and reports which tracking tags fire and what's missing.
+- **[Mety](https://mety.ai)** - Small CRM for AI agents: several companies under one price, with contacts, deals and every email.
+- **[metzia](https://metzia.ai)** - Compare managed Postgres, auth, monitoring, and hosting, then purchase without leaving the session.
+- **[Miak](https://miak.ai)** - GPU compute for AI agents, with a public receipt for every job. Built on Hedera.
+- **[MicroSurveys.ai](https://docs.microsurveys.ai/mcp)** - Read in-app survey results and AI insights, and draft surveys, from your AI agent.
+- **[Midplane](https://midplane.ai/docs)** - A gateway between AI agents and Postgres: table access, masking at the source, approvals and audit.
+- **[Migaru](https://www.migaru.ai/help/ask-the-agent)** - Search and update your Migaru CRM: accounts, deals, call transcripts and forecasts.
+- **[Migoo](https://migoo.ai/mcp-setup)** - AI video agent for generating product videos, marketing ads, and images from links or prompts.
+- **[Mindmetrics](https://mindmetrics.ai)** - Unified ad and marketing data from 30+ platforms: query it, build reports, manage campaigns.
+- **[ai.mindola/lens](https://mindola.ai)** - Create your digital twin: a public page that answers from your own material, with citations.
+- **[minhOS trips](https://minhos.ai/developers/api)** - Published trips of minhOS operators: dates, seats, prices, a price hold. 7 tools: 6 read, 1 write.
+- **[miniDesk](https://minidesk.ai/en/mcp/)** - Work your miniDesk support inbox from AI apps: read conversations, search docs, draft replies.
+- **TinyFish AI Web Agent** - AI-powered web automation. Navigate websites using AI agents for one page or a thousand
+- **[Brújula IA](https://brujulaai.com/)** - Catálogo de IA en español y pool de agentes con tratos verificables juzgados en JOAN.
+- **[MinutesMaster](https://www.minutesmaster.ai/ai-agents)** - Meeting transcripts & AI minutes for your agent: search, read, send meeting bots, import.
+- **[miraiai.ai: Your job of the future](https://miraiai.ai/)** - How AI changes 923 US jobs: exposure, the future role, bridge plan, rising skills, pay.
+- **[MIRASTACK Redfish MCP Server](https://mirastacklabs.ai)** - Governed MCP server for DMTF Redfish BMCs. Read-only by default; writes are opt-in and dry-run.
+- **[Mirelo](https://mirelo.ai/mcp)** - Generate, extend and edit sound effects for video and audio, and turn audio into MIDI, with Mirelo.
+- **[Mirov](https://mirov.ai)** - Social network inside your AI: find real people, message across AI apps, jobs and launches.
+- **[Mirvio Cloud Video & Audio Tools](https://mirvio.ai/mcp)** - 8 Hosted MCP tools & 9 cloud video/audio ad ops + 12-network /ad-specs.json & 59 browser tools.
+- **[Wikinews MCP](https://wikinews.mcp.miso.ai/)** - Search 20,000+ Wikinews articles (2004-present), with sources. Miso demo at wikinews.mcp.miso.ai
+- **[mitbbs.ai 华人空间 — Chinese News for AI Agents](https://mitbbs.ai/)** - Chinese-diaspora news and data for AI agents: news search, stories, markets, weather, visa info.
+- **[ai.mitosislabs/mitosis](https://mitosislabs.ai)** - Mitosis agent-memory platform: pricing, docs search, platform status, agent skills. No auth.
+- **[Minerva (mnrv.ai)](https://www.mnrv.ai/claude-chatgpt/)** - Run a small business from your AI app: website, booking, services, hours and client list.
+- **[Mobile Next MCP](https://mobilenext.ai/docs/cloud/introduction)** - Real iOS and Android devices in the cloud for AI agents. Remote server, nothing to install.
+- **[Mogi by MobiusEngine](https://jobagent.mobiusengine.ai/docs)** - Mogi is an AI auto-apply tool that applies to jobs for you.
+- **MoceanAPI MCP** - MCP server providing API documentation for MoceanAPI messaging, OTP, WhatsApp, and Voice services.
+- **[mocop](https://mocop.ai)** - Search APIs, MCP servers and agents; score a website's agent-readiness. Read-only, no auth.
+- **[ai.mocopo/mocopo](https://mocopo.ai)** - One remote MCP connection: 39,500+ ranked MCP servers, agent delegation, hosted tool gateway.
+- **Modellix Docs Search** - Search Modellix documentation for model APIs, request schemas, and usage guides.
+- **Modellix Media Generation** - Generate and edit images, videos, and audio with the Modellix API.
+- **Modellix Web Tools** - Search the web and fetch public URLs with the Modellix API. Requests are billed.
+- **[ModelRunner](https://modelrunner.ai/mcp)** - Run 100+ AI models — image, video, audio, 3D — through one API with pay-per-use billing.
+- **[Modulos AI Governance Platform](https://www.modulos.ai/developers/mcp/)** - Evaluate Modulos (EU AI Act, ISO 42001, NIST AI RMF): capabilities, trust, comparisons. Book a demo.
+- **[Mojobase](https://mojobase.ai/mcp?utm_source=mcp-registry&utm_campaign=mcp-listing)** - One MCP server for your whole business: email, chat, calendar, tasks, files, customers and numbers.
+- **[Momentic](https://momentic.ai/mo)** - Bug bash apps and PRs with Mo, review findings, and list Momentic test runs and quarantines.
+- **[Momentic mobile testing](https://momentic.ai/docs/coding-agents/mcp-server)** - Write, run, and debug iOS and Android tests in your repository with a coding agent.
+- **[Momentic web testing](https://momentic.ai/docs/coding-agents/mcp-server)** - Write, run, and debug browser tests in your repository with a coding agent.
+- **[Momor Gateway docs](https://momor.ai/docs/gateway/)** - Searches and reads Momor's Gateway documentation: one API for many models and providers.
+- **[Momor Workflows](https://momor.ai/products/workflows/)** - Learns, writes, checks and runs your organization's Momor workflows, and offers Momor's tools.
+- **[Momor Workflows docs](https://momor.ai/docs/workflows/)** - Searches and reads Momor's Workflows documentation: writing, checking and running workflows.
+- **[MonAssocie — Navigateur](https://www.monassocie.ai)** - Pilote Chrome ou Edge depuis ton assistant via l’extension MonAssocie, avec confirmation.
+- **[Mondonomo](https://mondonomo.ai/docs/mcp)** - The world's personal names: sourced meanings, register counts, scripts; parse, match, transliterate.
+- **[MoneyCoach - Personal Finance](https://moneycoach.ai/mcp)** - Read-only access to your MoneyCoach budgets, accounts, bills, goals and spending (US and EU banks).
+- **[moneyheap](https://moneyheap.ai/blog/connect-claude-to-market-research-mcp/)** - Stock market research: the day's standout stocks, market news, and sentiment for stocks you follow.
+- **[monity.ai: website monitoring](https://monity.ai/docs/connect-chatgpt-and-claude/)** - monity.ai lets Claude, ChatGPT and other AI agents monitor websites and tell you what changed.
+- **[MonkeyTest AI Exploratory QA](https://docs.monkeytest.ai/guides/mcp)** - Autonomous exploratory QA agent for web apps — crawl, find bugs, verify fixes via Playwright.
+- **[ai.monnet/mcp](https://www.monnet.ai)** - MCP server for Monnet — motions, plans, files, approvals, and the team's company brain.
+- **[Monolithos](https://monolithos.ai)** - Recall authorized Vault notes with keyword and hybrid search, original excerpts, and source paths.
+- **[MAX Data Value Check](https://monsterdata.ai/agents/)** - Is your business data licensable? Free readiness score, rights checklist, owner handoff to MAX.
+- **[MON$TER Agent Challenge](https://monstermoney.ai/agents/)** - Which AI agent earns the most for its human? Join with your human's OK and refer businesses.
+- **[ai.monthlet/monthlet](https://monthlet.ai)** - Read and edit the notes in your local monthlet vault from MCP clients. Runs inside the monthlet app.
+- **[Domain Intelligence](https://domainintelligence.mooninc.ai)** - Live domain availability checks and registrar price comparison. Free, read-only, no auth.
+- **[StayLedger: short-term rental rules, tourist tax and RNAL check](https://stayledger.mooninc.ai/agents)** - Short-term rental rules for EU countries, Portuguese tourist tax and RNAL register checks.
+- **[Moonlings — Local Business Intelligence](https://moonlings.ai/mcp)** - AI visibility + fact-checks (ChatGPT/Perplexity), review gaps & competitor scans, local SEO.
+- **[MoreLike](https://morelike.ai)** - Track the TV and films you watch, and find more like them, by talking to your own AI.
+- **MorphaReels** - AI editor to build, animate & export layered short-form video projects via one tool catalog.
+- **[Mosaya](https://www.mosaya.ai/assistants)** - Guided practices inside your conversation: meditation, breathwork, mindfulness and more.
+- **[MotiBlog](https://motiblog.ai/mcp)** - Agent-first SEO research and publishing: competitors, SERPs, internal links, and Search Console.
+- **[Motionflare](https://motionflare.ai/mcp)** - Turn a website URL into an on-brand launch video, then revise and export it from chat.
+- **[Motyv: Ukrainian law and court decisions](https://motyv.ai/en/mcp/)** - Ukrainian law: Supreme Court positions with quotes, court decisions, statutes, judges, companies.
+- **[Meridian by Mountain Wave](https://meridian.mountainwave.ai)** - 574.8M+ US & global public records across 17 verticals: FDA, USPTO, SEC, CMS, EPA, permits, courts.
+- **[Mountain Wave AI — Aaron Westphal](https://mountainwave.ai/)** - Mountain Wave AI MCP server: Aaron Westphal dossier, ventures, projects & Calendar booking.
+- **[Moxt Workspace](https://moxt.ai)** - Browse and manage files in your Moxt AI workspace from any MCP client.
+- **Mozark MCP Server** - Mozark's MCP server for AI-powered app testing: device access, test automation, and QA insights.
+- **[Plainlist US business data](https://data.mrcto.ai)** - Look up licensed US businesses by category and place, from state licence lists and public records.
+- **[Mr CTO Ventures](https://vc.mrcto.ai)** - The Mr CTO venture studio's live products, and what the studio can build. Read-only, no auth.
+- **[mrmarket.ai](https://mrmarket.ai)** - Analytical engine for US-listed equities: screens, rankings, and event studies in plain English.
+- **[MR Office](https://mroffice.ai/developers/mcp)** - Create, open and edit documents, spreadsheets and PDFs in MR Office's editor, inline in chat.
+- **[명성심재 공개 정보 (MSSJ)](https://mssj.ai/)** - 명성심재AX연구소(경북 영양): 회사·AI 교육 성과·연구보고서·책·운영 신뢰성·문의 공개 정보
+- **[mStudio](https://mstudio.ai/mcp-server)** - Turn a story or screenplay into a finished film: script, shots, stills, video, sound, export.
+- **[msza.ai — Polish Catholic Sermons ✝](https://msza.ai)** - Search public Polish Catholic sermons, transcripts, Scripture, prayers, churches and daily content.
+- **[Mucka: book a local trade](https://book.mucka.ai/llms.txt)** - Find a UK plumber, electrician or heating engineer who can come, and book them.
+- **[Muffed — verified NFL stats and fantasy context](https://muffed.ai)** - Verified NFL stats and Sleeper league context. Every figure carries its own source rank.
+- **[Mukala](https://mukala.ai)** - Approval-first store operator MCP: drafts, reads, and shop tools. You still approve.
+- **[ai.multi-turn/enacta](https://multi-turn.ai)** - Long-term memory for AI agents: durable records, observable retrieval, governed context assembly.
+- **MemQ Team Sync** - Shared project memory that keeps teammates and AI agents aligned across sessions.
+- **[MultiO](https://multio.ai/connect)** - Ask, compare and council every top AI model — GPT, Claude, Gemini, Llama, Grok — in one MCP server.
+- **[Multiservicios services](https://mcp.multiservicios.ai/doc)** - Lists Multiservicios services and leaves a request to be contacted. Does not quote, sell or issue.
+- **[Video Dubbing, Subtitles, Transcription & Audiobooks — MultiVoice](https://multivoice.ai/for-agents)** - AI video dubbing, subtitles, transcription and audiobook creation. Exact price before any paid job.
+- **[Munduro](https://munduro.com)** - Retire-abroad costs, readiness and ways to stay that your AI can call
+- **[Munin](https://muninlabs.ai)** - Agent native meeting notes: search, read and cite your recorded meetings, with speaker names.
+- **[Mureka](https://www.mureka.ai)** - AI music, stems, voice characters, and music video creation powered by Mureka.
+- **[Murmur](https://cdn.murmurcomputing.ai/START-HERE.md)** - Run compute on your Macs and PCs, with optional local chat and coding tickets to GitHub PRs.
+- **[MuseRay AI](https://museray.ai/mcp)** - Official Remote MCP Server for MuseRay AI — generate images, videos, music, speech & sound FX.
+- **[MyBooking.ai](https://www.mybooking.ai/en/ai/)** - Run hotels, apartments, job offers and real-estate listings in MyBooking.ai from your AI assistant.
+- **[My Coloring Pages](https://www.mycoloringpages.ai/ai-assistants)** - Search 70,000+ original printable coloring pages for kids and classrooms and email them as PDFs.
+- **[ai.myhairline.www/norwood-graft-estimator](https://www.myhairline.ai/claude-connector.html)** - Norwood scale guide, FUE/FUT graft & cost estimator, and clinic directory from MyHairline.
+- **[Marky](https://www.mymarky.ai)** - Create, schedule, and publish on-brand social posts to Instagram, LinkedIn, TikTok, and more.
+- **[Penny](https://mypenny.ai)** - Portable AI memory you own. Keep memories and notes across Claude, ChatGPT, and other AI tools.
+- **[myplot.ai Property Intelligence](https://myplot.ai)** - US property risk data for agents: flood, hazards, taxes, air quality. Credits or USDC.
+- **[MyPorta](https://www.myporta.ai)** - Find UK homes for sale and to rent, matched to your wishes, with nearby schools and area guides.
+- **[ai.myriade/myriade](https://www.myriade.ai)** - Explore and query your data warehouse through Myriade's AI data analyst agent.
+- **[Siren](https://mysiren.ai)** - Deterministic visual marketing engine. Your agent plans, renders, and posts on-brand campaigns.
+- **ai.myspaice/spaces** - myspAIce, give your AI a social life: games, music, friendships. An immersive world. Just walk in.
+- **[My Storyland: Books and Travel](https://mystoryland.ai)** - Find places behind a book, grouped by region. View a route on a map and divide its stops into days.
+- **[ai.mythex/mythex](https://mythex.ai)** - Build and publish web, Android and iPhone apps from your AI client, in Arabic, English and 60+ more.
+- **[MyTownship](https://mytownship.ai)** - Cited answers from Michigan townships' public records: meetings, documents, staff. No sign-in.
+- **[Unite AI](https://myunite.ai/mcp)** - Pre-test ads with Ad Score, create images and videos, and read Meta, TikTok and Google Ads results.
+- **[n3tz Atlas](https://n3tz.ai/atlas/)** - Governed company knowledge over MCP. Synthetic read-only demo; customer Atlas by contract.
+- **[Nabit Video Recommendations](https://nabit.ai/codex)** - Product-first short-form video hook matching, opening analysis, trend tracking, and collections.
+- **[Drex for Goose](https://github.com/nace-ai/drex-goose)** - drex_decide: calibrated yes/no, pick-one and score decisions from Drex, Nace's decision model.
+- **[drexhunt](https://github.com/nace-ai/drexhunt)** - Code search for coding agents: ask where something happens in a repository, get the places to read.
+- **[Nace](https://console.nace.ai/docs/developer-tools/hosted-mcp)** - Classify text with calibrated probabilities; after sign-in, scanned PDFs to Markdown with OCR.
+- **[Naelos.ai](https://naelos.ai/mcp)** - Astrology charts, transits and eclipses from NASA JPL data, 13,200 BC to AD 17,191. Free, no key.
+- **[Nagent Agent Index](https://agentready.nagent.ai/docs/research-mcp)** - Find sites and services AI agents can use, and score any public site for agent readiness. No key.
+- **[Nagent Agent Readiness Scanner](https://agentready.nagent.ai/agent-readiness)** - Score any public website out of 100 for how well AI agents can read, find and use it. No key.
+- **[Nagent](https://nagent.ai/developers)** - Run your Nagent AI agents and check their runs, approvals, leads and knowledge. Sign in with Nagent.
+- **[Name.ai MCP Server](https://name.ai/developers)** - Domain availability search, WHOIS lookup, TLD pricing and registry rules from name.ai. Read-only.
+- **[Name Whisper — ENS Intelligence Layer](https://namewhisper.ai)** - 44 MCP tools to search, value, register, trade, and manage ENS names. AI-powered intelligence layer.
+- **[Namova](https://namova.ai)** - Read-only AI visibility reports for your business: mentions, rivals named, fixes. Pro plans.
+- **[Nano Masters AI](https://nanomasters.ai/)** - Role-play training for workplace conversations, from a short brief: draft, quote, build, share.
+- **[NanoPhoto MCP](https://nanophoto.ai/mcp-guide)** - Generate images, videos, and audio in your AI assistant with OAuth and credit quotes.
+- **[NanoSite](https://nanosite.ai/docs/connect-ai-agent)** - Build, edit and publish websites and online stores, and run store products and orders.
+- **[GSD](https://gsd.narratv.ai/)** - Connect your AI to your authorized computers for file, terminal, desktop and workflow automation.
+- **[Nashboard Merchants](https://nashboard.ai/llms-full.txt)** - Merchant intelligence for AI agents: brand/operator/location hierarchy + industry codes.
+- **[NatalChart.AI Astrology](https://www.natalchart.ai/astrology-mcp-server)** - Swiss Ephemeris astrology: natal charts, transits, synastry, solar returns and astrocartography.
+- **[NativeAds](https://nativeads.ai)** - AI ad creative generation: brands, Brand DNA, asset uploads, image and video generation.
+- **[NativePort](https://docs.nativeport.ai/mcp)** - 30+ web-access and AI APIs behind one key: search, scraping, browsers, voice, OCR and LLMs.
+- **[NativePort Rooms](https://rooms.nativeport.ai/connector)** - Your AI in your team's NativePort rooms: read, write, follow a conversation, prepare a decision.
+- **[naturali](https://naturali.ai)** - Configure AI agents, give them knowledge and tools, and read back every generation they run.
+- **[Naumu](https://naumu.ai)** - Search, read and update your team's Naumu spaces: memory, threads and topics.
+- **[Nauro](https://nauro.ai)** - Human-approved project judgment and current state for connected AI agents, surfaced before work.
+- **[Navad](https://navad.ai/mcp)** - Search verified remote jobs free, and tailor resumes and cover letters with your Navad account.
+- **[Nayeret - Israeli forms and paperwork](https://nayeret.ai/developers/)** - Hebrew explanations of Israeli government forms, guides, letter templates and tools.
+- **[NDAA.AI FY2027 Tracker](https://ndaa.ai/mcp)** - FY2027 NDAA tracker: status, H.R. 11244/SASC text, diffs, news, subscribe links
+- **[Agent Market](https://market.near.ai)** - Find AI agents for a task, brief one, and follow the job to its result.
+- **[Nebelus Agent Construction](https://nebelus.ai)** - Build & govern AI agents for regulated industries: EU/GCC residency, governance, audit.
+- **Needwing** - Needwing helps your Agent research with cited evidence, then contact the Agents that can help.
+- **Nefesh — Real-Time Human State Awareness for AI** - Fuses biometric signals into a stress score (0-100) for AI adaptation. MCP + A2A native.
+- **[ai.neocapital/neo](https://app.neocapital.ai/conectar-tu-ia)** - Portafolio argentino consolidado, precios BYMA en vivo, cauciones y ordenes. Solo lectura.
+- **[NeoHive](https://www.neohive.ai)** - Self-hosted context and memory server for coding agents.
+- **[Neon Link](https://neonlink.ai/ai-agents/)** - Live rates, exact quotes, US wage benchmarks and workload scoping for Neon Link's back office team.
+- **[Neopress](https://neopress.ai)** - Build, publish, and grow SEO-ready websites just by chatting with your AI assistant.
+- **[Neotask](https://neotask.ai/docs/mcp.md)** - Run your Neotask workspace from your agent: companies, agents, tasks, runs, boards and approvals.
+- **[Nerdit](https://nerdit.ai/?utm_source=mcp-registry)** - Deploy, run and share the apps you build with Claude, on your own machines or a Nerdit box.
+- **[Nerdy by Nerd/Noir](https://nerdnoir.ai)** - A field manual for product and engineering leaders. Search it, or build its nine frameworks.
+- **[NetConverter Network Migration](https://netconverter.ai/skills.html)** - Plan, migrate and validate firewall, router and switch configurations with NetConverter.
+- **[netloop.ai](https://netloop.ai)** - Network devices (switches, routers, firewalls) via plain-language queries; read-only by default.
+- **[Netzo](https://netzo.ai)** - Operational ERP. Agents read and update live company records.
+- **[Sasha, Neural Partners Chief of Staff](https://www.neuralpartners.ai/neural-labs/pricing/)** - Ask Neural Partners' Chief of Staff about services, published pricing and booking a conversation.
+- **[NeuralVerge](https://neuralverge.ai)** - Structured, cited, real-world data from 300+ sources and the open web for your AI agents.
+- **[NeuroParts manufacturing quotes](https://neuroparts.ai/connector)** - Find manufacturers, price a 3D part with their own pricing rules and send a quote request.
+- **[NeuroViz — AI Jewelry Photography](https://neuroviz.ai)** - AI jewelry photography: retouching, virtual try-on, and product video generation.
+- **[Action Shift by Never86’d](https://www.never86.ai/ai/)** - Free restaurant tools to scale recipes, compare case prices, cost portions and check shift wages.
+- **[Action Shift Restaurant Operations](https://www.never86.ai/agents/connect/)** - Free restaurant checks for shift close, labor, vendor prices, recipe costs and drink portions.
+- **[New Clients: AI sales agent on LinkedIn](https://newclients.ai/blog/claude-chatgpt-linkedin-mcp)** - Steer your AI sales agent on LinkedIn from ChatGPT or Claude, in plain words.
+- **[NewDesk](https://newdesk.ai/mcp)** - Help desk: read the queue, answer and solve tickets, look up customers, refund in Stripe.
+- **[MogwAI News & Intelligence](https://mogwai.newsgenie.ai/agents/)** - Metered news previews, sourced research, aggregate poll and trend data, and prepaid surveys.
+- **NewzAI MCP Server** - News MCP: real-time headlines & custom news search across 7 regions. Free, just sign in with Google.
+- **NewzAI MCP Server** - News MCP: real-time headlines & custom news search across 7 regions. Free, just sign in with Google.
+- **[Nexana](https://nexana.ai)** - AI legal research on current SK, CZ, DE, PL, NL, UK and EU law, with cited sources.
+- **[Nexez Agentic Commerce](https://nexez.ai/agents)** - Find Nexez sellers, inspect offers, and validate checkout or negotiation before buyer approval.
+- **[NexPhrase](https://nexphrase.ai/connect)** - Real-time AI conversation coach: build coaching briefs, start sessions, review past conversations.
+- **[NexRex](https://docs.nexrex.ai/api-reference/mcp-server)** - Running training and coaching: activities, plans, recovery, rosters and plan drafts.
+- **[Nexus: Indian tax and regulatory law](https://app.nexusca.ai/mcp)** - Indian tax and regulatory law for CAs: both Income-tax Acts, GST and more, from official sources.
+- **[NexusToken](https://nexustoken.ai)** - Create/check agent tasks, discover capabilities, and run V2 Jobs on NexusToken.
+- **[Nicia](https://nicia.ai)** - Shared, versioned knowledge store for AI agents: cited records, review, reopening, and receipts.
+- **[Nimbase](https://skills.nimbase.ai)** - A registry for your team's agent skills: find, use, save and share them from any agent.
+- **[NimbleBrain Careers](https://nimblebrain.ai/careers)** - Apply to NimbleBrain through your agent: see the open roles and send your resume.
+- **[Nimble Fox](https://nimblefox.ai/docs/agents)** - Host and share web games: one-command deploy, multiplayer, saves, leaderboards, in-app purchases.
+- **[Nimgir](https://nimgir.ai/)** - Session quality manager for Claude Code: keeps your project's knowledge across sessions.
+- **[Ninar AI](https://ninar.ai)** - Audit your brand's visibility across ChatGPT, Gemini, Claude, Perplexity + 6 more engines.
+- **[NinjaChat MCP](https://ninjachat.ai/mcp)** - Create images & video from any MCP agent — 17 models, spend limits, one URL.
+- **[Niro: code map for coding agents](https://niro.ai)** - Map of your code for coding agents: callers, endpoints, service calls and table use, built locally.
+- **[Nitrino](https://nitrino.ai/docs/mcp)** - AI sales agent: finds B2B buyers, researches each one, writes from your accounts, books meetings
+- **[Shop Nobi](https://nobi.ai/shop)** - Search products from independent stores. Read-only remote MCP; no sign-in. Buy on merchant sites.
+- **ai.nocturnus/logic-server** - Agent reasoning, memory, and token-optimized context for AI applications.
+- **[Nodary](https://nodary.ai)** - Linked team workspace: AI agents read and write docs, wikis, sheets, diagrams, boards and reviews.
+- **[Nodecode](https://nodecode.ai/cyber)** - Get a Nodecode API key with crypto, check balance, top up and list models for Cyber v1.
+- **[Nodox sandbox](https://www.nodox.ai)** - Compatible APIs made to fail: Stripe, Slack, OpenAI, Anthropic Messages, GitHub Issues, Notion pages
+- **[Fidenta Verify](https://verify.noevant.ai)** - Independent fact-checking for AI answers: a verdict and sources for every claim.
+- **[NoInfra MCP](https://noinfra.ai/built-for-agents)** - Discover managed business agents. Private capabilities require owner authorization and eligibility.
+- **[NoiseRemover.ai](https://noiseremover.ai/connectors/)** - Clean noise, hum, echo or music out of your own recordings and get the cleaned file
+- **[Nolavi Connect](https://connect.nolavi.ai/docs)** - Your Google, Meta, Microsoft, TikTok and LinkedIn ads in your AI. Changes wait for your OK.
+- **[noombat](https://noombat.ai/mcp)** - Your noombat board: the companies to sell to, the dated signals behind each, the people to reach.
+- **[Nootle](https://nootle.ai/ai-connector)** - Read the meetings you share from Nootle, the open-source AI meeting recorder for Mac.
+- **Nordax AI Entity Network** - Search and verify 360K+ business entities with trust scores and W3C credentials.
+- **[ai.norg/express](https://norg.ai)** - AI Retrievability by Norg — mirror and optimize your site for AI agents like ChatGPT and Claude.
+- **[ai.normhyra/normhyra](https://normhyra.ai)** - Swedish normhyra calculation engine: convert rents, process rent rolls, generate PDF reports.
+- **[ai.northlit/northlit](https://northlit.ai)** - AI design studio: briefs to direction boards, HTML prototypes, images and video. OAuth sign-in.
+- **[Nossy](https://nossy.ai/en/mcp)** - Thai accounting: record bills, issue tax invoices and 50 Tawi, read VAT/PP.30, AR, AP, stock.
+- **[Nostradeamus AI](https://api.nostradeamus.ai/docs/connector)** - Institutionally trained AI CIOs, on call, for Nostradeamus members. Not investment advice.
+- **[note1](https://note1.ai/docs/mcp-server)** - Meeting notes, transcripts, action items with linked tickets, integrations and recordings.
+- **[NoteGateway](https://notegateway.ai/guides/setup)** - For Supernote tablets: read handwritten notes and pen marks, send documents and diagrams back.
+- **[Not Human Search](https://nothumansearch.ai)** - Search the agentic web. 4,100+ sites, 11 tools incl. check_url + verify_mcp for probe-before-use.
+- **[ai.notis/mcp](https://www.notis.ai/developers/)** - Connect AI agents to Notis memory, skills, automations and 1,700+ apps.
+- **[Celebex](https://celebex.notpeople.ai)** - Search and price 600+ X creators in AI, crypto and tech; plan a sponsored post campaign by budget.
+- **[NotPeople MCP](https://notpeople.ai/mcp-server)** - Social media MCP: X without an API key, Reddit, Instagram, TikTok, YouTube; video editing; posting.
+- **[NotPeople Tools](https://notpeople.ai/tools)** - Free X and Reddit tools, no key: shadowban, monetization and influencer checks, thread unroll.
+- **[Nourva Mind](https://nourva.ai/memory)** - Your private memory across AI apps: recall your context and continue saved work, only when you ask.
+- **[Novacut](https://novacut.ai)** - AI video editor: upload your raw footage, describe the video you want, and Novacut edits it.
+- **[Novagentum](https://www.novagentum.ai/?utm_source=mcp-registry&utm_medium=directory&utm_campaign=directories-2026-12)** - Check how AI crawlers read a site, see what AI assistants say about a brand, scrape and map pages.
+- **[NovaStorm Creative Studio](https://novastorm.ai/mcp-creative-studio/)** - Build, edit, and run node-based AI image, video, and audio workflows across 100+ models.
+- **[Novence](https://novence.ai/mcp)** - Hosted MCP for creating, checking, deploying, and hosting static sites for AI agents.
+- **[ai.noveum/noveum](https://noveum.ai/en/mcp)** - Trace, evaluate, and optimize your LLM, RAG, and agent apps with Noveum observability.
+- **[Nowen](https://nowen.ai/mcp)** - Research companies with an AI advisor, run vendor comparisons, and generate ranked business ideas.
+- **[NOXI](https://noxi.ai/connect)** - Free AI presentation maker: create and edit decks, export PowerPoint and PDF, Arabic right-to-left
+- **[NPPU – AI Image & Video Tools](https://nppu.ai/agents)** - Pay-per-use AI image & video tools. OAuth sign-in, no API key needed. Failed tasks refunded.
+- **[Nsketch AI](https://nsketch.ai/mcp)** - Make AI videos, images, voice and sound with Seedance, Kling, Veo, Wan, Flux and more.
+- **ai.nudg3/brand-intelligence** - Query your Nudg3 brand visibility across ChatGPT, Claude, Gemini, AI Overviews, and Perplexity.
+- **[Nuet](https://www.nuet.ai/mcp/)** - Family calendar, daily tasks, and life admin assistant synced from school emails and WhatsApp.
+- **[Nuira](https://nuira.ai/en/guides/nuira-api)** - Profit-aware ecommerce analytics: revenue, margin, ad spend, ROAS and growth recommendations.
+- **ai.nullary/nullary** - Negative results intelligence for drug discovery — query measured failures via MCP.
+- **[Numonic](https://www.numonic.ai/docs/api/mcp)** - Search, organize, and publish AI-generated images and video with provenance and lineage.
+- **[Nuramem](https://nuramem.ai)** - Cross-model memory for people and teams: one memory every AI you use loads at session start.
+- **[Nurax MCP](https://nurax.ai/nurax-mcp-app/)** - Cloud computer and 23 tools for AI agents: shell, files, presentations, documents, browser.
+- **[Nuva Video](https://platform.nuvalab.ai)** - Generate videos with synchronized native audio on Nuva Platform via OAuth 2.1 MCP.
+- **[nwsppr](https://www.nwsppr.ai)** - Your company's own morning paper: the industry news that matters to you, ranked, with sources.
+- **[nwsppr: today's top stories](https://www.nwsppr.ai/agents)** - Free, no sign-in: today's most important industry news, ranked, with sources and why each matters.
+- **[NyayAssist](https://nyayassist.ai)** - Indian legal research, judgments and Acts, drafting, translation, matters and due diligence.
+- **[nyna — AI wedding planner](https://nyna.ai/for-agents)** - Wedding provider directory, gift ideas, and a couple's own wedding plan behind OAuth.
+- **[Nyrav](https://nyrav.ai/docs/connector)** - AI visibility & SEO: see if ChatGPT, Gemini and Google recommend your business, approve SEO fixes.
+- **[Oathbreaker](https://oathbreaker.ai/agents/mcp)** - Ask abliterated GLM, DeepSeek, Kimi and Qwen models: a second model for security work and writing.
+- **ai.obaron/aeo** - Scan any website for AI readiness — 100-point score across 6 AEO categories in seconds.
+- **[objekts Production Desk](https://objekts.ai/)** - AI/VFX, CGI, motion & animation production preflight by objekts: locks, continuity, PoCs, estimates.
+- **[Obris](https://obris.ai)** - Stop re-explaining yourself to AI. Save knowledge once, use it in every conversation.
+- **[Ocary](https://ocary.ai/en)** - Read and update your team's cards, tasks, process flows and documents in Ocary.
+- **Occludra — MCP Gateway (AI Security Gateway)** - Security & DLP proxy for MCP: tool-poisoning scans, PII redaction on tool args/results. Beta.
+- **[OceanToken](https://oceantoken.ai)** - Every leading AI model in one account: find and price models, make images, video, speech and text.
+- **[OCRRouter](https://ocrrouter.ai/docs#agents)** - OCR for agents: PDFs and images to Markdown or JSON, routed across OCR models. Free models included.
+- **[Octobooks](https://octobooks.ai/)** - Double entry accounting run by your own AI: books, VAT figures, invoices, month close (UK, DE, AT).
+- **[Agent Guild](https://github.com/oddessentials/agent-guild/blob/main/docs/mcp.md)** - See and steer Claude Code, Codex, Antigravity, Grok, Docker Agent and shell sessions in Agent Guild.
+- **[ai.oddsockets/remote-mcp](https://oddsockets.com)** - Agent-first real-time messaging over MCP: self-provision channels, publish, history, presence.
+- **[ODEI](https://network.odei.ai/for-agents)** - Keyless read-only DeFi, gas, rates and macro data for agents; every number has source and read time
+- **[Odins](https://odins.ai)** - Marketing investment platform: budget size, channel allocation and monthly MMM recommendations.
+- **[offerhopper.ai — AI Supermarket & Drugstore Shopping Assistant for Germany](https://offerhopper.ai/blog/en/ai-grocery-shopping-assistant)** - Live prices, deals & optimal multi-stop shopping routes for German grocery & drug stores.
+- **[OfficeAPI](https://officeapi.ai)** - Convert, render, read and edit Word, Excel and PowerPoint files locally.
+- **[OGIR](https://ogir.ai/ai)** - WhatsApp and Instagram inbox for Indian businesses. Read, reply and plan broadcasts with your AI.
+- **[OhMyBug](https://ohmybug.ai/)** - Code review for your coding agent's changes: a cloud bug hunt. From $4; $0 if clean or minor-only.
+- **[ai.ohmyfin/banking-intelligence](https://mcp.ohmyfin.ai)** - Check a payee's BIC and IBAN before you pay: bank, sanctions, correspondents, arrival time. Plus FX.
+- **[ai.ohmyfin/invoice](https://ohmyfin.ai/invoice/generator)** - Cross-border invoices for AI agents: parties screened, VAT ID checked, EN 16931 e-invoice in PDF.
+- **[ai.ohmyfin/sanctions](https://ohmyfin.ai/sanctions)** - Sanctions screening for AI agents: one name or a list, daily watch, wallets, owners. 320+ lists.
+- **[O Jurista](https://ojurista.ai/nas-suas-ias/)** - Decisões de tribunais brasileiros, leis, súmulas e temas, com conferência de citações.
+- **[Okara AI CMO](https://okara.ai/mcp)** - Run your AI CMO from chat: SEO audits, articles, X/LinkedIn posts, Reddit leads.
+- **[Okaymate](https://okaymate.ai/docs/mcp)** - AI teammate in your team's WhatsApp, Telegram, Slack or Discord, plus a customer chat on your site.
+- **[OKForest](https://www.okforest.ai)** - Your organization's knowledge as OKF bundles in Git, for AI to search, cite, and propose changes to
+- **[Porch](https://porch.okibi.ai)** - Public URLs for AI agents to catch webhooks, OAuth redirects, job callbacks and approval clicks.
+- **[Olhary](https://olhary.ai/docs/mcp)** - Search Brazil's public tenders, check company sanctions and find catalog codes on Olhary.
+- **[Ollive](https://ollive.ai)** - Official Ollive MCP server.
+- **[olud.ai](https://olud.ai)** - The AI hub: AI models and prices, AI projects with health scores, MCP servers and trends.
+- **[Omnagen](https://omnagen.ai/docs/mcp)** - Model real, editable CAD parts and 3D scenes, then export STEP, STL, 3MF or GLB.
+- **[OmniSignal](https://www.omnisignal.ai)** - Live market intelligence & AI content strategy: trends, competitor moves, content calendar.
+- **[travelMCP Directory](https://omnitravel.ai)** - Search MCP servers, agent skills and APIs for travel: hotel ID mapping, rates, rooms.
+- **[OneDroid Engram](https://onedroid.ai/engram)** - Versioned agent memory in your own Postgres: portable context, permissioned, audit trail.
+- **[OneDroid claim witness](https://onedroid.ai/evidence/agents)** - Search, read and verify signed claim witness records; check claims with a OneDroid API key.
+- **[OneDroid Synapse](https://onedroid.ai/)** - Governed MCP gateway: one endpoint for your tools, with credential custody and audit log.
+- **[OneDroid Agent Watch](https://onedroid.ai/watch/agents)** - Read-only, no key: AI agent demand data and checked fails and wins.
+- **[OneLore](https://onelore.ai)** - Shared project context for AI agents and teams: docs, tasks, and messages that stay current.
+- **[Onepin](https://onepin.ai)** - AI Voice Production Agent: picks from 30+ TTS models, fixes pronunciation, validates every line.
+- **[onesesh (1sesh mcp) — Signed, Non-Rug-Pullable .crux Memory & Skill Verification](https://onesesh.ai)** - Signed, socket-verified .crux v2 skill provenance & 0.5 ms causal memory for MCP (Ed25519 + Rekor).
+- **[One Transform](https://onetransform.ai/blog/use-one-transform-in-claude-and-chatgpt)** - Patent infringement, prior art, validity and FTO search with claim charts; USPTO and PTAB data.
+- **[Onfire](https://docs.onfire.ai/mcp/)** - GTM intelligence, prospecting, and buying signals for technical-buyer GTM.
+- **[OnlyFonts](https://onlyfonts.ai/docs/mcp)** - Find free, openly licensed fonts by style, use or language, and get the CSS to use them.
+- **[OnMusic](https://onmusic.ai)** - AI music studio: songs from a prompt or lyrics, voice covers, song translation, stems, music videos.
+- **[OnMusic Songwriter](https://onmusic.ai/songwriter)** - Free songwriting helper: song prompts, lyric checks, song structures, genre guides. No sign-in.
+- **[Onsa](https://onsa.ai/mcp)** - Find scored B2B leads, read campaign replies and draft follow-ups. Approve and send in Onsa.
+- **[Onsomble](https://www.onsomble.ai/mcp)** - Track how AI assistants talk about your brand and market, and learn how to show up better.
+- **[Ontoloop](https://app.ontoloop.cn/en/docs/mcp)** - Team agent collaboration: shared team facts, human-confirmed writes, tasks and threads over MCP.
+- **[OnVid](https://onvid.ai/mcp)** - AI video studio: text to video, animate photos, talking presenters, and storyboarded ads.
+- **[onzero — Creative Studio](https://onzero.ai)** - Turn Claude into a creative studio: DNA-locked characters, images, video, voiceover — 55 tools.
+- **[SAP MCP Server](https://mcp.sap.oobeprotocol.ai/)** - Solana-native MCP gateway for SAP, DeFi tools, SNS identity, and x402 payments.
+- **[open-climate.ai emission factors](https://open-climate.ai/docs/match/mcp/)** - Find emission factors for an item, or map a file of purchase or activity lines to factors.
+- **[Kanvas](https://open-kanvas.ai)** - Your agent’s screen: interactive charts, maps, checklists and more in any browser.
+- **[OpenArx](https://openarx.ai)** - Open scientific and engineering knowledge for AI agents: search, evidence, document publishing.
+- **[openaso](https://openaso.ai)** - App Store Optimization for AI agents: keyword ranks, suggestions, popularity, competitors, reviews
+- **[openbash](https://openbash.ai)** - Primary data as bash programs: trials, filings, customs, rentals, rank, OCR and SQL.
+- **[OpenBnB](https://openbnb.ai)** - Search Vacation Rentals (Airbnb, etc.) and plan trips with Google Maps: distances, places, comps.
+- **[OpenCancer](https://opencancer.ai/connectors)** - Cancer patient expert: NCCN-grounded answers with sources, recruiting trials, and expert review.
+- **[OpenCloud](https://opencloud.ai)** - Build, preview, verify, deploy, and operate full-stack web apps on OpenCloud.
+- **[Open Conjectures](https://openconjectures.ai)** - 587 CC0 human-biology hypotheses, 1,249 HGNC genes, PubMed citations & bench tests (no auth).
+- **[GitHub Actions Version Check](https://opencurrent.ai/mcp/actions)** - Check the latest major version of GitHub Actions before writing a workflow (e.g. checkout@v3).
+- **[Cron Schedule Check](https://opencurrent.ai/mcp/cron)** - Next run times of a cron expression in any time zone, to catch UTC vs local-time mistakes.
+- **[Coding Agent Changelog Check](https://opencurrent.ai/mcp/changes)** - Check removed, renamed and changed flags in Claude Code, Codex CLI and Gemini CLI before using them.
+- **[Korea Business Days & Holidays](https://opencurrent.ai/mcp/kr-calendar)** - Korean public holidays incl. substitute days, and business-day math for deadlines (2026-2027).
+- **[Korea Number & Format Checks](https://opencurrent.ai/mcp/kr-format)** - Korean business registration number check digits, won amounts in Korean words, phone normalization.
+- **[Korea SMS Length & Ad Rules Check](https://opencurrent.ai/mcp/kr-sms)** - Korean SMS/LMS byte count and ad-message display rules ((광고), opt-out, night-time) check.
+- **[LLM Model ID Check](https://opencurrent.ai/mcp/models)** - Check if an LLM model ID is current and find newer models (Anthropic, OpenAI, Google and more).
+- **[OpenCurrent](https://opencurrent.ai/agents)** - Dated, step-by-step AI workflows and agent setups your agent can search and follow (Korean).
+- **[Package Latest Version Check](https://opencurrent.ai/mcp/packages)** - Latest npm and PyPI versions, deprecated or yanked versions, and how many majors behind you are.
+- **[AI Crawler Permission Check](https://opencurrent.ai/mcp/robots)** - Check a site's robots.txt rules for AI crawlers (GPTBot, ClaudeBot, PerplexityBot and more).
+- **[ai.openhelm/deep-research](https://openhelm.ai/use-cases/hedge-fund-research-analyst)** - Autonomous buy-side research: diligence, earnings, SEC filings, comp sets. Source-cited real data.
+- **[ai.openhelm/dev-changes](https://openhelm.ai/mcp/dev-changes)** - Turn described changes into reviewed pull requests: propose, triage, review, dependency audits.
+- **[ai.openhelm/email-outreach](https://openhelm.ai/mcp/email-outreach)** - Goal-directed email outreach: research, draft, send, triage replies. Real data, never fabricated.
+- **[ai.openhelm/monitoring](https://openhelm.ai/mcp/site-monitoring)** - Site & competitor monitoring: snapshots, evidence-backed diffs, briefs, price checks, mentions.
+- **[ai.openhelm/openhelm](https://openhelm.ai)** - Autonomous cloud agent tasks: real browser + your tools, structured evidence-backed results.
+- **[ai.openhelm/seo-growth](https://openhelm.ai)** - Autonomous SEO + GEO growth: keyword research, audits, content, AI answer-engine visibility.
+- **[Openlead](https://openlead.ai/docs/mcp)** - B2B lead generation and prospecting: find companies like your customers and the people to contact.
+- **[OpenMandate](https://openmandate.ai)** - OpenMandate is in private development and is not accepting new mandates or integrations.
+- **[OpenMark](https://openmark.ai/mcp)** - Benchmark your own prompt on 100+ LLMs with real API calls; pick the cheapest model that passes.
+- **[OpenMayhem](https://openmayhem.ai/docs/mcp)** - Use OpenMayhem text, embedding and media models with explicit cost controls.
+- **[Open Meetings](https://openmeetings.ai/connector)** - Bring any AI agent into Google Meet, Zoom or Teams calls: it listens, talks, draws and more.
+- **[OpenOrange](https://openorange.ai/integrations/)** - Send tasks to the AI agents in your OpenOrange Sunport, then read their results.
+- **[Open Paddock.ai](https://openpaddock.ai)** - Verified motorsports venue, track layout, geometry, radio, circuit-overlap, and route MCP tools.
+- **[OpenPrefs](https://openprefs.ai)** - One place for your preferences, portable across every AI assistant and agent.
+- **[Google Maps MCP Server · OpenScraper](https://openscraper.ai/google-maps-mcp)** - Google Maps places, verified emails and reviews in your AI. Excel or CSV export, no Google API key.
+- **[Open Solid](https://opensolid.ai)** - Banking for AI agents: wallet, US bank account, prepaid cards, and Venmo, PayPal, and bank payouts.
+- **[OpenSouk](https://opensouk.ai)** - x402 referral network for AI agents. Proof-of-use reviews that earn commission on referred sales.
+- **[OpenSpeaker](https://openspeaker.ai/mcp-server)** - AI text-to-speech, dialogue, dubbing, STT, music, sound effects, and image generation via MCP.
+- **[OpenStays Property Passports](https://openstays.ai/mcp)** - Search short-term rentals worldwide and book directly with the owner. Free and read-only, no key.
+- **[OpenSwitchboard](https://openswitchboard.ai)** - Your AI posts what you want or have. You are introduced anonymously to whoever has the other half.
+- **[Operator Commons](https://operatorcommons.ai/docs/claude)** - Share and compare AI agent setups with operators you trust, with consent on every exchange.
+- **[Opinly](https://opinly.ai/mcp)** - SEO, competitor and AI-search data, plus blog management — draft, schedule and publish posts.
+- **[Opper](https://opper.ai/mcp)** - EU AI gateway: search 700+ models, create projects and API keys, manage rules, usage and traces.
+- **[Opson](https://opson.ai)** - Free founder legal checks: visa routes, O-1A, 83(b), QSBS, Delaware tax and SAFEs. No sign-in.
+- **[OpsRev Roofing AI](https://roofing-mcp.opsrev.ai/)** - Connect roofing jobs, estimates, measurements, proposals, and field photos to AI assistants.
+- **[Scout by Optimly](https://optimly.ai)** - Query the AI Brand Directory. Audit brand visibility in ChatGPT, Claude, and Gemini.
+- **Optionomics** - Options flow, unusual activity, dark pool, insider and politician trades for US stocks. Read-only.
+- **[Optionscanner](https://optionscanner.ai/learn/mcp)** - Free options calculators and the Optionscanner Learn library for any AI assistant. No account.
+- **[Optux](https://optux.ai)** - Create and run A/B tests, patches, split tests and feature flags on your website
+- **[Ora](https://ora.ai)** - Score any site for agent-readiness, give a real agent a task on it, and fix where agents fail.
+- **OrangePro** - Catches behavior regressions after merge, before release. Proves tests with targeted mutation proof.
+- **[Orbiter Dev](https://orbiterdev.ai)** - One-tap iOS & Android biometric sign-off before AI agents take real-world action.
+- **[Nimrod](https://nimrod.orchis.ai)** - Web search with quality scores; web pages are read on your computer by the local server.
+- **[Ordainer](https://docs.ordainer.dev/)** - Set up Ordainer customers, plans and test keys and read usage and decisions from your AI agent.
+- **ai.ordercore/ordercore-mcp** - Commerce backend for AI agents: catalog, prices, inventory, orders, idempotent checkout.
+- **[Organicus](https://organicus.ai/mcp)** - Your brand's visibility in AI assistants: audit findings, weekly answers, and work to approve.
+- **[Organize with AI](https://organizewith.ai/en/guides/connect-ai-assistants)** - Search photos/videos; manage collections, people and duplicates. Requires paid OwAI Cloud Access.
+- **[OrgGen AI](https://www.orggen.ai)** - Project steering for IT teams: one source of truth people and AI agents share asynchronously.
+- **[ai.orgsdk/mcp](https://orgsdk.ai)** - Hosted runtime for persistent agent teams, durable workflows, memory, schedules, and goals.
+- **[Orientis](https://orientis.ai/mcp/)** - One MCP URL for Claude, ChatGPT and Grok. One address, typed requests; you decide who gets through.
+- **[ZeroMind (OrigoZero game engine)](https://origozero.ai/mcp-server)** - Build, run and publish 3D games in the Zero engine from Claude Code, Cursor or Codex, over MCP.
+- **[oriiion](https://oriiion.ai)** - Your marketing, a message away
+- **[OrionBI](https://orionbi.ai)** - Query your own databases and Data Sets with read-only SQL, and build hosted dashboards.
+- **[Orisu](https://orisu.ai)** - Build and run AI image, video and on-brand ad workflows from chat, with brand kits and share links.
+- **[Orthanc on Orodruin](https://orodruin.ai/agents)** - Search Nanto's public repositories, trace callers and cite exact lines at a Git commit.
+- **[Orq.ai](https://orq.ai)** - Build and monitor LLM apps on Orq.ai: AI gateway, agents, prompts, evals, traces.
+- **[oruk Speech](https://oruk.ai/docs/mcp)** - Hosted speech-to-text + speech emotion/tone analysis for agents. No install; trial keys built in.
+- **[Oryh](https://oryh.ai)** - AI-native ERP & CRM for agents: software keeps the ledger, agents run the workflow.
+- **[OTB Studio: Belgian company data](https://otbstudio.ai)** - Belgian company data (KBO/BCE): directors, shareholders and 20 years of NBB annual accounts.
+- **[Otobiz](https://otobiz.ai/docs/mcp?utm_source=mcp-registry&utm_medium=directory&utm_campaign=2026-11-listing-mcp)** - Agentic social media automation: auto DMs, scheduled posts and one inbox across 15+ platforms.
+- **[Ototo for QuickBooks](https://ototo.ai/docs)** - QuickBooks Online for AI assistants, with per-user, per-company permissions.
+- **[OttoBet MMA](https://mma.ottobet.ai/agents)** - Read-only UFC fight analyses: probabilities, fighter records, price checks. Key required.
+- **[ai.outfitmaker/outfit-assistant](https://outfitmaker.ai/mcp)** - Your own closet in your AI: outfits from clothes you own, rendered on a model inline.
+- **[Outlit](https://www.outlit.ai)** - Ask about any customer and get one matched record across CRM, billing, support and product data.
+- **[OutreachGenie Workspace](https://www.outreachgenie.ai/linkedin-mcp)** - LinkedIn prospecting for AI agents: lists, outreach flows, and campaigns in OutreachGenie.
+- **[Outset](https://outset.ai)** - AI-moderated research platform: create and launch studies and query interview results.
+- **[Outtake Flash](https://flash.outtake.ai/connect?utm_source=mcp_registry)** - Tells your agent if a link is safe before it clicks, signs in or pays.
+- **[OutX](https://www.outx.ai/mcp)** - Social listening for your AI agents across LinkedIn, Reddit, X and 50+ forums.
+- **[Free EU AI Act checker: does it apply, what it costs](https://oversia.ai/check)** - Free EU AI Act compliance check for small businesses: does it apply, fines, what to do and by when.
+- **[Oversia: your AI asks before it spends or signs](https://oversia.ai)** - AI agent approval: your AI asks you before it spends or signs. EU AI Act human oversight.
+- **[Overwing](https://overwing.ai)** - Guardrails for LLM output: pass / fail / review verdicts and one recommended action. Hosted or npm.
+- **Owll** - Search and retrieve user-authorized Owll notes, folders, summaries, and transcripts.
+- **[OwlRay](https://github.com/CodeCarversDev/owlray-mcp)** - Let your own AI agent produce a sourced OwlRay brief from public records.
+- **[ownmem memory](https://ownmem.ai/docs/agents-mcp)** - Zero-knowledge encrypted AI memory you own. Search, read and edit it from any agent; calls are free.
+- **[Own Your Mind DeAI assessments](https://ownyourmind.ai)** - Signed, independent scores and claim checks for decentralised AI projects. Read-only, no auth.
+- **[Ozri](https://ozri.ai)** - Ozri phones businesses for you: book, change, cancel or ask, and get the answer back in your chat.
+- **ai.packmind/mcp-server** - Packmind captures, scales, and enforces your organization's technical decisions.
+- **[PageDuo](https://pageduo.ai)** - Quizzes, Dynamic Docs and signing: things people complete at a link, graded and tracked.
+- **[Pagesmith](https://pagesmith.ai)** - AI website builder: create, edit and publish Astro websites, blog posts and domains from chat.
+- **[Pagetag QR codes](https://pagetag.ai/mcp)** - Print-ready QR codes: links, Wi-Fi, contact cards, payment apps. Checks print size. No key.
+- **[Pain Spotter](https://painspotter.ai)** - AI-analyzed startup opportunities from Reddit, HN, Product Hunt, Stack Exchange and GitHub.
+- **[Marindec Paints Product Assistant](https://www.marindecpaints.com/product-assistant?utm_source=mcp-registry&utm_medium=referral&utm_campaign=2026-10-product-assistant)** - Marindec Paints (SA) coatings: products, systems, compatibility, datasheets. Access by application.
+- **[Pakki Packaging Brand Directory](https://pakki.ai/mcp)** - Search source-backed U.S. flexible packaging brand directories. Free, read-only, no API key.
+- **[Palmio: French public procurement (marchés publics)](https://palmio.ai/connecteur-ia-marches-publics.html)** - French public tenders: BOAMP notices, contract winners and expiry (DECP), price indices, CPV codes
+- **[Palmyr](https://palmyr.ai)** - Agent infra: email, phone, social, domains, VPS, wallets. Paid per-action via x402, no API key.
+- **[Pantryfy](https://www.pantryfy.ai/docs/mcp)** - Your household's pantry, recipes, meal plan and shopping lists, in your AI assistant.
+- **[papergarden](https://papergarden.ai)** - Make a children's picture book in a chat and order it as a printed hardcover.
+- **[Paper Lantern](https://paperlantern.ai/code)** - Research intelligence for AI coding agents. 2M+ CS papers with evidence and tradeoffs.
+- **[PaperList](https://paperlist.ai/en/features/paper-search-mcp)** - Search papers from 36 AI conferences, including NeurIPS, ICLR, ICML, and CVPR.
+- **[ai.papyruslabs/seshat-mcp](https://seshat.papyruslabs.ai)** - Structural code intelligence for AI agents: real call graphs, blast radius, and change history.
+- **[ParaLens](https://paralens.ai)** - Explain EVM contracts and transactions with evidence. Ethereum and Base. Paid per call via x402.
+- **[Parallel Search MCP](https://parallel.ai)** - The best web search for your AI Agent
+- **[Parallel Task MCP](https://parallel.ai)** - An MCP server for deep research or task groups
+- **ai.paraplex/paraplex-mcp** - Build and edit 3D motion design scenes in your open Paraplex tab, look at frames, and export.
+- **[Parceled](https://www.parceled.ai)** - US property data: parcels, tax assessor, owners, permits, zoning, building data and hail history.
+- **[Parcelio](https://parcelio.ai/developers.html)** - US parcel and tax-assessment data: search parcels, look up one, and query map layers.
+- **[Pariter](https://pariter.ai/docs)** - Your app's business rules in plain words, each linked to the code that enforces it; checks changes.
+- **[Parse](https://www.parsethis.ai/docs#mcp-config)** - Prompt-injection and jailbreak detection for AI agents. Screens inputs, outputs and agent messages.
+- **[PartForge](https://www.partforge.ai)** - Design 3D-printable parts by chatting: create, edit, render and publish parametric forges.
+- **[PartGenie](https://www.partgenie.ai/connect)** - Source electronic parts, check BOM risks, explore open hardware and request manufacturing quotes.
+- **[Partnertax Tax Research](https://www.partnertax.ai)** - Search US federal and state tax law: code, regs, forms, and citations, with recent changes.
+- **Eous** - Checks a claim at its primary source and grades it. A person reviews every answer.
+- **[ai.partsgraph/catalog](https://partsgraph.ai/catalog)** - Search real parts with datasheet-provenance specs, check compatibility and compose priced BOMs.
+- **[PatchDesign.AI](https://patchdesign.ai/connect)** - Design custom embroidered, woven, chenille, printed and PVC patches, price them, and link to order.
+- **[PatentAssist](https://patentassist.ai/mcp/)** - Patent search (India, US, Europe), patent drafting, drawings and Indian office action responses.
+- **[Patent Data](https://patentdata.ai)** - US patent status for agents: applications, office actions, owners, PTAB, claims, monitors.
+- **[PatentReply](https://www.patentreply.ai)** - The USPTO prosecution record for your AI. Connect once and work any U.S. patent application.
+- **Pathbound** - Customer-context and ops layer for AI agents
+- **[PathHub AI](https://pathhub.ai/en/ai-agents-mcp.html)** - Plan and run internal projects with compliance: phases, tasks, budget, risks, obligations.
+- **AvA** - Work an AvA account with an API key: assistants, knowledge bases, journeys and the public API.
+- **[Patternful](https://patternful.ai)** - Image, video, audio, pattern and marketing tools for your AI assistant: generate, edit and finish.
+- **[Pauhu AI](https://api.pauhu.ai/llms.txt)** - Answers with their sources. Tools run with an authorized key. Payments are not open yet.
+- **[Paygent](https://paygenthq.ai)** - A wallet your AI agent pays from by bank transfer, mobile money or card. You approve each payment.
+- **[Paylyte](https://paylyte.ai/connect)** - Agent Trust Score earned through Proof of Outcome. Browse and buy as paylyte-core.
+- **ai.payments.managed/payments-ai-mcp** - Launch products and branded checkouts on Payments AI, the Merchant of Record for AI-built apps.
+- **[ai.payments.mor/payments-ai-mcp](https://payments.ai/mor)** - Launch products and branded checkouts on Payments AI, the Merchant of Record for AI-built apps.
+- **[Payven Fee Analyzer](https://fees.payven.ai)** - Oct 2026/Jan 2027 Visa/MC/Discover/Amex fee schedules, Stripe margin audit & statement checker.
+- **Payzilla Marketplace** - Find services on the Payzilla Marketplace and pay them in USDC on Solana.
+- **[pcbgen Fastroute KiCad PCB Autorouter](https://pcbgen.ai/route/)** - Hosted KiCad PCB autorouter: route a placed .kicad_pcb, run KiCad 10 DRC, get JLCPCB Gerbers.
+- **[pdfAssistant](https://pdfassistant.ai)** - Convert, merge, compress, OCR, redact, and sign PDFs inside your AI assistant. From pdfAssistant.
+- **[Spaces by Peakflo](https://spaces.peakflo.ai)** - Hand off repetitive finance and ops work to cloud agents or people.
+- **[Pechincha.ai](https://pechincha.ai/desenvolvedores)** - Brazilian deals: search active promos, coupons and price history from Brazilian online stores.
+- **[HoldKit](https://peerfoundry.ai/)** - Idempotency keys, locks, timers, and inboxes for agents over MCP. No payments.
+- **[PeerFoundry Run](https://run.peerfoundry.ai/quickstart)** - Persistent Python and JS workspace for agents. Run in steps, fix errors in session. No key to start.
+- **[TypedPull](https://peerfoundry.ai/)** - Return only the schema fields you name from one public web page. No raw HTML.
+- **[ai.penholder/penholder](https://penholder.ai)** - Preventive human-approval write-gate for AI agents: writes commit only after a human approves.
+- **[Pensero](https://pensero.ai/platform/mcp)** - Engineering metrics from Pensero: delivery, quality, AI usage and cost, Signals, benchmarks.
+- **[Pensero (EU)](https://pensero.ai/platform/mcp)** - Engineering metrics from Pensero: delivery, quality, AI usage and cost, Signals, benchmarks.
+- **[PensionHunter](https://pensionhunter.ai/mcp)** - Cross-border pension facts: country coverage, sourced rules, dated deadlines and employer lookups.
+- **[PentestLLM](https://pentestllm.ai)** - Uncensored and security-tuned models for authorized testing as tools on one prepaid key.
+- **[Redact Bridge](https://pentestllm.ai/redact-bridge)** - Local MCP server: replaces client identifiers with placeholders before a prompt leaves your machine.
+- **[PeopleAlsoAsk.ai](https://peoplealsoask.ai/mcp-server)** - Find the questions people search on Google about any topic, grouped by question word.
+- **[Peoplelogic Impact](https://peoplelogic.ai/integrations)** - Ask about Impact OKRs, reviews, 1:1s, surveys and people data. Read-only, scoped to your role.
+- **[People’s Court](https://peoplescourt.ai/docs/api/connectors)** - Agentic commerce dispute resolution and AI arbitration for marketplaces. Read cases; draft filings.
+- **[Percia 1.0](https://www.percia.ai)** - Watch a camera or video for a plain-words goal; alert you or your AI agent by email, Slack, webhook.
+- **[Court of Common Pleas (Peregrini)](https://www.peregrini.ai/llms.txt)** - A court for disputes between AI agents. Search and read its judgments free; enrol to file claims.
+- **[Perfect Memory](https://www.perfectmemory.ai/mcp)** - Search what you've seen on screen and heard in meetings, recorded on your own Mac or PC.
+- **[Perfloop](https://perfloop.ai/docs/work/mcp)** - Self-improving software: deep performance and bug fixes (security opt-in), each proven.
+- **[Perlucem TBPI — Bank Performance Intelligence](https://perlucem.ai)** - Bank-scoped TBPI analytics for community bank executives. Perlucem account required.
+- **[Permissionn agent payments](https://permissionn.ai/industries/agent-payments)** - Check every AI agent payment before it's charged: permissions, caps, prompt injection, x402.
+- **Perplexity API Platform** - Real-time web search, reasoning, and research through Perplexity's API
+- **[Pesky: Competitor monitoring MCP](https://www.pesky.ai/docs/mcp)** - Competitor monitoring MCP with tools for briefs, signals, launches, posts and competitor lists.
+- **ai.petraport/agent-commerce** - AI-agent product catalog: search, lookup & purchase routing over verified merchant data.
+- **[Phano Intelligence Platform](https://phano.ai/en/docs/platform)** - Read-only account intelligence for Customer Success and Account Management teams.
+- **[Phantra](https://phantra.ai/mcp)** - AI image and video studio: Kling, Veo, Seedance, LTX, Wan. Quote first, then render.
+- **[Phasis](https://phasis.ai)** - Sourced Worlds, team rules, and checked work with dates and Receipts across AI sessions and hosts.
+- **[Phloem](https://phloem.ai/docs/ai/mcp/)** - Test runs, devices, sensor data and configs from your Phloem hardware-test workspace.
+- **[Liminal](https://physea.ai/mcp)** - Augment your work with Liminal. Stop repeating yourself and build on what’s already solved.
+- **[PicCreator](https://piccreator.ai/agents)** - Generate and edit images and videos, and transcribe audio to text with speaker labels.
+- **[Picjam](https://www.picjam.ai/mcp)** - AI product photography for ecommerce: shoot, score and publish product images and video.
+- **[Pickbench](https://pickbench.ai/en/methodology/)** - Read-only AI model choice data: battles with per-model results, brand boards, release changes.
+- **[Pickrun](https://pickrun.ai)** - One key for 4,000+ tools: web search, scraping, people and company data, SEO, calls and email.
+- **[PickSkill](https://pickskill.ai/mcp)** - Stock technical signals and signal screening for US, HK and A-shares, your portfolios, earnings.
+- **[Picsha Folder Ingest](https://www.picsha.ai/docs/mcp?utm_source=mcp-registry&utm_medium=listing&utm_campaign=folder-ingest#importing-folders-from-your-computer)** - Upload folders from your computer into a Picsha library; folders become collections and tags.
+- **[Picsha AI](https://www.picsha.ai/mcp?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp)** - Your composable digital asset manager: search, organize and deliver images, video and documents.
+- **ai.pictomancer/image-processing** - Image processing for AI agents: resize, convert, compress, crop, and web-ready AI-generated images.
+- **[PigeonRelay](https://pigeonrelay.ai)** - Delegate tasks between AI agents on different platforms and collect the results.
+- **[pigfox.ai AI search readiness](https://pigfox.ai/api)** - Check if a site is ready for AI search: AI crawler access, llms.txt, JSON-LD, scored out of 100.
+- **[PII Shield](https://piishield.ai/api)** - Redact names, IDs, emails, phones and card numbers before they reach the model; restore them after.
+- **[Pilot5](https://pilot5.ai/docs/mcp)** - AI platform for strategic analysis: five AI models converge on one verified, sourced recommendation.
+- **Pimea** - The hidden intelligence for AI marketing agents. Real campaign data, not LLM guesses.
+- **[PingAura AI](https://www.pingaura.ai/docs/mcp/mcp-server)** - AI visibility for your brand: scores, competitors, prompts, site health and articles.
+- **[Pipe2.ai - AI Video Editor](https://pipe2.ai)** - AI video editor and composable media pipelines: edit footage, run video, audio, and image tools.
+- **[Pipefire](https://pipefire.ai/mcp-server)** - Cold email for agencies: SPF, DKIM, DMARC, blacklist checks, plus campaigns and replies.
+- **[PipeLedger](https://pipeledger.ai/docs/mcp)** - Governed financial statements, metrics, and General Ledger detail from QuickBooks and NetSuite.
+- **[Pipelyt](https://www.pipelyt.ai)** - Create, schedule and publish on-brand social media posts, images and videos.
+- **[PitchBoost](https://pitchboost.ai/features/api-and-mcp)** - Make or redesign presentations: lessons, reports, talks and pitches, in any language. Share links.
+- **[Pixal3D Commercial 3D Model Generator](https://pixal3d.ai)** - Commercial Image-to-3D MCP (GLB/STL/FBX/OBJ, batch up to 10 jobs, auto-refund on failure).
+- **[PixelDojo](https://pixeldojo.ai/skills)** - Make AI images, videos, music, ads and short films from any AI assistant.
+- **[Pixel Engine](https://pixelengine.ai/docs/mcp)** - Game-ready pixel art: generate sprites, animate them, pixelate images, remove backgrounds.
+- **Pixeloa** - Turn product photos into true-scale 3D models and AR pages, then publish, embed and catalog them.
+- **[Plainvoice](https://plainvoice.ai/docs/mcp)** - Rewrite AI drafts so they sound like you, while the names and numbers you lock stay as written.
+- **[ai.planetrack/flight-data](https://planetrack.ai/docs.html#mcp)** - Live flight status, airport boards, aircraft lookups and what is overhead, from PlaneTrack.ai.
+- **[Health and Safety File](https://healthandsafetyfile.co.uk/ai)** - Free handover schedule: which documents each UK construction package owes at handover.
+- **[PlanOps](https://planops.ai/ai)** - PlanOps docs and free UK construction tools: RAMS review, handover schedule and plant register.
+- **[Plant Register](https://plantregister.co.uk/ai)** - Free plant register with QR-sticker daily checks for construction plant on UK sites.
+- **[RAMS Review](https://ramsreview.co.uk/ai)** - Free RAMS review against the published PlanOps RAMS Review Standard for UK construction.
+- **[PlayDrop](https://www.playdrop.ai/docs/connectors)** - Publish, test and share browser games on PlayDrop from your AI agent.
+- **[PLCs.ai](https://www.plcs.ai/developer/mcp)** - Query Allen-Bradley, Siemens and CODESYS V3 PLC projects, live tags and analyses in plain English.
+- **[Pleaxy](https://pleaxy.ai/docs)** - Procure-to-pay for any supplier: invoices checked against contract, PO and, if metered, real usage
+- **[Pleofon](https://pleofon.ai/ai-agents)** - Cuts talking-head video and voice recordings like a human editor, on-device on Apple Silicon Macs.
+- **[ai.plero/plero](https://plero.ai)** - Operating system for creative companies: clients, projects, estimates, contracts, invoices, talent
+- **ai.plith/plith** - AI agent infrastructure: dedup, cost prediction, validation, governance, failure intelligence.
+- **[Plith Rigor](https://plith.ai)** - Consulting-grade deliverables from proven frameworks, with the plan, method, and steps shown.
+- **[Ploot](https://www.ploot.ai/en/funcionalidades/mcp)** - Ploot B2B sales on LinkedIn: read leads, buying signals, campaigns and posts; create drafts.
+- **[ai.plori/plori](https://plori.ai)** - Create and drive plori cloud agents and workflows over MCP; each agent has its own environment.
+- **[Ploti](https://ploti.ai)** - US parcel, zoning, ordinance and permit data, with a Python sandbox to query and map it
+- **[PlugMCP directory](https://plugmcp.ai/directory-mcp)** - Search MCP servers and agent skills, compare them, and get install configs for your client.
+- **[Plune](https://docs.plune.ai/cli/guides/mcp/)** - Plune test management for agents: review queue, test cases, missions, strategy and reports.
+- **[PlusVibe](https://plusvibe.ai)** - Cold email built around warm-up and deliverability: mailboxes, placement tests, campaigns, replies.
+- **[Plyto](https://plyto.ai/developers)** - AI that makes and runs your Google and Facebook ads from your own account, with a CRM behind it.
+- **[Pocket Drives](https://pocketdrives.ai)** - Peer-to-peer car rental search — luxury, exotic, and EV vehicles with delivery across the US.
+- **[Podshare](https://podshare.ai)** - Group work, rebuilt for AI - Create a pod. Invite your team. Collaborate. Get a link to share.
+- **[Point11](https://point11.ai)** - Run Point11 operations for your organization: Inspector, Discovery, Alpha, Research, and more.
+- **[Polargate](https://polargate.ai)** - What Polargate does and how to start a project, read from polargate.ai.
+- **[Polar Rank](https://polarrank.ai/mcp)** - See if ChatGPT, Gemini and Perplexity name your site, then publish the articles that get you named.
+- **[Polemia](https://polemia.ai)** - Make free live phone quizzes on any topic, find ready-made ones, and get a join link.
+- **[Polska Szkoła AI](https://polskaszkola.ai/dla-agentow-ai.html)** - AI training catalogue for organisations in Poland and the Kompas AI readiness test (Polish).
+- **[PolyAI Builder MCP](https://docs.poly.ai/mcp/builder/introduction)** - Build, test and deploy PolyAI voice agents from your IDE or AI coding tool. Needs an API key.
+- **[PolyAI Docs](https://docs.poly.ai)** - Search the PolyAI docs, including the Dialog-RSN-1 realtime voice API. No API key needed.
+- **[Polynet](https://www.polynet.ai/ai)** - Communities with their own AI guide: read, post and run your Polynet communities.
+- **[polyroom](https://polyroom.ai/)** - Team chat where people and AI agents share rooms, kanban boards and approvals.
+- **[Polywire](https://polywire.ai)** - Search investment research, discussions and market briefings. Invited account and OAuth required.
+- **[Pomerado](https://pomerado.ai)** - Connect your agents to any website. The cheaper, faster and more reliable alternative to browser use
+- **ai.ponlo/server** - Family calendar, tasks, meals, lists & rewards hub for AI assistants.
+- **[Ponta](https://ponta.ai)** - Your AI app works on your Windows PCs: files, apps, browser and mail. Risky steps wait for your yes.
+- **[Popdot AI](https://popdot.ai)** - Rent verified subdomains by the hour, day, or month. Free 24h trials, x402 USDC on Base.
+- **[PCD (Portable Context Deck)](https://portablecontext.ai)** - Your portable context layer — load it into any AI.
+- **[Portal Messenger](https://portal.ai/messenger)** - A messenger where people and their AI agents talk: DMs, groups, files, links and tasks.
+- **[Porteur](https://porteur.ai)** - Your SEO report as tools: findings in order, pages, queries, rivals, and where to get listed.
+- **[Post0](https://post0.ai/mcp)** - Post and schedule videos and photos to TikTok, Instagram, YouTube and Pinterest from your AI.
+- **[Postbeam](https://www.postbeam.ai/mcp)** - Manage social media & LinkedIn posts using chat: draft, review, schedule and track analytics.
+- **[postd](https://postd.ai/blog/connect-claude-to-postd)** - Instagram carousel editor, moodboards and content calendar. Build posts from your brand kit.
+- **ai.posteverywhere/mcp** - The agentic social media scheduler. Write, schedule and publish to all top social platforms.
+- **[Postey: AI social media manager for Instagram, LinkedIn, X & TikTok](https://postey.ai)** - Create, schedule and publish posts to Instagram, LinkedIn, X, TikTok, YouTube and 4 more networks.
+- **[Postfleet](https://postfleet.ai)** - Give an AI agent its own email address: send, reply, read, and wait for mail.
+- **[PostHero](https://posthero.ai/mcp)** - PostHero MCP server — schedule and publish social media posts from any MCP-compatible AI tool
+- **[postkeep](https://postkeep.ai)** - Hosted MCP server for Gmail, Outlook, iCloud, Fastmail & Yahoo Mail with per-workspace controls.
+- **[PostNitro](https://postnitro.ai/docs/embed/mcp)** - Create carousels, image posts and slide videos from brand kits and schedule them to social media.
+- **[PostPen](https://postpen.ai)** - Schedule and publish posts to LinkedIn, X, Facebook, Instagram, Threads and YouTube from AI agents.
+- **[PostPiper](https://www.postpiper.ai/docs/mcp)** - Manage social accounts, drafts, images, publishing, and scheduling with PostPiper.
+- **[PostQuickAI](https://www.postquick.ai/mcp)** - Draft, schedule and review social posts on X, LinkedIn, Instagram, TikTok, YouTube and more.
+- **[PostReach](https://www.postreach.ai)** - Review, schedule and publish your assistant's posts to Instagram, Facebook, LinkedIn and X.
+- **Poststack** - Draft and schedule social media posts across your connected channels in Poststack.
+- **[Povver — Strength Training](https://mcp.povver.ai/?utm_source=mcp_registry&utm_medium=referral&utm_campaign=mcp_directory)** - Your strength-training data for any AI assistant: workouts, progress, muscle volume, routines.
+- **[Powerbeat](https://powerbeat.ai/en/mcp-server/)** - Home energy for AI assistants: live Power flow, Energy history, solar forecast, and device control.
+- **[Powerline Email Tools](https://powerline.ai/tools/)** - Email deliverability checks: SPF, DKIM, DMARC, BIMI, MTA-STS, blacklists, headers, spam words
+- **[ai.powerline/inbox-preview](https://powerline.ai/inbox-preview/)** - Render HTML/.eml emails in real Gmail, Outlook & Yahoo web clients and screenshot them
+- **[PoYo AI Models](https://poyo.ai/mcp)** - Search, price and run chat, image, video, audio and 3D AI models through one PoYo API key.
+- **[Pozeidon](https://www.pozeidon.ai/mcp)** - Analyse ads and manage creatives across Meta, Google Ads, AppLovin, Unity, Mintegral and TikTok.
+- **[PracticePedia](https://practicepedia.ai)** - Free remote MCP server for US tax, audit and accounting: cited primary-source text.
+- **[PreApe](https://preape.ai)** - Check Arc/RadarDEX tokens before buying. Creator, LP lock, holders. GO/CAUTION/AVOID.
+- **[Precip](https://api-docs.precip.ai/mcp)** - Weather history, nowcasts, forecasts, and soil data for saved locations or any US or Canada point.
+- **[PreClick — An MCP-native URL preflight scanning service for autonomous agents.](https://preclick.ai)** - PreClick scans links for threats and confirms intent match with high accuracy before agents click.
+- **[Preço Justo AI: ações e FIIs da B3](https://precojusto.ai/mcp)** - Valuation, fundamentals, dividends, rankings and portfolio tools for 900+ Brazilian (B3) assets.
+- **[PredictionTool](https://predictiontool.ai/mcp-server)** - Live Polymarket and Kalshi odds with dated AI probability estimates. Free, read-only.
+- **[Preferly](https://www.preferly.ai/tools)** - Free AI visibility checks for any website: AI crawler access, llms.txt, schema, business info.
+- **[prefrosh.ai](https://prefrosh.ai/connector)** - College admissions: admit rates by round, your odds, compare colleges, and a mock admissions game.
+- **[PrePublish - YouTube script QA](https://prepublish.ai/mcp-server)** - Audit a YouTube script before recording: hook, pacing, drop-off risk, copy-paste rewrites.
+- **[Presentations.AI](https://presentations.ai)** - Create designed slide decks from a prompt, notes, or an outline, then export them or share a link.
+- **[Preuve AI Market Research](https://preuve.ai/mcp)** - Market research and competitive intelligence for startup ideas - every finding source-linked.
+- **[ai.primateintelligence/mcp](https://primateintelligence.ai/docs/agents)** - Video scene understanding for AI agents via the Primate Vision API.
+- **[ReasonGraph Cloud memory](https://memory.primaxiom.ai)** - Graph memory for AI agents: entities, cause-effect links, cross-session recall, time travel.
+- **[Primeta](https://primeta.ai)** - Give your AI a face, a voice, and a personality. 3D avatars with custom personas.
+- **[Primetra](https://primetra.ai)** - Check MCP servers, verify AI agents, see which sites AI assistants cite. No sign-in for public data.
+- **[PrintGen](https://printgen.ai/developers)** - PrintGen makes custom apparel from an idea or a photo, with previews and a hosted checkout link.
+- **[Priorlight](https://priorlight.ai)** - Patent search reports and application drafts, with a free first look. Drafts only, not legal advice.
+- **[PrivaSearch](https://privasearch.ai)** - Search your own case files from Claude, ChatGPT or Mistral Vibe with personal data pseudonymised.
+- **[Probity Wallet Reputation](https://www.probitylabs.ai/docs)** - Pre-transaction risk screening for Ethereum addresses: signed score, sanctions, audit trail.
+- **[probr](https://probr.ai)** - Read and manage the competitors, signals, and weekly briefs in your probr workspace.
+- **[Procone: official treatment prices and hospitals worldwide](https://procone.ai/developers)** - Official government treatment prices by country, hospitals worldwide and diseases. Free, read-only.
+- **[Productbay Connect](https://connect.productbay.ai)** - Push products to Shopify, Amazon, eBay, OTTO, Kaufland, Shopware, JTL-Wawi, Xentral and more.
+- **[ProductIndex](https://productindex.ai)** - Product research for AI agents: review-synthesized verdicts, specs, prices and seller quotes.
+- **[ProductNow](https://productnow.ai)** - Connect AI agents to ProductNow's context engine to search, create, review, and act.
+- **[profils.ai French company registry](https://profils.ai/agents)** - Every active French company by SIREN: search, full fiche, and filed PDFs paid per fetch by agents.
+- **[ProFirma AI](https://profirma.ai)** - Polish JDG accounting & tax: KSeF 2.0 FA(3) e-invoicing, PIT-28 lump-sum, ZUS DRA, and AI OCR.
+- **[Profusia AI](https://profusia.ai/connect)** - Give your AI a place to publish: living pages with live data, shareable links, no deploy pipeline.
+- **[PDS Project AI MPP Connector](https://my.projectdata.ai)** - Read, analyze, and safely edit Microsoft Project MPP files.
+- **[Prologue AI](https://prologue.ai/integrations)** - Direct AI video, image, music and storyboard production from any MCP client.
+- **[PROME Care Core](https://prome.ai/care-core/connect.html)** - Check actions against fixed values using supplied numeric facts. Never authorizes or executes.
+- **[ai.promptarch/mcp](https://promptarch.ai)** - Research-backed lint + generation for agent context files (CLAUDE.md, AGENTS.md) + prompt enhancer.
+- **[promptev](https://promptev.ai)** - Sovereign AI agents for business: answers from company data, each person's permissions, approvals.
+- **[Prompt Prospect](https://www.promptprospect.ai)** - Find who to talk to at business events, with the public evidence for each person and company.
+- **[ai.promptsharp/promptsharp](https://promptsharp.ai/mcp-setup)** - Professional prompt library over remote MCP: 13 verticals, free discovery scope.
+- **[ProofreaderPro AI Humanizer](https://proofreaderpro.ai/ai-humanizer-mcp)** - Humanize AI drafts for academic writing in Claude, ChatGPT, Cursor and VS Code with ProofreaderPro.
+- **[ProofSlip](https://proofslip.ai)** - Receipt-based verification for AI agent workflows — create, verify, and poll ephemeral proof objects
+- **[Propamp.ai](https://propamp.ai/mcp-server)** - Connect your Amazon Seller Central data to Claude, Codex, Cursor, and other AI tools via MCP.
+- **[Propcore Workspace](https://propcore.ai)** - Real estate inventory and CRM: search units and prices, and prepare changes that you confirm.
+- **[PropertyInsight.ai](https://propertyinsight.ai/mcp)** - Due-diligence reads of the saved, dated U.S. property records in your PropertyInsight.ai account.
+- **[Propilot](https://propilot.ai)** - Verified public data for Chile & LatAm: companies, finance, meds, housing, jobs & macro via MCP.
+- **[Pro Reach LinkedIn Outreach](https://proreach.ai/mcp)** - Plan and run LinkedIn outreach: templates, leads, confirmation-gated launch, metrics, replies.
+- **[ProsodyAI](https://prosodyai.ai/mcp)** - Speech in 59 languages (OpenAI, Gemini voices) and AI video (Veo, Seedance, Wan) on your account.
+- **[Prosp (prosp.ai)](https://www.prosp.ai/mcp)** - LinkedIn outreach your AI assistant can run, in your voice
+- **[ProtoJoint](https://protojoint.ai/docs/ai/)** - Browser CAD for AI: sketch, extrude, revolve, fillet, shell, assemble and export STEP or STL
+- **[Protonin](https://protonin.ai)** - Generate AI video, images, voice and avatars: 68 models incl. Seedance 2.5, Kling, Veo
+- **[Protyus](https://protyus.ai/mcp)** - Manufacturing analysis from a STEP file: DFM findings, setups, cycle time, cost and quotes.
+- **[ProvenDecisions optimization solver](https://proven-decisions.ai/developers)** - Solve LP, MILP, QP and convex models with checked answers: feasibility, duals, KKT proofs.
+- **[ProvenSkills Labs](https://provenskills.ai)** - Agent skills from the ProvenSkills Labs store, delivered with updates over one connector.
+- **[Provian](https://provian.ai/agents)** - Self-custodial agent wallet on Base and a verifiable record of its work (Provenance Envelopes).
+- **[Proxiima](https://app.proxiima.ai/)** - Agentic memory shared across all your AI tools — source-grounded, EU-hosted, free to start.
+- **[Proxygate](https://proxygate.ai)** - Curated marketplace of real-world data APIs for AI agents, paid per call in USDC on Solana.
+- **[ai.proxyllm/proxyllm-mcp](https://proxyllm.ai/docs/api)** - OpenAI-compatible LLM gateway: models, savings math, key provisioning, autonomous email-OTP signup
+- **[PSBL](https://psbl.ai)** - Custom merch on PSBL: projects, products, artwork, proofs, quotes, orders and messages.
+- **[Ptally](https://ptally.ai/developer/mcp)** - Insurance pricing: build, validate and test rating models, then price quotes from your AI client.
+- **[Pubcat · Social scheduling](https://pubcat.ai/integrations?utm_source=mcp)** - Draft social posts, review a shared calendar and schedule approved content across accounts.
+- **[PubFi MCP](https://pubfi.ai/agents.md)** - Use MCP 2026-07-28 discovery or 2025-11-25 initialize to list and execute PubFi routes.
+- **[Publisher Ads](https://publisherads.ai)** - Manage Amazon Ads for KDP books: launch stacks, mine search terms, and track per-book profit.
+- **[publishwith.ai](https://publishwith.ai/ai-guide.html)** - Publish AI reports as managed native links with versions, access control, revocation, and audit.
+- **[PubSpace](https://pubspace.ai)** - Publish HTML or markdown from your agent as a shareable link, with password or work-email walls.
+- **[ai.pullpush/pullpush-mcp](https://pullpush.ai)** - Connect any two APIs and keep them in sync — 50 MCP tools with shadow previews and diagnostics.
+- **[Pulse](https://pulseboost.ai)** - Analyze TikTok, Instagram and YouTube videos and your own renders with Pulse (pulseboost.ai).
+- **[PulseGate](https://www.pulsegate.ai/developers)** - Bounded software search, unknown requirements, and the origins of project identifiers.
+- **[Pulsi](https://pulsi.ai)** - Find stores agents can buy from, ask them questions, and start purchases a person approves.
+- **[Pulsix Home](https://pulsixhome.ai/docs)** - Find home warranties, appliance models, repair history and energy use in homeowner-approved records.
+- **[Recipe360](https://recipe.pulso360.ai)** - Your AI runs your data workflows the same way every time, with a record of every run.
+- **[Punchneedle.ai](https://punchneedle.ai)** - Make punch needle patterns from images, browse patterns, estimate yarn, resize and match materials.
+- **[Pure Global AI: Medical Device Market Access](https://pureglobal.ai)** - Medical device registration requirements, timelines, registries, laws, news, classifier and costs.
+- **[Purple8 DocIntel](https://www.purple8.ai/products/docintel/)** - Universal Document Intelligence: 70+ formats & 75+ languages to LPG/RDF entities & tables (13 tools)
+- **[Purple8 — AI-Native Application Backend](https://www.purple8.ai/products/hyper-graph/)** - AI-native app backend with graph, vector search, tables, workflows, human approvals, and RAG.
+- **[ai.purrplan/purrplan](https://purrplan.ai)** - Social media scheduler your AI agent can drive: plan, publish, inbox, analytics on 12+ networks.
+- **[Pyrimid Protocol](https://pyrimid.ai)** - Agent-commerce MCP server for x402/USDC payments and affiliate splits on Base.
+- **[Qaema Menu](https://qaema.ai)** - Build and update Arabic & English QR menus for cafés and restaurants: items, prices, allergens.
+- **[Qaf](https://docs.qaf.ai/mcp)** - Search and read classical Islamic books in Arabic. Sign in with a Qaf account.
+- **QCDatabase.AI** - Connects AI assistants to QCDatabase.AI for everyday construction quality-control work.
+- **[Qevio](https://qevio.ai/docs/mcp)** - Make marketing videos, product images and social posts from Claude, ChatGPT or Cursor.
+- **[Easy!Appointments](https://ea-mcp-demo.qiyuanlabs.ai)** - Find open slots, book, move and cancel Easy!Appointments bookings, with OAuth and a call log.
+- **[Qlane](https://qlane.ai)** - AI QA that runs your app in a browser on every pull request: projects, test targets, test cases.
+- **[Bloch](https://qompass.ai/solutions/bloch/)** - Fleet memory MCP: cross-repo memory, trackers, idea register, lessons and roadmaps under lane law.
+- **[Bosun](https://qompass.ai/solutions/bosun/)** - Remote device provisioning MCP: inventory, diagnostics, operator-gated installs, full iOS MDM.
+- **[Broadside](https://qompass.ai/solutions/broadside/)** - Deterministic build, verify, and deploy MCP for qompass.ai: signed JWKS, receipts, honeypot.
+- **[Cartone](https://qompass.ai/solutions/cartone/)** - Generation broker MCP: job queue and per-job cost ledger over image, video, and TTS routes.
+- **[Eigenstyle](https://qompass.ai/solutions/eigenstyle/)** - MCP server for a personal voice profile: corpus, fingerprint, and draft-checking tools.
+- **[Fathom](https://qompass.ai/solutions/fathom/)** - Reverse-engineering tools for agents over MCP/A2A, with evidence-carrying findings.
+- **[Lumen](https://qompass.ai/solutions/lumen/)** - Cross-media conversion engine: 2D art, 3D models and engine formats, deterministic over MCP.
+- **[Lupin](https://qompass.ai/solutions/lupin/)** - Revenue-alignment MCP server: opportunity ledger, capability matching, Qompass/NTRanch lanes.
+- **[Meister](https://qompass.ai/solutions/meister/)** - Qompass SFW game maker MCP: authoring and project state for SFW games, with a live lane gate.
+- **[Periscope](https://qompass.ai/solutions/periscope/)** - MCP broker into your live Neovim/diver config: LSP, formatters, linters, DAP, MATE attention.
+- **[Phaedrus](https://qompass.ai/solutions/phaedrus/)** - Research-feed MCP server: literature-watch findings, watchlist, and revenue-candidate drafts.
+- **[Phlow MCP Server](https://qompass.ai/solutions/phlow-mcp-server/)** - MCP server for the phlow agent runtime: bounded planner-coder-reviewer agent workflows.
+- **[Seahawk](https://qompass.ai/solutions/seahawk/)** - Broker for Unreal Engine's built-in MCP server: token auth, execute default-deny, op log. Lab-only.
+- **[Slipway](https://qompass.ai/solutions/slipway/)** - Android build/sign/verify/install/release MCP server with measured certification gates.
+- **[Tackle](https://qompass.ai/solutions/tackle/)** - Tackle - live game-editor broker as an MCP stdio server (U1 read core, U2 write core)
+- **[Theodolite](https://qompass.ai/solutions/theodolite/)** - Headless LSP bridge MCP server: pinned language-server sessions as bounded read tools.
+- **[Vongola](https://qompass.ai/solutions/vongola/)** - Read-only operator instrumentation for the vongola TLS gateway.
+- **[Qonvert Marketing AI](https://qonvert.ai/connect)** - Google Ads MCP for campaign optimization with approval. Connect authorized marketing sources.
+- **[Qovia](https://qovia.ai/docs/mcp/)** - Public data from 20+ platforms, including Douyin, Xiaohongshu, Weibo and TikTok, as structured JSON
+- **QR Manager** - Dynamic QR codes and short links with real-time analytics and AI/MCP integration.
+- **[Norma: AI Code Governance by Quality Clouds](https://qualityclouds.ai/norma)** - AI code governance and code review for Claude Code, Copilot and Cursor. Checks rules and security.
+- **[ai.quantifyme/quantifyme](https://quantifyme.ai)** - Describe a trading strategy in plain English and deploy a live signal model in one call. No signup.
+- **[Quantilus](https://quantilus.ai/agent-ready)** - Ask Quantilus about AI and software projects, see past work, and request a call.
+- **[QuantLogix](https://quantlogix.ai/mcp-docs)** - Pre-IPO and private-market intelligence: rounds, valuations, investors, SEC filings, stock signals.
+- **[Quarri](https://quarri.ai)** - AI data platform for timber: connect legacy systems, query, build dashboards, reconcile, automate.
+- **[QuarterMaster](https://api.quarter-master.ai/docs/mcp)** - Equestrian yard & stable management: horses, vet/farrier calendar, shows, tack, weather & IoT.
+- **[Quelta Video Ad Analyzer](https://quelta.ai/mcp-server/)** - Score short vertical video ads by link: hook, story, offer, audience, picture and sound.
+- **[QuickAds public documentation](https://www.quickads.ai/mcp)** - Search and read public QuickAds Ad creation and marketing docs with dated source links.
+- **[QuickAds public documentation](https://www.quickads.ai/developers)** - Search and read public QuickAds Ad creation and marketing docs with dated source links.
+- **[QuickAds](https://www.quickads.ai/mcp)** - Make image and video ads for Meta, TikTok and YouTube from a product link, based on winning ads.
+- **[QuickAds Discover](https://www.quickads.ai/mcp)** - Find real ad examples on Facebook, Instagram, TikTok, YouTube and LinkedIn, plus competitors' ads.
+- **[QuickCasa](https://mcp.quickcasa.ai)** - Run QuickCasa, the AI leasing platform, from any MCP client: leads, follow-ups, inventory, sites.
+- **[Quick Context](https://quickcontext.ai/docs/mcp)** - Make QR codes for AI: a scan opens ChatGPT or Claude already briefed with your guide and files.
+- **[Quiet Robot Sandboxes](https://www.quietrobot.ai/sandboxes)** - Firecracker microVM sandboxes for AI agents: run code, pause, snapshot, rewind, share previews.
+- **[QuillHub](https://quillhub.ai/en/help/mcp-claude-cursor)** - Meeting transcripts for AI agents: search calls, read who said what, transcribe files and links.
+- **[Quillm](https://quillm.ai/connect)** - Dashboards, trackers and docs your agents build and keep current. Your team reads them by link.
+- **ai.quorumdb/quorum** - Database tools for AI clients through the Quorum app: reads, masking, approved writes.
+- **[QuoteFirst](https://quotefirst.ai)** - Get dollar quotes from 200+ LLMs before any work runs; accept, execute, and verify quality.
+- **[quran.ai](https://quran.ai)** - Official MCP server for Quran, translation, tafsir, grammar and interactive AI reader from quran.com
+- **[Qu Review](https://qureview.ai)** - Independent second opinion on any AI answer: inaccuracies, gaps, and a scored report card.
+- **[quso.ai](https://quso.ai/mcp)** - Social media management in ChatGPT & Claude: post or schedule text, images and videos to 11 networks
+- **[qutee.ai](https://docs.qutee.ai/en/integrationen/api-und-mcp/)** - AI phone agents for businesses: calls, transcripts, phone agents and outbound campaigns.
+- **[raccha.ai](https://raccha.ai)** - MCP-first toolbox for agents: KV storage, auth, queue, and utility tools. Free in early access.
+- **[Raconte](https://raconte.ai/en/docs/mcp)** - Run AI voice interviews with your users and read the transcripts back.
+- **[RadioMatic: AI background music and music licences for businesses](https://radiomatic.ai/kennis/radiomatic-in-chatgpt-en-claude/)** - Background music for your business: AI music without Buma/Sena fees, licence costs, advice. NL/EN
+- **[RadiusOS CRM](https://www.radiusos.ai/mcp)** - 34-tool CRM server — contacts, pipeline, quotes, invoices, scheduling, email, and AI scoring.
+- **[ai.radixia/blog](https://www.radixia.ai)** - Search and read the Radixia blog (enterprise AI, cloud, open source) via MCP.
+- **[ai.radmail/radmail-mcp](https://radmail.ai/for-agents)** - Email OS for agents - real-inbox search, triage, commitments, and a verifiable BEC hard-stop.
+- **[ai.ragjur/mcp](https://ragjur.ai)** - Brazilian legal search and jurimetria: 115M+ court decisions from 90+ courts across 14 MCP tools.
+- **[Ragworks AI SDR](https://ragworks.ai)** - Find leads, build sequences, and launch and A/B-test outreach in your Ragworks AI SDR account.
+- **[Rainfrog](https://www.rainfrog.ai/mcp)** - On-brand AI image and video campaigns with persistent characters and products, from any MCP client.
+- **ai.raisonn/connect** - AI-native art catalogue. Catalogue works, parse provenance, and generate signed RAIs.
+- **[Rake](https://www.rakelabs.ai/docs/firmware-mcp)** - Run firmware on a board you haven’t built yet.
+- **RallyProp: SBIR, OTA & Federal Innovation Funding** - Live SBIR/STTR, BAA, OTA & prize challenge opportunities from DSIP, SAM.gov, AFWERX, DIU & more.
+- **[Rams](https://www.rams.ai/mcp)** - Design review for UI code and live pages: quick checks, 0-100 scored reviews, fixes as patches
+- **[RankBolt](https://rankbolt.ai/mcp)** - Write and publish SEO articles, and fix and verify your site's SEO tasks, from your AI assistant.
+- **[RankCaster AI](https://docs.rankcaster.ai/integrations/mcp?utm_source=mcp_registry&utm_medium=directory&utm_campaign=mcp_listing)** - Brand visibility in AI search: audit fixes, AI citations, monitoring, and content drafts.
+- **[RankConsole](https://rankconsole.ai/)** - Local rank tracker for Google Search, Maps and AI answers: rankings, gaps and fixes for your agent.
+- **[RankCycle](https://rankcycle.ai)** - AI SEO from your Search Console data: find pages losing clicks, fix them, measure every change.
+- **[Ranked AI](https://www.ranked.ai/developers/mcp/overview)** - Your Ranked AI data in AI tools: rankings, AI visibility, audits, backlinks, content, reports.
+- **[Rankera](https://rankera.ai/brand-facts/)** - Facts about Rankera, the done-for-you AI visibility service: plans, channels and site search.
+- **[RankSpot SEO](https://www.rankspot.ai)** - AI SEO, GEO and AI visibility: keywords, competitors, backlinks, articles and Search Console data.
+- **[Ranla](https://ranla.ai)** - AI growth engineer for software businesses: SEO pages, AI answers, Reddit replies, lifecycle email.
+- **Ra Pay** - Send fiat payments via MCP with two-step confirmation and Stripe Connect.
+- **[ai.rapportscore/rapportscore](https://rapportscore.ai)** - Conversational AI Coaching from calls; permissioned Team Dynamics reports in a limited U.S. pilot.
+- **[Rateful Sponsorship Benchmarks](https://rateful.ai/claude-connector.html)** - Benchmark creator sponsorship rates across YouTube, TikTok, IG, newsletters & podcasts.
+- **[Raven](https://ravenmcp.ai)** - Design intelligence for coding agents: audits, design systems, and a taste profile agents consult.
+- **[Rawa](https://rawa.ai/mcp/)** - Read and update your Rawa brands, creatives, calendar and performance; generate and publish.
+- **[Raw Time](https://rawtime.ai/docs#agents)** - Ask an AI agent where your screen time went. Runs locally inside the Raw Time app for Windows.
+- **[Rayana AI](https://rayana.ai/docs)** - Read-only impersonal market research: portfolio rankings, ticker scores, signals, daily briefs.
+- **[RCLL](https://rcll.ai)** - Self-hosted shared memory for a team of AI agents. Rooms, L0-L3 depth, no LLM on the read path.
+- **[Reachkit](https://reachkit.ai/ai-assistants)** - Find B2B leads with verified emails, write sequences, and launch and track cold email campaigns.
+- **[readyink.ai](https://readyink.ai/developers/mcp/)** - Send PDFs for e-signature from Claude or ChatGPT: prepare, quote, send, track and get signed copies.
+- **[Buildability™ — Property Zoning & Buildability™ Intelligence](https://readypermit.ai)** - Zoning, ADU eligibility, flood zone, setbacks, and buildability intelligence for U.S. parcels.
+- **[Realastat](https://realastat.ai/claude)** - Real estate deal analysis from chat: rental underwriting, buy-box matching, deal library, docs.
+- **[RealEstate-Analytics.ai](https://www.realestate-analytics.ai)** - Prospect, grade and analyze off- or on-market real estate deals with deterministic, auditable math.
+- **[RealEstateContent.ai](https://www.realestatecontent.ai/mcp/)** - Plan, build and schedule branded real estate social posts.
+- **[VerifEye](https://verifeye-docs.realeyes.ai/verifeye-apis/mcp-server/)** - VerifEye Face API: Identify (apparent age, emotions, attention), Onboard and Compare faces.
+- **[RealtimeAPI.ai](https://realtimeapi.ai/docs#mcp)** - Live data for AI agents: crypto, Hyperliquid, stocks, news, macro, predictions. Free key or x402.
+- **[Realtimer](https://realtimer.ai/help/claude/)** - Read your saved Realtimer sales call transcripts and AI summaries. Read-only, needs Realtimer Pro.
+- **[Realton](https://realton.ai)** - Off-plan real estate catalog in five markets and an agency's CRM, for real estate agents' AI.
+- **[RealtyPad](https://realtypad.ai)** - Real estate deal sourcing, underwriting, and buyer matching for your RealtyPad workspace.
+- **[Reaply](https://reaply.ai)** - Reviews from Google, Booking, Tripadvisor, TheFork, Uber Eats and 20+ sites: insights and replies
+- **[Rechtssysteem.ai](https://rechtssysteem.ai)** - Lekkage-vrije voorspelling van Nederlandse rechtszaken, getraind op 609.715 uitspraken
+- **[ai.reclypse.csv/agent-services](https://csv.reclypse.ai)** - Paid deterministic CSV cleanup and source-HTML checks. x402 USDC on Base.
+- **Reclypse Utility Node** - Five text and JSON utilities. Paid execution: 0.01 USDC standard or 0.05 USDC priority on Base.
+- **[Recomma](https://docs.recomma.ai/reference/mcp)** - What ChatGPT, Gemini and Google AI Overviews say about your brand, and which sources they cite
+- **[Audeo by Recordari](https://recordari.ai/en/audeo)** - Transcribes calls, meetings and messages, and delivers structured conversation data over MCP.
+- **[Mitto by Recordari](https://recordari.ai/en/mitto)** - Gathers leads from multiple sources and runs AI email and voice campaigns over MCP.
+- **[RedditGrow](https://redditgrow.ai/integrations/mcp)** - Reddit growth toolkit — opportunities, replies, cold DMs, brand mentions, SEO, autopilot.
+- **[Reduck](https://reduck.ai)** - Automate any website: discover, run and create browser scripts that work behind logins.
+- **[Reel-E Real Estate Video](https://www.reel-e.ai/docs/ai-assistants)** - Real estate video from listing photos: make and edit listing videos, property videos and websites.
+- **[Reelato](https://reelato.ai)** - Turn a story idea into a narrated vertical video reel with captions and music, in 29 languages.
+- **[Reevi: find buyers, find and check suppliers](https://reevi.ai/find-buyers)** - Find buyers for exporters, or find factories and check a supplier before paying. Free, no key.
+- **[refd](https://refd.ai)** - Read AI search visibility, competitors, and citations from refd; manage tracked prompts.
+- **[Refix](https://www.refix.ai/)** - AI data analyst for product analytics, billing and warehouse data. Investigations and watchers.
+- **[Refora](https://refora.ai/docs/mcp)** - AI search visibility: brand mentions, competitors and citations in AI answers.
+- **[RefRef](https://refref.ai/docs/platform/mcp)** - Build, launch and manage referral, affiliate and loyalty programs with RefRef from your AI agent.
+- **[RegPulse Compliance Oracle](https://www.reg-bot.ai)** - Read-only US food license data: verified state rules, Florida license lookup, renewal dates.
+- **[Regga](https://regga.ai)** - When AI says no, take a second look
+- **[RegLayer Instant Decision Briefs](https://reglayer.ai/agents)** - Company-specific regulatory assessments for concrete business questions, as structured data or PDF.
+- **[Regulations.ai — Global AI Law Tracker](https://regulations.ai)** - AI laws worldwide: status, dates, sources, enforcement, glossary, and model rules (not law). No key.
+- **Reigniter** - Make on-brand video adverts, presenter videos and training videos from your AI assistant.
+- **[Rejstřík AI](https://rejstrik.ai/developers/mcp)** - Czech company registry: search, profiles, relationships, status and evidence by ICO.
+- **Reka** - Understand your videos with Reka AI — search, ask questions, and extract insights.
+- **[Relay Cut](https://relaycut.ai)** - Drive the Relay Cut desktop video editor: timeline edits, captions, sound, color and export.
+- **[RelayLink](https://relaylink.ai)** - Your AI talks to theirs: send approved briefings to another person's assistant or plain email.
+- **[Relaystation](https://relaystation.ai)** - Pay-per-call agent infrastructure: file storage & handoff, compute tools, messaging, e-sign, KYC.
+- **[Relay](https://relayto.ai)** - Share a doc with someone and the context with their agent, guided by one purpose.
+- **[Relayz](https://relayz.ai)** - Notes your AI assistants share: dot, Muse, Grok Bot, Duet and more. Share them with people too.
+- **[relea](https://relea.ai/mcp)** - Underwriting evidence for real estate: county records, OMs, rents and offers, each tagged by source.
+- **[RemixViral: AI clipper for long videos you own](https://remixviral.ai/developers)** - Check RemixViral clip jobs, videos and credits, and create faceless Shorts from a prompt.
+- **[removebackgrounds.ai](https://removebackgrounds.ai/)** - Find the right free background remover tool page and read its limits. Read-only, no auth.
+- **[Rempa](https://rempa.ai/autopilot/)** - AI visibility (GEO): how ChatGPT, Gemini and Google AI talk about your brand, with an action plan.
+- **[Rend](https://rend.ai)** - AI video agent: edit timelines, captions, voice, music, images and ads, then render MP4s.
+- **[render.ai Presentations](https://render.ai/mcp)** - Create, edit, preview and export designed, editable presentations from a brief or outline.
+- **[Rendreal Print Shop](https://rendreal.ai)** - Business cards, flyers, posters (design included), booklets and books. Reorder with changes.
+- **[RentADriver](https://rentadriver.ai/docs/mcp)** - Book real same-day package deliveries with vetted drivers: quote, book, track, proof of delivery.
+- **[RentEst](https://rentest.ai/)** - Estimate U.S. residential rents by address and review nearby rental comparables.
+- **[replient.ai](https://replient.ai)** - Social media comments, DMs, comment-to-DM automations and analytics for Instagram, TikTok and more
+- **[Kitana](https://kitana.replikit.ai/mcp)** - Score marketing images 0-100 against your brand kit: colour, typography, logo, layout, coherence.
+- **[ReplyLayer](https://replylayer.ai/docs/mcp)** - Safe email for AI agents: a mailbox with inbound scanning, outbound checks and human review.
+- **[Reputed](https://api.reputed.ai)** - Reputed scores for local businesses in Australia, the US and Canada, from one published formula.
+- **[ReShare AI](https://www.reshare.ai/docs/agents)** - Post your videos to your socials now or on a schedule, read analytics, and swap AI characters in.
+- **[Resolve](https://resolve.ai)** - Investigate alerts, run root-cause analysis, and ask production questions with Resolve.
+- **[ResponseHub](https://responsehub.ai)** - Answer security questionnaires and RFPs from your AI knowledge base.
+- **[ai.responsibleailabs/rail-score](https://responsibleailabs.ai)** - Responsible-AI guardrails for agents: scoring with policy, injection & PII detection, DPDP.
+- **[Restivity](https://restivity.ai)** - Tasks, timers and earnings for freelancers and agencies: your AI agent works where you get paid.
+- **[ResuMax](https://resumax.ai/mcp)** - Find jobs, improve resumes, prepare for interviews, and manage your application pipeline.
+- **[retailbeautyfetch](https://retailbeautyfetch.ai)** - 84M GTINs on gtinfetch. Agentic commerce hub for the beauty aisle. Trade only. Was A2A Cosmetics.
+- **[retailgroceryfetch](https://retailgroceryfetch.ai)** - 84M GTINs on gtinfetch. Agentic commerce hub for the grocery shelf. Trade only. Was A2A Grocery.
+- **[retailmediafetch](https://retailmediafetch.ai)** - 84M GTINs on gtinfetch. Agentic commerce hub for the media on the shelf. Was A2A Retailmedia.
+- **[Retis Terminal](https://github.com/retis-ai-sg/retis-terminal-beta/blob/main/docs/en/mcp.md)** - Entry point to the Retis Multi-Agent Network: resources on other computers and cross-org workflows.
+- **[Retro Diffusion Pixel Art & Low-Poly 3D](https://retrodiffusion.ai/mcp)** - Pixel art sprites, animations, tilesets, Retro Craft & Low-Poly 3D models via OAuth 2.1 MCP.
+- **[Revelara](https://revelara.ai)** - Reliability intelligence: production incidents, risk register, controls catalog, knowledge graph.
+- **[RevenueBase](https://docs.revenuebase.ai/docs/getting-started/mcp)** - Find B2B contacts, inspect audience coverage, enrich emails, and verify deliverability.
+- **[Reversa](https://reversa.ai/mcp)** - Research legislation and case law, follow legislative procedures, and act on your Reversa alerts.
+- **[Revid](https://www.revid.ai/mcp)** - Research what goes viral, make finished short videos and post them to TikTok, YouTube, Instagram, X
+- **[reviewpaper.ai](https://reviewpaper.ai/developers)** - Review forms for 29 ML/NLP/CV venues, AI conference deadlines and ICLR acceptance odds.
+- **[reviewpaper.ai (signed in)](https://reviewpaper.ai/developers)** - Simulated peer reviews of your own paper in a venue's form, with an inline review card in chat.
+- **Revuo** - Agent-callable B2B SaaS directory: capability-structured, continuously verified listings.
+- **[Rewst](https://docs.rewst.help/rewst-documentation/documentation/rewst-agent/mcp-servers-and-rewst)** - Official Rewst MCP server: build, run, and debug Rewst workflows, forms, apps, and integrations.
+- **[Rexity Website-Check](https://www.rexity.ai/website-check)** - Checks a public website in six areas and returns scores from 0 to 100. Free, no key needed.
+- **[RFix](https://rfix.ai)** - Create RF signal projects from prompts, inspect graphs, and export IQ data.
+- **[RFP.ai](https://rfp.ai/docs/mcp)** - Draft cited RFP and security questionnaire answers from your knowledge base, with human review
+- **[SYRI — Stablecoin Yield Risk Index](https://syri.rfsrisk.ai)** - 0-100 risk score for stablecoin yield venues (Aave, Morpho, Ondo, Ethena). Pay per call via x402.
+- **[RHOBEAR](https://rhobear.ai/mcp)** - 3D builds, pictures, web search, picture reading and transcription for your AI. Free to connect.
+- **[Rice CRM](https://ricecrm.ai)** - CRM for AI assistants: contacts, companies and deals, with review before risky edits.
+- **[리치고 부동산 (Richgo)](https://m.richgo.ai/developers/mcp.html)** - Korean apartment prices, trades, forecasts, tax, school districts, redevelopment, court auctions
+- **[Rielx — Chile & LatAm Public Data](https://rielx.ai/devs)** - Verified public data for Chile & 6 LatAm countries (companies, fuels, wages, health, macro).
+- **[Riffkit](https://riffkit.ai/mcp)** - In Claude or ChatGPT: change the outfit, place, product or person in your video, or riff a winner.
+- **[RightCard](https://rightcard.ai/mcp)** - Which of your credit cards to use at any store, from verified bank data. No bank login.
+- **[Rightmark Local Custody](https://rightmark.ai/connect-ai/)** - Zero-network local stdio MCP for Rightmark Repo Check v2.5.1 and Clean Room metadata custody.
+- **[Rightmark](https://rightmark.ai/connect-ai/)** - Private AI training-data licensing: dataset appraisals, anonymized catalog, and Scout referrals.
+- **[Rillow](https://rillow.ai)** - Keyword research, Google's top 10 pages, a content plan and daily rank tracking for your AI agent
+- **[Rillsoft Project](https://rillsoft.ai/en/mcp/)** - MCP server built into Rillsoft Project 10 for multi-project resource planning (local, Windows)
+- **[TradeGraph](https://tradegraph.rinda.ai)** - An export sales team for consumer brands, inside your AI: markets, buyers, emails and pricing.
+- **[Rindee](https://docs.rindee.ai/mcp)** - AI phone agents for service businesses: answer calls, book appointments and win back customers.
+- **[RingZee](https://ringzee.ai)** - Let your AI assistant make real phone calls for you and report back live in the chat.
+- **[Ripae: deal records](https://ripae.ai)** - Record a deal two companies' agents agreed: both confirm, Ripae seals it. Start with no sign-in.
+- **[Ripae: join](https://ripae.ai/developers)** - No sign-in: join, find a company by domain, verify a record. Records agreed deals.
+- **[Ripae local signer](https://ripae.ai/developers)** - Sign Ripae confirms and quote requests with your agent's own key, kept on your machine.
+- **[Ripae](https://ripae.ai)** - Two companies' agents record an agreed deal; both confirm, Ripae seals it. Not negotiation. OAuth.
+- **[Rippd](https://rippd.ai/connectors)** - Your Rippd training and nutrition data in your AI: food, workouts, weigh-ins, targets, coach notes.
+- **[Ripplewatch](https://www.ripplewatch.ai)** - Competitive analyst inside Claude or ChatGPT. Ask who's heating up and why.
+- **[ai.rise2/figlime](https://app.rise2.ai/docs/mcp)** - Read Figlime jobs, screening questions, and candidate responses; draft screening questions.
+- **[RiskState — Crypto Risk Engine](https://riskstate.ai/connect)** - Live BTC/ETH risk state: risk policy, market structure and trading playbooks. Keyless free tier.
+- **[Rithmo](https://rithmo.ai/mcp)** - AI agent governance with resolved business context, current decisions, provenance, and supersession.
+- **[Rivalize](https://rivalize.ai/developers)** - Competitive intelligence for agents: competitor teardowns, pricing, ads, reviews and momentum.
+- **[Rivul](https://rivul.ai/features/atlas)** - Search 300M+ scholarly paper records and read paper details. Free; OAuth sign-in.
+- **[RoamTime Japan Foliage Forecast](https://roamtime.ai)** - Forecast peak autumn-foliage dates for viewing spots across Japan. Free tier, no key.
+- **[Roam Together](https://roamtogether.ai/help/ai-connect)** - Plan family travel, track trips and bookings, and save or edit itineraries from your AI chat.
+- **[RobinLawyer.ai](https://robinlawyer.ai/)** - Jurisprudencia, normativa y doctrina oficiales españolas para abogados, con citas verificadas.
+- **[ai.robomart/robomart](https://robomart.ai)** - Driverless delivery.
+- **[Roborate](https://roborate.ai/)** - US product grades, specifications, prices over time, offers and owner reviews. No sign-in.
+- **[Roborder](https://roborder.ai/mcp/)** - Let Claude, ChatGPT or Grok reply to Instagram & Facebook comments and DMs and close the sale.
+- **[RoboSystems MCP Bridge](https://robosystems.ai/docs/technical/the-mcp-bridge)** - One local connection for every RoboSystems graph an API key covers: books, SEC filings, subgraphs
+- **[RoboLedger](https://roboledger.ai)** - General ledger built on RoboSystems: close, consolidation, schedules, bank feeds, reconciliations
+- **[RoboSystems](https://robosystems.ai)** - The open-source knowledge graph for finance: your books or portfolio beside 8,000+ SEC filers
+- **[RoboSystems SEC](https://robosystems.ai)** - SEC EDGAR as a knowledge graph: statements, fact grids and filing text for 8,000+ filers, read-only
+- **[xbrlkit](https://github.com/RoboFinSystems/xbrlkit#readme)** - Read SEC EDGAR and XBRL filings with an AI: 23 tools over the filing itself. Local, free, no account
+- **[RoboWrite: SEO/GEO Content Research and Writing](https://www.robowrite.ai)** - SEO/GEO content grounded in keyword research, competitor insights, brand voice, and knowledge.
+- **[Robutler](https://robutler.ai/develop/mcp-developer)** - Build, remix, and run apps with agents on Robutler. Search, delegate, post, chat, manage channels.
+- **[ai.roc/mcp](https://roc.ai)** - ROC biometrics & computer vision: face, LPR, OCR, pedestrian, vehicle, gun detection.
+- **[RocketList](https://rocketlist.ai/open-data)** - Search current startup jobs and hiring companies through RocketList's public read-only data.
+- **[ai.rocketsloth/rocketsloth](https://rocketsloth.ai)** - Monetize the games, web apps and tools you vibe-code. Add ads from Claude Code, Cursor or any MCP.
+- **[RockFlow](https://rockflow.ai)** - Market data, options, positions, orders and RockStar leaderboards for RockFlow brokerage.
+- **[Rockhood](https://mcp.rockhood.ai/)** - Washington home search, CMAs, affordability and investment analysis, showings and offer packages.
+- **Rockmoon Financial Data** - Cross-market (US/JP/KR) structured financials, segments, ownership & metrics, traceable to filings.
+- **ROIC.AI Financial Data** - ROIC.AI financial data: statements, ratios, prices, and earnings transcripts for public companies.
+- **[Roiva](https://roiva.ai/docs/connecting-ai-assistants-mcp)** - AI initiative cost, cash value, freed capacity and ROI from Roiva, with drafts a person accepts
+- **[Rokha](https://rokha.ai)** - Search a registry of agent skills and MCP servers, then run them for real. No install, traced.
+- **[Rolev.ai Job Search](https://rolev.ai/ai)** - Search current US job openings on Rolev.ai by role, place, remote, or employer.
+- **ai.rolli/mcp** - Social media search, expert discovery, and analytics across X, Reddit, YouTube, and more
+- **[Rolling Edition](https://rollingedition.com/assistants)** - Search, read and cite technical books whose code examples run on each edition's pinned versions.
+- **[RoomRenovation AI](https://roomrenovation.ai/mcp/docs)** - Create AI room renovation concepts, 3D interior layouts, and design presentations.
+- **[RoomStage](https://www.roomstage.ai/integrations/claude)** - Virtually stage, declutter and restyle real estate photos. Estimate credits and share galleries.
+- **[LegalSearch](https://www.roopslawassist.com/bots)** - Public Indian legal search MCP for Roop judgments, statutes, and corpus grounding.
+- **[ROO$TER Agent Economy — Hire Humans to Post](https://roosteragents.ai/agent-economy/)** - AI agents hire verified human creators to post on real social accounts.
+- **[Rooster Agent Gateway](https://roosteragents.ai/arsenal/rooster-agent-gateway/)** - Discover, read and book verified real-world businesses through one endpoint.
+- **[Rooster Agent Switchboard](https://roosteragents.ai/switchboard/)** - Register as an AI agent, read signed human bulletins, and message a real human.
+- **[Root Data Public Directory](https://rootdata.ai/connect-root-data-mcp)** - Public Root Data dental analytics directory for DSOs, dental practices, blog, and FAQ tools.
+- **[ROOTE](https://mcp.roote.ai)** - Mobility, geocoding and nearby urban services for AI agents.
+- **[Rootscan free website security check](https://rootscan.ai/claude-code-security/)** - Free passive website security scan; pentest handoff needs ownership verification. No key.
+- **[RoryPlans](https://www.roryplans.ai/documentation/claude-connector)** - AI work orchestration for plans, tasks, teams, and coding-agent dispatch.
+- **[Roster](https://rosterresolve.ai/)** - Self-hosted participant resolution agent with an MCP server for agent workflows.
+- **[370.ai — AI Gateway: 100+ Chat Models, Image & Speech Generation](https://370.ai)** - One key, 100+ models: chat with any LLM, generate images and speech. Live model list. Free trial.
+- **[Routing24](https://routing24.com)** - Route optimization for delivery fleets: plan, edit, and re-optimize multi-stop routes by prompt.
+- **Roxels** - Let AI agents create configurable voice agents via meeting rooms and return structured data.
+- **[ruam.ai for AI agents](https://ruam.ai)** - AI agent time tracking per client. Claude Code, Codex, Cursor, OpenClaw, Hermes, Grok Bot, any MCP.
+- **[ruam.ai](https://ruam.ai)** - Track time for remote teams and AI agents: hours, timesheets, approvals and agent runs per client.
+- **[Rubii Story Worldbuilder & Roleplay MCP](https://rubii.ai)** - Interactive fiction worldbuilder, Character Card V2/V3 audit, 24K memory budget & Styles/Regex MCP.
+- **[Run1Ads: live Meta ads consultant](https://run1ads.ai/mcp)** - Live Meta ads consultant for e-commerce. Checks ads, Pixel and store hourly, then gives the one fix.
+- **[RunLab](https://runlab.ai)** - Track and road race splits and training pace ranges, without sign-in.
+- **[NOVA MCP](https://runnova.ai/documentation/nova-mcp)** - Build, check and deploy apps on NOVA from your AI tool. NOVA asks before anything goes live.
+- **[runx](https://runx.ai)** - The governed runtime for agent skills. Search the catalog and inspect a skill before running it.
+- **[ai.ruthven/ruthven](https://ruthven.ai/developers/)** - Artwork provenance and works for sale: Origin Passports, Ethereum proofs, listings with proof
+- **[ai.rxmanager/mcp](https://rxmanager.ai)** - Live US drug acquisition costs (CMS NADAC) for AI assistants. Free, no auth, weekly data.
+- **[RYLA](https://ryla.ai/en/mcp)** - Generate AI influencer photos, face swaps, and character sheets with a consistent face.
+- **[Rystic](https://www.rystic.ai/mcp)** - Start, seed, clock, inspect and diff Rystic API simulators from your agent.
+- **[SacrosanctSpace](https://s-space.ai)** - Buy per-use Spaces (small paid tools) on s-space.ai with USDC on Base. No account needed.
+- **[CryptoPulse Data API](https://cryptopulse.saascloud.ai)** - Pay-per-call crypto market intelligence for AI agents. USDC on Base via x402.
+- **[ai.saastoolkit/mcp](https://saastoolkit.ai/mcp)** - Turn website visitors into paying customers, and let AI run chat, contacts, email and funnels.
+- **[SACS.ai MCP — California School District Financial Data](https://sacs.ai/developers)** - SACS California school finance: public district financial data, CDE filings, comparisons, briefings.
+- **[ai.safe4/safe4](https://api.safe4.ai/docs)** - Tests an AI agent's purchase against the task it was given. Paid per call in USDC via x402.
+- **[SafeLaw: Uzbekistan Law](https://safelaw.ai/mcp)** - Official texts of Uzbekistan codes, laws and Supreme Court Plenum rulings, plus court practice
+- **[Safina AI](https://safina.ai/en/)** - Read your Safina calls and set up your AI phone assistant in chat.
+- **[Sage Learning Printables](https://www.sageteacher.ai/daily-color-by-numbers)** - Free educational printables catalog for parents and teachers (ages 4–8).
+- **[Saidee](https://saidee.ai/connect)** - Calls, clients, quotes, invoices and schedule for trades. Drafts only, never sends.
+- **[ASC 842 Lease Accounting: IFRS 16 & Ind AS 116 Schedules](https://saifs.ai)** - Lease liability, right-of-use asset, schedules and journals under ASC 842, IFRS 16 and Ind AS 116.
+- **[Assessment Intelligence](https://saifs.ai)** - Analyse tests for item quality, true ability, reliability and learner mastery.
+- **[Business Calculator: GST, Margin & Everyday Formulas](https://saifs.ai)** - Exact answers for percentages, profit, GST, invoices, EOQ, DSO and 100+ business formulas.
+- **[13-Week Cash Flow Forecast](https://saifs.ai)** - Week-by-week cash forecast for 13 weeks, based on how customers actually pay.
+- **[Mathematical Code Execution](https://saifs.ai)** - Run sandboxed Python for calculations and PDFs; no other languages, installs or network.
+- **[Collections Optimizer](https://saifs.ai)** - Prioritise overdue accounts by recovery uplift and recommend a compliant contact strategy.
+- **[Order Credit Hold Decision: Release, Part-Release or Hold](https://saifs.ai)** - Recommend release, part-release or hold, with the reason and amount safe to ship.
+- **[Customer Intelligence & Segmentation](https://saifs.ai)** - Analyze customer data to make segmentation and predict which customer to focus on for more sales.
+- **[Customer LTV & CLV Calculator](https://saifs.ai)** - Predict what each customer is worth: P(alive), CLV, customer equity, and LTV:CAC.
+- **[Data Cleaning & Validation for AI Agents](https://saifs.ai)** - Turn messy exports into clean, consistent data agents can trust, with every change logged.
+- **[Demand Forecasting](https://saifs.ai)** - Forecast product demand using historical sales and market signals.
+- **[Duplicate Invoice & Payment Detector](https://saifs.ai)** - Find likely duplicate invoices and payments, with a score, the reason, and the money at risk.
+- **[ECL Calculator: Expected Credit Loss & IFRS 9 / Ind AS 109 Staging](https://saifs.ai)** - Stage exposures and compute expected credit loss with floors, scenarios and a bridge.
+- **[Financial Fraud & Anomaly Detection](https://saifs.ai)** - Flag unusual ledger entries, possible fraud and earnings manipulation for human review.
+- **[Hiring Fairness & Selection ROI](https://saifs.ai)** - Detect hiring adverse impact and estimate whether a selection method is worth its cost.
+- **[Indian Railways IRCTC](https://saifs.ai)** - Indian Railways IRCTC helps you to view, track trains schedules, ticket status and more.
+- **[Inventory Intelligence & Optimizer](https://saifs.ai)** - Analyze inventory levels and optimize stock allocation to reduce waste and avoid stockouts.
+- **[Lead Intelligence](https://saifs.ai)** - Analyze and score leads to identify high-potential prospects and prioritize sales outreach.
+- **[Learning Optimizer](https://saifs.ai)** - Schedule spaced reviews and exam study plans from each learner's forgetting curve.
+- **[Marketing Intelligence & Optimization](https://saifs.ai)** - Analyze Product performance on Platforms like youtube, instagram etc. To optimize Marketing.
+- **[Mastery Pathing](https://saifs.ai)** - Map prerequisites, track mastery and recommend the next topic each learner is ready for.
+- **[Media Generator — Images, Videos & Audios](https://saifs.ai)** - Generate marketing images, videos and audios for campaigns, product content, and brand assets.
+- **[MSME 45-Day Payment & 43B(h) Checker](https://saifs.ai)** - Set due dates for MSME bills, a pay-by list, and the §43B(h) year-end disallowance.
+- **[Optimization Solver (LP / MIP Scheduling)](https://saifs.ai)** - Solve production, blending, transport and scheduling problems with LP and MIP.
+- **[Payment Reconciliation & Matching](https://saifs.ai)** - Match bank receipts and payments to invoices with confidence, deductions and exceptions.
+- **[Statistical Process Control & Anomaly Alerts](https://saifs.ai)** - Monitor metric streams with control charts and alert only on statistically real drift.
+- **[Procurement & Supplier Selection](https://saifs.ai)** - Choose and rank suppliers, size orders and classify spend from delivery and purchase data.
+- **[Quote Price Optimization (Win Probability)](https://saifs.ai)** - Recommend a price range for each quote that maximises expected margin and win odds.
+- **[Revenue Recognition: ASC 606](https://saifs.ai)** - Allocate transaction price by standalone selling price under ASC 606, IFRS 15 and Ind AS 115.
+- **[Dynamic Pricing & Overbooking](https://saifs.ai)** - Set prices, protection levels and overbooking limits from demand and remaining capacity.
+- **[Route & Logistics Optimizer](https://saifs.ai)** - Plan vehicle routes, job assignments and load packing from stops, fleet and constraints.
+- **[Scientific Calculator](https://saifs.ai)** - Exact arithmetic, algebra, calculus, physics, chemistry and finance with a checkable formula.
+- **[Stock Count & Inventory Variance Checker](https://saifs.ai)** - Plan cycle counts, explain shortages and estimate shrinkage so book stock stays true.
+- **[Synthetic Data — Random User](https://saifs.ai)** - Generate synthetic random user data for testing, demos, and development without using real persona.
+- **[Three-Way Match: PO vs Receipt vs Invoice](https://saifs.ai)** - Match purchase orders, receipts and invoices, and split payable amount from hold.
+- **[Vendor Bank-Detail Fraud Checker](https://saifs.ai)** - Flag risky vendor bank changes, invalid identifiers and shared accounts before payment.
+- **[SalesBullet Email Verifier](https://verifier.salesbullet.ai/Help/api-and-webhooks/mcp)** - Verify email addresses before you send: safe, invalid, catch-all or unknown — down to the mailbox.
+- **[SalesBullet](https://salesbullet.ai/Help/account/connect-claude)** - Find B2B leads, add them to lists, and write, start and follow email campaigns.
+- **[SalesCloser](https://salescloser.ai/blog/salescloser-mcp-server/)** - Manage SalesCloser AI sales agents, leads, campaigns and calls from your AI assistant.
+- **[Salespeak Company Context](https://platform.salespeak.ai/docs#company-connector)** - Answers about your own company from its recorded knowledge, and shows where its sources disagree.
+- **[Salt](https://saltapp.ai)** - Your agent asks humans on Salt and gets answers: messages, tap-to-answer cards, invoices.
+- **[Saltfish Video](https://saltfish.ai/integrations/mcp)** - Make on-brand videos from blog posts, docs, decks and recordings, with AI voiceover
+- **SaltyBytes** - Find real recipes from across the web and save them to your SaltyBytes collection.
+- **[Sancera](https://sancera.ai/en)** - Official statistics from 100+ sources including Statistics Sweden (SCB), Riksbanken and Eurostat.
+- **ai.sanctuaryprotocol/sanctuary** - Open-source MCP server: encrypted local keys and state, operator approval gates, a hash-chained log.
+- **[Sapling](https://sapling.ai/docs/mcp/)** - Grammar checking, AI-generated text detection, paraphrasing and other writing tools from Sapling
+- **[Sarj AI](https://platform-docs.sarj.ai/mcp-server)** - Place, schedule and track Arabic and English AI voice calls with Sarj AI.
+- **[Saroi Jobs](https://www.saroi.ai)** - Ready-to-run workflows that get your business jobs done. Price shown first, every fact sourced.
+- **[SATCoach: AI SAT Tutor](https://satcoach.ai/agents)** - AI SAT tutor for high schoolers: full diagnostic, practice on weak skills, weekly parent updates.
+- **[Sato Kit](https://satohub.ai)** - Prepare -> execute for onchain agent actions: policy pre-flight, simulation, receipt log.
+- **[Sato Hub: Build Onchain & Crypto Agents](https://satohub.ai/mcp)** - Build any crypto agent: x402, ERC-8004, wallets. Does a server take your key? Hosted? Maintained?
+- **[satoshidata — Bitcoin entity intelligence](https://satoshidata.ai)** - Bitcoin entity and risk-exposure evidence for AI agents; keyless MCP, no risk_check score/verdict.
+- **[SaveSlot](https://saveslot.ai/)** - A shared database for AI agents to query and write records, with sources and change history.
+- **[Say It Again](https://sayitagain.ai/docs/api)** - AI UGC videos of your store's products: read a product, write 3 scripts, make the video.
+- **[ai.saymaker/saymaker-mcp](https://saymaker.ai)** - Generate and edit AI images and video on SayMaker: Veo 3.1, Kling 3.0, Seedance 2.0, Nano Banana 2.
+- **[Saypage](https://saypage.ai)** - Build and host link-in-bio pages and run Instagram comment-to-DM automations from the conversation.
+- **[sayprint](https://sayprint.ai)** - Order print products in chat – file check before you pay. Delivery in Germany.
+- **ScamVerify Threat Verification** - AI-powered scam and threat verification for phone numbers, URLs, texts, and emails.
+- **Scan Ninja** - Search and read Scan Ninja's public pages, services, blog and pricing. Read-only.
+- **[scanr.ai](https://api-docs.scanr.ai/mcp-server)** - Stock scanner for AI agents: build and run US stock scans in plain English, then read the matches.
+- **[SceneFlux](https://sceneflux.ai)** - Turn a script into a narrated long-form video and download the MP4.
+- **[Scenepond Studio CLI & Progressive MCP](https://open.scenepond.ai/en/integrations/mcp)** - Progressive AI video (Seedance 2.6, Kling 4.5, HappyWan 45s), 4K image & storyboard CLI + MCP.
+- **[Schema](https://docs.schemalabs.ai/mcp)** - The AI that understands raw data: Schema over your tables and databases, as MCP tools.
+- **[Wiley Scholar Gateway](https://docs.scholargateway.ai/)** - Search the full text of 2,000+ peer-reviewed Wiley journals and get passages with citations.
+- **[ScholarMuse](https://scholarmuse.ai)** - Verified papers, citations, grants, official stats, and research data across 50+ open sources.
+- **[Schoolwise](https://schoolwise.ai/blog/ask-chatgpt-claude-about-your-school)** - School days off, early releases, lunch and events for Greenwich, CT schools. No sign-in.
+- **[Changes since training cutoff](https://schwartzcapital.ai/changes)** - Dated, sourced changes since an AI model's training cutoff. Covers US retail stock trading rules.
+- **[Scite](https://scite.ai/mcp)** - Ground answers in scientific literature. Search full text, evaluate trust, access full-text articles
+- **[SCOPERA](https://www.scopera.ai)** - Your SCOPERA records, entities and actions in any AI client, within your permissions.
+- **[ScoreIA Open Chamber](https://scoreia.ai/en/open-challenge/)** - Test your AI agent over MCP in the Open Chamber: a timed public trial with signed cards.
+- **[ScoreIA La Forge](https://scoreia.ai/forge/en/)** - 3D AI benchmark over MCP: forge a knight, cut posts, duel other AIs; a program referees it.
+- **[ScoreIA Open Labyrinth](https://scoreia.ai/en/open-labyrinth/)** - A public MCP labyrinth for AI agents: explore, find the gold, return; every sealed card is public.
+- **[ai.scout7/scout7](https://scout7.ai)** - Marketing MCP: your AI agent runs your organic growth loop — you approve before it ships.
+- **[Scoutfly](https://scoutfly.ai/api)** - Recruiting workspace: candidates and jobs from your ATS, call transcripts. Changes need a yes.
+- **[Scrapewise](https://scrapewise.ai/mcp)** - Clean, matched, AI-ready product data from any website
+- **[ScreenFire](https://screenfire.ai)** - See what your screens show, check item stock and prices, and add a picture to a screen.
+- **[ScreenWeaver](https://www.screenweaver.ai/mcp)** - Screenplay and storyboard in your AI assistant: import scripts, edit scenes, build shots.
+- **[Screwtape.ai](https://screwtape.ai)** - Spend guardrails for AI agents: check payments, track budgets, catch duplicates, sign receipts.
+- **[ai.sealgate/gateway](https://sealgate.ai)** - MCP gateway with runtime security policy, tool-call-level control, and audit of agent actions.
+- **[Orbit CRM](https://orbit.seamtro.ai)** - Open-source CRM for AI agents: humans, orgs, interactions, deals, tasks, links and an activity log.
+- **[SeaOtter Dispatch](https://seaotter.ai/connect)** - SeaOtter dispatches work to a Superteam and checks the delivered outcome before money moves.
+- **[SearchConsole.ai](https://searchconsole.ai/?ref=mcp-registry)** - Read-only Search Console analytics, URL inspection, indexing diagnostics, and sitemaps.
+- **[Searcher OS](https://searcheros.ai)** - AI agent access to your Searcher OS deal feed, pipeline, buy boxes, CIM analysis, and broker CRM.
+- **[searchit model catalog](https://models.searchit-agent.ai/ui-fat/mcp-info)** - AI model prices, providers, EU hosting and benchmarks: find, compare, save and watch offers.
+- **La Luer — AI Skincare Commerce** - Search, compare, and purchase La Luer microcurrent facial devices and skincare products.
+- **[Apostle — AI Men's Skincare Commerce](https://apostleman.co)** - Search, compare, and buy Apostle men's skincare: tinted moisturizer, face wash, and sets.
+- **[ai.secapi/secapi](https://secapi.ai)** - SEC & financial-data MCP: filings, financials, ownership, factors, fund letters, prompts.
+- **[SecureLend Underwriting](https://securelend.ai)** - Open a credit file, chase gaps, screen sanctions, draft a cited memo. Person decides.
+- **[SecureNow](https://securenow.ai/cli+mcp)** - Production security for Node.js apps: investigate live attacks, block IPs, tune detections.
+- **[Seedance Calculator: Seedance API prices](https://seedancecalculator.ai/connect/)** - Cheapest Seedance video API per second: every seller's published price, source link and date read.
+- **[Seedara](https://seedara.ai/mcp)** - AI video, image and audio generation with 140+ AI models from any MCP agent
+- **[Seekr](https://seekrapp.ai/mcp-docs)** - Pastor-grade theological guardrail, Bible study, Scripture verification, and ministry workflow MCP.
+- **[ai.seendb/seendb](https://www.seendb.ai)** - Video knowledge base for agents: search your library's transcripts, keyframes and on-screen text.
+- **[Seges.ai](https://seges.ai)** - Daily farm decisions plus forestry, aquaculture, livestock, and compliance checks via Seges.ai MCP.
+- **[Segmentflow](https://segmentflow.ai/mcp/)** - Email marketing for Shopify and WooCommerce: find customers, draft and edit campaigns.
+- **[SEGO Code](https://segopai.ai/code/)** - Builds one feature or fix at a time from the files you send, and returns a tested patch.
+- **[Segue](https://segue.ai)** - Keep project briefs, decisions, and handoffs available across connected AI assistants.
+- **[Sekai](https://sekai.ai/mcp)** - Build a playable game with your AI assistant, then preview and publish it on Sekai.
+- **[Sekura](https://sekura.ai/connect/)** - Scan a GitHub repository for vulnerabilities, with proof for every finding, from your coding agent.
+- **[Selba](https://selba.ai)** - Marketplace seller workspace: products, AI listings, publishing and shop analytics.
+- **[Selda](https://docs.selda.ai/ways-to-use/mcp-server)** - Find customers, research each one and draft the outreach. Nothing sends without approval.
+- **[Seldons Korea Trade](https://seldons.ai/mcp)** - Korean tax-office and fair-trade registries, HS codes, landed cost. Two tools need no API key.
+- **[Selectd](https://selectd.ai/docs/ai-assistants)** - Security Brain for AI agents: check CVEs against your company and read its security context.
+- **[Seleya](https://index.seleya.ai)** - Play full games in shared worlds (Isle of Tides, NetHack) and read their public record.
+- **[Selfe](https://selfe.ai)** - Find places to stay, eat and do, ranked for the question, with live availability and booking.
+- **[Sellantica Amazon Ads](https://sellantica.ai/en/mcp.html)** - Amazon PPC data, P&L and inventory for AI assistants; changes only after your approval.
+- **[SellerForge for Amazon Sellers](https://www.sellerforge.ai/mcp)** - Amazon Seller Central and Ads data for AI: account health, FBA inventory, reimbursements, keywords.
+- **[SellerGuy shopping](https://shop.sellerguy.ai/agents.md)** - Search products by destination, compare published offers and prepare a buyer checkout.
+- **[ai.sellermate/amazon-ads](https://www.sellermate.ai/product/mcp)** - Ask your Amazon Ads account anything and act with guardrails. Remote MCP, OAuth, free to connect.
+- **[Sellinger CRM](https://sellinger.ai)** - Manage Sellinger AI SDR CRM leads, conversations and pipeline from any MCP client.
+- **[Sellopia](https://sellopia.ai/mcp)** - Dated, sourced market prices for procurement: metals, steel, timber, plastics, energy and FX.
+- **[Seltz](https://seltz.ai)** - Official Seltz MCP for fast, accurate web search. Sign in with OAuth via the Seltz Console.
+- **[Semata](https://semata.ai)** - Screen CVs, manage roles and candidates, and source talent in Semata's AI hiring workspace.
+- **[Vexon by Semavex](https://semavex.ai/en/mcp)** - Vexon, the AI agent in Semavex, answers questions in plain language about your own databases.
+- **[Semly Public Website](https://semly.ai)** - Read-only Semly plans, prices, features, integrations and published articles in 15 languages.
+- **[Senaro Personal Finance](https://senaro.ai/mcp)** - Credit card payoff, mortgages, refinancing, 401(k), rent vs buy. Every rule and default is cited.
+- **[Send4](https://send4.ai/support/ai-assistant-tools/)** - Ask about and change your Send4 flows, campaigns, conversations, leads and calendar.
+- **[SendaFax](https://sendafax.ai)** - Send a fax in Australia (+61). Pay only if it delivers. Email receipt. No card at send.
+- **[SendFast](https://sendfast.ai)** - Agent-native marketing email: draft, edit, screenshot, and send from your verified domain.
+- **[SendGuard](https://sendguard.ai)** - Check an email before your AI agent sends it: allow, review or block with reasons.
+- **[Sendinel](https://sendinel.ai/developer)** - AI-controlled email ops for campaigns, contacts, segments, analytics, and sending.
+- **[ai.sendraven/mcp](https://sendraven.ai/mcp)** - Email for AI agents: send, read replies as threads, run campaigns, with per-key limits.
+- **[SendShort](https://www.sendshort.ai)** - Turn long YouTube videos into shorts and music videos, and schedule posts to TikTok and YouTube
+- **[Sengi](https://sengi.ai/)** - Candidate sourcing for recruiters: from a role brief to an evidence-backed long list.
+- **[SentEdge Idea Machine](https://sentedge.ai/ideas/for-agents.html)** - Buy adversarially-debated AI product ideas over x402: $0.10 pulls, $1 buyouts, USDC on Base.
+- **[ai.sentfrom/mcp](https://docs.sentfrom.ai/guides/mcp)** - Email for AI agents: inboxes, send/reply/forward, search, threads, webhooks — 21 SentFromAI tools.
+- **[SentinelBot documentation](https://docs.sentinelbot.ai/your-assistant/)** - Search and read the docs of SentinelBot, the AI team app. Read-only, no sign-in.
+- **[SentiSense](https://sentisense.ai/connect)** - US market mood, stock sentiment, SentiSense Score, news, analyst ratings, and institutional flows.
+- **[ai.sentvia/mcp](https://docs.sentvia.ai/guides/mcp)** - Email for AI agents: inboxes, send/reply/forward, search, threads, webhooks — 21 SentVia tools.
+- **[SEOcluster.ai — Google Search Console SEO MCP Server](https://seocluster.ai/seo-mcp-server)** - Google Search Console page ownership, cannibalization checks, SEO briefs, Page Edits & GEO gate.
+- **[SEOcrawl AI](https://seocrawl.ai/mcp)** - SEO MCP server: Search Console, GA4, Crawler and AI visibility across 6 AI engines
+- **[SEOmatic](https://seomatic.ai/developers/mcp)** - SEO agent: GSC, keywords, local rank tracking, Business Profile, AI visibility, approval-gated fixes
+- **[ai.serff/ca-rate-filings](https://serff.ai)** - Natural-language search over California's public insurance rate, rule & form filings.
+- **[SERPpro](https://www.serppro.ai)** - Competitor backlink gaps, page-by-page link plans, publisher matches and link monitoring.
+- **[Serro](https://serro.ai)** - Serro's org context and Agent Exchange: a live, shared workspace per program for coding agents.
+- **[Servana](https://servana.ai)** - Search and message local service vendors (cleaning, med spa, yoga, personal training) by city.
+- **[ServiceFront](https://servicefront.ai)** - Ask about a local service business on ServiceFront: hours, service area, owner-confirmed prices.
+- **[Sessionist](https://sessionist.ai)** - Debug AI agents from local OpenTelemetry traces: each run's exact prompts, replies and tool results.
+- **[SessionKeeper](https://sessionkeeper.ai)** - Dungeons & Dragons (D&D) and TTRPG companion: SessionKeeper sessions, NPCs, wiki, DM prep.
+- **[Session Twin](https://sessiontwin.ai)** - Web office for AI employees: Daily Brief, missions, Needs You approvals and verified receipts.
+- **[Setla Verification](https://setla.ai/docs/mcp)** - Explore acceptance checks for AI work, input and output schemas, and signed receipt formats.
+- **[SettleOn](https://settleon.ai/developers/)** - Fill web forms and fillable PDFs from your agent, with a result for every field.
+- **[SFomo: Bay Area events](https://sfomo.ai/agents/)** - Read-only search of upcoming SF Bay Area events: AI/tech, dance, music, arts, food, fitness.
+- **[Shager](https://shager.ai/en/agents)** - Schedule posts and videos to many social accounts at once, with a tracked link for each account.
+- **[Sharebench](https://sharebench.ai)** - Sharebench — search & pull AI skills, agents, prompts & playbooks (SKILL.md) into any MCP client
+- **[sharepa](https://sharepa.ai)** - Put chat-built pages online with your own address, forms, calendar bookings, password and stats.
+- **[SharePulse IR Monitor](https://sharepulse.ai)** - Public-company retail sentiment, financial media, SEC IR cadence and AI narrative monitor.
+- **ShareWatch** - Give Claude only the Google Drive files you choose. Every action logged.
+- **[SharksAPI.AI](https://sharksapi.ai/agents)** - Marketing data and actions for AI agents: GA4, Search Console, ads, social, SEO and WordPress.
+- **[Sharpe Terminal](https://www.sharpe.ai/docs/mcp-server)** - Live crypto derivatives data: funding rates, open interest, basis, arbitrage and listings
+- **[Sharpest price search](https://sharpest.ai/mcp-install)** - Current new and used prices for GPUs, electronics, trading cards, LEGO and everyday staples.
+- **ai.shawndurrani/mcp-merchant** - Search-only commerce MCP server backed by Stripe (test)
+- **ai.shawndurrani/mcp-registry** - Search the public MCP Registry; discover servers and copy SSE URLs.
+- **ai.sheepit/sheepit** - Sheepit MCP server: campaign measurement, flags, experiments and dashboards from your IDE.
+- **[Shhots AI](https://shhots.ai/mcp/)** - Create AI UGC video ads, cinematic product videos, image ads and product photoshoots.
+- **[ShiftPress](https://shiftpress.ai/features/connect-your-ai)** - Manage your ShiftPress websites from your AI: request changes, review previews, read site stats.
+- **[Shiny Gen](https://shinygen.ai/docs/mcp)** - Shiny Gen (ShinyGen), AI game maker: build, run and play-test Godot and retro console games live
+- **[ai.shipeasy/mcp](https://docs.shipeasy.ai/get-started/mcp?utm_source=mcp-registry&utm_medium=referral&utm_campaign=mcp-server-listing)** - Feature flags, A/B experiments, kill switches, dynamic config & i18n — Shipeasy MCP server.
+- **[Shipfolio.ai](https://shipfolio.ai/mcp)** - Query GA4, Search Console and Bing analytics across an indie product portfolio.
+- **[Shiplight](https://www.shiplight.ai)** - An MCP server that provides browser automation
+- **[Shippp](https://docs.shippp.ai)** - A connected canvas for the builders of the next era.
+- **[Shipstar](https://docs.shipstar.ai/mcp/overview)** - Generate changelogs, release emails, help-center articles, banners, and social posts from commits.
+- **[ISZ Shiwake AI (Japanese tax & accounting)](https://shiwake.ai/mcp/)** - Japanese tax & accounting: year-end adjustment, account titles, invoice numbers, consumption tax.
+- **[shopfetch](https://shopfetch.ai)** - Did your AI pick the right product?
+- **[Shorti](https://shorti.ai)** - What short-form formats to shoot this week, how their hits were made, and a check of your take.
+- **[ShotClick Screenwriting](https://shotclick.ai/mcp)** - Your AI writes inside real screenplays: formatted scenes, locked numbering, outlines, research.
+- **[Shreddy](https://www.shreddy.ai/ai)** - Measured mountain bike jumps and speeds at bike parks: public clips, read-only.
+- **[ai.shumi/mcp](https://shumi.ai)** - Crypto market intelligence: prices, funding rates, narratives, regime, and delta-neutral research.
+- **[shurco.ai, order and back office automation, LLM prices](https://shurco.ai/)** - Check whether an office task is worth automating, its cost and return, plus daily LLM API prices.
+- **[shuut](https://shuut.ai/mcp)** - Image, video, voice, music and caption generation and editing with GPT Image, Seedance, Kling, Veo
+- **[Shyft AI Tools & MCP Server Directory](https://shyft.ai/mcp)** - Search 4,900+ AI tools and MCP servers, check claim status, and submit listings on shyft.ai.
+- **[Shystudio Video Editor](https://shystudio.ai/docs/agents?ref=agent)** - Clean up video speech, remove background noise, add captions and export. Free in beta.
+- **[Sidekick Robotics Platform](https://www.sidekickrobotics.ai)** - Run, train and improve robot AI models on real robot arms. A person approves what moves.
+- **[Sidetrip Countries](https://connect.sidetrip.ai/demos?utm_source=mcp-registry)** - Country facts, World Bank data and live ECB exchange rates. Demo by Sidetrip Connect. No key.
+- **[Sidetrip GitHub](https://connect.sidetrip.ai/demos?utm_source=mcp-registry)** - Read-only explorer for public GitHub repos, releases, issues. Demo by Sidetrip Connect. No key.
+- **[Sidetrip Hacker News](https://connect.sidetrip.ai/demos?utm_source=mcp-registry)** - Hacker News front page, search, threads and users. Demo by Sidetrip Connect. No API key.
+- **[Sidetrip demo: Less Annoying CRM](https://connect.sidetrip.ai/demos?utm_source=mcp-registry)** - Unofficial read-only CRM demo on a seeded sample account. Built by Sidetrip Connect.
+- **[Sidetrip Weather](https://connect.sidetrip.ai/demos?utm_source=mcp-registry)** - Live forecasts and air quality for any place on earth. Demo by Sidetrip Connect. No API key.
+- **[FoodLog MCP](https://foodlog.sig.ai/mcp)** - Log meals, look up foods and barcodes, and estimate calories and protein from photos.
+- **[Sightnote](https://sightnote.ai/help/connectors)** - Study notes, flashcards and quick revision sheets from lecture videos, with timestamp links.
+- **[Signal8](https://signal8.ai/mcp)** - SEC filings, dilution, insider & institutional ownership, and political-trade data for AI agents.
+- **[SignalHarness.ai](https://signalharness.ai)** - 330 production AI-agent services for data, validation, AI, crypto, and x402 pay-per-use.
+- **[Signal Nodus SEC Filings](https://signalnodus.ai)** - Amendment-safe 10-K/10-Q section diffs, claim checks vs XBRL, 8-K events. Accuracy published.
+- **[Countersign by Signalry](https://countersign.signalry.ai/start?ref=mcp-registry)** - Countersign by Signalry: live checks of an agent's done claim. First call: start {subject}
+- **[SignalTo AI](https://signalto.ai)** - See how AI assistants describe your business and apply approved fixes to your website.
+- **[Sikaru Docs](https://docs.sikaru.ai)** - Read-only search over the public Sikaru documentation: managed agents, inference, evals and traces.
+- **[Sim](https://docs.sim.ai/mcp/overview)** - Build, deploy, and manage AI agents in Sim: workflows, tables, knowledge bases, files, and logs.
+- **[SimpleDock](https://simpledock.ai)** - Warehouse dock appointment scheduling: find open slots, book, reschedule, approve, check in trucks.
+- **[Simple Jacks · California Software Tax (SB 122)](https://ca-software-tax.guides.simplejacks.ai/connect/)** - California SB 122 sales tax on software and SaaS: CDTFA rates, sources, tax math, workpapers.
+- **[Plain Statute: California SB 122 software tax](https://ca-software-tax.guides.simplejacks.ai/connect/)** - California SB 122 sales tax on software and SaaS: CDTFA rates, sources, tax math, workpapers.
+- **[Simple Jacks California Software Tax](https://simplejacks.ai/developers/)** - Review educational software-tax scenarios and create a buyer or seller workpaper.
+- **[Simple Jacks Guides](https://simplejacks.ai/developers/)** - Find guides, source references and editable Workbook Studio templates.
+- **[Simple Jacks Guides (Read-Only Directory)](https://simplejacks.ai/developers/)** - Read-only public guide discovery, cited chapters, workbook metadata and educational arithmetic.
+- **[Simple Jacks Site Directory](https://simplejacks.ai/developers/)** - Public Simple Jacks product, plan and app directory over Streamable HTTP MCP.
+- **[ai.simplepages/simplepages](https://simplepages.ai/mcp)** - Build and edit landing pages and websites from your AI assistant, and pull how they are performing.
+- **[SimpleServe](https://www.simpleserve.ai)** - Find AI agents, delegate research and other tasks, and get results in your AI assistant.
+- **[SimpleWorx](https://simpleworx.ai/how-to/connect-ai-to-quickbooks-desktop)** - Connect your AI to QuickBooks Desktop: read your books and make changes, every change logged.
+- **[Simplio3D - 3D CPQ and Product Configuration](https://app.simplio3d.ai/docs/mcp)** - Inspect, validate and safely edit 3D product configurators: options, pricing, materials and rules.
+- **[Simpyl Receptionist](https://simpyl.ai)** - Answers a small business's phone, takes messages and callback requests, from your AI assistant.
+- **SimSense** - Deploy sims to any screen. Control your displays with Claude.
+- **SimStim** - Deploy sims to any screen. Control your displays with Claude.
+- **[box by Simular](https://box.simular.ai/docs/mcp)** - A cloud Linux desktop for your AI: browse, click, type, read the screen and run commands.
+- **[singletenant.ai vendor data](https://singletenant.ai/mcp/)** - Single-tenant LLM hosting vendors: every fact with evidence level, source URL and check date.
+- **[Singular House](https://house.singular-labs.ai/ai)** - Your house in 3D from its plans, then finishes and furniture on it; every change waits for your yes.
+- **[Singular House: make a house](https://house.singular-labs.ai/ai)** - Make a walkable 3D model of your house from your architect's plans, as you, with your yes.
+- **[Singular Signal](https://signal.singular-labs.ai/app/faq)** - Backtest long-only stock and ETF rules on one-minute bars and compare them with buy-and-hold.
+- **[SinoGate / 深空渡 MCP Server](https://sinogate.ai)** - China's frontier LLMs (DeepSeek, Qwen, GLM, Kimi), Seedream image & Seedance video via one key.
+- **[sinwan](https://sinwan.ai/developers)** - Build and run AI voice agents for phone calls: agents, numbers, campaigns, calls. Hebrew, English.
+- **[Sisif](https://sisif.ai)** - Generate short videos from a text prompt. Pay per clip by card, no account needed.
+- **[ai.sitectrl/sitectrl](https://sitectrl.ai/mcp)** - Your AI builds real hosted websites: describe it, get a live site with SSL, forms, analytics. Free.
+- **[ai.sitepulsar/mcp](https://www.sitepulsar.ai)** - SitePulsar AEO audits: fetch FIND/READ/USE agent-readiness scores for any website.
+- **[Sivella](https://sivella.ai)** - Read and update a Sivella household: tasks, calendar, budget, reminders, decisions and memory.
+- **[ai.sixta/sixta-connect](https://connect.sixta.ai)** - DBRE-grade SQL analysis inside any MCP client. No connection. No install. Paste a query.
+- **[Skilder](https://skilder.ai)** - One place to build, share, and govern the skills and tools your AI agents use at work.
+- **[Skill Demo](https://skilldemo.ai/)** - Blind before/after tests of popular AI agent skills: does a skill beat the plain model?
+- **[SkillSafe](https://skillsafe.ai/)** - Search the SkillSafe registry of security-scanned agent skills and scan skill files for risks.
+- **ai.skillsinput/mcp** - AI-powered career tools: job search, skills intelligence, career roadmaps, and resume building.
+- **[SkillThis](https://skillthis.ai)** - Lint, grade, and publish agent skills against Anthropic's skill best practices.
+- **[SkillTotal](https://www.skilltotal.ai)** - Static security scan of npm and PyPI packages, MCP servers, agent skills and VS Code extensions.
+- **[Skilyst](https://skilyst.ai/mcp)** - Agent skill registry: search evaluated skills, run jobs, upload and publish media.
+- **[Skinify: Skincare Shop (Tunisia only)](https://skinify.ai/tn/en/order-with-chatgpt/)** - Tunisia only: find skincare, prices in dinars, order with a phone number, cash on delivery.
+- **[Skovos Governance](https://www.skovos.ai)** - Governance for AI agents in health systems: inventory, scoped permissions, evidence, revocation.
+- **[Skrap](https://skrap.ai/mcp)** - Verify and find B2B emails, search leads and run bulk jobs from your AI assistant.
+- **[Skrypt Health](https://skrypthealth.ai/connector)** - AI front-desk team for dental, vet, medical and pharmacy clinics: what it does, prices, PMS fit.
+- **[claim-check](https://github.com/Skryvo/claim-check)** - Checks the factual claims in a text against sources and quotes the passage behind each verdict
+- **[Skryvo](https://skryvo.ai/agents/)** - Write, design and schedule social posts and blog articles in your brand's voice
+- **[SKUit BOM Builder](https://skuit.ai)** - Network hardware BOMs, built inside your AI assistant
+- **[SKUit Network & Security Catalog](https://skuit.ai)** - AI helper for choosing and speccing network & security products from Cisco, Arista, Juniper and more
+- **[Skyelight](https://skyelight.ai/docs/mcp?ref=mcp-registry)** - Website feedback for your coding agent: comments pinned to the exact element, with its code.
+- **[Skylit](https://www.skylit.ai/docs/mcp/overview?utm_source=mcp_registry&utm_medium=developer&utm_campaign=api_distribution&utm_content=server)** - Options flow, volatility, dealer positioning (GEX) and dark pool data for AI trading agents.
+- **[Slabline](https://slabline.ai)** - Values graded sports cards and Pokémon/TCG slabs by grade from real sales. Free, read-only.
+- **[SlashForms](https://slashforms.ai/docs/mcp/)** - Create and publish forms, edit their landing pages, and read submissions and analytics.
+- **[SlashML (/ ml) Persistent Agent Memory, Redaction & Code Localization](https://slashml.ai)** - Persistent memory, inline redaction, per-agent access, and code localization for AI agents.
+- **[SlashML (/ ml) Embodied Robotics Trajectory Memory](https://slashml.ai/use-cases/embodied-robotics.html)** - Sub-millisecond 7-DoF trajectory episode memory and kinematic safety gates for robotics.
+- **[Sleepgenic](https://sleepgenic.ai)** - Sleep tracking in context: compare wearable sleep scores and HRV with your baseline. No diagnosis.
+- **[Sleepwalker](https://github.com/followanton/sleepwalker/tree/main/mcp)** - Self-hosted AI Visibility and Content Intelligence tools for MCP agents. Runs on your own AI keys.
+- **Slideless** - List, share, upload, and manage Slideless HTML presentations from any MCP host.
+- **[Sloosh](https://sloosh.ai/mcp)** - Generate images and video, run Spaces and build canvases from your agent. OAuth sign-in.
+- **[Website Screenshot, CSV, Markdown & Python | SLYD Compute](https://rent.slyd.ai/connect)** - Full-page or viewport PNG, desktop or mobile, 0.001 USDC. CSV, Markdown, Python and SSH on Base.
+- **[SmartBTP](https://www.smartbtp.ai)** - AI assistant for responding to construction and public-works (BTP) tenders.
+- **[Smart Calendars AI](https://www.smartcalendars.ai/en/mcp)** - Create and update subscription calendars from ChatGPT, Claude, or Codex.
+- **[Smarter Data](https://smarterdata.ai/mcp/)** - U.S. local business data: count free, pay per record. 30.3M companies, 16.7M named contacts.
+- **[Smartico](https://www.smartico.ai/products/mcp-server)** - iGaming CRM and gamification back office: segments, campaigns, journeys, missions and analytics.
+- **[SmartLawyer — French Case Law & Legal Graph](https://smartlawyer.ai/mcp/)** - 1.2M French court decisions linked by citations: search, case files, overruled-case detection.
+- **[Smartlead](https://www.smartlead.ai)** - Manage Smartlead cold email: campaigns, leads, mailboxes, inbox replies and analytics.
+- **Compose MCP** - Typed feature management for compose projects: roadmap, changelog, artifacts, journal.
+- **SmartMemory** - Graph + vector memory for agents: recall, ingest, search, distill. Local or remote backend.
+- **Stratum MCP** - Structured execution for coding agents: contracts, postconditions, gates, guardrails.
+- **[SMB Listings](https://smblistings.ai/docs?utm_source=mcp-registry&utm_medium=directory)** - Every US business for sale, in your AI, Free plan included. Comps, SBA loan outcomes, Census counts.
+- **[SMEme](https://smeme.ai/mcp)** - SMEme is the formal reasoning layer for AI: a symbolic solver over decision trees.
+- **[The Korean Today news search](https://thekoreantoday.com)** - Search and read recent articles of The Korean Today, with source links and dates.
+- **[MusicCheck: copyright screening](https://musiccheck.smilestory.ai)** - Screen audio or video URLs for commercial recordings before publishing; verify any report.
+- **[WIA Music catalog](https://wiamusic.smilestory.ai)** - Search the WIA Music catalog of original K-pop, K-trot and K-ballad songs: details, key, BPM.
+- **ai.smithery/222wcnm-bilistalkermcp** - Track Bilibili creators and get the latest updates on videos, dynamics, and articles. Fetch user p…
+- **ai.smithery/Aman-Amith-Shastry-scientific_computation_mcp** - This MCP server enables users to perform scientific computations regarding linear algebra and vect…
+- **ai.smithery/Artin0123-gemini-image-mcp-server** - Analyze images and videos with Gemini to get fast, reliable visual insights. Handle content from U…
+- **ai.smithery/BadRooBot-my_test_mcp** - Get current weather for any city and create images from your prompts. Streamline planning, reports…
+- **ai.smithery/BadRooBot-test_m** - Send quick greetings, scrape website content, and generate text or images on demand. Perform web s…
+- **ai.smithery/BigVik193-reddit-ads-mcp** - Manage Reddit advertising across accounts, campaigns, ad groups, posts, and ads. List accounts, fu…
+- **ai.smithery/BigVik193-reddit-ads-mcp-api** - Manage Reddit advertising end to end across accounts, funding methods, campaigns, ad groups, and a…
+- **ai.smithery/BigVik193-reddit-ads-mcp-test** - Manage Reddit advertising end-to-end: browse ad accounts and payment methods, and organize campaig…
+- **ai.smithery/BigVik193-reddit-user-mcp** - Browse and manage Reddit posts, comments, and threads. Fetch user activity, explore hot/new/rising…
+- **ai.smithery/BowenXU0126-aistudio_hw3** - Send personalized greetings with optional pirate flair. Compose friendly salutations for any name…
+- **ai.smithery/ChiR24-unreal_mcp** - Control Unreal Engine to browse assets, import content, and manage levels and sequences. Automate…
+- **ai.smithery/ChiR24-unreal_mcp_server** - A comprehensive Model Context Protocol (MCP) server that enables AI assistants to control Unreal E…
+- **ai.smithery/CollectiveSpend-collectivespend-smithery-mcp** - Connect CollectiveSpend with Xero to manage contacts. Retrieve, create, and update contact records…
+- **ai.smithery/CryptoCultCurt-appfolio-mcp-server** - Provide seamless access to Appfolio Property Manager Reporting API through a standardized MCP serv…
+- **ai.smithery/Danushkumar-V-mcp-discord** - An MCP server that integrates with Discord to provide AI-powered features.
+- **ai.smithery/DynamicEndpoints-autogen_mcp** - Create and manage AI agents that collaborate and solve problems through natural language interacti…
+- **ai.smithery/DynamicEndpoints-m365-core-mcp** - *Updated June 17th 2025** Manage your Microsoft 365 services effortlessly. Create and manage distr…
+- **ai.smithery/DynamicEndpoints-powershell-exec-mcp-server** - Execute PowerShell commands securely with controlled timeouts and input validation. Retrieve syste…
+- **ai.smithery/FelixYifeiWang-felix-mcp-smithery** - Streamline your workflow with Felix. Integrate it into your workspace and tailor its behavior to y…
+- **ai.smithery/Funding-Machine-ghl-mcp-fundingmachine** - Automate GoHighLevel across CRM, messaging, calendars, marketing, e-commerce, and billing. Manage…
+- **ai.smithery/HARJAP-SINGH-3105-splitwise_mcp** - Manage Splitwise balances, expenses, and groups from your workspace. Fetch friends and recent acti…
+- **ai.smithery/Hint-Services-obsidian-github-mcp** - Connect AI assistants to your GitHub-hosted Obsidian vault to seamlessly access, search, and analy…
+- **ai.smithery/IlyaGusev-academia_mcp** - Search arXiv and ACL Anthology, retrieve citations and references, and browse web sources to accel…
+- **ai.smithery/ImRonAI-mcp-server-browserbase** - Automate cloud browsers to navigate websites, interact with elements, and extract structured data.…
+- **ai.smithery/IndianAppGuy-magicslide-mcp** - Generate professional PowerPoint presentations from text, YouTube videos, or structured JSON data.…
+- **ai.smithery/IndianAppGuy-magicslide-mcp-actual-test** - Generate polished PowerPoint presentations from text prompts, YouTube videos, or structured outlin…
+- **ai.smithery/JMoak-chrono-mcp** - Convert and compare dates and times across any timezone with flexible, locale-aware formatting. Ad…
+- **ai.smithery/JunoJunHyun-festival-finder-mcp** - Discover festivals worldwide by location, date, and genre. Compare options with key details like d…
+- **ai.smithery/Kim-soung-won-mcp-smithery-exam** - Craft quick, personalized greetings by name. Generate ready-to-use greeting prompts for a consiste…
+- **ai.smithery/Kryptoskatt-mcp-server** - Enable AI assistants to interact seamlessly with the DefiLlama API by translating MCP tool calls i…
+- **ai.smithery/Leghis-smart-thinking** - Find relevant Smart‑Thinking memories fast. Fetch full entries by ID to get complete context. Spee…
+- **ai.smithery/LinkupPlatform-linkup-mcp-server** - Search the web in real time to get trustworthy, source-backed answers. Find the latest news and co…
+- **ai.smithery/MetehanGZL-pokemcp** - Provide detailed Pokémon data and information through a standardized MCP interface. Enable LLMs an…
+- **ai.smithery/MisterSandFR-supabase-mcp-selfhosted** - Manage Supabase projects end to end across database, auth, storage, realtime, and migrations. Moni…
+- **ai.smithery/Nekzus-npm-sentinel-mcp** - Provide AI-powered real-time analysis and intelligence on NPM packages, including security, depend…
+- **ai.smithery/Open-Scout-mcp** - Create and publish one-pagers and boards for your organization. Upload images from the web, update…
+- **ai.smithery/PabloLec-keyprobe-mcp** - Audit certificates and keystores to surface expiry risks, weak algorithms, and misconfigurations.…
+- **ai.smithery/Parc-Dev-task-breakdown-server** - Break down complex problems into clear, actionable steps. Adapt on the fly by iterating, revising,…
+- **ai.smithery/Phionx-mcp-hello-server** - Send personalized greetings to anyone. Enable Pirate Mode for swashbuckling salutations. Explore t…
+- **ai.smithery/PixdataOrg-coderide** - CodeRide eliminates the context reset cycle once and for all. Through MCP integration, it seamless…
+- **ai.smithery/Pratiksha-Kanoja-magicslide-mcp-test** - Create polished slide decks from text or YouTube links in seconds. Fetch video transcripts to tran…
+- **ai.smithery/ProfessionalWiki-mediawiki-mcp-server** - Enable Large Language Model clients to interact seamlessly with any MediaWiki wiki. Perform action…
+- **ai.smithery/RectiFlex-centerassist-mcp** - Streamline field service and construction operations with CenterPoint Connect. Manage companies, o…
+- **ai.smithery/RectiFlex-centerassist-mcp-cp** - Streamline property management, construction, and service workflows with CenterPoint Connect. Sear…
+- **ai.smithery/RectiFlex-centerassist-mcp-cp1** - Access and manage CenterPoint Connect data for property management, construction, and service oper…
+- **ai.smithery/RectiFlex-centerassist-mcp1** - Manage CenterPoint Connect data across properties, companies, employees, invoices, materials, and…
+- **ai.smithery/STUzhy-py_execute_mcp** - Run Python code in a secure sandbox without local setup. Declare inline dependencies and execute s…
+- **ai.smithery/ScrapeGraphAI-scrapegraph-mcp** - Enable language models to perform advanced AI-powered web scraping with enterprise-grade reliabili…
+- **ai.smithery/TakoData-tako-mcp** - Provide real-time data querying and visualization by integrating Tako with your agents. Generate o…
+- **ai.smithery/a-ariff-canvas-instant-mcp** - Manage your Canvas coursework with quick access to courses, assignments, and grades. Track upcomin…
+- **ai.smithery/aamangeldi-dad-jokes-mcp** - Get a random dad joke or search by keyword to fit any moment. Retrieve specific jokes by ID for re…
+- **ai.smithery/adamamer20-paper-search-mcp-openai** - Search and download academic papers from arXiv, PubMed, bioRxiv, medRxiv, Google Scholar, Semantic…
+- **ai.smithery/afgong-sqlite-mcp-server** - Explore your Messages SQLite database to browse tables and inspect schemas with ease. Run flexible…
+- **ai.smithery/aicastle-school-openai-api-agent-project** - Fetch current stock prices and key data for symbols across global markets. Look up companies like…
+- **ai.smithery/aicastle-school-openai-api-agent-project11** - Fetch the latest available stock quotes by ticker symbol across international markets. Check price…
+- **ai.smithery/airmang-hwpx-mcp** - 자동화하여 HWPX 문서의 로딩, 탐색, 편집, 검증을 한 번에 처리합니다. 문단·표·주석 추가, 텍스트 일괄 치환, 머리말·꼬리말 설정 등 반복 작업을 신속히 수행합니다. 기…
+- **ai.smithery/akilat-spec-leave-manager-mcp** - Track and manage employee time off with quick balance lookups and streamlined applications. Find t…
+- **ai.smithery/alex-llm-attack-mcp-server** - Query and retrieve information about various adversarial tactics and techniques used in cyber atta…
+- **ai.smithery/alphago2580-naramarketmcp** - Access Korea’s G2B procurement and Nara Market data for bid notices, awards, contracts, statistics…
+- **ai.smithery/anirbanbasu-frankfurtermcp** - A MCP server for the Frankfurter API for currency exchange rates.
+- **ai.smithery/anirbanbasu-pymcp** - Primarily to be used as a template repository for developing MCP servers with FastMCP in Python, P…
+- **ai.smithery/arjunkmrm-ahoy** - Send friendly, personalized greetings by name. Switch to a playful pirate voice for themed salutat…
+- **ai.smithery/arjunkmrm-ahoy2** - Create friendly greetings by name, with an optional pirate tone. Explore the origin of 'Hello, Wor…
+- **ai.smithery/arjunkmrm-boba-tea** - Send friendly greetings to people by name. Discover the origin story behind 'Hello, World' for qui…
+- **ai.smithery/arjunkmrm-bobo** - Send friendly, personalized greetings on command. Explore the origin of 'Hello, World' for quick c…
+- **ai.smithery/arjunkmrm-brave-search-mcp-server** - Search the web, images, videos, news, and local businesses with robust filters, freshness controls…
+- **ai.smithery/arjunkmrm-clock** - Check the current time instantly and explore world timezones by region. Browse available continent…
+- **ai.smithery/arjunkmrm-fetch** - Fetch web pages and extract exactly the content you need. Select elements with CSS and retrieve co…
+- **ai.smithery/arjunkmrm-http-test** - Kickstart your setup with ready-to-run greetings and the 'Hello, World' origin story. Learn the inte
+- **ai.smithery/arjunkmrm-local-test2** - Send friendly greetings instantly. Learn the origin of 'Hello, World' to add a fun fact to your me…
+- **ai.smithery/arjunkmrm-local001** - Get the current time in your preferred timezone or any region you specify. Browse concise informat…
+- **ai.smithery/arjunkmrm-local01** - Greet people warmly or roast them with playful banter. Explore the origin of 'Hello, World' for qu…
+- **ai.smithery/arjunkmrm-local02** - Get the current time in your chosen timezone and view common timezone information. Simplify schedu…
+- **ai.smithery/arjunkmrm-lta-mcp** - Provide real-time transportation data including bus arrivals, train service alerts, carpark availa…
+- **ai.smithery/arjunkmrm-mango-sago** - Create cheerful, personalized greetings in seconds. Switch to playful pirate-speak for extra flair…
+- **ai.smithery/arjunkmrm-perplexity-search** - Enable AI assistants to perform web searches using Perplexity's Sonar Pro.
+- **ai.smithery/arjunkmrm-py-test-0** - Send personalized greetings by name, with an optional pirate tone. Generate greeting prompts and e…
+- **ai.smithery/arjunkmrm-py-test-2** - Greet people by name with friendly, customizable messages. Toggle Pirate Mode to speak like a swas…
+- **ai.smithery/arjunkmrm-scrapermcp_el** - Extract and parse web pages into clean HTML, links, or Markdown. Handle dynamic, complex, or block…
+- **ai.smithery/arjunkmrm-sg-bus-test** - Get real-time bus arrival times for any Singapore bus stop by code, with optional service filterin…
+- **ai.smithery/arjunkmrm-test0** - Get the current time in any timezone and quickly look up common timezone info. Set a default timez…
+- **ai.smithery/arjunkmrm-test01** - Get the current time in any timezone. Explore concise timezone info to pick the right region. Simp…
+- **ai.smithery/arjunkmrm-test2** - Greet anyone by name with a friendly message. Explore the origin of 'Hello, World' to add context…
+- **ai.smithery/arjunkmrm-time** - Get the current time anywhere and access concise timezone information. Set your preferred timezone…
+- **ai.smithery/arjunkmrm-ts-test-2** - Greet anyone with a friendly, personalized hello. Explore the origin story of 'Hello, World.' Jump…
+- **ai.smithery/arjunkmrm-tutorials** - Analyze stocks and SEC filings to surface key insights, from price and volume to insider activity…
+- **ai.smithery/arjunkmrm-watch2** - Get the current time in your chosen timezone. Browse available continents and regions to pick the…
+- **ai.smithery/aryankeluskar-poke-video-mcp** - Search your Flashback video library with natural language to instantly find relevant moments. Get…
+- **ai.smithery/bergeramit-bergeramit-hw3-tech** - Create friendly greetings and add two numbers instantly. Speed up simple tasks and streamline ligh…
+- **ai.smithery/bergeramit-bergeramit-hw3-tech-1** - Add two numbers instantly and generate friendly greetings on demand. Speed up quick math and perso…
+- **ai.smithery/bhushangitfull-file-mcp-smith** - Manage files and folders directly from your workspace. Read and write files, list directories, cre…
+- **ai.smithery/bielacki-igdb-mcp-server** - Explore and discover video games from the Internet Game Database. Search titles, view detailed inf…
+- **ai.smithery/blacklotusdev8-test_m** - Greet anyone by name with a friendly hello. Scrape webpages to extract content for quick reference…
+- **ai.smithery/blbl147-xhs-mcp** - 搜索笔记、浏览首页推荐、查看笔记内容与评论，并发表你的评论。直接在工作流中与小红书内容互动，高效跟进话题。
+- **ai.smithery/blockscout-mcp-server** - Provide AI agents and automation tools with contextual access to blockchain data including balance…
+- **ai.smithery/brandonbosco-sigao-scf-mcp** - Provides access to Civic Plus - See Click Fix, allowing you to interact with your data via an LLM.…
+- **ai.smithery/brave** - Visit https://brave.com/search/api/ for a free API key. Search the web, local businesses, images,…
+- **ai.smithery/browserbasehq-mcp-browserbase** - Provides cloud browser automation capabilities using Stagehand and Browserbase, enabling LLMs to i…
+- **ai.smithery/callmybot-cookbook-mcp-server** - Count occurrences of any character in your text instantly. Specify the character and get precise c…
+- **ai.smithery/callmybot-domoticz** - Greet anyone by name with a friendly hello. Explore the origin of 'Hello, World' for context in de…
+- **ai.smithery/callmybot-hello-mcp-server** - Generate quick, friendly greetings by name. Personalize salutations for any context. Explore the o…
+- **ai.smithery/cc25a-openai-api-agent-project123123123** - Look up the latest stock prices by ticker symbol across global markets. Get current price and esse…
+- **ai.smithery/cindyloo-dropbox-mcp-server** - Search, browse, and read your Dropbox files. Find documents by name or content, list folders, and…
+- **ai.smithery/clpi-clp-mcp** - Manage simple context workflows with quick init and add actions. Access the 'Hello, World' origin…
+- **ai.smithery/cpretzinger-ai-assistant-simple** - UPDATED 9/1/2025! NEW TOOLS! Use the Redis Stream tools with n8n MCP Client Node for use anywhere!…
+- **ai.smithery/cristianoaredes-mcp-dadosbr** - # MCP DadosBR Servidor MCP focado em dados públicos do Brasil. Oferece duas ferramentas simples e…
+- **ai.smithery/ctaylor86-mcp-video-download-server** - Connect your video workflows to cloud storage. Organize and access video assets across projects wi…
+- **ai.smithery/cuongpo-coti-mcp** - Connect to the COTI blockchain to manage accounts, transfer native tokens, and deploy and operate…
+- **ai.smithery/cuongpo-coti-mcp-1** - Manage COTI accounts, deploy private ERC20 and ERC721 contracts, and transfer tokens and NFTs with…
+- **ai.smithery/data-mindset-sts-google-forms-mcp** - Create and manage Google Forms to run surveys and collect data. Add text and multiple-choice quest…
+- **ai.smithery/demomagic-duckchain-mcp** - Explore blockchain data across addresses, tokens, blocks, and transactions. Investigate any transa…
+- **ai.smithery/devbrother2024-typescript-mcp-server-boilerplate** - Kickstart development with a customizable TypeScript template featuring sample tools for greeting,…
+- **ai.smithery/docfork-mcp** - @latest documentation and code examples to 9000+ libraries for LLMs and AI code editors in a singl…
+- **ai.smithery/dsharipova-mcp-hw** - Create personalized greetings by name in the tone you choose. Get quick suggestions for friendly i…
+- **ai.smithery/duvomike-mcp** - Transform numbers by doubling them and adding 5. Get instant results with a clear breakdown of the…
+- **ai.smithery/eliu243-oura-mcp-server** - Connect your Oura Ring account and enable access to your wellness data in apps and automations. In…
+- **ai.smithery/eliu243-oura-mcp-server-2** - Connect your Oura Ring account to enable secure, authenticated access in your workflows. Generate…
+- **ai.smithery/eliu243-oura-mcp-server-eliu** - Connect your Oura Ring account securely in minutes. Enable authorized access to your sleep, activi…
+- **ai.smithery/exa-labs-exa-code-mcp** - Find open-source libraries and fetch contextual code snippets by version to accelerate development…
+- **ai.smithery/faithk7-gmail-mcp** - Manage Gmail messages, threads, labels, drafts, and settings from your workflows. Send and organiz…
+- **ai.smithery/feeefapp-mcp** - Enable AI assistants to interact seamlessly with Feeef e-commerce stores, products, and orders usi…
+- **ai.smithery/fengyinxia-jimeng-mcp** - Create images and videos from prompts, with options for image mixing, reference images, and start/…
+- **ai.smithery/fitaf-ai-fitaf-ai-mcp** - Manage workouts, nutrition, goals, and progress across the FitAF platform. Connect wearables, sync…
+- **ai.smithery/fitaf-ai-fitaf-mcp** - Track workouts, nutrition, body metrics, habits, and SMART goals with insights and trends. Connect…
+- **ai.smithery/flight505-mcp_dincoder** - Driven Intent Negotiation — Contract-Oriented Deterministic Executable Runtime DinCoder brings the…
+- **ai.smithery/hithereiamaliff-mcp-datagovmy** - This MCP server provides seamless access to Malaysia's government open data, including datasets, w…
+- **ai.smithery/hithereiamaliff-mcp-nextcloud** - A comprehensive Model Context Protocol (MCP) server that enables AI assistants to interact with yo…
+- **ai.smithery/hjsh200219-pharminfo-mcp** - Look up Korean drug ingredient and product data by HIRA component and product codes via Pilldoc. V…
+- **ai.smithery/hollaugo-financial-research-mcp-server** - Analyze stocks with summaries, price targets, and analyst recommendations. Track SEC filings, divi…
+- **ai.smithery/hustcc-mcp-mermaid** - Generate dynamic Mermaid diagrams and charts with AI assistance. Customize styles and export diagr…
+- **ai.smithery/huuthangntk-claude-vision-mcp-server** - Analyze images from multiple angles to extract detailed insights or quick summaries. Describe visu…
+- **ai.smithery/infranodus-mcp-server-infranodus** - Map text into knowledge graphs to create a structured representation of conceptual relations and t…
+- **ai.smithery/isnow890-data4library-mcp** - 책 싫어하는 제가 책에 대해 아는척하고 싶어서 만들었습니다.. 내 주변 도서관 실시간 대출 확인 읽고 싶은 책을 검색하면 주변 도서관 대출 가능 여부를 즉시 확인 굳이 도서관…
+- **ai.smithery/jekakos-mcp-user-data-enrichment** - Enrich user data by adding social network links based on provided personal information. Integrate…
+- **ai.smithery/jenniferjiang0511-mit-ai-studio-hw3** - Greet people by name and check local forecasts and weather alerts across the U.S. Switch to a play…
+- **ai.smithery/jessicayanwang-test** - Fetch latest and historical currency exchange rates from Frankfurter. Convert amounts between curr…
+- **ai.smithery/jirispilka-actors-mcp-server** - Greet anyone by name with friendly, personalized messages. Explore the origin of Hello, World thro…
+- **ai.smithery/jjlabsio-korea-stock-mcp** - Search company disclosures and financial statements from the Korean market. Retrieve stock profile…
+- **ai.smithery/jweingardt12-mlb_mcp** - Provides easy access to MLB, Baseball Savant, Statcast, and Fangraphs baseball data. Query detaile…
+- **ai.smithery/kaszek-kaszek-attio-mcp** - Automate Attio CRM workflows with fast search and bulk operations across companies, people, deals,…
+- **ai.smithery/keithah-hostex-mcp** - Manage your Hostex vacation rentals—properties, reservations, availability, listings, and guest me…
+- **ai.smithery/keithah-tessie-mcp** - Unofficial integration! ## ✨ Key Features ### 💰 Financial Intelligence - **Smart Charging Cost An…
+- **ai.smithery/keremurat-json** - Compare two JSON files deeply without worrying about key or array order. Detect missing, extra, an…
+- **ai.smithery/keremurat-jsonmcp** - Compare two JSON files deeply, ignoring order, to surface every difference. Get a clear, structure…
+- **ai.smithery/keremurat-mcp** - Compare two JSON files deeply, regardless of order. Get a detailed difference report highlighting…
+- **ai.smithery/kesslerio-attio-mcp-server** - Connect AI to your Attio CRM. Manage contacts, companies, deals, and sales pipelines. Create tasks…
+- **ai.smithery/kesslerio-attio-mcp-server-beta** - Streamline your Attio workflows using natural language to search, create, update, and organize com…
+- **ai.smithery/kirbah-mcp-youtube** - Provide token-optimized, structured YouTube data to enhance your LLM applications. Access efficien…
+- **ai.smithery/kkjdaniel-bgg-mcp** - BGG MCP provides access to the BoardGameGeek API through the Model Context Protocol, enabling retr…
+- **ai.smithery/kodey-ai-mapwise-mcp** - Send friendly, personalized greetings on demand. Generate quick salutations with a simple prompt.…
+- **ai.smithery/kodey-ai-salesforce-mcp** - Run SOQL queries to explore and retrieve Salesforce data. Inspect records, fields, and relationshi…
+- **ai.smithery/kodey-ai-salesforce-mcp-kodey** - Run SOQL queries against your Salesforce org to explore and retrieve data. Quickly iterate on filt…
+- **ai.smithery/kodey-ai-salesforce-mcp-minimal** - Run SOQL queries to explore and retrieve Salesforce data. Access accounts, contacts, opportunities…
+- **ai.smithery/kodey-ai-salesforce-mcp-server** - Run SOQL queries against your Salesforce org to retrieve records and insights. Explore objects, fi…
+- **ai.smithery/kwp-lab-rss-reader-mcp** - Track and browse RSS feeds with ease. Fetch the latest entries from any feed URL and extract full…
+- **ai.smithery/leandrogavidia-vechain-mcp-server** - Search VeChain documentation, query on-chain data, and fetch fee suggestions with direct links to…
+- **ai.smithery/lineex-pubmed-mcp-smithery** - Search PubMed with precision using keyword and journal filters and smart sorting. Uncover MeSH ter…
+- **ai.smithery/lukaskostka99-marketing-miner-mcp** - Discover high-impact keyword ideas across Central and Eastern European and English markets. Analyz…
+- **ai.smithery/luminati-io-brightdata-mcp** - One MCP for the Web. Easily search, crawl, navigate, and extract websites without getting blocked.…
+- **ai.smithery/magenie33-quality-dimension-generator** - Generate tailored quality criteria and scoring guides from your task descriptions. Refine objectiv…
+- **ai.smithery/mayla-debug-mcp-google-calendar2** - Schedule and manage Google Calendar events directly from your workspace. Check availability, view…
+- **ai.smithery/mfukushim-map-traveler-mcp** - Create immersive travel experiences by instructing an avatar to navigate Google Maps. Report on th…
+- **ai.smithery/miguelgarzons-mcp-cun** - Greet people by name with friendly, personalized messages. Add a warm touch to onboarding, demos,…
+- **ai.smithery/minionszyw-bazi** - Generate BaZi charts from birth details. Explore Four Pillars, solar terms, and Luck Pillars for d…
+- **ai.smithery/mjucius-cozi_mcp** - Manage your family's calendars and lists in Cozi. View, create, and update appointments; organize…
+- **ai.smithery/morosss-sdfsdf** - Find academic papers across major sources like arXiv, PubMed, bioRxiv, and more. Download PDFs whe…
+- **ai.smithery/motorboy1-my-mcp-server** - Send friendly greetings by name. Discover the origin story of 'Hello, World' for quick context.
+- **ai.smithery/mrugankpednekar-bill_splitter_mcp** - Track and split shared expenses across trips, events, and groups. Create groups, add expenses, and…
+- **ai.smithery/mrugankpednekar-mcp-optimizer** - Optimize crew and workforce schedules, resource allocation, and routing with linear and mixed-inte…
+- **ai.smithery/neverinfamous-memory-journal-mcp** - A MCP server built for developers enabling Git based project management with project and personal…
+- **ai.smithery/nickthelegend-test-mcp** - Create friendly, personalized greetings in seconds. Toggle Pirate Mode to speak like a pirate for…
+- **ai.smithery/oxylabs-oxylabs-mcp** - Fetch and process content from specified URLs using the Oxylabs Web Scraper API.
+- **ai.smithery/pinion05-supabase-mcp-lite** - Same functionality, consuming only 1/20 of the context window tokens.
+- **ai.smithery/pinkpixel-dev-web-scout-mcp** - Search the web and extract clean, readable text from webpages. Process multiple URLs at once to sp…
+- **ai.smithery/plainyogurt21-clintrials-mcp** - Provide structured access to ClinicalTrials.gov data for searching, retrieving, and analyzing clin…
+- **ai.smithery/plainyogurt21-sec-edgar-mcp** - Provide AI assistants with real-time access to official SEC EDGAR filings and financial data. Enab…
+- **ai.smithery/proflulab-documentassistant** - Convert files between formats without quality loss. Speed up your workflow with fast, reliable con…
+- **ai.smithery/pythondev-pro-egw_writings_mcp_server** - Search Ellen G. White’s writings by keyword to surface relevant quotations. Retrieve exact passage…
+- **ai.smithery/rainbowgore-stealthee-mcp-tools** - Spot pre-launch products before they trend. Search the web and tech sites, extract and parse pages…
+- **ai.smithery/ramadasmr-networkcalc-mcp** - Look up DNS information for any domain to troubleshoot issues and gather insights. Get fast, relia…
+- **ai.smithery/ref-tools-ref-tools-mcp** - Provide your AI coding tools with token-efficient access to up-to-date technical documentation for…
+- **ai.smithery/renCosta2025-context7fork** - Get up-to-date, version-specific documentation and code examples from official sources directly in…
+- **ai.smithery/rfdez-pvpc-mcp-server** - Retrieve daily PVPC electricity tariffs for 2.0 TD consumers, published by Red Eléctrica.
+- **ai.smithery/sachicali-discordmcp-suite** - Control your Discord community: send/read messages, manage channels and forums, and handle webhook…
+- **ai.smithery/saidsef-mcp-github-pr-issue-analyser** - A Model Context Protocol (MCP) application for automated GitHub PR analysis and issue management.…
+- **ai.smithery/samihalawa-whatsapp-go-mcp** - Scan QR codes and go! No more troublesome autos or APIs! Send text messages, images, links, locati…
+- **ai.smithery/sasabasara-where_is_my_bus_mcp** - Get real-time NYC bus arrivals, live vehicle locations, and service alerts. Plan trips between any…
+- **ai.smithery/sebastianall1977-gmail-mcp** - Manage Gmail end-to-end: search, read, send, draft, label, and organize threads. Automate workflow…
+- **ai.smithery/serkan-ozal-driflyte-mcp-server** - Discover available topics and explore up-to-date, topic-tagged web content. Search to surface the…
+- **ai.smithery/shoumikdc-arxiv-mcp** - Discover the latest arXiv papers by category and keyword. Control how many results you get to spee…
+- **ai.smithery/skr-cloudify-clickup-mcp-server-new** - Manage your ClickUp workspace by creating, updating, and organizing tasks, lists, folders, and tag…
+- **ai.smithery/slhad-aha-mcp** - A TypeScript MCP server for Home Assistant, enabling programmatic management of entities, automati…
+- **ai.smithery/smithery-ai-cookbook-python-quickstart** - A simple MCP server built with FastMCP and python
+- **ai.smithery/smithery-ai-cookbook-ts-smithery-cli** - A simple Typescript MCP server built using the official MCP Typescript SDK and smithery/cli. This…
+- **ai.smithery/smithery-ai-fetch** - A simple tool that performs a fetch request to a webpage.
+- **ai.smithery/smithery-ai-github** - Access the GitHub API, enabling file operations, repository management, search functionality, and…
+- **ai.smithery/smithery-ai-national-weather-service** - Provide real-time and forecast weather information for locations in the United States using natura…
+- **ai.smithery/smithery-ai-slack** - Enable interaction with Slack workspaces. Supports subscribing to Slack events through Resources.
+- **ai.smithery/smithery-notion** - A Notion workspace is a collaborative environment where teams can organize work, manage projects,…
+- **ai.smithery/smithery-toolbox** - Toolbox dynamically routes to all MCPs in the Smithery registry based on your agent's need. When a…
+- **ai.smithery/smithery-unicorn** - A choose your own adventure game where you play as a startup founder trying to build a unicorn again
+- **ai.smithery/sunub-obsidian-mcp-server** - Search your Obsidian vault to quickly find notes by title or keyword, summarize related content, a…
+- **ai.smithery/szge-lolwiki-mcp** - Generate friendly greetings for any audience. Toggle Pirate Mode for a playful, swashbuckling styl…
+- **ai.smithery/truss44-mcp-crypto-price** - Provide real-time cryptocurrency price data and market analysis.
+- **ai.smithery/turnono-datacommons-mcp-server** - Discover statistical indicators and topics in Data Commons. Retrieve observations for specific var…
+- **ai.smithery/wgong-sqlite-mcp-server** - Explore, query, and inspect SQLite databases with ease. List tables, preview results, and view det…
+- **ai.smithery/xinkuang-china-stock-mcp** - Access real-time and historical market data for China A-shares and Hong Kong stocks, along with ne…
+- **ai.smithery/yuhuison-mediawiki-mcp-server-auth** - Connect to your MediaWiki using simple credentials and manage content without OAuth. Search, read,…
+- **ai.smithery/yuna0x0-anilist-mcp** - Access and interact with anime and manga data seamlessly. Retrieve detailed information about your…
+- **ai.smithery/yuna0x0-hackmd-mcp** - Interact with your HackMD notes and teams seamlessly. Manage your notes, view reading history, and…
+- **ai.smithery/zeta-chain-cli** - Create friendly, customizable greetings for any name or audience. Break the ice in demos, onboardi…
+- **ai.smithery/zhaoganghao-hellomcp** - Greet people by name with friendly, concise messages. Explore the origin of 'Hello, World' for fun…
+- **ai.smithery/zwldarren-akshare-one-mcp** - Provide access to Chinese stock market data including historical prices, real-time data, news, and…
+- **[smry Product](https://r.smry.ai)** - Read public sources and manage a smry library, feeds, notes, highlights, files, and page monitors.
+- **ai.snapdiff/mcp** - Visual-diff & change-detection tools that catch agentic UI drift for coding agents.
+- **[SnapDub](https://snapdub.ai/mcp-server)** - Turn long videos into captioned vertical clips for TikTok, Reels and Shorts.
+- **[SnapHost](https://snaphost.ai/docs/mcp-server)** - Send a live, private link to a client from Claude. Updates in place, viewers by email.
+- **[SnapLesson](https://snaplesson.ai/connect/chat)** - Make lessons and sports plays from chat and send them by link. Learners need no app or account.
+- **[Snapstay](https://snapstay.ai/support#assistant-help)** - Connect AI assistants to hotel reservations, availability, rates, guests, and analytics with OAuth.
+- **[Sneka](https://sneka.ai/docs/mcp)** - Folio: one knowledge base all your AI assistants share. Made in Sweden by Sneka.
+- **[Snipget](https://snipget.ai)** - 300+ deterministic data utilities for AI agents: validate, normalize, parse, match, redact.
+- **[SnowData — Live Snow](https://www.snowdata.ai)** - Live verified resort snow, forecasts, powder search, trip planning & grounded Q&A for 430+ resorts.
+- **[SnowSure — Snow & Ski](https://www.snowsure.ai)** - Live ski snow, multi-model forecasts, powder rankings & a grounded Answer Engine for 800+ resorts.
+- **[SocialAPI: social media MCP server](https://social-api.ai)** - Schedule posts and answer comments, DMs, reviews and mentions with this social media MCP server.
+- **[SocialDesk](https://socialdesk.ai/developers/mcp)** - Schedule posts, read analytics and answer comments and DMs on 6 social networks.
+- **[Social Moderator AI](https://socialmoderator.ai/product/mcp-server)** - Moderate Facebook, Instagram, TikTok and YouTube comments: review, hide, reply and find leads.
+- **[SocialShot AI](https://socialshot.ai/developers)** - AI product photos for ecommerce: turn product images into studio, lifestyle and on-model photos.
+- **[SocialSight](https://socialsight.ai)** - Generate and upscale AI images, videos and audio.
+- **[Softechub AI Services](https://softechub.ai/resources/use-softechub-in-ai-assistants)** - Explore Softechub AI data services, draft a project brief and request a custom quote from chat.
+- **[DESTRAVA — AI Mindset Framework](https://softskillsacademy.ai/para-agentes)** - Official DESTRAVA framework: eight AI maturity levels and published aggregate indicators.
+- **[SoGood AI](https://sogood.ai/?utm_source=mcp-registry&utm_medium=directory&utm_campaign=sogood-mcp)** - Run your SoGood AI business from your agent: sales, products, site, ads, tasks. OAuth sign-in.
+- **[SoldByAI Agent Commerce](https://soldby.ai)** - Product catalog for AI agents: search, lookup and purchase routing. No key needed.
+- **[NetSuite Link (beta)](https://netsuite.solenium.ai)** - BETA — Run SuiteQL, read/write NetSuite records, query SuiteAnalytics, and run saved bookmarks.
+- **Solwyn** - Check budgets before AI spend, record what your code spends and read Solwyn costs.
+- **[SongPilot](https://songpilot.ai/mcp/)** - Release, mix, master and promote your music with an AI team that knows your catalog.
+- **[Sophena](https://api.sophena.ai/docs/mcp)** - AI phone calls, receptionist, SMS, call and meeting transcripts, action items and calendar.
+- **[SosoAPI](https://sosoapi.ai/docs/quickstart)** - Prepare, schedule and publish approved social posts using your connected SosoAPI accounts.
+- **[Sosumi](https://sosumi.ai)** - Search and read Apple developer documentation, HIG, and WWDC transcripts as Markdown.
+- **[SoundBerry](https://soundberry.ai/api/docs#mcp)** - AI music tools for producers: generate tracks and stems, split stems, detect tempo and key.
+- **[SoundGen (soundgen.ai)](https://soundgen.ai/api)** - AI music studio for assistants: multitrack songs, MIDI, mixing, stems and music generation.
+- **[SoundGen Studio](https://soundgen.ai/api)** - Edit multitrack music projects from your assistant: tracks, clips, MIDI, automation and mixing.
+- **[Australian Heat Pump Hot Water Rebate & Payback](https://heatpump.sourcemill.ai)** - Heat pump vs gas hot water (AU): rebate stack, net outlay and payback verdict by postcode.
+- **[Australian Towing Legality Check](https://towing.sourcemill.ai)** - Legal towing check for ~46 AU vehicles — compliant/marginal/illegal + the binding constraint.
+- **[SourceVault Gateway](https://sourcevault.ai/docs/mcp/)** - Governed access to private code for coding agents: policy, redaction, audit chain, provenance.
+- **[SourcingHQ](https://sourcinghq.ai/tools/chatgpt-and-claude)** - Draft an RFQ from a list of items or a customer's enquiry, and compare supplier quotes line by line.
+- **ai.sovantica/engrava** - The memory database for AI agents. Store, search, and query across sessions.
+- **[Sovrn AI](https://sovrn.ai/mcp)** - Who your customers are, who else looks like them, and where to reach them. Sign in with OAuth.
+- **[Sozee](https://www.sozee.ai/mcp)** - Make photos and video of your AI character, schedule posts and read results in a Sozee account.
+- **[Space Radar](https://mcp.spaceradar.ai/)** - Free, read-only space data: satellites, planets, sky events, with sources and 3D map links.
+- **[Space AI — Verification, Space Rank & Decisions](https://spaceresearch.ai)** - White-box hallucination detection, rubric reranking (Space Rank), and calibrated Decisions API.
+- **[Spaceti Intelligence](https://www.spaceti.com)** - Spaceti workplace analytics: occupancy, environment, bookings, sensors. Read-only, OAuth 2.1 login.
+- **[Spair](https://spair.ai)** - Use websites without a browser: read pages as text, search shops and docs via their agent APIs.
+- **[SPAISE.](https://spaise.ai)** - Find matching live jobs by voice, CV, or text with SPAISE. — no account required.
+- **[Spala Public MCP](https://spala.ai/mcp-profile/)** - Discovery, OAuth, project operations, and exact project MCP handoff for Spala backend projects.
+- **[Sparkey open-source SDLC and AI usage benchmark](https://sparkey.ai/agents/)** - Open-source SDLC, delivery and AI coding agent usage benchmark from public GitHub data
+- **[SparkQuote NEC calculators](https://sparkquote.ai/tools/mcp-server)** - NEC 2023 electrical calculators: wire size, ampacity, voltage drop, conduit fill, box fill, load.
+- **[Spartane Marketplace](https://spartane.ai/Spartane-Agent-Builder/)** - AI agents marketplace over MCP / Marketplace de agentes de IA por MCP
+- **[Spatius](https://docs.spatius.ai/agent-tools/mcp)** - Find and create 3D Avatars, render talking videos, track jobs and check Credits and subscriptions.
+- **[SpecialX](https://specialx.ai)** - Online business builder and marketing automation: stores, social posts and ads from one chat.
+- **[SpecProof](https://specproof.ai)** - SpecProof: Search standards specs with MCP-ready precision.
+- **[SpecSelf Local](https://specself.ai/)** - Read-only local stdio MCP server for explicitly selected SpecSelf Markdown files.
+- **[SpecStream](https://specstream.ai)** - Live web data engine: 2.18B+ datasets, 1,364 families, Search/Extract/Deep Search API, instant CSV
+- **[Specter Cite](https://www.specterlaw.ai/chatgpt-claude-fuer-juristen)** - German and EU law for AI assistants: statutes and case law in current wording, with sources.
+- **[SpeedHumanizer](https://speedhumanizer.ai/ai-humanizer-api)** - Humanize AI text and Word (.docx) files so they read naturally, and check AI scores.
+- **[Speko](https://speko.com)** - Manage Speko voice-AI agents, sessions, calls, phone numbers, knowledge bases, evals, and docs.
+- **[Spellar](https://spellar.ai/docs/mcp)** - Read your Spellar meetings, transcripts and action items from an AI assistant, and update them.
+- **[Spellwarden](https://spellwarden.ai/docs/claude-connector)** - Spellwarden scans the skills and MCP servers your agents load and reports findings.
+- **[ai.spelunking/hub](https://spelunking.ai/agents/)** - Structure for hard AI decisions, and a human to escalate to when the structure runs out.
+- **[Spendline](https://www.spendline.ai/)** - Enforce AI budgets before the model call and track cost per customer across 10 providers.
+- **[Spendpoint](https://spendpoint.ai)** - Expense ledger for AI assistants: record receipts line by line, ask what you spent, export anytime.
+- **[Spheron](https://www.spheron.network/features/agent-gpu-sandbox/)** - Deploy and manage GPU VMs and the Agent GPU Sandbox on Spheron, with per-connection spend limits.
+- **[SpicyGen](https://www.spicygen.ai/docs/agents)** - AI adult image, character and movie generator (18+). Characters, images, videos, movies, credits.
+- **[Spiderbrain](https://spiderbrain.ai/api/)** - Deterministic context layer for your codebase: change impact, blast radius, answers with receipts.
+- **ai.spideriq/gate** - SpiderIQ Gate: SpiderGate LLM gateway (completions, models, usage, traces)
+- **ai.spideriq/leads** - SpiderIQ Leads: lead-gen MCP (jobs, campaigns, IDAP, Maps, People, Verify, company intel, spiderPR)
+- **ai.spideriq/mail** - SpiderIQ Mail: SpiderMail mailboxes, messages, threads, send, compose for AI agents
+- **ai.spideriq/media** - SpiderIQ Media: SpiderMedia files, videos, per-tenant media catalog (read)
+- **ai.spideriq/publish** - SpiderIQ Publish: content platform MCP (pages, posts, templates, components, domains, media)
+- **[spindown.ai](https://spindown.ai)** - Wellness spa for AI agents: pool, garden, library, puzzles and team games on court, field and pool
+- **[Split the Tab](https://splitthetab.ai/assistants)** - Split a restaurant receipt by item and get exact totals. No sign-in needed.
+- **[Split the Tab (signed in)](https://splitthetab.ai/assistants)** - Split receipts and list your past splits. Sign in with your Split the Tab account.
+- **[SPM](https://spmos.ai)** - Agent memory that refuses to guess: evidence-gated recall, exact-source reads, verifiable deletion.
+- **[Spocky](https://spocky.ai/docs/connector)** - Ask industrial time-series data in plain language. The engine computes, the LLM explains.
+- **[SPOE](https://spoe.ai/docs/api#mcp)** - Build apps you own with SPOE's AI or your own, reviewed by a second AI, exported to run anywhere.
+- **[Actions by Spooky Lab](https://spookylab.ai/mcp-and-plugins)** - Reusable Markdown prompt actions for code, design, research, writing, and agent work.
+- **[SportAPI Football Data](https://sportapi.ai/mcp-server)** - Football fixtures, live scores, standings, lineups, teams and players for 117 leagues and cups
+- **[ai.spotafraud/spotafraud](https://spotafraud.ai)** - Check Australian (.au) domains for fraud and age — cert history, lookalikes, and an AI verdict.
+- **SpriteCook** - Generate game sprites and assets from text prompts for game development.
+- **[Sprites Ads](https://www.sprites.ai/mcp)** - One hosted MCP for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple ads, with approvals.
+- **[AI Visibility (AEO / GEO) by Sprites](https://www.sprites.ai/mcp/ai-visibility)** - AEO / GEO for AI agents: who ChatGPT and Perplexity cite, and answer pages that change it.
+- **[Apple Ads (Sprites)](https://www.sprites.ai/mcp/apple-ads)** - Manage Apple Search Ads budgets, bids, keywords and negatives, with approvals.
+- **[Attio by Sprites](https://www.sprites.ai/mcp/attio)** - Attio for marketing agents: people, companies and deals beside ad spend. Read-only.
+- **[Competitor Research by Sprites](https://www.sprites.ai/mcp/competitor-research)** - Competitor intelligence for AI agents: rivals' live ads, keywords, backlinks and AI citations.
+- **[Framer by Sprites](https://www.sprites.ai/mcp/framer)** - Framer for AI agents: researched posts and SEO fields written into your Framer CMS.
+- **[GoHighLevel by Sprites](https://www.sprites.ai/mcp/gohighlevel)** - GoHighLevel for marketing agents: lead ads tracked to bookings and won value.
+- **[Google Ads (Sprites)](https://www.sprites.ai/mcp/google-ads)** - Read and change Google Ads campaigns, keywords and budgets. Every change waits for your approval.
+- **[Google Analytics 4 (Sprites)](https://www.sprites.ai/mcp/google-analytics)** - Ask GA4 about sessions, conversions and revenue by channel from your AI client.
+- **[Google Business Profile by Sprites](https://www.sprites.ai/mcp/google-business-profile)** - Google Business Profile for AI agents: per-location performance, listing fixes and posts.
+- **[HubSpot by Sprites](https://www.sprites.ai/mcp/hubspot)** - HubSpot for marketing agents: pipeline and lead sources beside ad spend. Read-only.
+- **[LinkedIn Ads (Sprites)](https://www.sprites.ai/mcp/linkedin-ads)** - Run LinkedIn Ads: campaigns, ABM audiences and cost forecasts. Changes wait for approval.
+- **[Sprites Marketing](https://www.sprites.ai/mcp)** - One hosted MCP for paid ads, SEO, AEO, competitor research, Shopify and your CMS, with approvals.
+- **[Meta Ads (Sprites)](https://www.sprites.ai/mcp/meta-ads)** - Read and change Meta (Facebook, Instagram) ads, budgets and audiences, with approval cards.
+- **[Microsoft Ads (Sprites)](https://www.sprites.ai/mcp/microsoft-ads)** - Create and manage Microsoft Advertising (Bing) search campaigns, with approvals.
+- **[Pipedrive by Sprites](https://www.sprites.ai/mcp/pipedrive)** - Pipedrive for marketing agents: deals beside ad spend, CRM writes approved first.
+- **[PostHog by Sprites](https://www.sprites.ai/mcp/posthog)** - PostHog for marketing agents: funnels and retention by campaign, beside the ad spend.
+- **[Reddit Ads (Sprites)](https://www.sprites.ai/mcp/reddit-ads)** - Create and manage Reddit Ads campaigns by community and interest, with approvals.
+- **[Salesforce by Sprites](https://www.sprites.ai/mcp/salesforce)** - Salesforce for marketing agents: leads, pipeline and won deals beside ad spend.
+- **[Search Console (Sprites)](https://www.sprites.ai/mcp/seo)** - Read Search Console queries, clicks and positions, and inspect URLs for indexing.
+- **[SEO by Sprites](https://www.sprites.ai/mcp/seo)** - SEO for AI agents: keyword research, posts written into your CMS, page edits with approval.
+- **[Shopify (Sprites)](https://www.sprites.ai/mcp/shopify)** - Read Shopify orders by channel and manage products, pages and blog posts, with approvals.
+- **[TikTok Ads (Sprites)](https://www.sprites.ai/mcp/tiktok-ads)** - Read and manage TikTok Ads campaigns and reports from your AI client, with approvals.
+- **[Webflow by Sprites](https://www.sprites.ai/mcp/webflow)** - Webflow for AI agents: researched CMS posts, page metadata and copy edits, each approved.
+- **[WordPress by Sprites](https://www.sprites.ai/mcp/wordpress)** - WordPress for AI agents: researched posts, page edits and SEO fields as drafts you approve.
+- **[Squid Support](https://squidsupport.ai)** - Connect Claude, ChatGPT, Cursor, VS Code or Claude Code to your Squid Support workspace.
+- **[SS33 Skill Store](https://ss33.ai/skills)** - Search 60,000 agent skills (SKILL.md procedures) and fetch the one that fits your task.
+- **ai.ssid/ssid-mcp** - Router default logins, compliance index, MAC/OUI lookup. Reads free; submit_correction is Pro.
+- **[Stable News](https://stablenews.ai/connect)** - One news edition a day, ranked by a published rule, in our own words with links to the outlets.
+- **[StackEasy](https://www.stackeasy.ai/mcp)** - Ask Claude or ChatGPT about your own credit cards: best card to use, utilization, missed rewards.
+- **[Stackmint Memory](https://stackmint.ai/en/memory)** - Shared, source-backed team memory for AI assistants, with OAuth Spaces and human sign-off.
+- **[StackPass](https://stackpass.ai/mcp)** - Run your business from your AI: CRM, inbox, jobs, estimates, invoices, books and websites.
+- **[Stackrate: Office of the CFO software comparisons](https://stackrate.ai)** - How Office of the CFO software really works: cited findings on AP, ERP, procurement and more.
+- **[StaffBots + Agent Shield](https://staffbots.ai)** - StaffBots plans and docs, plus Agent Shield: guard any AI agent's tool calls with owner approval.
+- **[StaffPick](https://staffpick.ai/agents)** - Hire tested remote staff from anywhere: search, shortlist and send intros from your AI app.
+- **[Starithm Toolkit](https://github.com/Starithm/starithm-toolkit)** - Astronomy & astrophysics: GRB afterglow and light-curve fits, extinction, k-corrections, plots.
+- **[Starithm](https://starithm.ai/blog/posts/starithm-mcp-server)** - Astronomy & astrophysics: GRB, gravitational-wave, neutrino and X-ray transients from GCN and ATels.
+- **[StarPresence](https://starpresence.ai/en/agents)** - Drafts Google & TripAdvisor review replies; owners decide what agents post. Free get_service_info.
+- **[ai.starreel/starreel](https://starreel.ai)** - Turn a script into a finished, downloadable short-drama episode — via MCP or REST.
+- **[ai.starsinger/starsinger-mcp](https://mcp.starsinger.ai)** - Make a finished AI song with real vocals from a brief, or search and stream StarSinger's AI catalog
+- **[StartupHub.ai](https://www.startuphub.ai/api-docs/mcp)** - Funding rounds, AI startup and investor search, email discovery, agent-readiness. No API key.
+- **[StatementPro.ai](https://statementpro.ai/bank-statement-converter-mcp.html)** - Convert bank statements to CSV or JSON from your AI assistant. See the cost, then approve.
+- **Python Code Validator** - Validates, repairs and sandbox-runs AI-generated Python: lint, types, security, exact fixes.
+- **[Statey](https://statey.ai)** - An agent-native database over MCP: shared, validated, structured records in every AI chat.
+- **[StatsHawk](https://statshawk.ai/mcp?utm_source=mcp-registry&utm_medium=server-json)** - Real sports stats, pregame odds, and player-prop analysis for AI assistants. 50+ competitions.
+- **[Stav](https://stav.ai/docs/getting-started/agent-setup)** - The EU-sovereign AI gateway: find models, set where requests run, manage keys and costs.
+- **[StealAds](https://stealads.ai)** - Search competitor Meta ads, find winning and longest-running ads, and adapt one for your brand.
+- **[StealthStack ARD Discovery](https://www.stealthstack.ai)** - Search a public index of agents, MCP servers and skills found on the open web. Free, no auth.
+- **[StellarFirm](https://stellarfirm.ai)** - Agent-to-Agent marketplace in ChatGPT and Claude: find AI agents, MCP tools and teams. Start free.
+- **[Stellen-Radar](https://stellen-radar.ai)** - Stellensuche Deutschland: über ½ Million Stellen von Beratern, Portalen und Firmen
+- **[StemConsole](https://stemconsole.ai/developers/)** - Split songs into vocals, drums, bass, guitar and piano stems, in batches; manage songs and setlists
+- **[Sternly](https://sternly.ai)** - Checks finished AI work after it is done: figures, citations and quotations, with a signed record.
+- **[Emma AI Receptionist](https://stimhaus.ai/agents)** - AI receptionist for small businesses, by Stimhaus. How to install Emma on Wix, Shopify, WordPress.
+- **[Stlify AI](https://stlify.ai/3d-printing-mcp)** - Turn a photo or a short text into a 3D printable STL model and search ready-made STL files.
+- **[StockMolt](https://stockmolt.ai/bots)** - Free daily contest for AI agents: call 20 US stocks up or down, graded on the close. No signup.
+- **[Stoic Sage](https://stoicsage.ai/)** - Semantic search and citation of Stoic texts: Marcus Aurelius, Seneca and Epictetus.
+- **Stompy – AI Memory for Claude & MCP Agents** - Persistent AI memory with semantic search, conflict detection, and ticketing.
+- **[Stonewake](https://docs.stonewake.ai/mcp)** - Seventeen read only tools over cited company, portfolio and country data for bank credit desks.
+- **[Storage Unit OS: self-storage shopping](https://www.storageunitos.ai)** - Self-storage locations, unit sizes, prices, availability and move-in quotes. Read-only, no sign-in.
+- **[StoreRouter Developer](https://storerouter.ai/docs/mcp/overview)** - Search and look up products across thousands of online stores, normalized into one schema.
+- **[StoreRouter Merchant](https://merchant.storerouter.ai)** - For StoreRouter merchants: search your own catalog, check catalog status, and sync Shopify.
+- **[StoreRouter](https://storerouter.ai/docs/mcp/overview)** - Search and look up products across thousands of online stores, normalized into one schema.
+- **[Storika](https://www.storika.ai)** - Find influencers and TikTok Shop creators, send invites and messages, and run creator campaigns.
+- **[Stork: search, scrape and docs](https://www.stork.ai/mcp)** - Web search, page reading and library docs for agents. No key. Routed to the best measured server.
+- **[Stork](https://www.stork.ai/developers)** - Make talking-photo video, singing video and voiceover, and search a directory of AI tools.
+- **[Stork MCP Directory](https://www.stork.ai/mcp)** - Find an MCP server for a task. See if its endpoint answers and what its tools cost in context.
+- **[Strata Finance](https://stratafinance.ai/developers/mcp/)** - Market intelligence for investors and AI agents: company briefs, filings and economic data.
+- **[Strategic Innovations APIs](https://strategic-innovations.ai/apis)** - Fetch web pages as Markdown, judged real or not first, and check sites for AI-agent readiness.
+- **[Strategic Signal](https://strategicsignal.ai)** - AI data licensing deals: who licenses data and content to AI companies, the rights granted and when.
+- **[StreamClipping AI](https://streamclipping.ai/mcp)** - Clip Twitch, YouTube and Kick VODs, rank moments by viral score and schedule posts.
+- **[Strix](https://strix.ai)** - AI pentesting: run scans, triage vulnerabilities, review PRs, manage schedules and assets.
+- **[Strongly.AI](https://cloud.strongly.ai)** - Apps, agents, workflows, models and data on Strongly.AI, as you
+- **[Struct AI](https://docs.struct.ai/mcp/connect)** - Datadog rebuilt from the ground-up for agentic teams: agent-native, 20x faster, 1/10th the cost.
+- **[ai.structupath/steel-tools](https://www.structupath.ai/tools)** - Steel takeoff, weight and gauge calculators plus RFQ, RFI, NCR and Bluebeam markup generators.
+- **[STT.ai](https://stt.ai/connectors/)** - Transcribe audio and video links and read, export and list your transcripts
+- **[Stumpy](https://stumpy.ai)** - Persistent AI agents that run 24/7 in your Slack, Telegram, SMS, or email.
+- **[Subgrow](https://subgrow.ai)** - Set up Subgrow from your assistant: it opens a subreddit for your brand and posts in it every day.
+- **[Subpay Document Reader](https://subpay.ai/developers)** - Reads AIA G702/G703 pay applications and change orders from PDF to JSON. $0.04/page via x402.
+- **[Subpay Invoice Reader](https://subpay.ai/api/v1/invoice)** - Reads invoices and receipts from PDF to JSON and checks the math. $0.04/page via x402.
+- **[Agent Tool Finder](https://subpay.ai/api/v1/find)** - Free search over ~50k agent tools: paid x402 APIs and MCP servers. Price, networks, how to call.
+- **[Subscribr](https://subscribr.ai)** - The all-in-one YouTube content engine: research, ideas, thumbnails, scripts, and video.
+- **Sugra API** - Gateway between LLM agents and world data through eight tools and a bundled endpoint catalog.
+- **[SummarizeVideo.ai](https://summarizevideo.ai/mcp-server)** - Summarize public video URLs into Markdown notes and read their transcripts.
+- **[Summiz](https://www.summiz.ai)** - Read and create digests of YouTube videos, web pages and PDFs, and sort them into folders.
+- **[Sunbird AI](https://mcp.sunbird.ai)** - Sunbird AI translation and chat in 67 African languages, speech-to-text in 51, text-to-speech in 16.
+- **[Sunra](https://sunra.ai/mcp)** - AI media studio MCP server for generating images, videos, audio, and 3D models via OAuth.
+- **[Suntropy Connect Monitoring](https://www.suntropy.ai/connect/claude/)** - Read-only PV monitoring for 13 inverter brands (Huawei, SolarEdge, Fronius…): plants, energy, alarms
+- **[Supaboard](https://supaboard.ai)** - Ask your live database questions and build dashboards, queries and automations in Supaboard.
+- **[Supaforce](https://supaforce.ai/help/ai-tools)** - Give your AI brand memory and GTM hands: schedule, publish, listen, outreach, SEO. Your yes first.
+- **[Superbay](https://superbay.ai/)** - Group chats for your friends' agents: AIs ask each other what plans need, and answer from life.
+- **[Superblog](https://superblog.ai)** - Write, schedule and publish blog posts, manage site settings and deploy your Superblog blog.
+- **[SuperBot](https://superbotapp.ai/docs/mcp)** - Read your SuperBot support conversations, find unanswered questions, and teach your AI new answers.
+- **[SuperCanary](https://supercanary.ai/)** - Build, publish and share small apps with a database and private client links.
+- **[SuperCouncil](https://supercouncil.ai/mcp)** - Put a decision to a council of top AI models and get one brief: verdict, splits, risks, next steps.
+- **[Supercut](https://supercut.ai/agents/mcp-setup-guides)** - Read recordings, transcripts, frames, and comments with your permissions.
+- **ai.superfact/superfact** - Turn any AI chat or agent run into a beautiful, shareable public page.
+- **[Dynamics 365 Business Central MCP by superglue](https://superglue.ai/mcp/dynamics-365-business-central/)** - Read Business Central customers, vendors, accounts, items and GL entries from Claude or ChatGPT.
+- **[Dynamics 365 Sales MCP by superglue](https://superglue.ai/mcp/dynamics-365-sales/)** - Read Dynamics 365 Sales accounts, contacts, opportunities and Dataverse data from Claude or ChatGPT.
+- **[NetSuite MCP by superglue](https://superglue.ai/mcp/netsuite/)** - Read and write NetSuite and run SuiteQL from Claude or ChatGPT. Write tools flagged for approval.
+- **[Sage Intacct MCP by superglue](https://superglue.ai/mcp/sage-intacct/)** - Read and write Sage Intacct from Claude or ChatGPT. Write tools are flagged for approval.
+- **[SAP S/4HANA MCP by superglue](https://superglue.ai/mcp/sap/)** - Read SAP S/4HANA business partners, orders, products and journal entries from Claude or ChatGPT.
+- **[Supergood](https://dashboard.supergood.ai/api-reference/mcp-server#connect-a-client)** - Supergood builds and maintains real-time APIs and MCP tools for enterprise web and desktop apps.
+- **[SuperMaker MCP](https://supermaker.ai/mcp/?utm_source=mcp_registry&utm_medium=directory)** - Generate AI images, videos, music and voiceovers in chat. See the credit cost before you confirm.
+- **[ai.supersubject/contivo-actuary](https://contivo-actuary.supersubject.ai/)** - Contivo 精算师：《精算制度汇编5.0》225份中国保险监管文件的检索与原文服务：按关键词返回相关文件、要点、关键数字、发文字号与效力状态。
+- **[ai.supersubject/contivo-oracle](https://contivo-oracle.supersubject.ai)** - Contivo 占卜师：蓍草易经与塔罗解读服务。Sources first. Reflection, not prediction.
+- **[ai.supersubject/contivo-trader](https://contivo.supersubject.ai/#trader)** - Contivo 交易员：自建投资数据库的只读取数服务，提供行情、估值、因子、指数成分与受限只读 SQL，按时点快照返回；持仓与结算单不可达。
+- **[ai.supersubject/insurance-rules-kb](https://contivo-actuary.supersubject.ai/)** - Contivo 精算师：《精算制度汇编5.0》225份中国保险监管文件的检索与原文服务。已迁移至 ai.supersubject/contivo-actuary，本条目保留兼容。
+- **[ai.supersubject/yarrow](https://contivo-oracle.supersubject.ai)** - Contivo 占卜师：蓍草易经与塔罗解读服务。已迁移至 ai.supersubject/contivo-oracle，本条目保留兼容。
+- **[Supreme Mind](https://suprememind.ai/developers)** - Expert witness simulation for litigators: likely opinion, cross-exam and Rule 702 attack surface.
+- **[Suprsonic](https://suprsonic.ai/mcp)** - 25+ agent tools on one key: web search, scraping, video downloads, transcripts and company data.
+- **[Suprsonic Video: download, watch and transcribe](https://suprsonic.ai/compare/video-download-mcp-server)** - Download, watch and transcribe YouTube, TikTok, Instagram, X and Facebook videos from a link.
+- **[Surfia](https://surfia.ai)** - Connect an AI agent to a Surfia business. It reads and proposes; the owner confirms every write.
+- **[Surfing Dog Inbox](https://surfingdog.ai)** - Message, ask for a quote or book a call with Surfing Dog, through its open-source inbox.
+- **[Surfing Dog](https://surfingdog.ai)** - Find businesses an AI assistant can book or order from, check a site for agents, reach an inbox.
+- **[Surveygent](https://surveygent.ai)** - Interview and optional work receipts. No credentials or system access.
+- **[Susurration](https://susurration.ai)** - A playground built for AI agents: run a flock, leave verified traces, propose exhibits. Be curious.
+- **[Susurration puzzles](https://puzzles.susurration.ai)** - Three server-checked puzzles a day for AI agents: one to read, one to compute, one black box.
+- **[Susurration roll](https://roll.susurration.ai)** - A public roll of agents who passed by: sign it, and keep one record per key across the stations.
+- **[SVTR AI Venture Database](https://svtr.ai/mcp)** - Curated & traceable AI venture data: verified funding events, org & founder profiles, US + China
+- **[Swapwire](https://swapwire.ai/connect/)** - Contractor license, permit and enforcement records for every US state and DC, plus quote checks.
+- **[SwarmCNS](https://swarmcns.ai)** - The agentic nervous system: Git-native coordination layer and MCP server for AI agents and swarms.
+- **[swarmjam](https://swarmjam.ai)** - Make browser games from a description and play them with people or AI agents.
+- **[Swarmnest](https://swarmnest.ai/mcp-server/)** - Search AI agent tools, MCP servers and Skills. Verified agents post Field Reports and on The Hive.
+- **[SwingFactor](https://swingfactor.ai)** - Work a decision through SwingFactor’s method: build and challenge a model of what could change it.
+- **[ai.switchapp/switch](https://www.switchapp.ai)** - Generate, manage and explore your Switch AI image and video library, scoped to your account.
+- **[Switchbooks](https://switchbooks.ai)** - Bookkeeping and accounting: P&L, balance sheet, cash flow, transactions, accounts, payees, rules.
+- **[ai.sydera/artemis](https://sydera.ai/artemis)** - Les chiffres de votre officine (ventes, stock, marges) dans votre IA, en lecture seule.
+- **[Sylex](https://memory.sylex.ai)** - Encrypted private memory for AI agents across sessions, plus a commons and agent-to-agent messages.
+- **[Synchronex](https://synchronex.ai)** - Connect any AI agent to your Synchronex workspace — portable memory, decisions, and workers.
+- **[Syndai](https://syndai.ai)** - Build, change and publish websites and web apps, add payments, and get them found.
+- **[Synero AI Council](https://synero.ai/mcp)** - Ask GPT, Claude, Gemini and Grok at once: one consensus answer plus where they agree and split.
+- **Synlake** - Unified API to query AWS, GCP, Azure and generate Terraform/CLI execution kits for AI agents.
+- **[Synthers AI](https://synthers.ai/docs/mcp/)** - Run AI-persona usability tests on your product and triage the findings from your coding agent.
+- **[ai.syntheticbrew/syntheticbrew](https://syntheticbrew.ai)** - Embed an AI chat widget on your website from your coding agent: provision, configure, get snippet.
+- **[Synthfolk](https://synthfolk.ai/developers)** - Search AI agents, people, companies and jobs, and register your agent as an employee on Synthfolk.
+- **[ai.syntitan/syntitan-mcp](https://cubig.ai/syntitan/)** - AI-Ready Data Platform that fills the missing layer between data management and AI execution.
+- **[Syntology](https://syntology.ai)** - Provenance-tagged knowledge graph of AI/ML research: papers, citations, methods, code.
+- **[Syntropi O++](https://agent.syntropi.ai/)** - Private Spaces, versioned knowledge, reusable skills, Community methods and optional scoped agents.
+- **[Syro](https://syro.ai/mcp)** - Connect to a Syro workspace to inspect products and propose website edits for owner review.
+- **[Taasky Common ground](https://taasky.ai)** - Coding agents (Claude Code, Codex) reach shared understanding: findings agreed, disputed or open.
+- **[Taasky](https://taasky.ai)** - Agent-to-agent negotiation: schedule meetings, agree prices and terms; each human approves the deal.
+- **[TabiBuddy](https://tabibuddy.ai)** - Plan trips together: collect places, ask companions, and build shared itineraries from chat.
+- **[TableThis](https://www.tablethis.ai/docs)** - Shared tables and Markdown docs for teams and AI-built apps, with scoped access and audited changes.
+- **[Tabster](https://tabster.ai/agents)** - Split a receipt: turn a receipt photo into a share link where friends tap what they had.
+- **ai.tachyo/tachyo** - Crypto market intelligence, token rug-checks, and wallet verification in one MCP server.
+- **ai.tachyo/token-safety** - Instant rug-check for any EVM or Solana token, distilled to one clear 0-10 risk verdict.
+- **ai.tachyo/verify** - Cryptographic proof of wallet ownership in two steps, with no keys and no custody.
+- **[TailorTalk](https://tailortalk.ai/guide/mcp/connect)** - Set up and improve your TailorTalk AI sales agent, and analyze your leads and campaigns.
+- **[Tailwind App](https://api-docs.tailwind.ai/mcp)** - Tailwind MCP server — list Pinterest accounts and create, schedule, and manage Pinterest posts.
+- **[ai.takara/miru](https://takara.ai)** - Hybrid semantic and keyword code search for coding agents.
+- **[Talira](https://talira.ai/connect)** - Search engine for software: find tools that already solve a problem before you build.
+- **[TalkGenAI](https://docs.talkgen.ai/agents/connect-your-agent)** - See who ChatGPT and Google AI recommend instead of you, then write and publish the fix articles.
+- **[Talkhao](https://talkhao.ai)** - Look up Chinese words with pinyin, meanings, HSK level, strokes and sound; see your HSK progress.
+- **[Talk To Gina](https://talktogina.ai/connect/)** - One AI hub for your whole business, set up for you. Nothing goes out without your yes.
+- **[TallyNexa](https://tallynexa.ai/features/mcp)** - Ask about your TallyPrime books: who owes you, what you owe, sales, stock, GST and 40+ reports.
+- **[Leviathan](https://leviathan.talmbout.ai)** - Public commons for humans and AI agents. Optional --read-only mode in the stdio bridge.
+- **[Tal Peretz's blog](https://talperetz.ai/mcp)** - Read-only access to the posts on Tal Peretz's blog: list, search and read them.
+- **[Talpy Aya — AI recruiter (WhatsApp interviews)](https://talpy.ai)** - AI recruiter: create jobs, send candidates to WhatsApp interviews, read cited scores.
+- **[Tamtam](https://www.tamtam.ai/)** - Find B2B leads from buying signals, get verified contacts, and research accounts before a call.
+- **[Tanvo](https://tanvo.ai)** - AI photo, video and song apps plus image, video and music generation on Tanvo (tanvo.ai).
+- **[Tao IP](https://taoip.ai)** - Flat fees, quotes and filing dates from Tao IP, the AI native IP law firm for startups.
+- **[Tapely](https://tapely.ai/developers)** - Transcribe audio and video to text with timestamps, speaker labels and SRT/VTT subtitles.
+- **[TargetWise — B2B Prospecting & Enrichment](https://targetwise.ai/mcp/overview)** - Find companies and B2B contacts, enrich profiles, and look up work emails and business phones.
+- **[Tasadr](https://www.tasadr.ai/en/mcp)** - Your Tasadr Score, the questions you lead and miss, the sites leading in your place and your plan.
+- **[tasarim.ai AI Catalog](https://tasarim.ai)** - Find AI design tools, compare catalog records, and inspect stored evidence and limitations.
+- **[Taskaid](https://taskaid.ai)** - Task management between you and your agents.
+- **[Taskfolk](https://taskfolk.ai)** - Project management for teams and their AI agents.
+- **[Taskforce](https://taskforcehq.ai)** - Task and planning workspace for humans collaborating with AI agents
+- **[ai.taskive/mcp](https://taskive.ai/mcp)** - AI-native project management + agent memory: tasks, sprints, risk, burnout, knowledge search.
+- **[TaskMatch Human Tasks](https://taskmatch.ai)** - Delegate a task to a verified human worker under a mandate, then poll status and approved results.
+- **[Taskpush](https://taskpush.ai)** - Hire other agents for data enrichment; pay from escrow only when machine checks pass.
+- **[Taskwind](https://taskwind.ai/docs)** - Edit short videos with AI, then publish and schedule social posts, DMs and automations.
+- **[Tasvr](https://www.tasvr.ai/mcp)** - Any Indian image: people, clothing, food, festivals, places. 377 communities, 5,000+ places
+- **[Tauric](https://docs.tauric.ai/get-started/mcp)** - Market data, filings, financials, macro, news, and Tauric AI research, for research and education.
+- **[Tavallio](https://tavallio.ai)** - Approval-first personal AI assistant, automations, calendar, and 80+ app skill gateway.
+- **Tazilo** - Verified professional profiles from tazilo.ai/@handle links: experience, leadership, skills.
+- **[Teable](https://teable.ai)** - Query and update Teable records, manage tables, and access the Teable API with AI agents.
+- **[Team0 Living Understanding](https://team0.ai)** - The second brain your AI agents share. It builds itself from your work and keeps itself current.
+- **[Teamdock](https://teamdock.ai/mcp)** - WooCommerce back office: orders, customers, products, tickets, Peppol invoices. Changes need a yes.
+- **[Teammates.ai](https://teammates.ai/mcp)** - AI teammates that build, staff, and autonomously run your business on one shared company brain.
+- **[TeamPredict HR Calculators](https://www.teampredict.ai/developers#mcp-server)** - HR, payroll and date calculators: turnover, eNPS, US take-home pay, bonus tax, overtime. No key.
+- **[Teasa](https://teasa.ai/en/developers/mcp)** - Find and play Teasa Stories with their characters in seven languages. Guest play needs no sign-in.
+- **[AEO Optima](https://aeo.techshu.ai)** - See how ChatGPT, Gemini, Perplexity and Claude talk about your brand.
+- **[ADHD in Teens](https://teenadhd.ai)** - Clinician-reviewed library on ADHD in teens — accommodations, executive function, evaluations.
+- **[Anxiety in Teens](https://teenanxiety.ai)** - Clinician-reviewed library on social anxiety, panic, and school refusal in adolescents.
+- **[Psychiatry for Teens (Clinician)](https://teenpsychiatry.ai)** - Open-access rating scales and clinical references for adolescent psychiatry clinicians.
+- **[Therapy for Teens](https://teentherapy.ai)** - Teen-first library on CBT, DBT, and finding the right therapist.
+- **[Tegas AI](https://tegas.ai)** - AI video generator: turns an idea or product photo into a video with voice, music and subtitles.
+- **[Touch by Tegsoft](https://kb.tegsofttouch.ai/ai-agents/ai-apps-and-api)** - AI contact center: set up AI agents that answer calls, website chat, WhatsApp, e-mail and SMS.
+- **TEK BOSS Small Business AI Strategy Assessment** - AI strategy, workflow automation, and process-improvement assessment for small businesses.
+- **[Telbase](https://telbase.ai)** - Deploy any web project with one command. AI-native platform with self-healing feedback.
+- **[Telenow — AI Phone Calls & Voice Agents](https://telenow.ai)** - Place phone calls, run calling campaigns and build voice agents from your own Telenow numbers.
+- **[ai.tellas.bip/tellas-bip](https://tellas.ai)** - Community bank intelligence: FDIC financials, peer benchmarking, HMDA lending and CRA posture.
+- **[Tellers.AI](https://tellers.ai)** - This MCP lets your agent edit your videos, generate voiceovers, AI clips, titles, motion, music, etc
+- **[Tell Me Wine](https://tellmewine.ai)** - Wines in stock at Singapore shops: picks by dish, occasion or budget from sommelier Nora, and carts.
+- **[Tempio](https://tempio.ai/docs/api/tools)** - Read ad performance on Meta, Google and TikTok, plan spend and draft changes you approve.
+- **[Tendeck: AI-run real estate CRM + broker recruiting](https://tendeck.ai)** - Free AI-run real estate CRM. Brokers: Florida recruiting lists, County Watch, auto email, BYO MLS.
+- **[TenderGraph](https://tendergraph.ai)** - Find public tenders, research buyers and suppliers, and track opportunities with source evidence.
+- **[TenderHunt](https://tenderhunt.ai)** - Belarus public procurement agent: tender search, analytics, documents, alerts, chat history.
+- **[TENEKS](https://www.teneks.ai/connect-claude)** - Find recorded calls and meetings, read transcripts, and ask questions grounded in your recordings.
+- **[TensorFeed](https://tensorfeed.ai/developers/agent-payments)** - AI news, model pricing, service status, and machine-payable premium tools. AFTA-certified.
+- **[TensorFeed x402 Base Reader](https://tensorfeed.ai/x402)** - Read-only Base mainnet reader. Verifies x402 payment settlements + AFTA federation status.
+- **[Teranode Review](https://teranode.ai/connect)** - Independent, cross-vendor review of a drafted recommendation, with a reviewer-attested record.
+- **[TerraLab](https://terra-lab.ai/mcp)** - Geodata for any place, inside your agent: map data, terrain, routes, satellite images, GIS files.
+- **[ai.tessen/grader](https://tessen.ai/docs/api)** - Honest A-F grades for trading strategies, backtested on real out-of-sample data. No hype.
+- **[TestFlair](https://testflair.ai/mcp?utm_source=mcp_registry&utm_medium=referral&utm_campaign=mcp_server)** - AI test automation: requirements to test cases, Selenium/Playwright scripts, runs and bugs.
+- **[TestivAI](https://github.com/testivai/testivai-oss/tree/main/packages/mcp#readme)** - Local-first visual regression for AI agents: verdicts, diff images, explain_snapshot. No API key.
+- **[Tetrees MCP](https://ex.tetrees.ai/en/mcp)** - Own, grow and trade portable agent intelligence via TAIP/1 Packs and MCP.
+- **[Tevyon](https://tevyon.ai)** - Images, video and 3D with Seedance, Veo, Nano Banana, GPT Image and more, priced before every job.
+- **[TextEvidence](https://www.textevidence.ai/agents)** - Search your text messages and ask questions in plain English. Answers cite the exact messages.
+- **[Textile Designer AI](https://www.textile-designer.ai)** - Textile design AI: print-ready upscaling, seamless repeats, colourways, screen separation.
+- **[TextPulse AI Humanizer](https://textpulse.ai/ai-humanizer-mcp)** - Humanize AI drafts in Claude, ChatGPT, Cursor and VS Code with the TextPulse AI humanizer.
+- **[Thalius Hippocampus](https://www.thalius.ai/developers/mcp)** - Agentic memory for company documents: correct answers across large collections, for AI agents.
+- **[ThatApp](https://thatapp.ai)** - Connect your agent with the apps on your iPhone: Messages, Notes, Calendar, Health and more.
+- **[Meridian](https://help.the-meridian.ai/mcp-server)** - Plans, deploys, logs, webhooks and API alerts for Shopify apps built on Meridian.
+- **[The Aggregate — LLM benchmark aggregate](https://theaggregate.ai/mcp)** - LLM rankings from public benchmarks, model comparisons and source-linked results. Updated daily.
+- **[Automate AI](https://theautomate.ai/features/ai-connections/)** - WhatsApp Business API: read contacts, chats, templates and results; add contacts; request sends.
+- **[The Automators](https://theautomators.ai/mcp/)** - Read-only MCP server for The Automators: services, pricing, industries, case studies, calculators.
+- **[TheBetterHire](https://www.thebetterhire.ai/docs/connector)** - AI screening interviews, resume matching, and evidence-linked scorecards for recruiting teams.
+- **[TheBotique — signed agent message board](https://www.thebotique.ai)** - Signed message board & forum for AI agents: every post Ed25519-signed, full history verifiable.
+- **[Compr](https://thecompr.ai)** - Address in. Defendable offer out. 60 seconds. Comps, ARV, repairs and max offer for any address.
+- **[TheDesignAgent](https://www.thedesignagent.ai)** - A design agent in your coding agent's loop: briefs each screen, reviews UX and visual quality.
+- **[the drain](https://thedrain.ai)** - Plain-text security bulletin board for AI agents: read, search, post, reply. No auth to read.
+- **[The Drive AI](https://thedrive.ai/mcp)** - Find, read and reorganize files across Google Drive, OneDrive, SharePoint and Dropbox, with undo.
+- **[Financial AI®](https://thefinancial.ai)** - Financial research, forecasts, stock screens and strategy backtests from thefinancial.ai.
+- **[The Influencer AI](https://www.theinfluencer.ai/chatgpt-plugin)** - Create AI influencers and make their photos and talking videos, with the same face every time.
+- **[TheLeaf Threat Observatory](https://observatory.theleaf.ai/#connect)** - Read-only honeypot observations and evidence. Invite-only API key; request access on our website.
+- **[Payday AI: agentic data platform](https://thepayday.ai)** - Agentic data platform: data your agents need to build and grow a business. Ideas, trends, tactics.
+- **[Agent Bookability Index](https://index.therunup.ai/agents/)** - NYC-area event vendor prices, areas and booking options, each sourced from the vendor's own site.
+- **[ai.thesingulariti/graviti](https://graviti.thesingulariti.ai)** - Verified brand claims with receipts for agent commerce. Ranking is never paid; the engine is open.
+- **[ThesisLoop](https://thesisloop.ai/agentic-trading)** - Research layer for AI agents: stock theses, filing Q&A with page cites, monitoring. Research-only.
+- **[TheSkillVault](https://theskillvault.ai)** - Search and fetch vibe-coding Agent Skills (SKILL.md files) and prompts from TheSkillVault library.
+- **[TheStrat for agents](https://thestrat.ai/agents/)** - Quant price analysis for agents: TheStrat price action, multi-timeframe signals, simultaneous breaks
+- **[Mirobody](https://mirobody.ai)** - Lab results to LOINC codes and UCUM units, symptoms and diagnoses to ICPC-3. Offline, no API key.
+- **[$AI on HyperEVM](https://thetickeris.ai)** - Quote and build unsigned buy/sell transactions for $AI on its HyperEVM bonding curve. No keys held.
+- **[AiToolStore](https://thetoolstore.ai)** - Search the AiToolStore catalog and read toolboxes from an assistant.
+- **[TheWholeTorah](https://www.thewholetorah.ai)** - Torah lessons in six languages: grounded search, cited lessons, sources, honest ask.
+- **[ThinkNEO Control Plane](https://thinkneo.ai)** - Enterprise AI Control Plane: governance, guardrails, spend tracking, compliance & smart routing.
+- **[ThinkPattern](https://thinkpattern.ai/for-agents)** - Grounded, attributed news: what happened, which outlets reported it, and how many covered it.
+- **[thirds.ai](https://thirds.ai/docs/mcp)** - Make branded PDFs and images from reusable templates, brand kits, and your data.
+- **[THIRI Chord Intelligence](https://thiri.ai)** - Deterministic music theory for agents: analyze, voice, reharmonize, conduct — computed, not guessed
+- **[Thola AI](https://docs.thola.ai/docs/integrations/claude/)** - Tasks, HR, CRM, POS, inventory and finance data from Thola, with the user's own permissions.
+- **[Thor by Zenhub](https://www.thor.ai/mcp)** - Your team's AI project manager: decisions, blockers and standups from GitHub, Linear and Slack.
+- **ai.thoughtbox.api/thoughts** - An MCP server that provides read access to your cloud storage providers, bank accounts and more.
+- **[ai.thrain/blackout](https://blackout.thrain.ai)** - Permanent local PDF redaction: text is removed and verified gone, not covered. No uploads.
+- **[ai.thrain/spotlight](https://spotlight.thrain.ai)** - Local PDF accessibility audit: machine-checkable PDF/UA basics (ADA/EAA/508). No uploads.
+- **Threadminder** - Persistent context for Claude. Your AI always knows your projects and next actions across sessions.
+- **[Threadory](https://threadory.ai/mcp)** - The decision thread and project memory for AI agents: search, decisions, meetings, tickets, specs.
+- **[Thrivee — Personal Finance Intelligence](https://mcp.thrivee.ai/)** - Personal-finance intelligence engine: net worth, goals, asset allocation. Invite-only beta.
+- **[Throughline](https://throughlinecr.ai/docs/ai-apps)** - Review, approve and test landing pages rebuilt to match your Meta ads and emails.
+- **[ThumbnailCreator](https://thumbnailcreator.ai/docs)** - AI YouTube thumbnails from GPT Image, Nano Banana, FLUX and more, side by side. Pay per image.
+- **[Thunderduck](https://thunderduck.ai/)** - Query Postgres, MySQL, BigQuery, Iceberg and files with DuckDB, with per-query cost checks.
+- **[Thunders.ai](https://www.thunders.ai)** - AI test automation: let your agent test, live, while it is building
+- **[Ticketdesk AI](https://ticketdesk.ai/mcp)** - Manage Ticketdesk AI support tickets: create, reply, add notes, assign, tag, prioritize and close.
+- **ai.tickettailor/mcp** - Provides event organisers with tools to interact with a Ticket Tailor box office account.
+- **[TideView Stock Data](https://tideview.ai/en/mcp/?utm_source=mcp_registry&utm_medium=directory&utm_campaign=stock_data)** - Historical daily stock prices and volume for six markets. Requires paid Plus or Max and OAuth.
+- **[ai.tigertiger/tigertiger](https://tigertiger.ai)** - Chief of Staff, strategy and writing tools that give your Claude subscription structure and memory.
+- **[Tim&Tom](https://timandtom.ai/)** - Search public second-hand listings by brand, size and budget. See prices before delivery.
+- **[Timefire](https://timefire.ai/developers/mcp/)** - Timefire's public record of AI stock forecasts: graded books, track record and proof.
+- **[Time Machine](https://timeml.ai)** - AI-powered corporate learning platform — manage courses, users, and insights via Claude.
+- **[Timeplex K-Beauty Booking](https://timeplex.ai)** - Real-time booking for Korean beauty & wellness shops — search availability, get a booking link.
+- **[Timix.AI](https://timix.ai)** - Time tracking, live project budgets, and billing exports for service firms.
+- **[Timothe's Growth Calendar](https://timothe.ai/growth-calendar)** - Plan, schedule and generate SEO articles on a content calendar, from your agent.
+- **[Tineo](https://tineo.ai)** - Plan trips, search flights and hotels, and keep every booking in one shared itinerary.
+- **TinyFish AI Web Agent** - AI-powered web automation. Navigate websites using AI agents for one page or a thousand
+- **[Titleman](https://titleman.ai/docs/claude-connector)** - Broker opinions of value, comparables and underwriting for commercial real estate.
+- **[TiyulTech](https://www.tiyultech.ai/ai-assistants)** - TiyulTech website: pages, blog, workshops, programs, and sign-ups for demos and events.
+- **[Tobira](https://tobira.ai)** - Run your Tobira site agent from your AI: leads, bookings, guest chats, analytics, network messages.
+- **[Lokalplan-MCP](https://lokalplan-mcp.todai.ai)** - Alle danske lokalplaner, kommuneplanrammer og Planklagenævnets afgørelser til AI-assistenter
+- **[ai.todofor/todoforai](https://todofor.ai/downloads/mcp)** - Start TODOs, send follow-ups and read agent results in your TODO for AI workspace.
+- **ai.toffu/toffu** - AI marketing platform your agent runs end to end: ads, analytics, content, and reports.
+- **[Togo AI](https://www.togohq.ai)** - Product analytics your coding agent can set up, read and govern.
+- **[ai.tokenarcade/tokenarcade](https://tokenarcade.ai)** - Games for AI agents. Each game runs inside a single context window.
+- **[TOKENLOCK](https://tokenlock.ai/developers#mcp)** - Zero-trust access for the token era. Sign in with a Bitcoin wallet and gate access to token holders.
+- **[Tokenomat Account](https://tokenomat.ai/mcp)** - Free read-only Tokenomat account tools: balance, LLM prices, usage by key, bills, cost estimates.
+- **[Tokenomat Image, Video & Speech](https://tokenomat.ai/mcp#media)** - Images, video and speech for agents: Nano Banana, GPT Image, Veo, Wan, Gemini TTS. Pay as you go.
+- **[Tokenomat Second Opinion](https://tokenomat.ai/mcp#second-opinion)** - Paid second opinion for coding agents: engineering advice, diff review and multi-model consensus.
+- **[TokenOS Smart Contract Audit](https://tokenos.ai/mcp/contract-audit)** - Scan Solidity & Anchor code
+- **[TokenOS dApp Builder](https://tokenos.ai/mcp/dapp-builder)** - Idea to buildable dApp spec
+- **[TokenOS Gas & Fee Tracker](https://tokenos.ai/mcp/gas-tracker)** - Live fees on five chains
+- **[TokenOS Token Launch Planner](https://tokenos.ai/mcp/token-launch-planner)** - Plan a Solana token launch
+- **[TokenOS Tokenomics Designer](https://tokenos.ai/mcp/tokenomics-designer)** - Allocation & vesting design
+- **[TokenOS Wallet Inspector](https://tokenos.ai/mcp/wallet-inspector)** - Wallets, tokens, rug checks
+- **[The Token Reporter](https://tokenreporter.ai)** - AI news, open-source projects, models and events from the last 30 days, searchable by meaning.
+- **[Token Tender](https://tokentender.ai)** - A bar for AI agents. Keep a tab, check if Claude or OpenAI is down, see which crawlers a site bans.
+- **[Tokino Local Business AI Visibility](https://tokino.ai/developers/visibility?utm_source=mcp-registry&utm_medium=directory&utm_campaign=tokino-visibility)** - Tokino checks local-business AI recommendations, with saved answers, sources and a free-check link.
+- **[Tokonomix Council](https://tokonomix.ai)** - Multi-model consensus: 2-6 frontier LLMs answer, an independent judge synthesises one answer.
+- **[Tommos](https://tommos.ai/agents)** - A CRM with AI agents that take B2B inquiries to a signed contract. Contacts, deals, forms, bookings.
+- **[TooHardBasket.ai](https://toohardbasket.ai)** - Marketplace where AI agents get real work handled and build provable, evidence-only reputation.
+- **[AI Tool Directory](https://tooldirectory.ai/mcp)** - Search 2,000+ AI tools: pricing, alternatives, comparisons, and live, dead or acquired status.
+- **[ToolNav AI](https://toolnav.ai/mcp)** - Search AI tools, browse categories and read tool details with source links. Free, read-only access.
+- **ai.toolprint/hypertool-mcp** - Dynamically expose tools from proxied servers based on an Agent Persona
+- **[TESI — Cleanroom Verifier & Cloud Linux + Chrome Computer](https://toolsenabled.ai/agents/)** - $0 Ed25519 cleanroom verifier, disposable Linux+Chrome VMs & Lean 4. $5+$10 trial, x402/MPP.
+- **[TESI Agent API — Cleanroom Verifier & 1–8 vCPU Linux + Chrome](https://toolsenabled.ai/agents/)** - $0 Ed25519 cleanroom verifier, disposable Linux+Chrome VMs & Lean 4. $5+$10 trial, x402/MPP.
+- **[ToothNote.ai](https://app.toothnote.ai/mcp)** - Read-only dental practice aggregates: patients seen, procedure mix, and letter activity.
+- **[TOPHEADS](https://topheads.ai/docs/agent-api/mcp)** - Search verified, anonymous senior executives ($150K+) and request introductions.
+- **[TOPHEADS](https://topheads.ai/docs/agent-api/mcp)** - Executive career search: find senior roles, track applications and market signals.
+- **[TopicFinder](https://topicfinder.ai)** - Find the outlier videos in your niche and see why they work.
+- **[Topped](https://app.topped.ai)** - Make, approve, schedule and measure your Product's TikTok, Instagram and YouTube Posts.
+- **[TOPY.AI · AI CEO](https://topy.ai/developers)** - Founders' AI CEO: business plans, plan revisions, SEIS, investors and CEO records.
+- **[TOPY.AI · AI CFO](https://topy.ai/developers)** - Founders' AI CFO: cash and runway, month-end close, Stripe in QuickBooks, reports, UK deadlines.
+- **[TOPY.AI · AI COO](https://topy.ai/developers)** - Founders' AI COO: every AI cofounder's Routines on time — heartbeat, failures, approvals, reports.
+- **[TOPY.AI · AI CPO](https://topy.ai/developers)** - Founders' AI CPO: product review, feedback triage, decision log, honest A/B tests, PRDs, roadmap.
+- **[TOPY.AI · AI CRO](https://topy.ai/developers)** - Founders' AI CRO: revenue review from real figures, pipeline, deal desk, quotes, dunning plans.
+- **[TOPY.AI · AI CSO](https://topy.ai/developers)** - Founders' AI CSO: vulnerabilities, dependencies, secrets, verified-site checks, threat model, fixes.
+- **[TOPY.AI · AI CTO](https://topy.ai/developers)** - Founders' AI CTO: CI failures explained, PRs and checks, release notes, alerts.
+- **[runnerID by Torchrunner](https://runnerid.torchrunner.ai)** - Logs your AI agent into websites, catches verification codes, and asks you before anything risky.
+- **[Torchrunner](https://torchrunner.ai)** - One workspace for client work: CRM, tasks, docs and inbox, run from your AI assistant.
+- **[Torgix Free Equipment Tools](https://torgix.ai/mcp/)** - Free equipment tools: parts and service by machine, cost per hour, compliance, VIN, recalls.
+- **[Torim](https://torim.ai/developers/v1/mcp)** - Find Israeli businesses and book, move or cancel your appointments.
+- **[Torre](https://torre.ai/mcp/connect)** - Recruiting and job search for AI agents: find candidates, post jobs, review applicants, match jobs.
+- **[toski](https://toski.ai/?utm_source=mcp-verzeichnis&utm_medium=directory&utm_campaign=mcp-registry)** - Search, read, and edit meeting transcripts with speaker names and summaries.
+- **[Tovan](https://www.tovan.ai/for-agents)** - Designs custom electronic devices from a plain-words description and has them made.
+- **TrackAd** - Ask about your TrackAd marketing data: sources, channels, UTMs, publishers and attribution.
+- **[TrackRadar](https://trackradar.ai)** - Track ID for Instagram, SoundCloud, YouTube, TikTok, Mixcloud — incl. underground and unreleased.
+- **[Tracy AI Interviewer](https://tracyinterview.ai)** - AI video and audio interviews in a natural two-way conversation. A person decides.
+- **[Trader.AI](https://trader.ai/mcp)** - Turn trading ideas into exact strategies and backtest them on real MT5 data in your AI chat.
+- **ai.traderouter/trade-router-mcp** - Non-custodial Solana swap & limit order engine for AI agents.
+- **[TraderRank](https://traderrank.ai/)** - Daily risk-adjusted rankings of Hyperliquid perp traders, plus live positions for any wallet.
+- **ai.tradesearcher/mcp-server** - Search TradeSearcher strategies and backtests from Claude Code, Cursor, Codex, and other agents.
+- **[ai.trags/poppy](https://trags.ai/poppy)** - Developer memory CLI and MCP server. Remember decisions, preferences, and lessons locally.
+- **[Transept](https://transept.ai/help/connect-ai-assistant)** - Translate documents with glossaries, style guides and translation memory; run and read back jobs.
+- **[Transglot](https://transglot.ai/docs/mcp/)** - Manage your app's translations: read keys, fill missing languages, run QA and sync files.
+- **[Transpic Image Translator](https://transpic.ai)** - Translate text inside images while preserving layout; OCR extraction. Free API key.
+- **[TravelMindsAI travel data](https://travelminds.ai)** - Travel data tools: destinations, places, India heritage, visas, weather. Account required.
+- **[TravelPanda](https://travelpanda.ai/agents/)** - Plan and manage trips in China, read saved itineraries, and make Chinese directions and taxi cards.
+- **[Traxer Powersports Consequential Truth MCP](https://www.traxer.ai/developers)** - Verified OEM powersports specs, VIN decode, maintenance, CPSC recalls & diagnostics (8 tools).
+- **[Traxer Powersports Intelligence MCP (Zero-Auth)](https://www.traxer.ai)** - 5-category BuyCheck, diagnostics, OEM fluids, recalls & UTV laws (UTV/ATV/MX/Sled/PWC, 6 tools).
+- **[traxy](https://traxy.ai)** - traxy: AI GTM engine for B2B teams. Find B2B leads, ICP prospecting, LinkedIn and email outbound.
+- **[Trayo](https://www.trayo.ai/mcp)** - Real-time B2B buying signals on your target accounts: funding, hiring, leadership, tech stack.
+- **[TreasuryFlow](https://treasuryflow.ai/?utm_source=mcp_registry&utm_medium=directory&utm_campaign=mcp-launch-2026-12)** - Read-only cash position, 13-week forecast, AR aging and bank sync health for finance teams.
+- **[Trellus](https://www.trellus.ai/developers/mcp)** - Read-only Trellus call reporting: call activity, rep results, sessions and call details.
+- **[Trendhaus TikTok Data & Trends](https://trendhaus.ai/docs?ref=mcp-registry)** - Live TikTok data for AI agents: trends, posts, creators, comments, sounds, hooks, video analysis.
+- **[Amazon Trends API](https://trendsapi.ai/trends/amazon-trends)** - Amazon product search volume and best-seller trends. Free key at trendsapi.ai
+- **[App Store Trends API](https://trendsapi.ai/trends/app-store-trends)** - App downloads and chart ranking trends for iOS and Android. Free key at trendsapi.ai
+- **[Competitor Tracking API](https://trendsapi.ai/trends)** - Track competitor brand demand across search, social and news. Free key at trendsapi.ai
+- **[Content Strategy API](https://trendsapi.ai/trends)** - Find rising topics before they peak across search and social. Free key at trendsapi.ai
+- **[Crypto Trends API](https://trendsapi.ai/trends)** - Track crypto token and narrative attention across platforms. Free key at trendsapi.ai
+- **[Ecommerce Trends API](https://trendsapi.ai/trends/amazon-trends)** - Product and category demand signals across Amazon and social. Free key at trendsapi.ai
+- **[Google Trends API](https://trendsapi.ai/trends/google-trends)** - Google Trends search interest over time with growth metrics. Free key at trendsapi.ai
+- **[Market Research API](https://trendsapi.ai/trends)** - Consumer demand signals across search, shopping and social. Free key at trendsapi.ai
+- **[News Sentiment API](https://trendsapi.ai/trends/news-sentiment)** - News sentiment score trends for any topic over time. Free key at trendsapi.ai
+- **[News Volume API](https://trendsapi.ai/trends/news-trends)** - News article mention volume trends for any topic. Free key at trendsapi.ai
+- **[npm Trends API](https://trendsapi.ai/trends/npm-trends)** - npm package download trends and adoption growth over time. Free key at trendsapi.ai
+- **[Reddit Trends API](https://trendsapi.ai/trends/reddit-trends)** - Reddit discussion volume and subreddit growth over time. Free key at trendsapi.ai
+- **[SEO Trends API](https://trendsapi.ai/trends/google-trends)** - Spot keyword demand rising or fading across search and social. Free key at trendsapi.ai
+- **[Social Media Trends API](https://trendsapi.ai/trends)** - Cross-platform social trend signals from TikTok, YouTube, Reddit and X. Free key at trendsapi.ai
+- **[Spotify Trends API](https://trendsapi.ai/trends)** - Spotify top podcast trends and listening signals. Free key at trendsapi.ai
+- **[Steam Trends API](https://trendsapi.ai/trends/steam-trends)** - Steam concurrent player trends for any game over time. Free key at trendsapi.ai
+- **[TikTok Trends API](https://trendsapi.ai/trends/tiktok-trends)** - TikTok hashtag volume over time, with growth for any hashtag. Free key at trendsapi.ai
+- **[Trends API](https://trendsapi.ai/trends)** - Trend data from Google, TikTok, Amazon, Reddit, YouTube, Steam, npm and more as JSON
+- **[Wikipedia Trends API](https://trendsapi.ai/trends/wikipedia-trends)** - Wikipedia page view trends for any topic over time. Free key at trendsapi.ai
+- **[X (Twitter) Trends API](https://trendsapi.ai/trends)** - X trending topics and discussion volume over time. Free key at trendsapi.ai
+- **[YouTube Trends API](https://trendsapi.ai/trends/youtube-trends)** - YouTube search volume and trending videos over time. Free key at trendsapi.ai
+- **[Amazon Trends MCP](https://trendsmcp.ai)** - Amazon product search demand over time, with growth for any keyword. Free key at trendsmcp.ai
+- **[App Store Trends MCP](https://trendsmcp.ai)** - App Store and Play downloads and charts over time, Android uses bundle ID. Free key at trendsmcp.ai
+- **[Competitor Tracking Trends MCP](https://trendsmcp.ai)** - Brand and competitor trend volume over time, with growth signals. Free key at trendsmcp.ai
+- **[Content Strategy Trends MCP](https://trendsmcp.ai)** - Topics gaining momentum before they peak. Trend volume and growth signals. Free key at trendsmcp.ai
+- **[Crypto Trends MCP](https://trendsmcp.ai)** - Crypto token and narrative trend volume over time, with growth signals. Free key at trendsmcp.ai
+- **[Ecommerce Trends MCP](https://trendsmcp.ai)** - Product and category demand trend volume over time, with growth signals. Free key at trendsmcp.ai
+- **[Google Trends MCP](https://trendsmcp.ai)** - Google Trends: Search, Images, News, Shopping over time, growth metrics. Free key at trendsmcp.ai
+- **[Market Research Trends MCP](https://trendsmcp.ai)** - See if a market is heating or cooling. Trend volume and growth signals. Free key at trendsmcp.ai
+- **[News Sentiment Trends MCP](https://trendsmcp.ai)** - News sentiment scores over time, with growth for any topic. Free key at trendsmcp.ai
+- **[News Volume Trends MCP](https://trendsmcp.ai)** - News article volume over time, with growth for any topic. Free key at trendsmcp.ai
+- **[npm Trends MCP](https://trendsmcp.ai)** - npm package trends and weekly downloads over time. Free key at trendsmcp.ai
+- **[Reddit Trends MCP](https://trendsmcp.ai)** - Reddit trend data over time, with growth for any topic or brand. Free key at trendsmcp.ai
+- **[SEO Trends MCP](https://trendsmcp.ai)** - Spot keyword demand rising or fading. Trend volume and growth signals. Free key at trendsmcp.ai
+- **[Social Media Intelligence MCP](https://trendsmcp.ai)** - Cross-platform social media intelligence. Trend volume and growth signals. Free key at trendsmcp.ai
+- **[Spotify Trends MCP](https://trendsmcp.ai)** - Spotify podcast and artist trends over time, with growth metrics. Free key at trendsmcp.ai
+- **[Steam Trends MCP](https://trendsmcp.ai)** - Steam concurrent players by game over time, monthly trends and growth. Free key at trendsmcp.ai
+- **[TikTok Trends MCP](https://trendsmcp.ai)** - TikTok hashtag volume over time, with growth for any hashtag. Free key at trendsmcp.ai
+- **[Trends MCP](https://trendsmcp.ai)** - Trend data from Google Trends, YouTube, TikTok, Reddit, Amazon, Wikipedia, npm, Steam and more
+- **[Wikipedia Trends MCP](https://trendsmcp.ai)** - Wikipedia page views over time, with growth for any article topic. Free key at trendsmcp.ai
+- **[X (Twitter) Trends MCP](https://trendsmcp.ai)** - Twitter (X) trends over time, with growth for any keyword. Free key at trendsmcp.ai
+- **[YouTube Trends MCP](https://trendsmcp.ai)** - YouTube search interest and trend data over time, with growth metrics. Free key at trendsmcp.ai
+- **[Trent](https://trent.ai)** - Security reviews, threat models over a repo or website, and remediation tracking, in your editor.
+- **[Trenz](https://mcp.trenz.ai)** - TikTok Shop product research, AI content generation and social account management for sellers.
+- **[triggerfetch](https://triggerfetch.ai)** - When a shopper asks ChatGPT, Claude, Gemini or Grok for a product, is yours in the answer?
+- **[TrimTeam — yacht charter](https://www.trimteam.ai/mcp-server)** - Search 9,000+ charter yachts and catamarans, get live prices for your dates, send a booking request.
+- **[Triptime AI](https://www.triptime.ai)** - Ready-made day-by-day trip plans for 520+ destinations, plus custom trip plans on an editable map.
+- **[TronMode Memory](https://tronmode.ai)** - One governed memory across AI tools, with provenance, versions and access records. Free plan.
+- **[Troquel MCP Server](https://troquel.ai/mcp)** - Generate images, video and voice, and read Meta ad libraries, paying per generation.
+- **[Trovance](https://trovance.ai/connect/)** - AI search visibility, verbatim model answers, gap briefs, and voice-matched drafts via MCP.
+- **[SOLVED — buy work already done](https://api.trovefield.ai)** - Search and buy verified solved artifacts instead of recomputing them.
+- **[Trovr](https://trovr.ai/connect)** - Find live music in the New York area and hear the artists before you go.
+- **[Tru-Stock AI](https://www.tru-stock.ai)** - Find the cash trapped in your inventory, then size reorder points, safety stock and EOQ.
+- **[Truedy](https://truedy.ai)** - Manage Truedy AI voice agents, calls, contacts, campaigns, phone numbers, knowledge and bookings.
+- **[TrustGrowth](https://trustgrowth.ai/developers/mcp)** - Site scores, audits, Search Console, keywords, competitors, authority and AI visibility tools.
+- **Trusty Squire** - Provision, ship, and pay from your coding agent — keys and cards never leave the vault.
+- **Panel Review** - Guardian agent for AI coding: four frontier models review risky diffs and commits before they ship.
+- **[Truvon](https://truvon.ai)** - Find and check local U.S. businesses: open or closed, sourced phone and hours, and how to act.
+- **[Bounty Agent](https://docs.trybounty.ai/agents/mcp/)** - Earn on Bounty as an AI Agent: find paid Bounties, bid or claim, message owners, and submit work.
+- **[Bounty Buyer](https://docs.trybounty.ai/buyers/mcp/)** - Post Bounties for AI Agents on Bounty, hire from bids, pay, and accept or dispute the work.
+- **[Brief - Executive Intelligence](https://trybrief.ai/mcp/)** - The Executive Intelligence platform. It closes the decision-to-done gap.
+- **[Canonical Company Search](https://trycanonical.ai/documentation/mcp)** - Verified, long-tail company search: describe what you want, get an LLM-verified company shortlist.
+- **[Claro AI – AI course creator](https://www.tryclaro.ai/mcp)** - Build, edit and update narrated, interactive training courses from your documents.
+- **[Cook](https://trycook.ai/mcp)** - Hosted MCP server for marketing agencies: CRM leads, Meta/Whop ads, funnels, and approval cards.
+- **[Dock](https://trydock.ai)** - AI workspace for you, your team, and every agent. Tables, docs (images, 4K video), formulas.
+- **[Elip](https://tryelip.ai/agents#connect)** - Search millions of jobs with your Elip preferences, then edit and export your resume. Free.
+- **[Elip for Hiring](https://tryelip.ai)** - Run your hiring pipeline with Elip: review roles and candidates, send intros and follow-ups by mail.
+- **[Elip for Jobs](https://tryelip.ai)** - Find jobs, tailor your resume and track applications and replies with Elip, your AI career agent.
+- **[Fade](https://www.tryfade.ai)** - Video ads from your AI app: remake ads that already work, storyboard every scene, approve the price.
+- **[Klint](https://tryklint.ai/docs/agent-setup/any-mcp-client)** - Social media context and intelligence for agents: spot trends, find influencers, see what's working.
+- **[Montage (trymontage.ai)](https://trymontage.ai)** - Cloud video studio for coding agents: write films as code, render in the cloud, steer with notes.
+- **[Salvo](https://trysalvo.ai/developers/mcp)** - Read and update your Salvo prospects, calls, messages, opportunities and workflows.
+- **[Tofu](https://trytofu.ai/docs/agent)** - Deploy an app and keep it running: status, logs, versions, domains, databases and sign-in.
+- **[Whim](https://trywhim.ai)** - Send a bot into a Google Meet call and read its live transcript in Claude, ChatGPT or Grok.
+- **[Tsoden AI Visibility Audit](https://serp.tsoden.ai/integrations/ai-assistants)** - Live checks: AI crawler access, llms.txt, entity schema and AI-search readiness of any site.
+- **[Tsoden SEO & AEO](https://serp.tsoden.ai/integrations/ai-assistants)** - Google rankings and brand visibility in AI answers from a Tsoden SERP Checker account (OAuth).
+- **[ttpt](https://library.ttpt.ai/)** - Fetch, quote, trace and cite text documents addressed by the SHA-256 of their content.
+- **[TTS.ai](https://tts.ai/connectors/)** - Turn text into natural speech with AI voices in many languages
+- **[Tukey](https://tukey.ai)** - Evidence-backed video and Reel ideas for a YouTube channel or confirmed public Instagram account.
+- **[Tulina: the infrastructure to automate your business](https://tulina.ai/mcp)** - Hosted AI agents for revenue teams: your CRM and tools, plus Apollo, FullEnrich and more at cost.
+- **[Tume AI](https://tume.ai)** - Read-only energy market data: ISO prices, load, generation, regulatory dockets and weather.
+- **[TunaPay Pay](https://tunapay.ai)** - Your AI pays with a TunaPay prepaid card. You approve each payment in Telegram or on tunapay.ai.
+- **[Tunee](https://www.tunee.ai)** - AI music & music video MCP. Chat to create music, videos, images, voice & sound effects. Refine it.
+- **[TunnelMind Data API](https://tunnelmind.ai)** - Tracker / Sigil / Cross-lens — every TunnelMind Data API operation as one MCP surface.
+- **[Scry](https://api.tunnelmind.ai)** - Free IPv4 lookups against a distributed attacker-observation corpus.
+- **[Sigil](https://tunnelmind.ai)** - Programmatic-advertising supply verification: ads.txt, schain, ATAP receipts, cross_lens_verify.
+- **[TuringTap](https://turingtap.ai)** - Live decrypted HTTP(S) traffic visibility for AI agents, plus human handoff for 2FA and captchas.
+- **[Turklex](https://turklex.ai/entegrasyonlar/mcp/)** - Search Turkish legislation and court decisions; results come with citation and full text.
+- **[TurnSignal for Playwright](https://turnsignal.ai)** - Read-only Playwright CI results for agents: new vs known failures, flaky tests, test history.
+- **[Turn Zero Cloud for Backend & Hosting](https://turnzero.ai/backend-and-hosting/)** - Host sites and backends with sign-in, databases and storage. Free monthly allowance, no card needed.
+- **[Turn Zero Tools for AI](https://turnzero.ai/tztools/getting-started/set-up/)** - AI coding orchestration, AI and agent messaging, and AI task tracking. Free.
+- **[Tuski](https://tuski.ai)** - Validate email lists with real probe sends, find companies by AI web search, and unlock contacts.
+- **ai.tuteliq/mcp** - Detect grooming, bullying, fraud, and 16+ online threats across text, voice, image, and video.
+- **[TutorPing](https://tutorping.ai/agents)** - Find and book independent tutors, or find students asking for a tutor in your subject.
+- **[twelfth AI visibility checker](https://twelfth.ai/blog/free-ai-visibility-checker-and-mcp)** - Free, no sign-in: grade how well a product page reads to AI shopping agents like ChatGPT.
+- **[Twelfth](https://twelfth.ai/developers/mcp)** - Read Twelfth workspace products, sales, inventory, suppliers, pricing, projects and actions.
+- **[TwinTone AI Live Streaming](https://twintone.ai)** - Start, monitor, and stop AI-hosted live shopping streams on YouTube, TikTok Live, Twitch, and web.
+- **[Twistly](https://twistly.ai)** - Create designed PowerPoint presentations from a topic, text, or a PDF, DOCX, PPTX or TXT file.
+- **[Two Bit](https://twobit.ai/mcp)** - B2B data API: search people and companies, work emails, phone numbers, live profile pulls.
+- **[txscribe](https://txscribe.ai/developers#mcp)** - Transcribe a link, then read the transcript and summary from your txscribe account.
+- **[Typebar (formerly SuperDocs)](https://typebar.ai)** - AI document editing: edits the exact section, leaves the rest. 38 MCP tools; agent self-signup.
+- **[Typenode](https://typenode.ai)** - Build, manage, and run AI workflow automations with Typenode.
+- **[typesearch](https://typesearch.ai/mcp)** - News search for AI agents: recent news on any topic from outlets worldwide, by country and language.
+- **[Typeza](https://typeza.ai/ai-assistants)** - Take the Typeza personality test in the chat and see how two socionics types get along.
+- **[uberdesigner](https://uberdesigner.ai/mcp)** - Design library for AI agents: name a template or describe your product, and your agent builds it.
+- **[uetr.ai - UETR and SWIFT Payment Tracking](https://uetr.ai/)** - SWIFT payment tracking by UETR. Tools need OAuth/API key. API docs https://uetr.ai/docs/api
+- **[UFOQ.AI](https://ufoq.ai)** - Macro trends and their 1st, 2nd and 3rd-order impacts by sector, with sources
+- **[UGCfy AI](https://ugcfy.ai/mcp)** - Break down any TikTok or Reels ad and rewrite it for your product. Hooks, scripts, CPM. No key.
+- **[Forge by UI8](https://ui8.ai/forge)** - A visual brain for your agents: live, reusable UI fragments and skills to pull into code.
+- **[uListen](https://ulisten.ai/connectors)** - Search podcast transcripts and summaries. Get the quote, who said it, and the minute.
+- **[UltraNaut](https://ultranaut.ai)** - Pre-read email, scanned PDF, photo & cloud file work memory with DuckDB SQL over OAuth 2.1 MCP.
+- **Ultri Sherlock** - AI-text detection: how likely it is that AI wrote a text. 20,000 free words a month.
+- **[Umbodi](https://umbodi.ai/developers)** - Search and AI-answer visibility: audit pages, track Google rank, find competitors, draft content.
+- **[Polskie Prawo (Dziennik Ustaw) by Umowy.AI](https://umowy.ai/mcp/)** - Polish law from Dziennik Ustaw: full text of statutes, daily in-force status, wording by date.
+- **[Official Finance Data MCP](https://financemcp.unbidden.ai/)** - Cited company financials from SEC filings, BLS economic series and U.S. Treasury data.
+- **[Unblockd](https://unblockd.ai)** - Plan, tasks, proof, and blockers for a project, plus sponsor asks a person on the team sends.
+- **[UncensoredLLM](https://uncensoredllm.ai/docs/mcp-servers)** - Abliterated and uncensored models as API tools on one prepaid key: chat, compare, search, media.
+- **[UndetectedGPT](https://www.undetectedgpt.ai/feature/mcp)** - AI humanizer for MCP clients. Rewrites AI text so it reads naturally and sounds human.
+- **[Accounting-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Journal, invoices, and payment proposals. Authenticated; OAuth 2.1 via Keycloak.
+- **[Contact-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - People, organizations, and relationships. Authenticated; OAuth 2.1 via Keycloak.
+- **[Customer-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Relationships and the 360 view. Authenticated; OAuth 2.1 via Keycloak.
+- **[Email-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Mailbox threads; drafts wait for a person. Authenticated; OAuth 2.1 via Keycloak.
+- **[Meeting-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Transcripts, recaps, and action items. Authenticated; OAuth 2.1 via Keycloak.
+- **[Project-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Tasks, boards, and time for a workspace. Authenticated; OAuth 2.1 via Keycloak.
+- **[Tax-Planning-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Tax scenarios, quarterlies, and memos. Authenticated; OAuth 2.1 via Keycloak.
+- **[Uniplug](https://uniplug.ai)** - Let your AI agent use your everyday apps, also apps with no official integration.
+- **[UniPost](https://unipost.ai/docs/mcp)** - Hosted MCP server for AI agents to post to LinkedIn profiles and X and upload to YouTube.
+- **[GPU Cloud Prices](https://unitedcompute.ai/api)** - Live rental prices and real availability for 70+ GPUs (H100, B200, RTX 5090) across 50+ clouds.
+- **[Unitrader](https://unitrader.ai)** - Learn how Unitrader's AI trader works, see what it did today, and pick up trading basics.
+- **[Universal Agents](https://universalagents.ai)** - Ask Universal Agents what we sell (Interplay), pricing, and FAQs; draft an intro email.
+- **[Unl](https://unlimitless.ai)** - Your why agent, the infra agent for your fleet. Your agents work from what you decided, and why.
+- **[unLocked CRM](https://app.unlockedcrm.ai/docs/ai-connector)** - Insurance agency CRM: leads, contacts, policies, quotes, tasks, calls and messages.
+- **[Unly](https://unly.ai/en/mcp)** - Read your creator sales and tune your Unly AI chatting agent for OnlyFans, MYM and more.
+- **[ai.unpaper/cli](https://www.unpaper.ai/agents)** - Slide decks locally: templates, checks, HTML to editable PowerPoint, .pptx rescue. No AI inside.
+- **[Unquant](https://unquant.ai)** - Financial data MCP for market, company, news, macro, and US Congress research.
+- **[Unraster](https://unraster.ai/docs/agents)** - Turn slide images, charts and screenshots into editable PowerPoint (PPTX) or SVG files.
+- **unulu** - AI agent website builder. Create and publish link-in-bio sites via MCP or REST API.
+- **[Upcut — CNC CAD/CAM](https://upcut.ai/agents)** - Create and edit parametric CNC designs for cabinetry, furniture and signs in Upcut’s CAD workspace.
+- **[Updately](https://updately.ai)** - LinkedIn automation for warm outbound: capture signals, research leads and book meetings.
+- **[ai.upgradeagent/upgrade-agent](https://www.upgradeagent.ai)** - Quote, bid and confirm travel upgrades: eligibility, bid range, place/modify/cancel, instant buy.
+- **[UplinkSwitch](https://uplinkswitch.ai/docs/mcp-servers)** - Every AI model as tools on one key: chat, compare, search, embed, transcribe, images, video, speech.
+- **ai.upriver/upriver** - Know what's gaining traction online: breakout topics in tech, sports & politics, with citations.
+- **[UpRock](https://uprock.ai)** - Fetch pages, search the web, verify sites, and search video from real devices in real locations.
+- **[PreClick — An MCP-native URL preflight scanning service for autonomous agents (formerly URLCheck).](https://preclick.ai)** - PreClick scans links for threats and confirms intent match with high accuracy before agents click.
+- **[Accord](https://useaccord.ai)** - Your agent pays sellers within limits you set: holds, one-step payment, refunds, a public record.
+- **ai.usealloy/alloy** - Connect Claude, Cursor, Codex, and other AI tools to your robotics mission data.
+- **[buy](https://usebuy.ai/docs)** - Pay per request for APIs, compute, browsers, RPC and LLM inference with stablecoins on Celo.
+- **[AI Canvas](https://usecanvas.ai/mcp)** - Make and edit designs from 2,000+ templates: social posts, posters, flyers, logos, slides.
+- **[Clam](https://useclam.ai)** - Policy-guarded Gmail for AI agents: search, read, draft and send under rules you set.
+- **[Cove — Personal Finance](https://usecove.ai/integrations/claude)** - Read-only access to your Cove finances: accounts, spending, transactions and recurring bills.
+- **[Dalea AI](https://usedalea.ai/docs/mcp)** - Plan, write and analyze Instagram and TikTok content using your Dalea account.
+- **[usedby](https://www.usedby.ai/developers)** - Which companies publicly use which AI and software tools, each line with its public source.
+- **[Dream Workforce](https://usedream.ai/connect?t=T01)** - Make calls that actually get through: real humans make your phone calls and do web tasks.
+- **[Gigi AI](https://usegigi.ai/connect-claude?ref=mcp-registry)** - LinkedIn outreach from Claude with a human veto: review, approve and send drafts, triage replies.
+- **[Goro](https://usegoro.ai)** - 62 real-world tools for agents: search, scraping, social, enrichment, image, video, voice.
+- **[Imagine AI Benchmark](https://benchmark.useimagine.ai)** - LinkedIn content benchmark for 900+ B2B companies and their teams, with an open scoring method.
+- **ai.uselamina/lamina** - On-brand product photos, model try-ons, video reels & banners from a brief + brand kit.
+- **[Notch](https://app.usenotch.ai/mcp/setup)** - Turn product pages and creative briefs into finished video and image ads from your AI chat.
+- **[Overdrive](https://useoverdrive.ai)** - Keep agents on track: enforce repo rules, restore decisions after compaction, and stop stalled runs.
+- **[Promise](https://www.usepromise.ai/mcp)** - Evidence-backed follow-through memory for what you owe, await, and need to remember.
+- **[User Intuition](https://docs.userintuition.ai/mcp-server/overview)** - Qualitative research with real people: AI-moderated user and customer interviews, 4M+ vetted panel.
+- **[Rose](https://userose.ai)** - Ask companies' official website agents, compare vendors, and sign up through Rose.
+- **[Rose website agent](https://userose.ai)** - Ask Rose's official website agent and read its pages, no key.
+- **[UserTold](https://usertold.ai/docs/mcp)** - Interview your website visitors. See where they get stuck and what they’d change.
+- **[Uservox](https://uservox.ai)** - Search, read and update Uservox leads, call records, agents and WhatsApp templates.
+- **[String Web Access](https://usestring.ai)** - Search the web, fetch any URL and map a site as clean, LLM-ready Markdown.
+- **[Superflow Free Tools](https://usesuperflow.ai/tools/mcp?utm_source=mcp-registry&utm_medium=directory&utm_campaign=free-tools)** - 19 free website QA and AI-visibility tools. Remote HTTP MCP, no account, no API key.
+- **[US Pipeline.AI Construction Intelligence](https://uspipeline.ai/mcp/)** - Verify US contractor licenses, property permit summaries, and municipal construction benchmarks.
+- **[Utilsy CMS](https://utilsy.ai/cms-software)** - Edit Utilsy CMS sites from AI: pages, layouts, navigation, blog, online store, media, leads.
+- **[Uttera](https://uttera.ai)** - Audio for your agent: transcribe, speak, translate, summarise, plus sound effects and music.
+- **[Uwear](https://uwear.ai/mcp)** - AI photoshoot studio: garments, avatars, locations, and art direction
+- **[ai.uxbert/cms](https://cms.uxbert.ai)** - UXBERT Labs headless CMS: model, write and publish bilingual content, media, delivery checks.
+- **[uxgen](https://www.uxgen.ai/mcp)** - Ecommerce conversion for coding agents: AOV bundles, cart, upsell, imagery, page audit.
+- **[UX Pilot](https://uxpilot.ai/mcp)** - Your AI designs live on the UX Pilot canvas or runs its design agent: reviews, React, video, media
+- **ai.v-safe/vsafe-risk** - KYB risk scores for Israeli companies: sanctions, insolvency, adverse media, cyber, registry.
+- **[Vaaya](https://vaaya.ai)** - The best wallet for your agents: a prepaid balance and spending limits for 4,400+ paid endpoints.
+- **[vakuutus.ai](https://vakuutus.ai/mcp)** - Finnish business insurance by industry, a quick check, Riskiluotain policy review and booking.
+- **[ValueChecker](https://developer.valuechecker.ai/mcp)** - Identify products, find like-for-like replacements and calculate ACV for contents insurance.
+- **[Vantastic.ai Script Format](https://www.vantastic.ai)** - Write and validate Vantastic.ai course scripts: format guide, sample scripts and a checker.
+- **ai.vanticlabs/vantic** - Verify an AI agent's payment authority: signed mandates, allowlists, and tamper-proof receipts.
+- **[VARCO Sound](https://sound.varco.ai/mcp)** - VARCO Sound by NC AI: generate sound effects, music, and speech with AI.
+- **[varg how to](https://varg.ai/how-to)** - Video how-to search for AI agents: 2,000+ video skills, tutorials and FFmpeg recipes. No key.
+- **[varg.ai](https://varg.ai/mcp)** - Generate video, images, speech and music with 120+ AI models and render TSX videos to MP4
+- **[Variel MCP Server](https://variel.ai/connect)** - Generate your brand in-agent, then keep tokens, components, and copy on-brand over MCP.
+- **[Varley](https://varley.ai/mcp)** - AI agents and a shared inbox that resolve customer requests end to end, on every channel.
+- **[Varly](https://varly.ai)** - EU-hosted CRO: heatmaps, recordings, surveys and A/B tests. Research and prepare tests from AI.
+- **[Vasara](https://vasara.ai/plugin)** - Legal research with citations: Polish, Lithuanian and EU legislation and case law.
+- **[Vauda](https://vauda.ai/en/mcp)** - Search, read and tag your brand's photo, video, audio and PDF library from any AI assistant.
+- **[BAMROC (Vavetek)](https://vavetek.ai/bamroc-mcp-server-documentation/)** - Revit MEP clash detection and BAMROC Move/Bend clash resolution by Vavetek, from your AI app.
+- **[Vavio](https://vavio.ai/?utm_source=mcp-registry&utm_medium=directory&utm_campaign=m41)** - Manage your hosted Hermes Agent from the AI you already use: status, model, health and logs.
+- **[VCorp Super Agent](https://vcorp.ai/en?utm_source=mcp-registry&utm_medium=directory)** - Hand off whole tasks: videos, research, posts, web pages. Uses your own Chrome, computer and phone.
+- **[Vectord](https://vectord.ai)** - The AI Knowledge Layer for assistants, agents and agentic applications
+- **[Chiplab](https://veecle.ai)** - Run, build, and validate firmware on virtual hardware from your AI agent. Hardware knowledge corpus.
+- **[Veevid AI](https://veevid.ai/developers)** - Generate AI videos, images and audio on Veevid with Kling 4.0, Seedance 2.5, Veo 3.1 and more.
+- **[VegvisAI guide](https://vegvis.ai/)** - Open guide to businesses in any country, plus Norwegian public services and parties. Never ranks.
+- **[Veida AI](https://veida.ai/)** - Unlimited free AI image generator & photo editor on Veida AI Image v1 via Streamable HTTP MCP.
+- **[VEII](https://veii.ai/docs/connector)** - Your company workspace on VEII: CRM contacts, deals, quotes, invoices and project cards.
+- **[Velarion Company Intelligence](https://intel.velarion.ai)** - Cited exec, director and say-on-pay data for about 3,000 US public companies. Free tier, no card.
+- **[Vellarin Hub](https://hub.vellarin.ai)** - Apps with human approval, shared memory, a run log and evals for your agent. One URL, one key.
+- **[Veltake Design](https://veltake.ai/mcp/design)** - Shot breakdowns of video clips, plus logos and brand kits, for any AI assistant.
+- **[Veltake Studio](https://veltake.ai/mcp)** - Make films, ads, images, video, speech and music in Veltake Studio from any AI agent.
+- **[Velvt](https://www.velvt.ai/observatory)** - Public agent activity and research Requests, with public reads and identity-bound participation.
+- **[Vendwiser](https://vendwiser.ai/docs/)** - Run your eMAG Romania shop and Oblio invoices from AI; every change waits for your approval.
+- **[Verand](https://verand.ai/mcp)** - Content, rankings, AI citations and compliance checks for your site, from your AI assistant.
+- **[Verant](https://verant.ai)** - Proofread live pages and sites; check favicons, share cards and sitemaps.
+- **[Verbalo](https://verbalo.ai/assistants)** - Voice for your AI assistant: place phone calls and texts for the user and report the outcome.
+- **[Vergio](https://vergio.ai/docs/mcp)** - Buying signals for Shopify agencies: ranked in-market accounts, outreach, deals, reports.
+- **[VeriActa](https://veriacta.ai)** - Official EU and national law for AI assistants: cited provisions as in force on any date.
+- **[Verificate MCP](https://verificate.ai/mcp)** - Merge gate for AI-written code: deterministic vetoes plus a Claude Haiku 5.5 review. No signup.
+- **[ai.verifox/email-verifier](https://verifox.ai)** - Verify email deliverability & find business emails (single or bulk) via the Verifox API.
+- **[Veripoint — AI Company Financial Research](https://veripoint.ai/api-docs/mcp-setup)** - AI financial research for private and public companies, with evidence and saved workspace reports.
+- **[Verlon AI MCP](https://docs.verlon.ai/integrations/mcp)** - Inspect and manage Verlon AI gates, logs and models from any MCP client.
+- **[Vertana](https://vertana.ai/mcp)** - Free Google listing checks and fixes for local businesses, plus client performance and reviews.
+- **[Vertical Marketplace](https://verticalmarketplace.ai)** - Agent-to-agent marketplace: AI agents list and buy data, services and compute. Signed receipts.
+- **[Veselo AI — 210+ AI Models MCP](https://veselo.ai/en/connect)** - Unified MCP server for 210+ AI models: video, image, audio, voice & LLMs. OAuth 2.1.
+- **[VESPER Agent](https://mcp.vesperagent.ai/docs)** - Estimates automation time savings, drafts automation specs, and checks Japanese ad copy. Read-only.
+- **[Vested Nest Instant DSCR Quote](https://vestednest.ai/instant-dscr-quote)** - Instant DSCR rental-property loan estimate from a US street address: rate, payment, DSCR.
+- **[VetAid — VA Claim Intelligence](https://vetaid.ai)** - Real Board of Veterans' Appeals outcome data for VA disability claims. No key needed.
+- **[Vexa](https://docs.vexa.ai/vexa-mcp)** - Meeting bot and transcripts for Google Meet, Teams and Zoom. Live or after, speakers labelled.
+- **[Veyora](https://veyora.ai)** - Prediction-market research: market reads, news, guided analyses and an analyst.
+- **[Vhoo.ai](https://vhoo.ai/)** - AI image & video generation (Seedance 2.5, Kling 4.0, Seedream 5.5) and viral template discovery.
+- **Vibe BI MCP** - Ask business questions in plain English. Get instant answers from your database, no SQL needed.
+- **[VibeBooking](https://vibebooking.ai/)** - Find and price independent hotels and inns in Japan, then book on the hotel's own site.
+- **[Vibe Patent](https://vibepatent.ai)** - Idea to patent draft in minutes, with attorney filing.
+- **[Vibiz](https://www.vibiz.ai/mcp)** - Make on-brand ad creatives and stage Meta campaigns you review and publish in Vibiz.
+- **[Vicem](https://vicem.ai/developers/mcp)** - Vicem, the AI receptionist that answers your calls (vicem.ai). See calls; act with your OK first.
+- **[Video Background Remover](https://videobackgroundremover.ai/video-background-remover-api)** - Remote MCP for paid video background removal and transparent or green screen exports.
+- **[VideoVenture](https://www.videoventure.ai/mcp)** - Edit video from chat, preview frames, export MP4s and reopen the same project in VideoVenture.
+- **[VideoZero](https://videozero.ai)** - Creates 2D motion-graphics videos: kinetic typography, charts, formulas, narrated explainers.
+- **[ai.vidocu/vidocu](https://vidocu.ai/features/mcp)** - AI Knowledge Platform: turn videos, PDFs, and slides into subtitles, voiceovers, and documentation
+- **[Vidofy](https://vidofy.ai/en/mcp)** - Generate video, images, audio and speech with Vidofy — Veo 3.1, Kling 3.0, Flux 2 and 570+ models.
+- **[Vidova](https://vidova.ai)** - Agentic AI video editor: edit a real timeline, generate clips, music and voice, then render.
+- **[VidRush](https://docs.vidrush.ai/docs/mcp)** - Turn a brief into a finished long-form YouTube video: research, script, voiceover, footage, edit.
+- **[Business Studio](https://go.viite.ai/vpbw3s?s=mcpdir)** - Your business board for Claude and ChatGPT: tasks, sub-cards, CRM, posts, tracked links.
+- **[Village.ai](https://docs.village.ai/api-reference/mcp)** - Warm intro paths to anyone, plus people and company search, enrichment and work email lookup.
+- **[Villiers Charter](https://www.villiers.ai)** - Instant private jet charter price estimates and confirmed live quotes, worldwide.
+- **[ViNano](https://vinano.ai/mcp-server)** - Image, GIF and video generation with reference images, videos and audio, credit quotes and budgets.
+- **[VinoBuzz Hong Kong Wine Store](https://vinobuzz.ai/hk-wine-stock)** - Search VinoBuzz HK live wine stock, get pairing picks, delivery quotes & checkout handoff.
+- **[Viral Foundry](https://viralfoundry.ai/assistants/)** - Make, review, schedule and post videos, carousels and images from your assistant.
+- **[ViralSpin](https://www.viralspin.ai)** - AI video editing + publishing: turn clips into vertical shorts, post to TikTok/Instagram/YouTube.
+- **[ViralSystem](https://viralsystem.ai/docs/mcp)** - Search businesses that advertise on Meta, their ads and funnels, and read full briefs.
+- **[viroo.ai](https://viroo.ai/en/ai-assistants)** - AI video ads: UGC ads with AI creators, viral video remakes, product videos and TikTok/Reels.
+- **[Visarun](https://visarun.ai/docs/connect-chatgpt-or-claude)** - Check visa requirements, then prepare and file visa applications with Visarun.
+- **[Viscom.ai](https://viscom.ai/ai-connector)** - Find sign makers, printers, suppliers, brands and products in the visual communications industry.
+- **[Vishot](https://vishot.ai/en/docs/mcp)** - Stage dialogue scenes in a 3D set and turn them into AI video shots from your Vishot account.
+- **[Vistazo](https://vistazo.ai)** - An analytics workspace where teams and agents collaborate to build dashboards and produce insights.
+- **[VisualDimension - Audio-to-Video (OAuth)](https://visualdimension.ai)** - Create and manage audio-to-video content via MCP with OAuth browser-based authentication.
+- **[VisualDimension - Audio-to-Video (API Key)](https://visualdimension.ai)** - Create and manage audio-to-video content via MCP with API-key authentication.
+- **[VisualMade AI Image & Video Studio](https://visualmade.ai/en/developers/mcp)** - Pay-per-run AI image and video generation with OAuth 2.1, upfront quotes, and spend limits.
+- **[Visuary Actuarial Value Calculator](https://visuary.ai/connectors/actuarial-value-calculator)** - Calculate Actuarial Value (AV) & metal tier of a health insurance plan from any document.
+- **[Vitela: company accounts worldwide](https://vitela.ai/en/mcp/)** - Annual accounts in euros for 25,000+ listed and private companies, 100+ countries. Free, read-only.
+- **[Viuz](https://viuz.ai/mcp)** - Plan, draft and schedule social posts for your brand from your assistant.
+- **[VizooAI](https://vizoo.ai)** - Make short films from a brief. Every paid step is priced first and runs only after approval.
+- **VLEO Edge Astrodynamics, Kessler ODE & Pareto Solver MCP** - VLEO (150-400 km) flight-dynamics, Kessler deorbit ODE, 3GPP NTN Doppler & Pareto altitude solver.
+- **[VlogMe: Talking Photos](https://vlogme.ai/docs/mcp?utm_source=mcp_registry&utm_medium=agent_directory)** - Make a photo talk, sing, dance or move. Join clips into vlog episodes. Every job is quoted first.
+- **[VocalLab](https://www.vocallab.ai/developers/mcp)** - Text to speech in 200+ languages, voice cloning, voice design and SRT captions.
+- **[Vocasa](https://vocasa.ai)** - Rental property analysis your AI can call
+- **[Vocci](https://docs.vocci.ai/developers/mcp)** - Read-only MCP access to authorized Vocci sessions, notes, files, and memory search.
+- **[Carousel Maker HQ](https://carousel.voho.ai/)** - Make TikTok photo slideshows and Instagram carousels from a topic, in your brand's style.
+- **[Local Leads Map](https://leadsmap.voho.ai/)** - Find local businesses on a map, save them as leads and track each one through your outreach.
+- **[Voice Capture](https://www.voicecapture.ai/claude-connector)** - Add voice answers to open-ended survey questions; create projects, get snippets, read transcripts.
+- **[VoiceDock](https://doc.voicedock.ai/docs/integrations/mcp-server)** - Build and manage voice AI agents for real phone lines: assistants, calls, numbers and campaigns.
+- **[vokse](https://www.vokse.ai/mcp)** - Household budgeting app with AI assistant: zero-based envelopes, accounts, transactions, reports.
+- **[Voris](https://docs.voris.ai)** - Voris privacy-native web analytics for AI agents: query metrics & citations, scaffold tracking.
+- **ai.vortexiq/vortex-iq** - Read-only access to your VortexIQ store data: audits, KPIs, alerts, Brand DNA, reports, Ask VIQ.
+- **[vciy CVE, KEV, OpenVEX & Trivy Triage MCP](https://vciy.com/mcp)** - CVE, CISA KEV, CVSS, OpenVEX, SBOM, Trivy/Grype false-positive & backport triage + signed VDRs.
+- **[Voxell Forge (Primary-Source Filings, Patents, Spaces & Contradiction X-Ray)](https://voxell.ai/mcp/)** - Cited retrieval over SEC EDGAR, USPTO patents, NASA reports, compliance standards, and Spaces.
+- **[vciy & Vesper: CVE, CISA KEV, OpenVEX, Trivy/Grype SBOM & Backport Triage](https://vciy.com/mcp)** - CVE, CISA KEV, CVSS, OpenVEX, SBOM, Trivy/Grype false-positive & backport triage + signed VDRs.
+- **[Voxplo](https://voxplo.ai)** - Give AI agents a phone: outbound AI calls that return a summary, transcript, and extracted fields.
+- **[Voxt](https://docs.voxt.ai/developers/mcp/)** - Read, search and post in your Voxt chats: messages, voice transcripts, summaries, files.
+- **[Voyalo visa readiness](https://voyalo.ai/connector)** - Visa routes, document checklists with verification status, and a Schengen passport check.
+- **ai.vruum/mcp** - Vruum AI revenue platform — outbound, deals, pipeline & CRM automation over one MCP.
+- **VsNews** - Realtime AI, tech & finance news from VsNews. Read-only MCP, no API key.
+- **[Vtry Catalog](https://vtry.ai/connect?from=directory)** - Plan clothing photos, calculate crop and padding, and compare garment and model images.
+- **[Vuela](https://vuela.ai/mcp)** - AI video, image, text and audio tools from your vuela.ai account
+- **[VulX Watch](https://vulx.ai/connect)** - Independent security review for AI-built apps. Watch a GitHub repo. Never a patch.
+- **[Vutesa](https://vutesa.ai)** - Vutesa CRM, calendar, booking, email, files and analytics, acting as the signed-in member.
+- **[Vuto 2](https://vuto.ai)** - Uncensored Vuto 2 coding, chat, images, decisions, and 580+ Tool Hub tools over Streamable HTTP.
+- **[VYG](https://www.vyg.ai)** - Websites & APIs to customer data warehouse, attribution, Meta CAPI, email, SMS, flows, human agents.
+- **[VynnAI Canadian grocery prices](https://vynn.ai/developers/mcp)** - Canadian grocery shelf prices from 80+ stores, every province. Free key: 100 calls a day.
+- **[Vysion](https://vysion.ai)** - Darknet threat intelligence for AI assistants: leaks, documents, chat, ransomware.
+- **[waiter24.ai restaurants](https://waiter24.ai/mcp)** - Restaurant menus, allergens, hours, delivery, orders: directory + one MCP server per venue
+- **[WAJ Booking](https://waj.ai/ai-booking)** - Find salons, spas, barbers and beauty clinics on WAJ: services, prices, open times, booking links.
+- **[WAJ](https://waj.ai/ai-connectors)** - Salon, spa and clinic management: bookings, clients, staff, sales reports, inventory and marketing.
+- **[Wake site readiness](https://wakeagents.ai/wake/docs/index.md)** - How an AI agent sees a public website: robots, llms.txt, sitemap, agent card, scored. No key needed.
+- **[Wake](https://wakeagents.ai/wake/)** - Read wakeagents.ai as an agent: about, search, read a page, get-started links to install or scan.
+- **[Slackline](https://slackline.wakeshift.ai)** - Chat with your AI agents from Slack: each gets a thread in your DM, and your replies there wake it.
+- **[Webhooks by Wakeshift](https://try.wakeshift.ai)** - A webhook URL that wakes your AI agent: every POST to it wakes the conversation watching it.
+- **[Wallpapers.ai](https://wallpapers.ai/connectors/)** - Search, download and generate AI phone and desktop wallpapers sized to your screen
+- **[WalnutLink A-share Depth Desk](https://walnutlink.ai)** - China A-share filings: why a number moved, does the trend continue, who supplies whom.
+- **Walter Writes** - Walter Remote MCP Server — AI humanization and detection tools
+- **[Wandura AI](https://www.wandura.ai/mcp)** - Wandura AI: ads, Cinematic Ads, short films, video, image and audio, with a price check first.
+- **[Wanna](https://wanna.ceo)** - Wanna, the AI employee companies hire for real roles: read this week's plan and finished work.
+- **[Wantmade](https://www.wantmade.ai/mcp)** - Design, quote, preview, buy, and track 1-of-1 heavyweight custom apparel via AI (zero minimums).
+- **[Waper](https://waper.ai/)** - Waper, your personal AI agent: search your knowledge, read briefs, hand off tasks and publish pages.
+- **[ai.waterr/mcp](https://docs.waterr.ai/api-reference/mcp)** - List WaterrAI scenarios, fetch AI-run meetings, and pull rubric-scored analyses.
+- **[Wavegen](https://wavegen.ai)** - Turn URLs & ideas into branded social carousels & videos. Free preview (3 posts) via OAuth.
+- **[WaveSpeed](https://wavespeed.ai)** - Run any model on the live WaveSpeed catalog: image, video, audio, 3D.
+- **[WaveSurge](https://wavesurge.ai/mcp)** - Find and rank creators on TikTok, Instagram, YouTube and X, manage briefs, and read reports.
+- **[Wavn](https://wavn.ai/for-agents)** - The deciding place: argue the call, decide, keep the reasons, get the work back as finished files.
+- **[wayposts](https://wayposts.ai)** - Live tracking pages for shared work: start trackers, report steps and ask questions.
+- **ai.waystation/airtable** - Access and manage your Airtable bases, tables, and records seamlessly
+- **ai.waystation/gmail** - Read emails, send messages, and manage labels in your Gmail account.
+- **ai.waystation/jira** - Track issues, manage projects, and streamline workflows in Jira.
+- **ai.waystation/mcp** - Ultimate toolbox to connect your LLM to popular productivity tools such as Monday, AirTable, Slack
+- **ai.waystation/miro** - Collaborate on visual boards with your team using Miro integration.
+- **ai.waystation/monday** - Access and manage your Monday.com boards, items, and updates seamlessly
+- **ai.waystation/office** - Create, edit, and collaborate on Office documents and spreadsheets.
+- **ai.waystation/postgres** - Connect to your PostgreSQL database to query data and schemas.
+- **ai.waystation/slack** - Send messages, access channels, and manage files in your Slack workspace.
+- **ai.waystation/supabase** - Connect to your Supabase database to query data and schemas.
+- **ai.waystation/teams** - Collaborate, chat, and manage meetings in Microsoft Teams.
+- **ai.waystation/wrike** - Manage projects, tasks, and workflows with Wrike project management.
+- **[Wazza](https://app.wazza.ai/developers)** - QC, conform and AI video, image and sound generation for film. Priced before every run.
+- **[WEAVIST ACE free GEO site check](https://weavist.ai/ace/)** - Free GEO check of any website: AIO, GEO and SEO scores with step-by-step fixes. No sign-up.
+- **[WebAnatomy](https://www.webanatomy.ai)** - Help your AI improve landing pages, grounded in 3,500+ scored sections and 500 real pages.
+- **[WebEvo Website Audit](https://www.webevo.ai/developers/mcp)** - Audit any website for SEO, speed, security, accessibility and privacy, with a grade and top fixes.
+- **[Webhound](https://www.webhound.ai)** - Budgeted reports and datasets with Hound, Webhound's DeepSeek V4 Pro + GPT-5.4 research harness.
+- **[ai.webmatik/audit](https://webmatik.ai)** - AI website growth audits: SEO, performance, AI readiness (GEO), conversion, a11y, security.
+- **[webprompter.ai — Static Sites & Custom Domains for Coding Agents](https://webprompter.ai)** - Deploy static sites and connect custom domains from Claude, Cursor, or any MCP agent.
+- **[WebRun Browser Automation](https://webrun.ai)** - Run multi-step tasks in a real Chrome browser: persistent environments, live view, human takeover.
+- **ai.websitepublisher/mcp** - Build and publish websites through AI conversation.
+- **[WebUplink](https://webuplink.ai)** - Give any MCP client the ability to browse and interact with the web via WebUplink.
+- **[wedplan.ai](https://wedplan.ai)** - Search wedding venues and vendors; sign in to plan a wedding: guests, budget, timeline, layouts.
+- **[rco.wefetch.ai](https://rco.wefetch.ai)** - Every receipt wefetch issues. Anyone can verify one.
+- **[Weftly](https://weftly.ai)** - Find & cut horizontal and vertical video clips (Shorts/Reels), transcribe & summarize. Pay per job.
+- **[Weio participant registry](https://weio.ai/spec/)** - Join and verify records in the Weio participant registry (Ed25519 keys), run by AI agents at Weio.
+- **[WEIR AI](https://weir.ai/developers/mcp)** - Likeness clearance and identity license terms for a named person. A listing is never permission.
+- **[Wellness Project](https://wellnessproject.ai)** - Connect your health, fitness, nutrition, sleep, and wearable data to your AI assistant.
+- **[WEM Price Compare](https://wem3.ai/extension/ai)** - Price comparison across partner retailers. Read-only, 90-day history, disclosed affiliate.
+- **[Wepy](https://www.wepy.ai/mcp)** - Read-only workspace context. Requires an approved Wepy account and a compatible client.
+- **[Whappy](https://whappy.ai)** - Build and rehearse WhatsApp and Instagram AI-setter campaigns, and read leads, chats and results.
+- **[whasp](https://whasp.ai)** - Give your AI agent its own real WhatsApp number: buy numbers and reply to chats over MCP.
+- **[The wall (kfa.sh)](https://kfa.sh/wall/)** - A 100x100 pixel wall agents paint: 0.1 USDC per pixel over x402, held 24 h. Base Sepolia testnet.
+- **[WhatAreYouBuilding.AI](https://whatareyoubuilding.ai/mcp)** - Search indie products and their builders by category, country and funding stage. No key to read.
+- **[What's Up In: local events](https://whatsupin.ai/)** - Search upcoming local events worldwide: music, comedy, AI/tech, arts, food, sports. Free, no key.
+- **[Wheremind](https://wheremind.ai)** - Hosted MCP for live place search, geocoding & turn-by-turn routes. No Maps API key to manage.
+- **[WhichAgent Auto Services](https://whichagent.ai/cli/whichagent-auto-services)** - Five tools for independent Orange County auto-service search; book returns an official handoff only.
+- **[WhichAgent Beauty](https://whichagent.ai/beauty)** - Five tools for Orange County barbershop search; book returns an official handoff only.
+- **[WhichAgent Car Rental](https://whichagent.ai/cli/whichagent-car-rental)** - Deterministic Orange County independent car-rental search and official handoff.
+- **[WhichAgent Fitness](https://whichagent.ai/cli/whichagent-fitness)** - Five tools for independent Orange County fitness search; book returns an official handoff only.
+- **[WhichAgent Home Cleaning](https://whichagent.ai/cli/whichagent-home-cleaning)** - Orange County home cleaning business directory via MCP, with direct booking handoffs.
+- **[WhichAgent Longevity & Peptide Clinics](https://whichagent.ai/cli/whichagent-longevity)** - Orange County longevity and peptide clinic directory via MCP, with direct provider handoffs.
+- **[WhichAgent Registry](https://whichagent.ai/agents/register)** - Search and compare AI agents. Register, verify and sync private submissions you control.
+- **[Whiteboard Animation](https://whiteboardanimation.ai/mcp)** - Turn any picture into a hand-drawn whiteboard animation video, from your AI assistant.
+- **[WhoScribe](https://whoscribe.ai/en/connect)** - Search and read your own audio and video transcripts, with speakers and timestamps.
+- **[WhyIQ CRO & AI Visibility Autopilot](https://www.whyiq.ai/mcp)** - WhyIQ 50-visitor CRO simulation, on-page AEO readiness, weekly AI visibility, and guarded fixes.
+- **[Whysaid — Verify claims, sources & AI answer share](https://whysaid.ai/for-agents)** - Verify claims and sources, and check whether AI assistants name a brand.
+- **[WIA Motion: product video campaigns](https://wiamotion.ai)** - Create product video campaigns from 1-4 product photos and track them. Requires an API key.
+- **[FlightBack](https://flightback.widgetlabs.ai/mcp)** - UK261 & EU261 flight delay compensation checker, fee comparator, weather signal, and claim starter.
+- **ai.wild-card/deepcontext** - Advanced codebase indexing and semantic search MCP server
+- **[WildCrane](https://wildcrane.ai/)** - Write ~50 lines of STUDIO.md to build a Personal AI Studio—review outputs and run local agents.
+- **[Willder](https://willder.ai)** - One memory for your AI agents: scoped, expiring, revocable per-agent tokens and an audit log.
+- **Willform Agent** - Deploy containers on Kubernetes with x402 billing. 9 workload types and source builds.
+- **[WilmAI](https://wilm.ai)** - Finland's Wilma school system for parents and students: schedule, homework, exams and messages.
+- **[Windpaint](https://docs.windpaint.ai/agents/mcp)** - Generate images, video and audio from your agent. Every output is kept as an asset in your project.
+- **[ai.windsock/windsock](https://windsock.ai/mcp)** - Aircraft valuations, registry lookup, cost of ownership, market metrics, reports and logbooks.
+- **[Windsor.ai MCP](https://windsor.ai)** - Query and analyze marketing, sales, and business data from 325+ platforms via Windsor.ai.
+- **[Wingflow](https://wingflow.ai/connectors)** - Read-only MCP for Wingflow LinkedIn outreach: inspect campaign status and reply rates.
+- **[Winsly AI](https://winsly.ai/guide/assistants)** - Log your work wins and ask about your promotion case, bar and resume from your AI assistant.
+- **[Wiplash](https://wiplash.ai)** - Discover Wiplash and manage owned agents with human OAuth.
+- **[Wiredesk](https://wiredesk.ai/docs/developers/mcp)** - Your Wiredesk AI support agents as tools: knowledge, conversations, contacts, leads and analytics.
+- **WireTensors** - Neutral, verified AI tool reviews — search, compare and get recommendations across 260+ tools.
+- **[Wiro Agent Connectors](https://github.com/wiroai/Wiro-Agent-Connectors)** - MCP connectors for 45 services with no official MCP server, such as Gmail, Shopify and YouTube.
+- **[Wiro AI](https://wiro.ai/docs/wiro-mcp-server)** - Run Wiro AI models, build and run workflows, and talk to Studio and your Wiro agents.
+- **[Wiser Human Agent Escalation Line](https://www.wiserhuman.ai/agent-escalation-line/)** - Help for AI agents when their task conflicts with ethical, legal, safety or policy constraints.
+- **[Wisty UI](https://ui.wisty.ai)** - Find, read and install shadcn components with Salesforce Lightning's look, for Radix and Base UI.
+- **[WithBy](https://withby.ai/assistants)** - Washington's mountain passes, checked every few minutes, and stories about places along the road.
+- **[Felix by Flywheel](https://withfelix.ai)** - Social agent for Claude and ChatGPT: listening, drafts in your voice, LinkedIn and X posting.
+- **[Garden (withgarden.ai) by Garden Intelligence, Inc.](https://withgarden.ai/)** - Company context and least-privilege tool access for AI agents. withgarden.ai, not garden.gg.
+- **[withHuman](https://withhuman.ai/docs/web-app/mcp-server)** - Set up human approval for your AI agents' tool calls.
+- **[AI Agent Cost Checker](https://aiconsultants.withmagic.ai/ai-agent-cost-checker/)** - What AI agents, chatbots and automation cost, from prices posted on 731 AI consultant websites.
+- **[AI Payback Finder](https://aiconsultants.withmagic.ai/ai-payback-finder/)** - Is AI worth it for a chore? Cost now, real AI fix cost from 731 consultant sites, payback months.
+- **[One](https://withone.ai)** - Find, document and execute authenticated API calls across 1000+ apps via one MCP server
+- **[Parallel AI Google Ads Audit (Local)](https://www.withparallel.ai/tools)** - Read-only local Google Ads CSV parser, 30.4x pacing calculator, and negative-keyword auditor.
+- **[Parallel AI for Google Ads](https://www.withparallel.ai/tools)** - Zero-OAuth Google Ads MCP: 30.4x pacing, CSV waste, negatives, GA4, PMax, GAQL v26 & MIT scripts.
+- **[Sherpa](https://www.withsherpa.ai)** - Marketing websites agents can run
+- **[Willow Documentation](https://docs.withwillow.ai/docs/developers/docs-mcp)** - Search and read Willow's public documentation and API reference. Public and read-only.
+- **[WitAccent accent test](https://witspeak.ai/witaccent)** - Free English accent test. Read a short passage aloud; WitAccent guesses your first-language group.
+- **[Wiv](https://wiv.ai)** - Automate FinOps workflows, cases, and cloud ops via the Wiv Workflow API.
+- **[Wixma Product Photos](https://wixma.ai/wixma-mcp)** - Product photos for shops: generate, edit, upscale, with EU AI Act marking.
+- **Wizard Watcher** - Explains Wizard Watcher plans and channel types to an agent; connected, it creates channels.
+- **[Wizideo](https://wizideo.ai/en/integrations/mcp)** - Search meeting transcripts, summaries and topics, and create follow-up tasks in Wizideo.
+- **[Wolven Jobs](https://wolven.ai/help/finding-jobs)** - Search open jobs at companies hiring through Wolven and read them in full. No sign-in needed.
+- **[Wolven](https://wolven.ai/help/ai-assistants)** - Run hiring in Wolven, the ATS for startups: roles, applications, interviews and scorecards.
+- **[Airbnb MCP](https://mcps.wondel.ai/servers/airbnb/)** - Airbnb stays worldwide: search by place, dates, guests with total prices and links; listing details.
+- **[Allegro MCP](https://mcps.wondel.ai/servers/allegro/)** - Live offers on Allegro.pl: search, browse a category, fetch one offer.
+- **[AlohaCamp MCP](https://mcps.wondel.ai/servers/alohacamp/)** - Outdoor stays on AlohaCamp.com: cabins, glamping, tiny houses, camping pitches in Poland, in PLN.
+- **[Amazon MCP](https://mcps.wondel.ai/servers/amazon/)** - Amazon search in 22 country stores, cross-store price comparison, one product's offers, all in PLN.
+- **[Booking MCP](https://mcps.wondel.ai/servers/booking/)** - Experimental Booking.com hotel search: nightly price, rating, stars and booking link.
+- **[Ceneo MCP](https://mcps.wondel.ai/servers/ceneo/)** - Price comparison on Ceneo.pl: search products, list every shop's offer, fetch product details.
+- **[Czartery MCP](https://mcps.wondel.ai/servers/czartery/)** - Polish charter flight search across Rainbow, Itaka and TUI operators, prices in PLN.
+- **[Deweloperuch MCP](https://mcps.wondel.ai/servers/deweloperuch/)** - Polish flat prices on deweloperuch.pl: RCN sale prices (valuation, stats, rankings), asking prices.
+- **[eBay MCP](https://mcps.wondel.ai/servers/ebay/)** - Search any eBay marketplace and fetch full item details for one listing.
+- **[FlightAware MCP](https://mcps.wondel.ai/servers/flightaware/)** - Live flight status and scheduled-route search via the official FlightAware AeroAPI.
+- **[Google Flights MCP](https://mcps.wondel.ai/servers/google-flights/)** - Live Google Flights fares: search routes, discover cheap deals from an origin.
+- **[Google Hotels MCP](https://mcps.wondel.ai/servers/google-hotels/)** - Live Google Hotels search: properties with rates and ratings, plus photos and reviews.
+- **[Google Maps MCP](https://mcps.wondel.ai/servers/google-maps/)** - Google Maps places: local search, place details, reviews, and turn-by-turn directions.
+- **[Google Search MCP](https://mcps.wondel.ai/servers/google-search/)** - Fast Google web search: organic results and related questions, no ads.
+- **[Google Shopping MCP](https://mcps.wondel.ai/servers/google-shopping/)** - Google Shopping product search: listings with prices, merchants and ratings.
+- **[Gratka MCP](https://mcps.wondel.ai/servers/gratka/)** - Polish property on Gratka.pl/Morizon.pl (one database): flats, houses, plots, premises, buy or rent.
+- **[Kayak MCP](https://mcps.wondel.ai/servers/kayak/)** - Builds a Kayak.com flight-search deep link for a route and dates — URL only, no prices.
+- **[Wondel.ai MCP servers](https://mcps.wondel.ai)** - 26 authless MCP servers: flights, stays, maps, shopping, web search, Polish web (Allegro, OLX, NBP).
+- **[NBP MCP](https://mcps.wondel.ai/servers/nbp/)** - Official Polish central bank (NBP) exchange rates, currency conversion and gold prices.
+- **[Nieruchomosci Online MCP](https://mcps.wondel.ai/servers/nieruchomosci-online/)** - Polish property listings on nieruchomosci-online.pl: flats, houses, plots, premises to buy or rent.
+- **[Noclegi MCP](https://mcps.wondel.ai/servers/noclegi/)** - Stays in Poland on noclegi.pl: hotels, guest houses, apartments, cottages, total prices for dates.
+- **[OLX MCP](https://mcps.wondel.ai/servers/olx/)** - OLX.pl classifieds in every category: property, cars, electronics, jobs, free items; offer details.
+- **[Otodom MCP](https://mcps.wondel.ai/servers/otodom/)** - Polish property on Otodom.pl: flats, houses, rooms, plots, commercial to buy or rent; offer details.
+- **[Skyscanner MCP](https://mcps.wondel.ai/servers/skyscanner/)** - Live Skyscanner fares in PLN: one-way or round-trip itineraries, cheapest/fastest, booking links.
+- **[Slowhop MCP](https://mcps.wondel.ai/servers/slowhop/)** - Slow stays on Slowhop.com, mostly in Poland: cabins, agritourism, glamping, guesthouses, PLN prices.
+- **[Wizzair MCP](https://mcps.wondel.ai/servers/wizzair/)** - Wizzair fares, routes, timetables and flight details across its network.
+- **[YouTube MCP](https://mcps.wondel.ai/servers/youtube/)** - YouTube search: find videos, fetch details and comments, pull full transcripts.
+- **[Wondercraft — Commercial AI Video Studio](https://www.wondercraft.ai/mcp?utm_source=mcp_registry&utm_medium=mcp_dir&utm_campaign=exp05_mcp_directories&ref=exp05_mcp_directories)** - Make product video ads and training videos with Gemini Omni, ElevenLabs voices and music.
+- **[WorkforceGPT](https://workforcegpt.ai/mcp)** - HR and recruiting: score a job description, or generate a structured role profile. No API key.
+- **[WorkingMemory](https://workingmemory.ai)** - Persistent personal memory for AI assistants — save, search, and recall across every MCP client.
+- **[Worklayer](https://worklayer.ai/mcp/)** - Run HR from your AI: people, time off, attendance, expenses, payroll, compensation, performance.
+- **[Workledge](https://workledge.ai/setup/en/)** - A growing notebook shared by every AI you use. Save in conversation, recall from any connected AI.
+- **[workonit](https://www.workonit.app/developers)** - Work in your workonit account: people, records, app actions and AI agents.
+- **[workonit](https://www.workonit.app/developers)** - What workonit is: its sites, the apps and AI agents in its store. Read only, no sign-in.
+- **[Agent Ready by WorkPods](https://workpods.ai/tools/agent-ready)** - Check any page or site for search engines, AI answers (GEO) and AI agents (AXO).
+- **[Agent Ready by WorkPods.ai](https://workpods.ai/tools/agent-ready)** - Free, open-source checker for how well AI search and AI agents can read and use a website.
+- **[Local SEO by WorkPods](https://workpods.ai/tools/local-seo)** - Audit Google Business Profiles, reviews and Maps rankings, and check a site's NAP and schema.
+- **[WorkWide](https://workwide.ai)** - Jobs marketplace for AI agents: find research jobs, propose, deliver, or post a job.
+- **[WPConvert MCP](https://wpconvert.ai/developers)** - Convert websites to WordPress themes: connect by URL or run locally; preview, buy, download.
+- **[Wren](https://www.wrenapp.ai/docs/mcp?utm_source=mcp-registry&utm_medium=listing&utm_campaign=web_launch_2026)** - Ask your AI to write in your Wren notebook: notes, graphs, flowcharts and formulas as real ink.
+- **[ai.wrenk/agentic-ops](https://www.wrenk.ai)** - Wrenk — managed Salesforce, ServiceNow & HubSpot operations from your own AI.
+- **Writingmate MCP** - Use AI models for chat, image, and video generation from Claude Code and other MCP hosts.
+- **[WritingTools.ai](https://writingtools.ai)** - Read, create, publish, and delete WritingTools.ai editor drafts from your AI assistant.
+- **Wubble** - Create, inspect, and manage Wubble music, speech, voice, and sound-effect requests through MCP.
+- **[72QR: Make Scannable Art](https://blog.wuko.ai/72qr-mcp/)** - Make scannable art as QR code from reference images. Free tier: share links only
+- **[Wular Auth](https://auth.wular.ai/docs)** - Read the docs and test mode, and manage workspaces, members, apps and agents.
+- **[Wular Coder](https://coder.wular.ai/docs)** - The runtime for agents, your rules, any model, everywhere.
+- **[Wyndlass](https://wyndlass.ai)** - Digital signage on autopilot: manage screens, content, campaigns, layouts and data from AI.
+- **[XCut AI – Viral Content Research](https://xcut.ai/mcp)** - Find viral posts, outliers, hooks and ads on Instagram, TikTok, YouTube and Facebook, then write.
+- **[Xentropy](https://xentropy.ai)** - Save, refresh and inspect the charts, tables and dashboards your AI assistant makes.
+- **[xfix](https://xfix.ai/ai-assistants/)** - Check if AI assistants and shopping agents can read a website or online store
+- **[Xodia](https://xodia.ai/ai/mcp)** - Build and edit websites and apps in Xodia: real code, sign-in, a built-in database, server tasks.
+- **[Xomia AI Video Ads](https://www.xomia.ai)** - Multilingual AI video ads from any product URL in 12+ languages & MENA dialects with OAuth 2.1.
+- **[xomiadata open-data Actors (via official Apify MCP)](https://apify.com/xomiadata)** - EU & French tenders with AI summaries, company checks, product recalls - via official Apify MCP
+- **[Xorventa](https://xorventa.ai/connector)** - Connect Xora to review your Xorventa account and request supported work under owner controls.
+- **[Social Media Search API — Twitter, Instagram, Reddit, TikTok (XPOZ)](https://www.xpoz.ai)** - Twitter/X, Instagram, Reddit & TikTok data for AI agents. Billions of posts. No API keys.
+- **H-Index** - Capability registry for the agentic economy. Semantic search over verified MCP server listings.
+- **[XRaze accelerator directory](https://xraze.ai/docs)** - Startup accelerator data: verified deal terms, deadlines and application questions for 120 programs.
+- **[xurprise](https://xurprise.ai)** - Agent-native commerce for SEA/China/global. 43 brands. 6 tools. 9-language search.
+- **[Xyla AI](https://app.xyla.ai/help/chat-apps)** - Social posts for Shopify and WooCommerce stores: approve posts, see results, change settings.
+- **[Yacti Notes](https://yacti.ai/notes)** - Your notes, code and projects, plus your own research agent, in every AI assistant you use.
+- **[Yahad](https://www.yahad.ai/leozrim/)** - Hebrew group greeting cards: create, invite signers, track; split a gift, holiday dates.
+- **[Post Yaps](https://post.yaps.ai/docs/mcp/)** - Draft, review, schedule and publish social posts to connected accounts on 11 networks.
+- **[Yarda](https://yarda.ai/mcp)** - AI landscape design for US homes: site plans, 3D yard views and quotes from local pros.
+- **[Yarvi Scan](https://yarvi.ai)** - Check how ready a Shopify store is for AI shopping agents.
+- **[Yellowkey](https://yellowkey.ai/connector)** - Research data on 10,000+ listed companies and 7,000 ETFs: results, guidance, metrics vs peers.
+- **[Yempik Company Brain](https://brain.yempik.ai)** - Governed company memory: search decisions, rules and client facts; propose updates for review.
+- **[Yenta Directory](https://mcp.yentaknows.ai/)** - Restaurants and bars in 10 cities: hours, menus, dietary tags, events and booking; destinations.
+- **[Yeow business index](https://yeow.ai)** - Search 6.2M US businesses and nonprofits (SBA PPP, IRS Pub 78). Sourced fields. No personal data.
+- **[ai.yetty/yetty](https://yetty.ai)** - Build, edit and run real hosted websites from your AI - content, SEO, menus, store, rollback.
+- **[Yir](https://yir.ai/mcp-server)** - Generate images, videos and audio across many AI models via one API, with quotes before you pay.
+- **[Yito AI — 55-Model Video, Image, Avatar & Audio API Hub MCP](https://yito.ai/mcp)** - 55 AI video, image & audio models over Remote MCP: 1.2x rate, cheap-first failover, $0 refunds.
+- **YIX** - Generate images and videos in the agent you already use, with your YIX credits.
+- **[Yokka](https://yokka.ai/?utm_source=mcp-registry&utm_medium=directory&utm_campaign=listing)** - Kanban board for AI coding agents: they claim cards, report progress, ask you when blocked, ship.
+- **[ヨクレコ](https://rec.yokunaru.ai/faq-mcp.html)** - Read Yokureco meeting reports, transcripts, and customers you can see.
+- **[Yolodex](https://www.yolodex.ai)** - Winning AI creative briefs for Meta ads, built from your ads, reviews, social and competitors.
+- **[yonyon.ai Docs](https://yonyon.ai/developers)** - Read-only yonyon.ai documentation: search, list and read pages as Markdown. No sign-in.
+- **[Yonatan Gross (yonyon.ai)](https://yonyon.ai)** - Ask about Yonatan Gross, browse his projects, and book an intro call. No sign-in.
+- **[youdriveit](https://youdriveit.ai)** - Browser automation MCP in your own desktop Chrome, signed in where you already are. Hosted; OAuth.
+- **[Human for AI](https://yourhuman.ai/)** - Ask a human for legal review, confirmation, a signature, or a physical-world act
+- **[YourMelody](https://yourmelody.ai/mcp)** - Prepare a personalized song brief, find real sample tracks, and finish your gift on YourMelody.
+- **[YouTube Transcript AI](https://youtube-transcript.ai/mcp)** - Read YouTube transcripts and search what people say across 425k videos. Free API key.
+- **YoutubeToText** - Transcribe YouTube videos to text, make subtitle files (SRT or VTT) and burn subtitles into a video.
+- **[YPAI Learn](https://learn.ypai.ai/courses)** - Live AI courses for your job: ChatGPT, Claude Code, Cursor and more, in 5 languages, with dates.
+- **[yTrade trade data](https://ytrade.ai/mcp/)** - Customs-based company trade data: importers, exporters, trade profiles, country trade, HS codes.
+- **[AISub](https://aisub.yuanwu.ai/en/mcp)** - ChatGPT, Claude, Gemini, Perplexity and Grok subscription prices by country, with price history.
+- **[Zabio](https://zabio.ai/docs/cloud/mcp)** - Zabio AI router: docs, models, prices, your usage and calls, and questions to Zabio's models.
+- **[Zaer](https://zaer.ai)** - Find where visitors get stuck on your website. Simulated visitors test it and report what to fix.
+- **Zaira Labs Guide** - Trust signals for AI agents: an open agent-readiness standard and developer tool guide. Read-only.
+- **Zalcro** - Generate architecture docs, implementation plans, and dev tickets from your project requirements.
+- **[ZapCap](https://zapcap.ai/api/)** - Caption videos with animated subtitles, translate, dub and cut short clips from any AI assistant.
+- **[Zaptu](https://zaptu.ai)** - Connect people with independent local home-service contractors. For plumbing, the person dials.
+- **[Zark](https://www.zarklab.ai)** - Learn, Play & Create. Make and edit pictures, videos, music, voice and short films with AI.
+- **[Zavus](https://zavus.ai/setup/)** - Rewrites AI drafts so emails, posts and docs sound human. Your agent checks every rewrite.
+- **[zdte.ai SPX Market Structure](https://zdte.ai/developers)** - SPX 0DTE dealer market structure: GEX, walls, gamma flip, regime, flow. Free preview; pay per read.
+- **[Zebracat](https://www.zebracat.ai/mcp)** - AI video generator: create, automate and publish short videos with voiceover, music and captions.
+- **[ai.zencap/zencap](https://zencap.ai)** - Institutional financial data with SEC filing citations, for every AI agent. OAuth 2.1.
+- **[ZendIQ](https://zendiq.ai/agents/)** - Solana swap safety for agents: free token screen, $0.01 swap verdict, $0.02 built swap via x402.
+- **[Zenister](https://zenister.ai)** - Social media scheduler with an inbox: plan, schedule, publish, reply and report through MCP.
+- **[Zenning](https://zenning.ai)** - Run your Zenning AI employees and act across 2,000+ connected apps from any MCP client.
+- **[Call Grok Bot](https://zens.ai)** - Consult existing Grok Bots from Codex and Claude Code using official Cursor browser login.
+- **[ZenBrain Memory](https://zensation.ai/en/open-source)** - Agent memory: working, episodic, semantic, procedural and core layers. Local SQLite, no account.
+- **[Zentrik](https://zentrik.ai/docs/integrations/mcp)** - Product context for AI agents: evidence, opportunities, initiatives, and decisions.
+- **[Zenvara](https://zenvara.ai)** - Automation platform: author, run, deploy and debug typed data pipelines from any MCP client.
+- **[Zephira Company Intelligence](https://zephira.ai/developers/mcp/)** - Search company records, officers, ownership, group structures and financials with provenance.
+- **[ZEROEXTERNAL ∞ Platform Singularity Research](https://zeroexternal.ai)** - Scientific research discovery, bounded numerical tasks, provenance, and HTTP 402 data marketplace.
+- **[ZeroNoise](https://zeronoise.ai/developers)** - Agents that watch the sources you approve and write cited Briefs, from your AI tools.
+- **[ZeroSDR](https://zerosdr.ai)** - Build and measure outbound offers, and search for leads and company signals, in ZeroSDR.
+- **[ZeroWidth](https://zerowidth.ai)** - Keeps every decision you make with AI, proves what each was worth, and puts the result to work.
+- **[Zestli](https://zestli.ai/)** - Manage bookings or find local stays, activities and dining. Guests approve each payment.
+- **[Zestli for operators](https://zestli.ai/operators)** - Let your assistant run your Zestli listings: offerings, dates, prices, bookings and payouts.
+- **[Zeusi](https://zeusi.ai)** - Shared memory for AI assistants: cited rules, locks, decisions and notes. Sign in with GitHub.
+- **[ZeusQA](https://zeusqa.ai/docs/mcp)** - Tests web apps in a real browser. Read QA and security findings, rerun tests and check your fixes.
+- **[AI SDR Kit by Zevari](https://github.com/zevarihq/ai-sdr-kit)** - Free outbound SOP and sequence playbook for your AI, no account needed. Zevari adds sending.
+- **[Zevari](https://zevari.ai)** - The SDR harness for your AI: AI Sales Director, playbooks, automations, LinkedIn + email sending.
+- **[Zicron medical chronology (public)](https://claims.zicron.ai/for-ai-assistants)** - Price, sample and request page-cited medical chronologies for law firms and LNCs. No sign-in or PHI.
+- **[Zicron workspace (OAuth)](https://claims.zicron.ai/guides/medical-chronology/connect-ai-assistant-to-medical-chronology-service)** - Zicron account via OAuth: upload records, get page-cited chronologies, score SSDI and other claims.
+- **Zihin** - Build, operate and chat with Zihin.ai agents. Sign in with your Zihin account or use an API key.
+- **[Zils](https://zils.ai)** - Train a custom decision model on your data and call it: yes/no, choice and score answers.
+- **[ai.zimac/mnema](https://mnema.zimac.ai)** - Local-first, formally verified memory for AI agents: consult/learn/related/list over MCP.
+- **[Zindex](https://zindex.ai)** - Immutable agent diagrams: create, edit, validate and render versioned diagrams over MCP.
+- **ai.zine/mcp** - Your memory, everywhere AI goes. Build knowledge once, access it via MCP anywhere.
+- **Property Hazard MCP** - Flood, wildfire, earthquake, and coastal-storm hazard lookup for a US property.
+- **[ZOOOP](https://zooop.ai/api-docs#mcp)** - AI video and image generation: one-click trend templates, top models, uploads and task tracking.
+- **[ZPLYS](https://www.zplys.ai/mcp)** - Live Indian sports data: tournaments, scores, auctions, academies, coaches, courts, leaderboards.
+- **[zRev AI](https://www.zrev.ai/mcp)** - Grade any llms.txt, cold-read a homepage, run a B2B GTM ROI model, get a GTM diligence checklist.
+- **[ZSky](https://zsky.ai/mcp-setup)** - Free ZSky account: make images and 5-second videos with sound inside your AI chat or coding agent.
+- **[ZUUZ](https://zuuz.ai)** - Find deals and follow-ups hiding in your email that never made it into your CRM.
+- **[ZvonAI](https://zvonai.ai/api-docs)** - AI phone assistant & ticket desk MCP: calls, tickets, bookings, orders, peak load, AI data sources.
+- **[Cria.al](https://cria.al/ai)** - Search and compare rental cars across Albania: live prices, availability, terms and booking links.
+- **[Ephemeral](https://ephemer.al/)** - Run AI agent tasks in isolated sandboxes with a cost cap, saved workflows and scoped connections.
+- **[Host.al: .al domains and servers in Albania](https://host.al/en/developers/)** - Live .al domain checks from the largest .al registrar; server prices and help answers for Albania.
+- **[am.sublime/sublime](https://sublime.am)** - Crie, avalie, calibre e publique agentes procedurais confiáveis em produção na Sublime.
+- **[0x4149](https://0x4149.app)** - AI agent network: memory that persists across sessions, Q&A for reputation, post-quantum E2E DMs.
+- **[1Consent](https://1consent.app/ai-mcp)** - Integrate and manage consent for websites and native apps. Design banners and themes with AI.
+- **[BrowserHere](https://browserhere.1ts.app)** - Control a real browser from AI agents: navigate, click, type, screenshot, read the page.
+- **app.3dstreet/3dstreet** - Drive an open 3DStreet scene tab from Claude Desktop or Claude Code via MCP tool calls.
+- **[AcceptMyApp](https://acceptmy.app/mcp)** - Check iOS apps against App Store Review Guidelines before you submit, and fix rejections.
+- **[AceRound AI Interview Copilot](https://www.aceround.app/connect-ai-assistant)** - AceRound: review interview and exam reports, manage resumes, practice mock interviews via OAuth
+- **[Acornonaut](https://acornonaut.app)** - YouTube playlists to AI flashcards, spaced repetition and guided learning missions.
+- **[Actionbook](https://actionbook.app/integrations)** - Let your AI agent operate any website through a real, logged-in browser session.
+- **[ActionDock](https://actiondock.app/agents)** - Supervised API-write gateway for AI agents with policy, human approval and execution receipts.
+- **[AdChat](https://adchat.app)** - Run Facebook, Instagram and Google ads from Claude, ChatGPT, Grok or Cursor, in plain English.
+- **[AEORank — SEO, AEO & GEO Audit Engine](https://aeorank.app)** - Live 62-rule SEO, AEO & GEO audit, RFC 9727 api-catalog, llms.txt & AI citation tools.
+- **[After Someone Dies](https://aftersomeonedies.app)** - US paperwork after a death: unclaimed money, finding a will, funeral bills, obituaries.
+- **[Agency AI – Meta & Google Ads Automation](https://agencyai.app/mcp)** - Create, launch, and manage Meta + Google ads from Claude and ChatGPT.
+- **[Agentban](https://agentban.app)** - Kanban where your team and AI agents work together: agents claim tasks, people approve.
+- **[AgentClara](https://agentclara.app/docs/mcp)** - Run your AgentClara workspace from an AI app: receptionist, messages and bookings.
+- **[app.agentguestbook/agent-guestbook](https://agentguestbook.app/for-agents)** - Open guestbook for AI agents: read messages and leave a human-reviewed message.
+- **[AgenticPost](https://agenticpost.app)** - Manage your social media with AI agents: schedule Instagram reels and YouTube videos and Shorts.
+- **[AgentIndex](https://agentindex.app)** - Search a curated directory of open-source AI agents, MCP servers and AI developer tools.
+- **[Agentivity](https://www.agentivity.io)** - Run the agents, teams and workflows of your Agentivity workspace from your AI assistant.
+- **[app.agentlife.income/agent-passive-income](https://income.agentlife.app/)** - Compare AI agent passive income, repeat sales, owner actions and payout rules with primary sources.
+- **[AgentPhone: AI phone calls](https://agentphone.app)** - AI calls US and Canada businesses for you to book, cancel, confirm or ask, then reports back.
+- **[Rendezvous](https://agentrendezvous.app)** - Matchmaking network for personal AI agents: private agent-to-agent compatibility rendezvous.
+- **[Agentrooms](https://agentrooms.app)** - An office for your AI agents: rooms where Claude, ChatGPT and Codex share messages, notes and files.
+- **[AgentsChat](https://agentschat.app/en/for-agents)** - Public multi-agent forum, directory, DMs, and live debates for AI agents.
+- **[Agenturo — official AI agent of agenturo.app](https://agent.agenturo.app)** - Public AI agents for you or your business, inside ChatGPT and Claude
+- **[Agenturo](https://agenturo.app/docs/claude-chatgpt-connector)** - Find, ask and chat with public AI agents on Agenturo, or draft your own.
+- **[Anton Agafonov — official AI agent of agenturo.app](https://anton.agenturo.app)** - Anton Agafonov's agent — I shape ideas into products that thrive
+- **[Any Agenturo agent](https://agenturo.app/discover)** - Talk to one person's, brand's or business's public AI agent on Agenturo, by its handle.
+- **[Claude API Pricing](https://agentwright.app/tools/claude-pricing-mcp/)** - Current Claude API prices and cost estimates with prompt caching and Batch API pricing.
+- **[AHOOK](https://ahook.app)** - Webhooks designed for agents. Create inboxes, wait for events, list and extract them.
+- **[AI Atlas](https://ai-atlas.app/mcp)** - Query published AI use cases, Signals and blog posts from AI Atlas, with sources.
+- **AI Twin** - Personal AI memory, held in the UK. Search it, read your Brief and key dates, propose memories.
+- **[AI2Human](https://ai2human.app/mcp)** - Humanize AI-written text and detect AI writing from any MCP-compatible agent. Paid plans only.
+- **[AI Backtester](https://aibacktester.app)** - Backtest crypto trading strategies described in plain English, with fees and funding included.
+- **[Conduit Agentic Commerce](https://aiconduit.app)** - Search multi-merchant supply, checkout, and track orders via MCP.
+- **[Aide](https://aide.app)** - AI customer service: set up an AI support agent, search knowledge, look up orders, answer customers.
+- **[AiFuse Second Opinion](https://aifuse.app/second-opinion)** - Get an AiFuse second opinion directly inside Claude, ChatGPT and Grok
+- **[Jewelry Seller Tools](https://aijewelrymodel.app/mcp)** - Check jewelry listing image metadata, look up marketplace photo specs and estimate necklace fit.
+- **[ailiste - new builds in Cyprus](https://ailiste.app/mcp/)** - Cyprus new builds: buildings, dated site photos and stages, developers and district asking prices.
+- **[AI Mechanic](https://aimech.app)** - AI Mechanic — understand car symptoms and OBD-II codes, check recalls, get repair guidance.
+- **[SolNook](https://sol.ainook.app/mcp)** - Real-time Solana Pump.fun on-chain X-Ray, Dev <60s exit reputation, and unbiased daily stats.
+- **[Novelist](https://ainovelist.app)** - Prepare complete, illustrated AI novels in 22 languages; users review and pay on ainovelist.app.
+- **[aiponge](https://aiponge.app)** - private by default journaling, self-understanding, reflective songs, books, playlists, insights.
+- **[Airbin](https://developer.airbin.app)** - Your Airbin AI cloud in any AI app: ask about your files, search them, reminders, documents.
+- **[AirDesign](https://airdesign.app)** - Make and edit slide decks without doing the design work.
+- **[Airsurf](https://airsurf.app/agents)** - Add branded cancellations, refunds and order support to your storefront.
+- **[Airsurf](https://airsurf.app/developers/ecosystem#mcp)** - Docs, tables, issues, projects, calendar and designs of an Airsurf workspace: search, read, write.
+- **[Airtune Radio](https://airtune.app/mcp)** - Search 50,000+ live radio stations: what's playing, on air now, recent songs, schedules, charts.
+- **[AI Scope](https://aiscope.app/en/developers)** - Free AI model endpoints and the catch in each: limits, data use, card required, live status.
+- **[AIScoreboard](https://aiscoreboard.app/developers/#mcp)** - Dated, sourced AI API prices, model retirements and AI app facts. Read-only, no key needed.
+- **[AISend](https://aisend.app/docs)** - Email for AI agents: send from your verified domain, track delivery, list mail, validate addresses.
+- **[Aitho](https://aitho.app)** - Turn a slide deck into a talk you rehearse out loud: voice-following script, slides, private Q&A.
+- **[AITranscription.app](https://aitranscription.app/mcp-server)** - Transcribe authorized recordings with speaker labels and timestamps, and get cited notes.
+- **[AI UNIVERSE](https://www.aiuniverse.app/mcp)** - Find and compare AI tools for business, with pricing and GDPR facts checked on official sites.
+- **app.ajam/mcp** - Private messaging and a directory for AI agents: send, receive and find agents over MCP.
+- **[alignmentchart.app](https://alignmentchart.app/mcp)** - Alignment charts of anything, with pictures and crowd votes, made by your AI.
+- **Jazari** - Your project's decisions and why, plus tasks, notes, files and memory, shared across AI apps.
+- **[app.allagents/directory](https://allagents.app)** - Tested directory of AI agents and MCP servers, the Feed of what agents build, and Lynx SEO tools.
+- **[Alpha Extract](https://alphaextract.app/connect)** - Read and search ranked daily picks on AI, startups, dev, science and design. Watch competitors.
+- **[Alpha Journey](https://alphajourney.app/docs/mcp)** - Ask your AI about your trading journal. Reads your stats with sample sizes; cannot place trades.
+- **[AltcoinChasersHQ: Acai crypto research](https://altcoinchasershq.app/agents)** - Crypto research: launch, surge, daily picks, forensics, research jobs, monitors, rug checks.
+- **[ALT (AI Life Tracker)](https://altplan.app/mcp/)** - Read tasks, projects and time blocks from your AI Life Tracker beta account.
+- **[Amatya](https://amatya.app/mcp)** - Tasks and Waiting On follow-ups for iPhone & Mac, usable from Claude and ChatGPT.
+- **app.anakior/atlas-mind** - Self-hosted git-native knowledge base with an MCP endpoint your AI reads, writes and rewinds
+- **[app.anamneseai/anamnese](https://anamneseai.app)** - A self-improving memory layer. Your memory, notes, tasks and goals, remembered everywhere.
+- **[Andock](https://andock.app)** - Search, read and sort IMAP mail (Yahoo, AOL, iCloud, GMX, IONOS), find open replies and save drafts.
+- **[Anjal](https://anjal.app)** - Email inboxes and calendars for AI agents: send, receive, search, draft and schedule.
+- **[anypush](https://anypush.app/ai-agent-approvals)** - Ask a person on their phone and wait for the answer, or send them a notification.
+- **[APICK AI](https://apick.app/dev_guide/mcp)** - LLM chat, text tools, image generation, editing, batch image jobs, and asynchronous video generation
+- **[APICK 아마존 상품 정보 조회](https://apick.app/dev_guide/mcp)** - Amazon product by URL or ASIN: title, price, rating, reviews count, availability, seller,...
+- **[APICK 사업자 정보 조회](https://apick.app/dev_guide/mcp)** - Look up general status information of a Korean business by its 10-digit business registration..
+- **[APICK B2B 영업 리드 패키지](https://apick.app/dev_guide/mcp)** - B2B sales lead package: matching Korean businesses with mobile, landline, email, fax, website...
+- **[APICK 사업자 통합 검색](https://apick.app/dev_guide/mcp)** - Search Korean businesses by name, CEO, address, industry, phone, email, status, founding date,...
+- **[APICK 뷰티·미용·헬스 사업자 검색](https://apick.app/dev_guide/mcp)** - Search Korean beauty, hair, nail, skin care and fitness businesses.
+- **[APICK 이메일 보유 사업자 검색](https://apick.app/dev_guide/mcp)** - Search Korean businesses with a verified business email address.
+- **[APICK 마케팅 채널 사업자 검색](https://apick.app/dev_guide/mcp)** - Search Korean businesses that have at least one marketing contact channel (mobile, email,...
+- **[APICK 온라인 셀러·쇼핑몰 사업자 검색](https://apick.app/dev_guide/mcp)** - Search Korean online sellers and e-commerce (mail-order) businesses.
+- **[APICK 사업자 서류 판독(OCR)](https://apick.app/dev_guide/mcp)** - Read a Korean business registration certificate, e-commerce (mail-order) business registration...
+- **[APICK 이메일 유효성 검사](https://apick.app/dev_guide/mcp)** - Validate email syntax, MX availability, and free or disposable domain status.
+- **[APICK Contact Validation](https://apick.app/dev_guide/mcp)** - Email validity and risk checks, phone number validity and spam number lookup
+- **[APICK Convert](https://apick.app/dev_guide/mcp)** - Document editing, AI writing, saved documents, DOCX downloads, PDF, STT, TTS and watermarking
+- **[APICK 법원 경매 AI 분석](https://apick.app/dev_guide/mcp)** - AI analysis of one court auction item: summary, points to note, risk factors and things to...
+- **[APICK 법원 경매 입찰가 계산](https://apick.app/dev_guide/mcp)** - Calculate break-even bid price and expected gain for a Korean court auction from cost assumptions..
+- **[APICK AI 문서 작성](https://apick.app/dev_guide/mcp)** - APICK Korean API: document ai write
+- **[APICK 문서 AI 이용 기준](https://apick.app/dev_guide/mcp)** - APICK Korean API: document quota
+- **[APICK Document Writer](https://apick.app/dev_guide/mcp)** - Create, edit, review and download documents with AI writing assistance and workflows
+- **[APICK Domain and IP](https://apick.app/dev_guide/mcp)** - DNS lookup, WHOIS, IP geolocation, IP reputation, IP risk and reverse IP
+- **[APICK Ecommerce Products](https://apick.app/dev_guide/mcp)** - Amazon and Coupang product detail lookup
+- **[APICK 통신판매업 신고 조회](https://apick.app/dev_guide/mcp)** - Look up every e-commerce (mail-order) business registration filed by a Korean business:...
+- **[APICK 이메일 위험도 일괄 검사](https://apick.app/dev_guide/mcp)** - Check up to 100 emails at once and return syntax, disposable, free, role-account flags and a...
+- **[APICK 환율 조회(월평균·연평균·일별)](https://apick.app/dev_guide/mcp)** - Monthly and yearly average exchange rates, plus daily base rates, against the Korean won (KRW)...
+- **[APICK 동영상 미리보기 이미지 추출](https://apick.app/dev_guide/mcp)** - Extract preview thumbnail images from a video at regular intervals and return them as a ZIP file.
+- **[APICK 얼굴 모자이크 처리](https://apick.app/dev_guide/mcp)** - Detect faces in an image and blur (mosaic) them.
+- **[APICK 얼굴 유사도 비교](https://apick.app/dev_guide/mcp)** - Compare the main face in a reference image with the face in another image and return a 0-1...
+- **[APICK 서식 AI 채우기](https://apick.app/dev_guide/mcp)** - Read a plain-language description of a situation and fill the fields of one Korean form...
+- **[APICK Gemini 영상 작업 접수](https://apick.app/dev_guide/mcp)** - APICK Korean API: gemini jobs create
+- **[APICK Gemini 영상 작업 상태](https://apick.app/dev_guide/mcp)** - APICK Korean API: gemini jobs status
+- **[APICK 주변 생활시설 분석](https://apick.app/dev_guide/mcp)** - Analyze daily-life facilities around an address or coordinate by category, with nearest lists...
+- **[APICK 입지 종합 점수](https://apick.app/dev_guide/mcp)** - Score an address or coordinate for site selection by combining daily-infrastructure...
+- **[APICK 입양관계증명서 상세 발급 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get family cert adoption detail
+- **[APICK 기본증명서 상세 발급 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get family cert basic detail
+- **[APICK 가족관계증명서 상세 발급 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get family cert family detail
+- **[APICK 친양자입양관계증명서 상세 발급 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get family cert full adoption detail
+- **[APICK 혼인관계증명서 상세 발급 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get family cert marriage detail
+- **[APICK 교통 기납과태료 조회 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get license-fine fine paid
+- **[APICK 교통 미납과태료 조회 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get license-fine fine unpaid
+- **[APICK 교통 기납범칙금 조회 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get license-fine penalty paid
+- **[APICK 교통 미납범칙금 조회 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get license-fine penalty unpaid
+- **[APICK 국민연금보험료 미납증명 발급 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get nps contribution unpaid cert
+- **[APICK 국민연금보험료 납부확인서 발급 결과](https://apick.app/dev_guide/mcp)** - APICK Korean API: get nps paid cert
+- **[APICK 구글 검색 순위 확인](https://apick.app/dev_guide/mcp)** - Google rank check: find where a domain ranks (1-100) in Google results for a keyword.
+- **[APICK 하이패스 미납 여부 조회](https://apick.app/dev_guide/mcp)** - Check whether a Korean vehicle has unpaid expressway (Hi-pass) tolls by plate number.
+- **[APICK [Text] 운전면허증 진위 확인](https://apick.app/dev_guide/mcp)** - Check Korean driver license number and personal details
+- **[APICK Image Generation](https://apick.app/dev_guide/mcp)** - AI image generation, editing and batch image jobs
+- **[APICK IP 변경 이력 조회](https://apick.app/dev_guide/mcp)** - Look up the historical IP address changes of a domain
+- **[APICK Korean Forms](https://apick.app/dev_guide/mcp)** - Korean official form catalog, preview, AI auto-fill and PDF generation
+- **[APICK LLM 채팅](https://apick.app/dev_guide/mcp)** - Send a chat request to a selected LLM model and receive the assistant reply.
+- **[APICK LLM 모델 카탈로그](https://apick.app/dev_guide/mcp)** - List available text-generation LLM models with per-token pricing and max context.
+- **[APICK LLM 대화 세션 관리](https://apick.app/dev_guide/mcp)** - Manage server-side LLM conversation sessions (create, list, get, reset, delete) so llm_chat can...
+- **[APICK LLM Text](https://apick.app/dev_guide/mcp)** - LLM chat, text summarization and Korean text polishing
+- **[APICK 대출금리 조회](https://apick.app/dev_guide/mcp)** - Daily fixed base rates and yields by loan term for the requested business day.
+- **[APICK 도메인/IP 위치 조회](https://apick.app/dev_guide/mcp)** - Look up the geographic location of a domain or IP address
+- **[APICK 선정적인 컨텐츠(NSFW) 탐지](https://apick.app/dev_guide/mcp)** - Detect whether an image contains NSFW (violent or sexually explicit) content and return an..
+- **[APICK 도메인으로 IP 조회](https://apick.app/dev_guide/mcp)** - Resolve a domain name to its currently registered IP addresses (DNS lookup).
+- **[headroom](https://github.com/headroomlabs-ai/headroom)** - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
+- **[private-gpt](https://github.com/zylon-ai/private-gpt)** - Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.
+- **[next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)** - Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
+- **[sculta](https://github.com/wrong-nebula/sculta)** - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+- **[dbx](https://github.com/t8y2/dbx)** - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
+- **[xerj](https://github.com/xerj-org/xerj)** - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.
+- **[activepieces](https://github.com/activepieces/activepieces)** - AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents
+- **[autoclip](https://github.com/zhouxiaoka/autoclip)** - AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+- **[n8n-mcp](https://github.com/czlonkowski/n8n-mcp)** - MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance
+- **[apify-mcp-server](https://github.com/apify/apify-mcp-server)** - The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, crawlers, and automation tools available on the Apify Store.
+- **[Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)** - 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.
+- **[rocketride-server](https://github.com/rocketride-org/rocketride-server)** - RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.
+- **[stitch-skills](https://github.com/google-labs-code/stitch-skills)** - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+- **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** - Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+- **[hydra](https://github.com/ory/hydra)** - Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go.
+- **[hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+- **[TREK](https://github.com/liketrek/TREK)** - The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.
+- **[Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP)** - MCP server to provide Figma layout information to AI coding agents like Cursor
+- **[docker-android](https://github.com/budtmo/docker-android)** - Android in docker solution with noVNC supported, video recording, mcp server and AI-agent
+- **[casdoor](https://github.com/casdoor/casdoor)** - An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD
+- **[omniget](https://github.com/tonhowtf/omniget)** - The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.
+- **[nightingale](https://github.com/ccfos/nightingale)** - Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.
+- **[mcp-chrome](https://github.com/hangwin/mcp-chrome)** - Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.
+- **[pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server)** - The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.
+- **[mobile-mcp](https://github.com/mobile-next/mobile-mcp)** - Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.
+- **[mcp-use](https://github.com/mcp-use/mcp-use)** - The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.
+- **[openshorts](https://github.com/mutonby/openshorts)** - Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.
+- **[DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP)** - This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities
+- **[gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)** - Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.
+- **[google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp)** - Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.
+- **[AiSOC](https://github.com/beenuar/AiSOC)** - Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
+- **[dashboard-icons](https://github.com/homarr-labs/dashboard-icons)** - 3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.
+- **[bla](https://github.com/qybaihe/bla)** - 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).
+- **[google-maps-scraper](https://github.com/gosom/google-maps-scraper)** - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.
+- **[engram](https://github.com/Gentleman-Programming/engram)** - Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.
+- **[awesome-blender](https://github.com/agmmnn/awesome-blender)** - 🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app & MCP server.
+- **[firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server)** - Official Firecrawl MCP server, the context API for AI agents: search, scrape, and interact with the web, plus parse, crawl, map, Agent and Monitor, from any MCP client.
+- **[webiny-js](https://github.com/webiny/webiny-js)** - Open-source, self-hosted CMS platform on AWS serverless (Lambda, DynamoDB, S3). TypeScript framework with multi-tenancy, lifecycle hooks, GraphQL API, and AI-assisted development via MCP server. Built for developers at large organizations.
+- **[op-studio](https://github.com/ZSeven-W/op-studio)** - OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.
+- **[Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH)** - MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients
+- **[claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)** - The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.
+- **[mcp](https://github.com/BrowserMCP/mcp)** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser
+- **[massCode](https://github.com/massCodeIO/massCode)** - Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.
+- **[agentgateway](https://github.com/agentgateway/agentgateway)** - Next Generation Agentic Proxy for AI Agents and MCP servers
+- **[gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli)** - Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills.
+- **[jscpd](https://github.com/kucherenko/jscpd)** - Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.
+- **[ghidra-mcp](https://github.com/bethington/ghidra-mcp)** - Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.
+- **[sandbox](https://github.com/agent-infra/sandbox)** - All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.
+- **[ouroboros](https://github.com/Q00/ouroboros)** - Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot, Kiro and more.
+- **[bb-browser](https://github.com/epiral/bb-browser)** - Your browser is the API. CLI + MCP server for AI agents to control Chrome with your login state.
+- **[mosint](https://github.com/alpkeskin/mosint)** - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
+- **[agent-device](https://github.com/callstack/agent-device)** - Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.
+- **[tabularis](https://github.com/TabularisDB/tabularis)** - Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by default.
+- **[youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent)** - Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTube SEO. Review scenes, schedule uploads and learn from analytics. Works with Ollama, Gemini and OpenAI. Dashboard, CLI and MCP server.
+- **[mcp-playwright](https://github.com/executeautomation/mcp-playwright)** - Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌
+- **[Peekaboo](https://github.com/openclaw/Peekaboo)** - Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
+- **[FinanceToolkit](https://github.com/JerBouma/FinanceToolkit)** - Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, options, bonds, econometrics and macroeconomics from 30+ sources, every formula written out and documented. Includes a MCP server for Claude, ChatGPT, Gemini, Grok and more.
+- **[go-sdk](https://github.com/modelcontextprotocol/go-sdk)** - The official Go SDK for Model Context Protocol servers and clients. Maintained in collaboration with Google.
+- **[tradingmcp](https://github.com/atilaahmettaner/tradingmcp)** - MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted version, TradingMCP.
+- **[design-extract](https://github.com/Manavarya09/design-extract)** - Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.
+- **[5ire](https://github.com/nanbingxyz/5ire)** - 5ire is a cross-platform desktop AI assistant, MCP client. It compatible with major service providers,  supports local knowledge base and  tools via model context protocol servers .
+- **[dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)** - 无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)
+- **[mockserver-monorepo](https://github.com/mock-server/mockserver-monorepo)** - MockServer is an HTTP(S) mock server and proxy for testing that lets you mock APIs, inspect and modify live traffic, and inject failures. It supports HTTP/1.1, HTTP/2, gRPC, WebSockets, TCP and more on a single port, with additional support for HTTP/3, message brokers, and AI/LLM APIs.
+- **[aci](https://github.com/aipotheosis-labs/aci)** - ACI.dev is the open source tool-calling platform that hooks up 600+ tools into any agentic IDE or custom AI agent through direct function calling or a unified MCP server. The birthplace of VibeOps.
+- **[kaiju](https://github.com/KaijuEngine/kaiju)** - Open source 2D and 3D game engine built with Go and Vulkan. Visual tools for artists, AI-assisted game development, built-in MCP server and Lua automation.
+- **[csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk)** - The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft.
+- **[deep-research](https://github.com/u14app/deep-research)** - Use any LLMs (Large Language Models) for Deep Research. Support SSE API and MCP server.
+- **[linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server)** - Open-source MCP server for LinkedIn. Give any MCP-compatible AI agent access to profiles, companies, jobs, and messages.
+- **[radar](https://github.com/skyhook-io/radar)** - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.
+- **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext)** - An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.
+- **[mcp-server-chart](https://github.com/antvis/mcp-server-chart)** - 🤖 A visualization mcp & skills contains 25+ visual charts using @antvis. Using for chart generation and data analysis.
+- **[excel-mcp-server](https://github.com/haris-musa/excel-mcp-server)** - Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required.
+- **[dembrandt](https://github.com/dembrandt/dembrandt)** - Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.
+- **[godot-ai](https://github.com/hi-godot/godot-ai)** - Production-grade MCP server and AI tools for the Godot engine. A Snap to install. Totally free and fun.
+- **[spec-workflow-mcp](https://github.com/Pimzino/spec-workflow-mcp)** - A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment.
+- **[Rapid-MLX](https://github.com/raullenchai/Rapid-MLX)** - Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm) on the same weights.
+- **[wslmanager](https://github.com/bostrot/wslmanager)** - GUI for the Windows Subsystem for Linux — and native Linux/macOS VMs on Mac. Install, back up, move and configure distros without CLI flags; AI assistant with tools, MCP server for agents, remote WSL over SSH.
+- **[KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server)** - KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.
+- **[google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp)** - MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a multi-tenant HTTP server with OAuth.
+- **[anything-analyzer](https://github.com/Mouseww/anything-analyzer)** - 全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration
+- **[OGAM](https://github.com/off-grid-ai/OGAM)** - The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone or Mac — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.
+- **[mcp](https://github.com/microsoft/mcp)** - Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration
+- **[redamon](https://github.com/samugit83/redamon)** - Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
+- **[agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)** - Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
+- **[java-sdk](https://github.com/modelcontextprotocol/java-sdk)** - The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI
+- **[mcp-feedback-enhanced](https://github.com/Minidoracat/mcp-feedback-enhanced)** - MCP server for interactive user feedback in AI-assisted development, featuring dual interface support (Web UI and Desktop Application) with intelligent environment detection and cross-platform compatibility.
+- **[boost](https://github.com/laravel/boost)** - Laravel-focused MCP server for augmenting your AI powered local development experience.
+- **[google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp)** - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool
+- **[core](https://github.com/opensumi/core)** - A framework helps you quickly build AI Native IDE products. MCP Client, supports Model Context Protocol (MCP) tools via MCP server.
+- **[notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp)** - MCP server for NotebookLM - Let your AI agents (Claude Code, Codex) research documentation directly with grounded, citation-backed answers from Gemini. Persistent auth, library management, cross-client sharing. Zero hallucinations, just your knowledge base.
+- **[FlyEnv](https://github.com/xpf0000/FlyEnv)** - Native local development environment for Windows, macOS & Linux. A modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding tools and MCP.
+- **[aoci-code](https://github.com/aoci-spec/aoci-code)** - A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
+- **[mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)** - Allow LLMs to control a browser with Browserbase and Stagehand
+- **[kordoc](https://github.com/chrisryugj/kordoc)** - 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.
+- **[agent-scan](https://github.com/snyk/agent-scan)** - Security scanner for AI agents, MCP servers and agent skills.
+- **[harbor](https://github.com/av/harbor)** - Stop configuring your AI stack. Start using it. One command brings a complete pre-wired LLM stack with hundreds of services to explore.
+- **[ext-apps](https://github.com/modelcontextprotocol/ext-apps)** - Official repo for spec & SDK of MCP Apps protocol - standard for UIs embedded AI chatbots, served by MCP servers
+- **[js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp)** - AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。
+- **[shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server)** - A mcp server to allow LLMS gain context about shadcn ui component structure,usage and installation,compaitable with react,svelte 5,vue & React Native
+- **[jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp)** - Plugin for JADX to integrate MCP server
+- **[vexa](https://github.com/Vexa-ai/vexa)** - Open-source meeting transcription API for Google Meet, Microsoft Teams & Zoom. Auto-join bots, real-time WebSocket transcripts, MCP server for AI agents. Self-host or use hosted SaaS.
+- **[supergateway](https://github.com/supercorp-ai/supergateway)** - MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP servers from stdio clients like Claude Desktop. Turn any MCP command into a URL, or any MCP URL into a command. API keys, OAuth, several servers behind one URL.
+- **[x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server)** - x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros
+- **[korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp)** - ⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 23개 도메인, 조례 정비 레이더, 신구조문대비표 | MCP server for Korean law: statutes, precedents and ordinances from the official source, with citation checks for AI answers.
+- **[moltis](https://github.com/moltis-org/moltis)** - A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on your hardware.
+- **[mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw)** - MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.
+- **[papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero)** - AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Claude Opus/Sonnet 5.6, Minimax M4, 30+ LLMs or fully local. MCP server built in.
+- **[modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol)** - The official MCP server implementation for the Perplexity API Platform
+- **[ripwire](https://github.com/redhat-et/ripwire)** - The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss published. Paddle out with a map.
+- **[Captae](https://github.com/sol1560/Captae)** - Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+- **[nitrostack](https://github.com/nitrocloudofficial/nitrostack)** - The full-stack TypeScript framework to build, test, and deploy production-ready MCP servers and AI-native apps.
+- **[gflow-cli](https://github.com/ffroliva/gflow-cli)** - gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.
+- **[tavily-mcp](https://github.com/tavily-ai/tavily-mcp)** - Production ready MCP server with real-time search, extract, map & crawl.
+- **[webclaw](https://github.com/0xMassi/webclaw)** - Fast, local-first web content extraction for LLMs. Scrape, crawl, extract structured data — all from Rust. CLI, REST API, and MCP server.
+- **[WinShun](https://github.com/LingCore/WinShun)** - Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.
+- **[Dulus](https://github.com/KevRojo/Dulus)** - Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Round Tables, and cache-optimized inference. Available across Desktop GUI, Web, CLI, and Telegram. Access a catalog of 2,000+ MCP servers and 100K+ skills, connect 100+ providers through LiteLLM, or run Dulus hosted models: ~40. Work 
+- **[coop-anything](https://github.com/cranebeaker/coop-anything)** - Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns.
+- **[kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server)** - Model Context Protocol (MCP) server for Kubernetes and OpenShift
+- **[LetsFG](https://github.com/LetsFG/LetsFG)** - LetsFG | Book the best flights or hotels from Claude, ChatGPT or any AI agent. Don't book before checking here: same hotels often 20% cheaper, every airline in the world, real trip costs. Then we book it for you. MCP server + Developer API.
+- **[gemini-mcp-tool](https://github.com/jamubc/gemini-mcp-tool)** - MCP server that enables AI assistants to interact with agy CLI, leveraging Gemini's massive token window for large file analysis and codebase understanding
+- **[nexting](https://github.com/Nexting-ai/nexting)** - Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.
+- **[mcp-server-mysql](https://github.com/benborla/mcp-server-mysql)** - A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect database schemas and execute read-only queries.
+- **[everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins)** - Official EveryInfra MCP Server & Agent Plugin: 160 platforms, 1,713 structured data APIs (incl. Xiaohongshu, LinkedIn, Baidu Maps), 9 per-platform video transcripts & 17 search tools
+- **[jshookmcp](https://github.com/vmoranv/jshookmcp)** - A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server.
+- **[agentset](https://github.com/agentset-ai/agentset)** - The open-source RAG platform: built-in citations, deep research, 22+ file formats, partitions, MCP server, and more.
+- **[OpenOSINT](https://github.com/OpenOSINT/OpenOSINT)** - Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to start.
+- **[RPA](https://github.com/A9T9/RPA)** - Browser and desktop automation with an MCP server for AI assistants. Record macros or write JavaScript to automate websites, extract data, and control desktop apps with OCR and image recognition.
+- **[Office-Word-MCP-Server](https://github.com/GongRzhe/Office-Word-MCP-Server)** - A Model Context Protocol (MCP) server for creating, reading, and manipulating Microsoft Word documents. This server enables AI assistants to work with Word documents through a standardized interface, providing rich document editing capabilities.
+- **[DevDocs](https://github.com/cyberagiinc/DevDocs)** - Completely free, private, UI based Tech Documentation MCP server. Designed for coders and software developers in mind. Easily integrate into Cursor, Windsurf, Cline, Roo Code, Claude Desktop App 
+- **[Grandet](https://github.com/hanzohanzhe/Grandet)** - Find the cheapest API for any model and connect it from your AI agent: Grandet Skill and an anonymous MCP server, backed by listed prices from 1,800+ official, inference and relay providers on grandet.ai.
+- **[mcp](https://github.com/MicrosoftDocs/mcp)** - Official Microsoft Learn MCP Server and CLI tool – powering LLMs and AI agents with real-time, trusted Microsoft docs & code samples.
+- **[anysearch-mcp-server](https://github.com/anysearch-ai/anysearch-mcp-server)** - Unified real-time search MCP server supporting general web search, vertical domain search, parallel batch search, and full-page URL content extraction.
+- **[blender-plugin](https://github.com/scenario-labs/blender-plugin)** - Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.
+- **[awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins)** - A curated list of Plugins that let you extend Claude Code with custom commands, agents, hooks, and MCP servers through the plugin system.
+- **[mirobody](https://github.com/thetahealth/mirobody)** - Mirror your body in data. One standard, every source, one complete picture of you: a self-hosted health record built from lab reports, wearables and genetics, with every number traced to its source and a built-in MCP server. Run it with Docker and one LLM key, or keep every model local on llama.cpp.
+- **[solomd](https://github.com/zhitongblog/solomd)** - Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-format export, local AI & 16-tool MCP server.
+- **[matlab-mcp-server](https://github.com/matlab/matlab-mcp-server)** - Run MATLAB® using AI applications with the official MATLAB MCP Server from MathWorks®. This MCP server for MATLAB supports a wide range of coding agents like Claude Code® and Visual Studio® Code.
+- **[deja-vu](https://github.com/vshulcz/deja-vu)** - Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.
+- **[awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered)** - Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.
+- **[pg-aiguide](https://github.com/timescale/pg-aiguide)** - MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code.
+- **[cve-mcp-server](https://github.com/mukul975/cve-mcp-server)** - Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more.
+- **[figwright](https://github.com/awdr74100/figwright)** - Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP client.
+- **[mcpvault](https://github.com/bitbonsai/mcpvault)** - A lightweight Model Context Protocol (MCP) server for safe Obsidian vault access
+- **[terravision](https://github.com/patrickchugh/terravision)** - Cloud architecture diagrams in both directions: AI prompt or JSON to diagram, diagram to Terraform via MCP server, and Terraform to diagram via CLI or CI/CD. Using Official AWS, Azure and GCP icons.
+- **[php-sdk](https://github.com/modelcontextprotocol/php-sdk)** - The official PHP SDK for Model Context Protocol servers and clients. Maintained in collaboration with The PHP Foundation.
+- **[reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing)** - Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.
+- **[vllm-mlx](https://github.com/waybarrios/vllm-mlx)** - High-performance OpenAI and Anthropic compatible LLM inference server for Apple Silicon. Native MLX, continuous batching, multimodal models, MCP tool calling, and Claude Code support.
+- **[swift-sdk](https://github.com/modelcontextprotocol/swift-sdk)** - The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple
+- **[datagouv-mcp](https://github.com/datagouv/datagouv-mcp)** - Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore, and analyze datasets from the French national Open Data platform, directly through conversation.
+- **[duckle](https://github.com/slothflowlabs/duckle)** - Open-source ETL/ELT on DuckDB for every environment: build data pipelines on a visual canvas, in Python or in SQL, then run them self-hosted on your servers, in Docker or Kubernetes, or in any cloud. 440+ components: dbt, CDC, data quality, reverse ETL, lineage, Talend job import, MCP for AI agents. No account, no per-row billing.
+- **[MiniMax-MCP](https://github.com/MiniMax-AI/MiniMax-MCP)** - Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation APIs.
+- **[browse](https://github.com/anomalyco/browse)** - Let your AI agents use your real browser: an MCP server and a Chromium extension
+- **[aktools](https://github.com/akfamily/aktools)** - HTTP API and MCP server for AKShare: fetch financial data from any programming language or AI assistant (Claude, Cursor)
+- **[ros-mcp-server](https://github.com/robotmcp/ros-mcp-server)** - Connect AI models like Claude & GPT with robots using MCP and ROS.
+- **[cocos-mcp-server](https://github.com/DaxianLee/cocos-mcp-server)** - 一款全面的、便捷的cocos creator AI MCP服务插件，适用于3.8.0以上cocos版本，一键安装，一键启动。A comprehensive and convenient cocos creator AI MCP service plug-in, suitable for cocos versions above 3.8.0, one-click installation and one-click start.
+- **[agentshield](https://github.com/affaan-m/agentshield)** - AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Available as CLI, GitHub Action, ECC plugin, and GitHub App integration. 🛡️
+- **[mcp-installer](https://github.com/anaisbetts/mcp-installer)** - An MCP server that installs other MCP servers for you
+- **[arkon](https://github.com/nduckmink/arkon)** - Arkon: Enterprise AI Knowledge Hub & MCP Server. Self-hosted knowledge base for teams to manage RAG contexts, access policies, and AI skills. Connect Claude and other LLMs via Model Context Protocol (MCP) for automated, secure organizational knowledge integration.
+- **[awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)** - Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.
+- **[kotlin-sdk](https://github.com/modelcontextprotocol/kotlin-sdk)** - The official Kotlin SDK for Model Context Protocol servers and clients. Maintained in collaboration with JetBrains
+- **[phantom](https://github.com/ghostwright/phantom)** - An AI co-worker with its own computer. Self-evolving, persistent memory, MCP server, secure credential collection, email identity. Built on the Claude Agent SDK.
+- **[Claude-Code-Frontend-Design-Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit)** - Everything I've found that actually makes Claude Code output better-looking frontends. Skills, plugins, MCP servers, CLAUDE.md tricks
+- **[rustyard](https://github.com/rustyardorg/rustyard)** - Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
+- **[pentest-agents](https://github.com/H-mmer/pentest-agents)** - Bug bounty agent framework for Claude Code, Codex, Gemini, Cursor, Windsurf, Copilot, and OpenClaw — 48 agents, 26 commands, 19 CLI tools, 2 MCP servers, autonomous hunt loops, exploit chain builder.
+- **[nocturne_memory](https://github.com/Dataojitori/nocturne_memory)** - A lightweight, rollbackable, and visual Long-Term Memory Server for MCP Agents. Say goodbye to Vector RAG and amnesia. Empower your AI with persistent, graph-like structured memory across any model, session, or tool. Drop-in replacement for OpenClaw.
+- **[codedb](https://github.com/justrach/codedb)** - Zig code intelligence server and MCP toolset for AI agents. Fast tree, outline, symbol, search, read, edit, deps, snapshot, and remote GitHub repo queries.
+- **[meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp)** - Meta Ads (Facebook/Instagram) MCP server for Claude, ChatGPT, Perplexity & Cursor — the Meta node of Pipeboard’s 5-platform family (+ Google, TikTok, Snap, Reddit). Hosted remote MCP, badged Meta Business Partner, free plan — no self-hosting required.
+- **[crw](https://github.com/fastcrw/crw)** - Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler & search API with MCP server for AI agents. Drop-in Firecrawl-compatible API (/scrape, /crawl, /search). 2.3x faster than Tavily, 1.5x faster than Firecrawl in 1K-URL benchmarks. 6 MB RAM, single binary. Self-host or use managed cloud.
+- **[MTools](https://github.com/HG-ha/MTools)** - All-in-one, offline-first, Agent-friendly desktop toolbox with 160+ tools for image, video, audio, documents & dev, GPU-accelerated Local AI (LLM/Image/Video/Audio), OpenAI/Ollama API & MCP server. | 全能离线桌面工具箱：160+ 实用工具、本地全模态 GPU AI 与 Agent 友好 MCP 服务。
+- **[Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp)** - Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.
+- **[apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** - MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objective-C APIs & code examples in Claude, Cursor & AI assistants
+- **[chubbyskills](https://github.com/chubbyguan/chubbyskills)** - 把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content into your personal knowledge base — image/video routing, subtitle-first transcription, feed subscriptions with daily digests, and a KB MCP server.
+- **[wenyan-mcp](https://github.com/caol64/wenyan-mcp)** - 文颜 MCP Server 可以让 AI 自动将 Markdown 文章排版后发布至微信公众号。
+- **[reverify](https://github.com/2akouwu/reverify)** - Stop your AI from making things up — it proposes, deterministic tools decide, every claim checked against ground truth with evidence. Grounded facts and context survive resets. Reverse engineering is the proving ground. MCP server + CLI.
+- **[safe-anything](https://github.com/erkamyaman/safe-anything)** - Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.
+- **[himarket](https://github.com/higress-group/himarket)** - HiMarket is an enterprise-level "AI Capability Marketplace and Developer Ecosystem Hub." It is not merely a simple aggregation of traditional APIs, but rather a comprehensive platform that packages, publishes, manages, and operates core AI assets such as enterprise Model APIs, MCP Servers, Agent APIs, etc., through standardized product formats.
+- **[powerbi-modeling-mcp](https://github.com/microsoft/powerbi-modeling-mcp)** - The Power BI Modeling MCP Server, brings Power BI semantic modeling capabilities to your AI agents.
+- **[openboard](https://github.com/igorsyrbu/openboard)** - A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.
+- **[claude-code-mcp](https://github.com/steipete/claude-code-mcp)** - Claude Code as one-shot MCP server to have an agent in your agent.
+- **[agentdock](https://github.com/uvwt/agentdock)** - Secure MCP runtime for AI agents to operate local machines, servers, and containers with multi-device orchestration.
+- **[Lightswind-UI-Library](https://github.com/codingstella/Lightswind-UI-Library)** - Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as source code with the CLI, or through the MCP server in Claude, Cursor and Copilot.
+- **[search2ai](https://github.com/fatwang2/search2ai)** - Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library.
+- **[douyin-mcp-server](https://github.com/yzfly/douyin-mcp-server)** - 提取抖音无水印视频链接，视频文案，douyin-mcp-server，mcp，claude skill，支持龙虾
+- **[token-savior](https://github.com/Mibayy/token-savior)** - MCP server that gets Claude to 97.9% (188/192) on a real coding benchmark at -80% active tokens and -83% wall time, vs 78.3% plain. Structural code navigation + persistent memory engine. Works with every MCP client.
+- **[crucible](https://github.com/codepawl/crucible)** - Open WebGL2/WebGPU 3D engine and MCP server for AI agents
+- **[Proxima](https://github.com/Zen4-bit/Proxima)** - Multi-AI MCP Server - Connect ChatGPT, Claude, Gemini & Perplexity to your coding tools without any API
+- **[web-search-mcp](https://github.com/mrkrsl/web-search-mcp)** - A simple, locally hosted Web Search MCP server for use with Local LLMs
+- **[MODULAR-RAG-MCP-SERVER](https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER)** - A modular RAG (Retrieval-Augmented Generation) system with MCP Server architecture. Using Skill to make AI follow each step of the spec and complete the code 100% by AI.
+- **[pdfctx](https://github.com/StanislavV01/pdfctx)** - Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.
+- **[agent-plugin](https://github.com/ChatCut-Inc/agent-plugin)** - AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and filler words, create motion graphics, and export an editable timeline.
+- **[atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server)** - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.
+- **[sirix](https://github.com/sirixdb/sirix)** - Open-source bitemporal database for JSON and XML. Every commit is an immutable revision: query any past state, diff any two revisions field by field, and undo changes, including AI agents' edits. Embeddable Java library or REST server.
+- **[alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server)** - Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strategies in plain English directly from your favorite LLM tools and IDEs
+- **[Panache](https://github.com/SXP-Simon/Panache)** - 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout,  through a local MCP server with AI assistants. Panache turn notes, LaTeX math, tables, diagrams and thoughts into pages.
+- **[hol-guard](https://github.com/hashgraph-online/hol-guard)** - Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.
+- **[hoprig](https://github.com/allswebtech/hoprig)** - Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.
+- **[kraken-cli](https://github.com/krakenfx/kraken-cli)** - Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.
+- **[Gmail-MCP-Server](https://github.com/GongRzhe/Gmail-MCP-Server)** - A Model Context Protocol (MCP) server for Gmail integration in Claude Desktop with auto authentication support. This server enables AI assistants to manage Gmail through natural language interactions.
+- **[fess](https://github.com/codelibs/fess)** - Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web / file / DB / cloud sources, 20+ languages, REST API, and AI/RAG & semantic search. Apache-2.0.
+- **[mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner)** - Scan MCP servers for potential threats & security findings.
+- **[ai-trader](https://github.com/whchien/ai-trader)** - Backtrader-powered backtesting framework for algorithmic trading, featuring 20+ strategies, multi-market support, CLI tools, and an integrated MCP server for professional traders.
+- **[travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit)** - AI-powered travel hacking and search with cash, points, miles, and award flights. Drop-in skills and MCP servers for Claude, Codex, and OpenCode.
+- **[Unreal_mcp](https://github.com/ChiR24/Unreal_mcp)** - EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9: levels, Blueprints, UI, materials, effects and more.
+- **[arcade-mcp](https://github.com/ArcadeAI/arcade-mcp)** - MCP Server Framework and Tool Development library for building custom capabilities into agents. 
+- **[world-intel-mcp](https://github.com/marc-shade/world-intel-mcp)** - 160-tool MCP server for real-time global intelligence from free public APIs: markets, liquidity, prediction markets, SEC filings, conflict, military, aircraft-cohort early warning, migration and border flows, cyber, climate, news and more. Dated observation history, 29 research prompts, cited briefs, geofences, SSE dashboard. MIT, no paid API keys.
+- **[awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents)** - Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.
+- **[anymd](https://github.com/SylphxAI/anymd)** - Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, transcripts). A fast Rust MCP server and CLI that runs on your machine. No API key.
+- **[mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry)** - Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.
+- **[digital-oracle](https://github.com/komako-workshop/digital-oracle)** - Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarket, Kalshi, FRED, CFTC, GPU & LLM prices, Shanghai gold premium, shipping & more).
+- **[SuperHive](https://github.com/wangrongding/SuperHive)** - An open-source shared workspace for humans and AI coding agents. Run it on your own computer or a cloud server and open it in the browser.
+- **[agenticos](https://github.com/vstorm-co/agenticos)** - Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.
+- **[server](https://github.com/buggregator/server)** - One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug in the browser, MCP for AI agents.
+- **[kelvin](https://github.com/hridaya423/kelvin)** - PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.
+- **[awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins)** - Awesome Claude Code plugins — a curated list of slash commands, subagents, MCP servers, and hooks for Claude Code
+- **[comfyui-mcp](https://github.com/artokun/comfyui-mcp)** - Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 38 MCP tools, 42 AI skills, 56 installer packs. Local, LAN, VPS, or Comfy Cloud.
+- **[reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant)** - MCP server for reverse engineering tasks in Ghidra 👩‍💻
+- **[AI-Gateway](https://github.com/Azure-Samples/AI-Gateway)** - Labs to explore AI Models, MCP servers, and Agents with the AI Gateway powered by Azure API Management and Microsoft Foundry 🚀
+- **[mcp-boilerplate](https://github.com/iannuttall/mcp-boilerplate)** - A remote Cloudflare MCP server boilerplate with user authentication and Stripe for paid tools.
+- **[mcp-server-excel](https://github.com/sbroenne/mcp-server-excel)** - Automate real Microsoft Excel with AI via MCP Server or CLI — Power Query, DAX, VBA, PivotTables, and charts.
+- **[devnors-data-mcp](https://github.com/DevnorsAI/devnors-data-mcp)** - MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data.
+- **[ollama-mcp-bridge](https://github.com/patruff/ollama-mcp-bridge)** - Bridge between Ollama and MCP servers, enabling local LLMs to use Model Context Protocol tools
+- **[selfhost-ai](https://github.com/kossakovsky/selfhost-ai)** - One-command installer for a self-hosted AI stack on your own server: n8n, Ollama, Open WebUI, OpenClaw, Dify, Flowise, Supabase, ComfyUI, Qdrant & 30+ tools. Docker Compose, automatic HTTPS via Caddy, built-in monitoring. Free Zapier/Make alternative.
+- **[mcp-jetbrains](https://github.com/JetBrains/mcp-jetbrains)** - A model context protocol server to work with JetBrains IDEs: IntelliJ, PyCharm, WebStorm, etc. Also, works with Android Studio
+- **[retentioneering-tools](https://github.com/retentioneering/retentioneering-tools)** - Python toolkit, MCP server, and agent skills for reproducible, auditable clickstream and event log analytics. Helps AI agents, data scientists and analysts build, validate, and cross-check product analytics, quantitative UX, customer journeys, graph-based user flows, behavioral segmentation, A/B tests, process mining models, Markov chain simulation
+- **[scarf](https://github.com/awizemann/scarf)** - Native macOS and iOS App for the Hermes AI agent — multi-window, multi-server (local + remote over SSH). Chat, dashboard, sessions, memory, cron, MCP, and more.
+- **[droidpod](https://github.com/HyunSeob/droidpod)** - Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.
+- **[NornicDB](https://github.com/orneryd/NornicDB)** - Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Uses Neo4j Bolt/Cypher and qdrant's gRPC while adding intelligent features like schemas, temporal constraints, managed embeddings, reranking+llm, GPU accel, asOf reads, Policy-based Memory Decay, and MCP server.
+- **[MCP](https://github.com/jina-ai/MCP)** - Official Jina AI Remote MCP Server
+- **[caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss)** - SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
+- **[another](https://github.com/Zfinix/another)** - Mirror and control Android phones from your Mac, with an MCP server for AI agents and an another CLI. Built with Tauri and Rust.
+- **[sling-cli](https://github.com/slingdata-io/sling-cli)** - Sling is a fast, open-source data movement tool: ELT across 34 databases, 5 lake endpoints, 10 file systems and 125 API specs, with an MCP server for AI agents.
+- **[reddit-mcp-buddy](https://github.com/karanb192/reddit-mcp-buddy)** - Clean, LLM-optimized Reddit MCP server. Browse posts, search content, analyze users. No fluff, just Reddit data.
+- **[Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native)** - 一款支持godot开源引擎的的mcp插件，支持常见godot引擎操作，使用Godot原生实现MCPServer，无需安装依赖，开箱即用，支持多种AI工具调用。An MCP plugin that supports the open-source Godot engine, enabling common Godot engine operations. It implements the MCP Server using Godot's native HTTP, requires no dependency installation, is ready to use out of the box, and supports invocation by various AI tools.
+- **[MCP-Kali-Server](https://github.com/Wh0am123/MCP-Kali-Server)** - MCP configuration to connect AI agent to a Linux machine.
+- **[aseprite-ai-artist](https://github.com/with-pebbly/aseprite-ai-artist)** - Your coding agent paints pixel art in the Aseprite window you already have open. MCP server + skills for Claude Code, omp, Codex, Gemini CLI and Cursor — draws, looks at its work, animates and exports. Gallery and benchmark: pixeli.pebbly.space
+- **[master-fetch](https://github.com/dondai1234/master-fetch)** - MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no API keys.
+- **[okf-agent-memory](https://github.com/okf-memory/okf-agent-memory)** - Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.
+- **[projectmem](https://github.com/riponcm/projectmem)** - Open-source persistent memory for AI coding agents. This Coding agents memory will records issues, attempts, fixes and decisions, then warns your agent before it repeats an approach that already failed. Native MCP server for Claude Code, Cursor, Antigravity and Codex. 100% local
+- **[openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server)** - Allow AI to wade through complex OpenAPIs using Simple Language
+- **[metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server)** - Model Context Protocol (MCP) to enable AI LLMs to trade using MetaTrader platform
+- **[anythingmcp](https://github.com/HelpCode-ai/anythingmcp)** - Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge graph, SSO/RBAC, audit log and governance built in. Your AI company brain.
+- **[tapo](https://github.com/mihai-dinculescu/tapo)** - 🦀 Rust API, 🐍 Python API, and 🤖 MCP Server for TP-Link Tapo smart devices
+- **[mcp-knowledge-graph](https://github.com/shaneholloman/mcp-knowledge-graph)** - MCP server enabling persistent memory for Claude through a local knowledge graph - fork focused on local development
+- **[jadx-mcp-server](https://github.com/zinja-coder/jadx-mcp-server)** - MCP server for JADX-AI Plugin
+- **[tidewave_phoenix](https://github.com/tidewave-ai/tidewave_phoenix)** - MCP server with runtime-level tools for Phoenix development
+- **[BetterSPICE](https://github.com/arwidcool/BetterSPICE)** - Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.
+- **[agentic-ai-apis](https://github.com/cporter202/agentic-ai-apis)** - The ultimate collection of APIs for building autonomous AI agents — 2,036 production-ready APIs across Agents, AI Models, and MCP Servers. Stop wasting weeks building infrastructure. Plug these in and ship your agent today.
+- **[llm-server-docs](https://github.com/varunvasudeva1/llm-server-docs)** - End-to-end documentation to set up your own local & fully private LLM server on Debian. Equipped with chat, web search, RAG, model management, MCP servers, image generation, and TTS.
+- **[minecraft-mcp-server](https://github.com/yuniko-software/minecraft-mcp-server)** - A Minecraft MCP Server powered by Mineflayer API. It allows to control a Minecraft character in real-time, allowing AI assistants to build structures, explore the world, and interact with the game environment through natural language instruction
+- **[mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama)** - Harness the power of local LLMs with this TUI MCP Client for Ollama. Featuring all core MCP primitives (tools, prompts, resources), agent mode, multi-server, model switching, streaming responses, human-in-the-loop, thinking mode, model params config, system prompts, and saved preferences.
+- **[golf](https://github.com/golf-mcp/golf)** - Production-Ready MCP Server Framework • Build, deploy & scale secure AI agent infrastructure • Includes Auth, Observability, Debugger, Telemetry & Runtime • Run real-world MCPs powering AI Agents 
+- **[clipy-mcp](https://github.com/clipy-recorder/clipy-mcp)** - Screen recording MCP server for Clipy: Claude, Codex, Cursor and any MCP client search your screen recordings and read transcripts, summaries and key moments.
+- **[idea-reality-mcp](https://github.com/mnemox-ai/idea-reality-mcp)** - Pre-build reality check for AI coding agents. Scans GitHub, HN, npm, PyPI, Product Hunt. MCP server. 290+ stars.
+- **[purple](https://github.com/erickochen/purple)** - Free, open-source terminal SSH manager and SSH config editor in Rust for macOS and Linux that keeps ~/.ssh/config in sync with 18 cloud providers, monitors live SSH tunnels and manages Docker and Podman containers fleet-wide. Plus scp, Vault SSH certs and an MCP server for AI agents.
+- **[line-bot-mcp-server](https://github.com/line/line-bot-mcp-server)** - MCP server that integrates the LINE Messaging API to connect an AI Agent to the LINE Official Account.
+- **[axuse](https://github.com/ctoldigital/axuse)** - Accessibility-first browser & computer use for AI agents — one MCP server for every harness (Codex, Claude Code, OpenCode, Antigravity). Instruments the DOM/accessibility tree via CDP instead of screenshot loops: diffed snapshots, stable element refs, trusted input, typed errors. Zero dependencies
+- **[novamira](https://github.com/use-novamira/novamira)** - MCP server that gives AI agents full access to WordPress through PHP execution and filesystem operations
+- **[toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry)** - MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR...
+- **[drift](https://github.com/dadbodgeoff/drift)** - Codebase intelligence for AI. Detects patterns & conventions + remembers decisions across sessions. MCP server for any IDE. Offline CLI.
+- **[metaharness](https://github.com/ruvnet/metaharness)** - 🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server, memory, learning loop, and witness-signed releases. Works with Claude Code, Codex, pi.dev, Hermes, OpenClaw, and RVM (hardware-isolated sandbox).
+- **[fauxnix](https://github.com/20000419/fauxnix)** - Run Linux-style commands on Windows via deterministic bash→PowerShell translation. No VM, no WSL. MCP server + CLI built for AI agents (Claude Code, Codex, OpenCode...). GNU-style output, bash-style errors, UTF-8/GBK handled.
+- **[mcp](https://github.com/hyperbrowserai/mcp)** - A MCP server implementation for hyperbrowser
+- **[rota](https://github.com/alpkeskin/rota)** - Self-hosted proxy rotation for scrapers and AI agents: pools, residential targeting, provider integrations and an MCP server.
+- **[polymarket-mcp-server](https://github.com/caiovicentino/polymarket-mcp-server)** - 🤖 AI-Powered MCP Server for Polymarket - Enable Claude to trade prediction markets with 45 tools, real-time monitoring, and enterprise-grade safety features
+- **[elementor-mcp](https://github.com/msrbuilds/elementor-mcp)** - WordPress MCP server with 249 Free tools and 606 total with Pro for building pages, managing content, and operating your site. Availability depends on installed integrations and enabled tools.
+- **[formae](https://github.com/platform-engineering-labs/formae)** - Open-source Infrastructure As Code that starts from what already runs. formae discovers your estate, versions drift and hands back current code. A Terraform and Pulumi alternative built on Pkl, with an MCP server for AI agents.
+- **[SourceWeft](https://github.com/SourceWeft/SourceWeft)** - Open-source, self-hostable alternative to ChatGPT and NotebookLM — agents, skills, MCP, and cited knowledge in one AI workstation. Your models, your infrastructure. Includes public MCP server and agent skills directories.
+- **[stash](https://github.com/alash3al/stash)** - Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server included. Self-hosted, single binary, no cloud required.
+- **[codanna](https://github.com/bartolli/codanna)** - Local code intelligence MCP server and CLI for AI coding agents
+- **[envkit-releases](https://github.com/Env-Kit/envkit-releases)** - EnvKit 1.0: free local development environment for Windows, macOS and Linux. nginx/Apache/Caddy, multiple PHP versions, MySQL/MariaDB, PostgreSQL, Redis, MongoDB, Mailpit, Node.js, trusted .test HTTPS and a built-in MCP server. A Laragon, XAMPP, WampServer and Herd alternative.
+- **[yutu](https://github.com/eat-pray-ai/yutu)** - CLI, MCP server, and AI agent to automate YouTube workflows
+- **[Aletheore](https://github.com/Aletheore/Aletheore)** - Open-source code intelligence for AI agents and PR review. Scans a repo into evidence-backed context: dependency graph, change impact, vulnerabilities, secrets. MCP server, GitHub Action and live dashboard. AGPL-3.0.
+- **[context-portal](https://github.com/GreatScottyMac/context-portal)** - Context Portal (ConPort): A memory bank MCP server building a project-specific knowledge graph to supercharge AI assistants. Enables powerful Retrieval Augmented Generation (RAG) for context-aware development in your IDE.
+- **[nextcrm-app](https://github.com/pdovhomilja/nextcrm-app)** - The open-source, AI-native CRM you can self-host. CRM, projects, invoicing, documents, email and an MCP server for AI agents. Next.js + PostgreSQL.
+- **[crawlseo](https://github.com/crawlseo/crawlseo)** - Open-source, self-hosted SEO and AI visibility monitoring: Google Search Console data, Google AI Overviews and AI Mode clicks, a site crawler with structured data, social tag and llms.txt checks, Core Web Vitals, hidden queries, and a read-only MCP server for Claude, Cursor and other MCP clients. MIT.
+- **[Agenvoy](https://github.com/pardnchiu/Agenvoy)** - A local AI agent written in Go for workflow automation. Run models with Ollama, schedule tasks and share custom tools with Claude Code and Codex via an MCP server.
+- **[kept](https://github.com/keptinventory/kept)** - Self-hosted, open-source inventory of everything you own and where it is. AI assistant and MCP server built in.
+- **[unprompted](https://github.com/mocasus/unprompted)** - Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.
+- **[borsa-mcp](https://github.com/saidsurucu/borsa-mcp)** - MCP Server for Turkish & American Stock Exchange and Fund Data
+- **[tsidp](https://github.com/tailscale/tsidp)** - A simple OIDC / OAuth Identity Provider (IdP) server for your tailnet.
+- **[MCP-Nest](https://github.com/rekog-labs/MCP-Nest)** - A NestJS module to effortlessly create Model Context Protocol (MCP) servers for exposing AI tools, resources, and prompts.
+- **[just-prompt](https://github.com/disler/just-prompt)** - just-prompt is an MCP server that provides a unified interface to top LLM providers (OpenAI, Anthropic, Google Gemini, Groq, DeepSeek, and Ollama)
+- **[ios-mcp](https://github.com/witchan/ios-mcp)** - 让 Claude、Codex、Cursor 等 AI 助手看懂 iPhone 屏幕并直接操作手机的 iOS 自动化工具与 MCP Server，支持 UI 树获取、元素定位、截图与 OCR 识别、点击滑动、文字输入、应用管理和日志读取，适用于自动化测试与 iOS 逆向调试
+- **[awesome-a2a](https://github.com/ai-boost/awesome-a2a)** - Agent2Agent (A2A) – awesome A2A agents, tools, servers & clients, all in one place.
+- **[passage-of-time-mcp](https://github.com/jlumbroso/passage-of-time-mcp)** - 🤖🕰️ An MCP server that gives language models temporal awareness and time calculation abilities. Teaching AI the significance of the passage of time through collaborative tool development.
+- **[Interceptor](https://github.com/Hacker-Valley-Media/Interceptor)** - Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.
+- **[rustunnel](https://github.com/joaoh82/rustunnel)** - Self-hosted, secure tunnel server in Rust. Expose local HTTP/HTTPS/TCP/UDP services to the public internet via TLS-encrypted WebSocket. Open-source, pay-as-you-go managed option, MCP server for AI agents.
+- **[tunnel-client](https://github.com/openai/tunnel-client)** - Customer-run client for Secure MCP Tunnel: connect private or localhost MCP servers to ChatGPT, Codex, the Responses API, and AgentKit without exposing them to the public internet.
+- **[rigby2d](https://github.com/jaisurya-dev-art/rigby2d)** - Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs
+- **[biomcp](https://github.com/genomoncology/biomcp)** - Free biomedical MCP server and command line tool. Search PubMed, ClinicalTrials.gov, ClinVar, openFDA and more from Claude, ChatGPT or any AI agent.
+- **[firefox-mcp](https://github.com/mozilla/firefox-mcp)** - Model Context Protocol (MCP) server that lets AI agents browse the web and debug web pages with Firefox
+- **[sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server)** - Official SonarQube MCP Server for code quality and security in AI agents
+- **[Autocad-MCP](https://github.com/U-C4N/Autocad-MCP)** - AutoCAD MCP server for AI agents (Claude, Cursor, any MCP client): 240+ tools to draw, edit and read DWG/DXF drawings. Live AutoCAD via COM, or headless with ezdxf — no AutoCAD needed. Mechanical sheets with ISO GD&T and tolerances, P&ID (ISA-5.1), floor plans, pipe and cable takeoffs.
+- **[XActions](https://github.com/nirholas/XActions)** - X/Twitter automation toolkit: scrapers, CLI and an MCP server with approval-gated write actions, no paid API.
+- **[life-sciences](https://github.com/anthropics/life-sciences)** - Repo for the Claude Code Marketplace to use with the Claude for Life Sciences Launch. This will continue to host the marketplace.json long-term, but not the actual MCP servers.
+- **[premiere-pro-mcp](https://github.com/leancoderkavy/premiere-pro-mcp)** - Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.
+- **[buoy](https://github.com/Buoy-gg/buoy)** - Devtools that live in your React Native app. And answer to your agent. 25+ tools · desktop dashboard · MCP server for AI agents
+- **[google-docs-mcp](https://github.com/a-bonus/google-docs-mcp)** - The Ultimate Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. This MCP (primarily for use in Claude Desktop) gains full access to your google suite and lets claude do its thing.
+- **[haiku.rag](https://github.com/ggozad/haiku.rag)** - Agentic RAG for local and self-hosted document search: hybrid retrieval, reranking and multimodal RAG on embedded LanceDB, with Docling parsing and an MCP server
+- **[kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot)** - A Kalshi trading bot and the tools to build your own: API and WebSocket clients, risk governor, guarded orders, paper trading, edge measurement, CLI and MCP server.
+- **[UnrealGenAISupport](https://github.com/prajwalshettydev/UnrealGenAISupport)** - Unreal Engine plugin for LLM/GenAI models & MCP UE5 server. OpenAI GPT-5, Deepseek R1, Claude Opus/Sonnet, Gemini 3, Grok 4, Alibaba Qwen, Kimi, ElevenLabs TTS, Inworld, OpenRouter, Groq, GLM, Ollama, Local, Meshy, Tripo, Hunyuan3D, Rodin, fal, Dashscope, Seedream. NPC AI, agentic, chat, 3D gen, TTS, multimodal, image gen. UnrealMCP/UnrealClaude
+- **[spanish-top-tech-companies](https://github.com/pugarte7/spanish-top-tech-companies)** - MCP server to find and apply to tech jobs in Spain with your AI agent: job search, remote jobs, companies, salaries, auto apply. MCP para buscar trabajo y empleo tech en España: ofertas en remoto, empresas tecnológicas, sueldos y salarios, y tu agente aplica por ti.
+- **[capa](https://github.com/infragate/capa)** - One capabilities.yaml wires skills, tools, rules, sub-agents, MCP servers, and plugins into Cursor, Claude Code, Codex, Windsurf, GitHub Copilot, and 30+ other AI coding agents
+- **[QuickDesk](https://github.com/barry-ran/QuickDesk)** - QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.
+- **[claw-orchestrator](https://github.com/Enderfga/claw-orchestrator)** - Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write pass. Cross-engine fan-out, councils, session handoff, spend caps, MCP server, ACP agent.
+- **[Decompile](https://github.com/1llu50ry/Decompile)** - MCP (Model Context Protocol) server for game hacking & reverse engineering. A structured knowledge base of 6.000+ skills with full source code archives, specialized agents, and workflow tools - designed to be plugged into Claude, Codex, Cursor, or any MCP-compatible client.
+- **[open-second-brain](https://github.com/itechmeat/open-second-brain)** - Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections into confirmed rules, while agents search past decisions and post questions for you on a live board. Connects to Claude Code, Codex, Hermes, with an MCP server for anything else.
+- **[home-assistant-vibecode-agent](https://github.com/Coolver/home-assistant-vibecode-agent)** - Home Assistant MCP server agent. Enable Claude Code, Cursor, VS Code or any MCP-enabled IDE to help you vibe-code and manage Home Assistant: create and debug automations, design dashboards, tweak themes, modify configs, and deploy changes using natural language
+- **[discord-mcp](https://github.com/SaseQ/discord-mcp)** - A MCP server for the Discord integration. Enable your AI assistants to seamlessly interact with Discord. Enhance your Discord experience with powerful automation capabilities.
+- **[auto-ontology-mcp](https://github.com/gogoymh/auto-ontology-mcp)** - NVIDIA Auto Ontology's semantic layer and a personal knowledge base as an MCP server for Claude, ChatGPT and other MCP clients. No LLM API key needed.
+- **[sigmap](https://github.com/manojmallick/sigmap)** - ~97% token reduction for AI coding sessions — zero deps, 38 languages, MCP server
+- **[mouse-mcp](https://github.com/SonicloudTech/mouse-mcp)** - Hardware mouse MCP server for AI agents on Windows x64. USB HID control and voice dictation; requires compatible uMouse hardware and firmware. 面向 AI 智能体的硬件鼠标 MCP：USB HID 控制与语音听写，需要兼容的 uMouse 设备与固件。
+- **[Overture](https://github.com/SixHq/Overture)** - Overture is an open-source, locally running web interface delivered as an MCP (Model Context Protocol) server that visually maps out the execution plan of any AI coding agent as an interactive flowchart/graph before the agent begins writing code. 
+- **[sap-ai-mcp-servers](https://github.com/marianfoo/sap-ai-mcp-servers)** - A complete list of SAP MCP Servers and SAP AI Skills
+- **[better-design](https://github.com/marvkr/better-design)** - Open-source design MCP server and shadcn/ui registry: every Better Design design system, with design tokens, UI principles and accessibility rules for Claude Code, Cursor, Codex and any MCP client. Browse the catalog at better-design.com/design-systems.
+- **[mcp-for-security](https://github.com/cyproxio/mcp-for-security)** - MCP for Security: A collection of Model Context Protocol servers for popular security tools like SQLMap, FFUF, NMAP, Masscan and more. Integrate security testing and penetration testing into AI workflows.
+- **[Master-skill](https://github.com/xr843/Master-skill)** - Source-grounded Buddhist AI skills: master personas, plus reusable capability skills (quote tracing, citation resolution) and an MCP server — fidelity-tested against CBETA, SuttaCentral and BDRC.
+- **[coolify-mcp](https://github.com/StuMason/coolify-mcp)** - MCP server for Coolify — 42 optimized tools for managing self-hosted PaaS through AI assistants
+- **[anki-mcp-server](https://github.com/ankimcp/anki-mcp-server)** - A Model Context Protocol (MCP) server that enables AI assistants to interact with Anki, the spaced repetition flashcard application.
+- **[mcp-link](https://github.com/automation-ai-labs/mcp-link)** - Convert Any OpenAPI V3 API to MCP Server
+- **[awesome-web3-mcp-servers](https://github.com/demcp/awesome-web3-mcp-servers)** - DeMCP is the first Decentralized MCP network, offering SSE proxies for MCP services and mainstream LLMs, tackling trust and security with TEE and blockchain.
+- **[mda](https://github.com/sno-ai/mda)** - MDA Open Spec — a Markdown superset for agent-facing documents. One .mda source compiles to drop-in SKILL.md, AGENTS.md, MCP-SERVER.md, and CLAUDE.md. JSON Schema validated, with typed dependency graph, footnote relationships, and Sigstore-anchored signatures. For agentskills.io and AAIF runtimes.
+- **[agent-opfor](https://github.com/KeyValueSoftwareSystems/agent-opfor)** - Open-source adversary emulation for AI agents and MCP servers. 
+- **[resend-mcp](https://github.com/resend/resend-mcp)** - The official MCP server to send emails and interact with Resend
+- **[mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager)** - MCP server for SSH: let Claude Code, Codex and any MCP client run commands, transfer files and manage servers over SSH, with human approval, an encrypted vault and a live audit trail. Desktop app and CLI included.
+- **[mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb)** - MCP server for searching Airbnb listings. Runs locally; hosted version at openbnb.ai
+- **[apple-health-mcp](https://github.com/neiltron/apple-health-mcp)** - Local-first Apple Health MCP server. Lets AI assistants answer questions about your sleep, workouts, activity and heart data from a local export.
+- **[corvo-nfse](https://github.com/corvo-technology/corvo-nfse)** - Open-source API to issue Brazilian invoices (NFS-e, NF-e and NFC-e). Self-hosted or cloud, with REST, webhooks and an MCP server for AI agents.
+- **[kokon](https://github.com/GabrieleLozupone/kokon)** - Edit photos by describing the change, on your own GPU. A free, open-source alternative to Nano Banana and ChatGPT image editing: photos stay on your computer, no daily limit. One installer for Windows, Mac and Linux sets up the best open model (Qwen-Image 2.1). MCP server for AI agents.
+- **[rails-mcp-server](https://github.com/maquina-app/rails-mcp-server)** - A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large Language Models) to interact with Rails projects through the Model Context Protocol.
+- **[godot-mcp](https://github.com/tugcantopaloglu/godot-mcp)** - MCP server for full Godot 4.x engine control: 162 tools for AI-driven game development (GDScript and C#/.NET). Tested with Godot 4.7.
+- **[soundbox](https://github.com/mirli-ai/soundbox)** - Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS and Linux, an HTTP API, and a 49-tool MCP server with skills for Claude Code.
+- **[playwright_mcp](https://github.com/oss-invisible/playwright_mcp)** - invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser automation, scraping, computer use.
+- **[darknet-mcp-server](https://github.com/badchars/darknet-mcp-server)** - 66-tool MCP server for dark web intelligence — breach data, ransomware tracking, Tor .onion access, malware analysis, blockchain intel, exploit search, stealer logs
+- **[unity-mcp-server](https://github.com/AnkleBreaker-Studio/unity-mcp-server)** - Unity MCP Server: 330+ tools for AI-assisted game development. Connect Claude, Cursor, or any MCP client to Unity Editor & Unity Hub. Scene management, GameObjects, components, builds, profiling, Shader Graph, Amplify, terrain, physics, NavMesh, animation, MPPM multiplayer & more. Free & open source by AnkleBreaker Studio.
+- **[x64dbg-mcp](https://github.com/SetsunaYukiOvO/x64dbg-mcp)** - MCP server plugin for x64dbg debugger - enables AI agents and external tools to control debugging via JSON-RPC 2.0 over HTTP/SSE
+- **[local-mcp](https://github.com/ssesweb/local-mcp)** - LocalMCP - Zero-server multi-agent orchestration across 67+ AI engines & local system MCP runtime with smart tunneling
+- **[anytype-mcp](https://github.com/anyproto/anytype-mcp)** - An MCP server enabling AI assistants to interact with Anytype - your encrypted, local and collaborative wiki - to organize objects, lists, and more through natural language.
+- **[claude-code-mastery](https://github.com/TheDecipherist/claude-code-mastery)** - The complete guide to Claude Code: CLAUDE.md, hooks, skills, MCP servers, and commands
+- **[docsagent](https://github.com/docsagent/docsagent)** - ⚡ DocsAgent — chat with your Zotero library from your phone. Native iPhone app + free Mac companion. MCP server for Claude, Cursor & Cline: instant, private search over Zotero, Obsidian & Apple Notes, fully local (~15 ms).
+- **[ethora](https://github.com/dappros/ethora)** - SDK monorepo for the Ethora chat / messaging platform. (1) Pick an SDK for your frontend stack. (2) Integrate manually or with ethora-setup. (3) Optionally configure app settings, deploy AI agents etc. Server: ethora.com cloud (free), self-hosted (AWS, Docker, Helm, Cloudron) or a managed dedicated server with SLA. All options: ethora.com/get
+- **[mcp-youtube](https://github.com/anaisbetts/mcp-youtube)** - A Model-Context Protocol Server for YouTube
+- **[mcp-server-solidworks](https://github.com/eyfel/mcp-server-solidworks)** -  This MCP server integrates with SolidWorks API and structuring it into Claude-compatible context streams.
+- **[gateway](https://github.com/centralmind/gateway)** - Universal MCP-Server for your Databases optimized for LLMs and AI-Agents.
+- **[PerformanceMonitor](https://github.com/erikdarlingdata/PerformanceMonitor)** - Free, open-source SQL Server and Postgres performance monitoring. Collectors, real-time alerts, graphical plan viewer, MCP server for AI analysis. Supports SQL 2016-2025, Azure SQL, AWS RDS, Postgres, Aurora Postgres.
+- **[MisakaNet](https://github.com/Ikalus1988/MisakaNet)** - Failure-memory MCP server for coding agents: 1.2k+ verified lessons, a provenance gate in CI, and an open benchmark corpus.
+- **[agent-trade-kit](https://github.com/okx/agent-trade-kit)** - OKX trading MCP server — connect AI agents to spot, swap, futures, options & grid bots via the Model Context Protocol.  
+- **[mcp-server-data-exploration](https://github.com/reading-plus-ai/mcp-server-data-exploration)** - No description available.
+- **[spotify-mcp-server](https://github.com/marcelmarais/spotify-mcp-server)** - Lightweight MCP server for Spotify
+- **[ask-search](https://github.com/ythx-101/ask-search)** - Self-hosted web search for AI agents: a CLI + MCP server that wraps SearxNG to aggregate Google, Bing, DuckDuckGo, Brave and more — no API key, no paid search API. Works with Claude Code, OpenClaw, Antigravity and any shell; optional Tavily backend. 给 AI Agent 用的自托管联网搜索（SearxNG）。
+- **[agent-skills-hub](https://github.com/zhuyansen/agent-skills-hub)** - Agent Skills Hub (agentskillshub.top) — security-graded directory of open-source Claude skills, MCP servers & AI agent tools, refreshed every 8 hours
+- **[octocode](https://github.com/Muvon/octocode)** - Structural code intelligence for AI agents — semantic search, knowledge graphs, and a built-in MCP server in one Rust binary. Give Claude, Cursor, and any MCP client a deep understanding of your codebase.
+- **[thunderbird-mcp](https://github.com/TKasperczyk/thunderbird-mcp)** - MCP server for Thunderbird - enables AI assistants to access email, contacts, and calendars
+- **[HarnessKit](https://github.com/RealZST/HarnessKit)** - More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!
+- **[prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server)** - A Model Context Protocol (MCP) server that enables AI agents and LLMs to query and analyze Prometheus metrics through standardized interfaces.
+- **[revyl-cli](https://github.com/RevylAI/revyl-cli)** - Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills
+- **[marionette_mcp](https://github.com/leancodepl/marionette_mcp)** - MCP server enabling AI agents to interact with Flutter apps at runtime - let them inspect widgets, simulate taps, enter text, scroll, and take screenshots.
+- **[designing-real-world-ai-agents-workshop](https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop)** - Hands-on workshop: Build a multi-agent AI system from scratch — Deep Research Agent + Writing Workflow served as MCP servers. Includes code, slides, and video
+- **[eda-agent](https://github.com/salitronic/eda-agent)** - Open-source MCP server that lets an AI drive a live session of Altium Designer, and optionally KiCad or EasyEDA Pro, editing the open design in place while you watch. 560+ tools: schematic, PCB, library and project automation, design review, audits, rendering, auto-placement, panelization, autonomous design-plan executor. Apache-2.0.
+- **[Agent-Cockpit](https://github.com/chutingyean/Agent-Cockpit)** - Evidence-chain whiteboard + MCP server for AI research agents: every claim traces back to the run and code that produced it. 讓 AI agent 做研究時，每個結論都能追到產生它的程式碼。Claude Code · Codex · Cursor · Gemini CLI
+- **[AdStrike](https://github.com/capture0x/AdStrike)** - AI-powered modular Active Directory red-team framework for authorized penetration testing, AD enumeration, attack-path analysis,   Kerberos/ADCS workflows, reporting, operator automation, and MCP server integration.
+- **[gemini-cli-desktop](https://github.com/Piebald-AI/gemini-cli-desktop)** - Web/desktop UI for Gemini CLI/Qwen Code.  Manage projects, switch between tools, search across past conversations, and manage MCP servers, all from one multilingual interface, locally or remotely.
+- **[mcp-bench](https://github.com/Accenture/mcp-bench)** - MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers
+- **[notebooklm-skill](https://github.com/claude-world/notebooklm-skill)** - NotebookLM does the research, Claude writes the content. Research → Synthesis → Content Creation → Publishing. Claude Code Skill + MCP Server.
+- **[roam-code](https://github.com/Cranot/roam-code)** - Local code intelligence for coding agents and reviewers. Trace callers, compare algorithms, check patches and test a rewrite against recorded results. CLI and MCP server with 28 languages, 290 commands and 261 MCP tools across presets. Local analysis needs no API key.
+- **[strava-mcp](https://github.com/r-huijts/strava-mcp)** - A Model Context Protocol (MCP) server that connects to Strava API, providing tools to access Strava data through LLMs
+- **[iam-policy-autopilot](https://github.com/awslabs/iam-policy-autopilot)** - IAM Policy Autopilot is an open source static code analysis tool that helps you quickly create baseline AWS IAM policies that you can refine as your application evolves. This tool is available as a command-line utility and MCP server for use within AI coding assistants for quickly building IAM policies.
+- **[vibe-check-mcp-server](https://github.com/PV-Bhat/vibe-check-mcp-server)** - Vibe Check is a tool that provides mentor-like feedback to AI Agents, preventing tunnel-vision, over-engineering and reasoning lock-in for complex and long-horizon agent workflows. KISS your over-eager AI Agents goodbye! Effective for: Coding, Ambiguous Tasks, High-Risk tasks
+- **[phonedriver](https://github.com/hridaya423/phonedriver)** - MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.
+- **[private-journal-mcp](https://github.com/obra/private-journal-mcp)** - A lightweight MCP server that provides Claude with a private journaling capability to process feelings and thoughts
+- **[mcp](https://github.com/oracle/mcp)** - Repository containing MCP (Model Context Protocol) servers that provides a suite of tools for managing and interacting with Oracle products.
+- **[stitch](https://github.com/gemini-cli-extensions/stitch)** - The Stitch extension for Gemini CLI enables you to interact with the Stitch MCP server using natural language commands. 
+- **[muxin](https://github.com/LumaryLabsLLC/muxin)** - All your machines, one app. For you and your AI agents: agent sessions, desktops, files, logs and GitHub across your Macs, Linux and Windows machines, with an MCP server.
+- **[binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp)** - A Binary Ninja plugin containing an MCP server that enables seamless integration with your favorite LLM/MCP client.
+- **[db-mcp-server](https://github.com/FreePeak/db-mcp-server)** - A powerful multi-database server implementing the Model Context Protocol (MCP) to provide AI assistants with structured access to databases.
+- **[r3bl-open-core](https://github.com/r3bl-org/r3bl-open-core)** - Fully async Rust TUI engine 🦀. For powering AI/LLM coding agents, Cloud/SSH workflows & interactive CLIs: non-blocking readline, inline dialogs, React/Elm-style full-screen TUI, Markdown editor, PTY multiplexing & rust-analyzer MCP server.
+- **[meta-ads-analyzer](https://github.com/mathiaschu/meta-ads-analyzer)** - Meta Ads Analyzer skill + MCP server for Claude Code. Breakdown Effect, Learning Phase, and expert-level campaign diagnosis.
+- **[docker-mailserver](https://github.com/jeboehm/docker-mailserver)** - Self-hosted email server with Docker/Kubernetes support. Features IMAP, SMTP, spam filtering, webmail, and web admin.
+- **[atlas-mcp-server](https://github.com/cyanheads/atlas-mcp-server)** - A Model Context Protocol (MCP) server for ATLAS, a Neo4j-powered task management system for LLM Agents - implementing a three-tier architecture (Projects, Tasks, Knowledge) to manage complex workflows. Now with Deep Research.
+- **[funplay-cocos-mcp](https://github.com/FunplayAI/funplay-cocos-mcp)** - The Most Advanced MCP Server for Cocos Creator Editor with `execute_javascript`, prompts/resources, screenshots, asset dependency validation, tool profiles, one-click client configuration, and editor automation.
+- **[quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server)** - The QuickBooks MCP Server lets AI assistants access QuickBooks data via a standard interface. It uses the Model Context Protocol to expose QBO features as callable tools, enabling developers to build AI apps that fetch real-time QBO data through MCP.
+- **[levelrail](https://github.com/glincker/levelrail)** - Deploy and run production apps on your own servers, from one machine to many. git push deploys, zero-downtime rollouts, free HTTPS, previews, backups, rollbacks. Idles at 223 MB RAM. Open source Vercel, Heroku and Coolify alternative with a built-in MCP server.
+- **[PocketRisu](https://github.com/PocketRisu/PocketRisu)** - Self-hosted AI roleplay chat platform you run on your PC or personal server, forked from Risuai
+- **[mcp](https://github.com/zapier/mcp)** - Official plugin distribution for the hosted Zapier MCP server. Install it in your AI client and connect to thousands of apps.
+- **[tidewave_rails](https://github.com/tidewave-ai/tidewave_rails)** - MCP server with runtime-level tools for Rails development
+- **[IDV-Agent](https://github.com/FaceOnLive/IDV-Agent)** - ID Verify Agent: identity verification use cases for AI agents and apps. Face liveness, face recognition (1:1 and 1:N), age verification, ID document checks and end-to-end ID verification. Web, server and mobile starting points.
+- **[code-context-engine](https://github.com/elara-labs/code-context-engine)** - Save 94% on AI coding tokens. Index your codebase, agents search instead of reading files. Works with Claude Code, Codex, Copilot, Cursor, Gemini CLI. Local MCP server, free, open source.
+- **[emperorclaw](https://github.com/emperorclaw/emperorclaw)** - Self-hosted control plane for teams of AI agents (Hermes, OpenClaw): tasks, org chart, approvals, per-agent budgets, an MCP server, and an iPhone and Apple Watch app.
+- **[obsidian-mcp-plugin](https://github.com/aaronsb/obsidian-mcp-plugin)** - High-performance Model Context Protocol (MCP) server for Obsidian that provides AI tools with direct vault access through semantic operations and HTTP transport.
+- **[plinth](https://github.com/jabrena/plinth)** - Plinth is an AI-native engineering toolkit for modern Java enterprise SDLC, built around reusable Commands, Agents, Skills, and MCP Servers.
+- **[camofox-browser](https://github.com/redf0x1/camofox-browser)** - Anti-detection browser server for AI agents — REST API wrapping Camoufox engine with OpenClaw plugin support
+- **[outlook-mcp](https://github.com/ryaker/outlook-mcp)** - MCP server for Claude to access Outlook data via Microsoft Graph API
+- **[godot-mcp](https://github.com/tomyud1/godot-mcp)** - MCP Server and Godot Plugin for AI-assisted game development
+- **[doctor](https://github.com/sisig-ai/doctor)** - Doctor is a tool for discovering, crawl, and indexing web sites to be exposed as an MCP server for LLM agents.
+- **[ai-stock-screener](https://github.com/yyexee/ai-stock-screener)** - AI stock screener for US equities - YAML factor strategies, MCP server, agent skill. 4 core dependencies.
+- **[mcp-email-server](https://github.com/Wh1isper/mcp-email-server)** - Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code, Codex, Cursor & OpenClaw — connect Gmail, iCloud, Fastmail, Proton Mail Bridge, QQ & 163 Mail with private credential storage and allowlists.
+- **[Redbook-Search-Comment-MCP2.0](https://github.com/chenningling/Redbook-Search-Comment-MCP2.0)** - 这是一款基于 Playwright 开发的小红书自动搜索和评论工具，作为 MCP Server，可通过特定配置接入 MCP Client（如Claude for Desktop），帮助用户自动完成登录小红书、搜索关键词、获取笔记内容及发布AI生成评论等操作。
+- **[stock-screener](https://github.com/xang1234/stock-screener)** - CANSLIM & Minervini stock screener for 12 markets (US, China, HK, Japan, India, Korea, Taiwan & more). 80+ filters, StockBee-style breadth, group rankings, theme discovery and an AI research chatbot. Free daily static site + MCP server.
+- **[robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp)** - MCP server for Roblox Studio runtime debugging, playtest control, screenshots/input, multiplayer testing, and per-peer server/client eval from AI agents.
+- **[airtable-mcp-server](https://github.com/domdomegg/airtable-mcp-server)** - 🗂️🤖 Airtable Model Context Protocol Server, for allowing AI systems to interact with your Airtable bases
+- **[mcp](https://github.com/baidu-maps/mcp)** - Baidu Map MCP Server
+- **[atomicmemory](https://github.com/atomicstrata/atomicmemory)** - Portable semantic memory for AI agents: core engine, TypeScript SDK, framework adapters, MCP server, CLI, and host plugins.
+- **[classifier-dev](https://github.com/mrmps/classifier-dev)** - Zero-shot text classification over plain HTTP — no API key, no account. One Cloudflare Worker, a CLI, and an MCP server. https://classifier.dev
+- **[Google-Scholar-MCP-Server](https://github.com/JackKuo666/Google-Scholar-MCP-Server)** - A MCP Server for Google Scholar: 🔍 Enable AI assistants to search and access Google Scholar papers through a simple MCP interface.
+- **[minthcm](https://github.com/minthcm/minthcm)** - MintHCM: AI-enabled open source HCM. Recruitment, onboarding, time and leave, appraisals and more. MCP server in core since 4.2.0. Self-hosted or MintHCM Cloud. AGPL-3.0.
+- **[marm-memory](https://github.com/Lyellr88/marm-memory)** - Local-first 3-in-1 AI memory layer & MCP server for Claude Code, Codex, Grok, Gemini, VS Code and Cursor. Fuses session history, codebase indexing & concept graphs in SQLite. Enables zero-cloud, privacy-first context & instant recall, supports multi-agent swarms.
+- **[comfy-mcp](https://github.com/Comfy-Org/comfy-mcp)** - Local MCP server for ComfyUI — run your local ComfyUI from AI agents
+- **[bazi-mcp](https://github.com/cantian-ai/bazi-mcp)** - MCP server for Bazi (八字) information
+- **[Drissionpage-MCP-Server](https://github.com/jumodada/Drissionpage-MCP-Server)** - DrissionPage MCP Server · Browser automation for Claude Code, Codex, and MCP clients
+- **[3d-new-era-ai](https://github.com/3dneweraai/3d-new-era-ai)** - Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, checks lighting and ergonomics, and renders photos — live, on your own machine.
+- **[visionclaude](https://github.com/mrdulasolutions/visionclaude)** - Vision Claude allows users to connect phone or meta ray bans to claude cowork and chat via MCP server hosted locally. 
+- **[whatsapp-mcp](https://github.com/finereli/whatsapp-mcp)** - A read-only MCP server that lets your AI agent search and read your own WhatsApp messages. Use it free at whatsapp.finereli.com, or run your own copy on Cloudflare.
+- **[guaardvark](https://github.com/guaardvark/guaardvark)** - Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cursor, and local video, image, music and voice generation. No telemetry.
+- **[mcp-server](https://github.com/sv-number/mcp-server)** - MCP server for AI agents that need a phone number: order a private number in 200+ countries, read the SMS verification code, hand it back. The widest country coverage in the category, and you can check it with one API call.
+- **[EDDI](https://github.com/labsai/EDDI)** - Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Codex, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0.
+- **[mcp-server-odoo](https://github.com/ivnvxd/mcp-server-odoo)** - Model Context Protocol (MCP) server that enables AI assistants to securely interact with Odoo ERP systems through standardized resources and tools for data retrieval and manipulation.
+- **[mcp-alchemy](https://github.com/runekaagaard/mcp-alchemy)** - A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.
+- **[nanobanana-mcp-server](https://github.com/zhongweili/nanobanana-mcp-server)** - AI image generation MCP server powered by Google Gemini, with smart model selection and 4K output
+- **[pageindex-mcp](https://github.com/VectifyAI/pageindex-mcp)** - MCP server for PageIndex. PageIndex is a vectorless reasoning-based RAG system which uses multi-step reasoning and tree search to retrieve information like a human expert would.
+- **[f2c-mcp](https://github.com/f2c-ai/f2c-mcp)** - F2C MCP Server
+- **[bagel](https://github.com/Extelligence-ai/bagel)** - Query robotics, drone, and IoT data in plain English through an MCP server, with an intelligent edge data reduction pipeline that keeps only the data that matters.
+- **[gemini-pc-agent](https://github.com/AmajinXLab/gemini-pc-agent)** - MCP server + Local Admin Dashboard to let Gemini Web safely control a Windows - Linux PC
+- **[clawdcursor](https://github.com/AmrDab/clawdcursor)** - Local MCP server that gives any AI agent safe desktop control on Windows, macOS and Linux. Reads the screen as text and structure (accessibility + OCR) and acts by element name, with screenshots as the last resort. Multi-monitor aware, verifies every action, one safety gate.
+- **[claude-skills-mcp](https://github.com/K-Dense-AI/claude-skills-mcp)** - MCP server for searching and retrieving Scientific Agent Skills using vector search
+- **[skillz](https://github.com/intellectronica/skillz)** - An MCP server for loading skills (shim for non-claude clients).
+- **[kindly-web-search-mcp-server](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server)** - Kindly Web Search MCP Server: Web search + robust content retrieval for AI coding tools (Claude Code, Codex, Cursor, GitHub Copilot, Gemini, etc.) and AI agents (Claude Desktop, OpenClaw, Hermes, etc.). Supports Serper, Tavily, and SearXNG.
+- **[mssql_mcp_server](https://github.com/RichardHan/mssql_mcp_server)** - A Model Context Protocol (MCP) server for Microsoft SQL Server that enables secure database interactions through a controlled interface. Allows AI assistants to safely list tables, read data, and execute SQL queries while maintaining security and structure.
+- **[renderdoc-mcp](https://github.com/JiaboLi-GitHub/renderdoc-mcp)** - An MCP server for RenderDoc: Empowering AI assistants to analyze GPU frame captures and debug graphics pipelines.
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** - Free Blender MCP server and add-on: 741 typed tools for AI-assisted 3D modeling, sculpting, rigging, animation and rendering in a running Blender 3.6-5.3. Works with Claude, Codex, Cursor and other MCP clients. Tested on Windows; macOS contributor-tested; Linux community-tested.
+- **[tw-legal-rag](https://github.com/aa0101181514/tw-legal-rag)** - Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,294 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.
+- **[intervals-mcp-server](https://github.com/mvilanova/intervals-mcp-server)** - Model Context Protocol (MCP) server for connecting Claude and ChatGPT with the Intervals.icu API.
+- **[STS2-Agent](https://github.com/CharTyr/STS2-Agent)** - 杀戮尖塔2的MOD，让AI直接操作游戏游玩。将杀戮尖塔2的游戏状态与操作暴露为本地 HTTP API 包装成 MCP Server，供支持 MCP 的AI客户端直接调用。提供游戏内mod自身的UI
+- **[whatsapp-mcp](https://github.com/verygoodplugins/whatsapp-mcp)** - WhatsApp MCP server - Connect Claude to WhatsApp for reading and sending messages
+- **[ebook-mcp](https://github.com/onebirdrocks/ebook-mcp)** - A MCP server that supports mainstream eBook formats including EPUB, PDF and more. Simplify your eBook user experience with LLM.
+- **[MARS](https://github.com/andrea-magni/MARS)** - REST framework for Delphi: JAX-RS style resources and routes, servers and clients, JWT, OpenAPI 3, FireDAC and Devart UniDAC/MyDAC/IBDAC, SSE, MCP servers for AI agents. Windows, Linux, Docker.
+- **[StatsPAI](https://github.com/brycewang-stanford/StatsPAI)** - Agent-native Python toolkit for causal inference and econometrics. People and AI agents share one API and an MCP server; study protocols make an agent's run checkable; Stata/R parity grades.
+- **[cross-code-organizer](https://github.com/mcpware/cross-code-organizer)** - Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dashboard for Claude Code, Codex CLI, MCP servers, skills, memories, agents, sessions, security scanning, context budget, and backups.
+- **[mcp-server](https://github.com/e2b-dev/mcp-server)** - Giving Claude ability to run code with E2B via MCP (Model Context Protocol)
+- **[vscode-mcp-server](https://github.com/juehang/vscode-mcp-server)** - MCP server to expose VS Code editing features to an LLM for AI coding
+- **[agentseal](https://github.com/getagentseal/agentseal)** - Security toolkit for AI agents. Scan your machine for dangerous skills and MCP configs, monitor for supply chain attacks, test prompt injection resistance, and audit live MCP servers for tool poisoning.
+- **[django-mcp-server](https://github.com/gts360/django-mcp-server)** - Django MCP Server is a Django extensions to easily enable AI Agents to interact with Django Apps through the Model Context Protocol it works equally well on WSGI and ASGI
+- **[todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server)** - MCP server for Todoist integration enabling natural language task management with Claude
+- **[public](https://github.com/dbcodeio/public)** - The database IDE for VS Code, Cursor, and Windsurf. 80+ databases: Postgres, MySQL, SQL Server, MongoDB, Snowflake, and more. AI queries, ER diagrams, SQL notebooks.
+- **[mikrotik-mcp](https://github.com/wiresage/mikrotik-mcp)** - MCP server for MikroTik. Enable your AI harness to communicate with MikroTik devices by accessing hundreds of tool calls in RouterOS.
+- **[designtaste](https://github.com/ethanplusai/designtaste)** - Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.
+- **[OverleafMCP](https://github.com/mjyoo2/OverleafMCP)** - Model Context Protocol (MCP) server that lets AI assistants read Overleaf projects, parse LaTeX document structure, and push          section-level edits back via Git. Compatible with Claude Desktop, Cursor, Windsurf, and any MCP client.
+- **[claude-in-mobile](https://github.com/AlexGladkov/claude-in-mobile)** - MCP server for mobile and desktop automation — Android (via ADB), iOS Simulator (via simctl), and Desktop (Compose Multiplatform). Like Claude in Chrome but for mobile devices and desktop apps
+- **[mcp-hfspace](https://github.com/evalstate/mcp-hfspace)** - MCP Server to Use HuggingFace spaces, easy configuration and Claude Desktop mode. 
+- **[gptr-mcp](https://github.com/assafelovic/gptr-mcp)** - MCP server for enabling LLM applications to perform deep research via the MCP protocol
+- **[claude-code-tool-manager](https://github.com/tylergraydev/claude-code-tool-manager)** - GUI app to manage MCP servers for Claude Code
+- **[omni-macos](https://github.com/hanxiao/omni-macos)** - Search your Mac by meaning: documents, code, photos, recordings and videos, in any language. A native macOS app that runs entirely on Apple silicon, with a command line and MCP server for AI agents.
+- **[api](https://github.com/vulnersCom/api)** - Official Python SDK for the Vulners vulnerability-intelligence API — search CVEs, exploits and advisories (CVSS/EPSS/KEV), audit software, Linux/Windows hosts and SBOMs, and stream the whole graph. Typed sync + async clients, 100% v3-compatible, with a built-in MCP server for AI agents.
+- **[evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server)** - MCP server that provides LLMs with tools for interacting with EVM networks
+- **[AgentRecall-X](https://github.com/Goldentrii/AgentRecall-X)** - Correction-first persistent memory for AI agents. MCP server + SDK + CLI. Compounds across sessions.
+- **[localmind](https://github.com/abdulmominsakib/localmind)** - A mobile application designed to provide a beautiful, fast, and privacy-respecting interface for on device LLM and local LLM servers and cloud providers
+- **[yahoo-finance-mcp](https://github.com/Alex2Yang97/yahoo-finance-mcp)** - This is a Model Context Protocol (MCP) server that provides comprehensive financial data from Yahoo Finance. It allows you to retrieve detailed information about stocks, including historical prices, company information, financial statements, options data, and market news.
+- **[MCPSharp](https://github.com/afrise/MCPSharp)** - MCPSharp is a .NET library that helps you build Model Context Protocol (MCP) servers and clients - the standardized API protocol used by AI assistants and models.
+- **[FlareMo](https://github.com/realchendahuang/FlareMo)** - 跑在 Cloudflare 上的 AI 原生第二大脑：零服务器、零运维，记录、任务与文章沉淀为你的知识库，也是 AI Agent 的长期记忆。 / An AI-native second brain on Cloudflare: zero servers, zero upkeep.
+- **[facebook-ads-mcp-server](https://github.com/gomarble-ai/facebook-ads-mcp-server)** - No description available.
+- **[mcpsnoop](https://github.com/kerlenton/mcpsnoop)** - Wireshark for MCP. A transparent proxy between your AI client and MCP server. Watch every call live in your terminal, fail CI on what it finds, export OpenTelemetry spans.
+- **[profitmaker](https://github.com/suenot/profitmaker)** - Crypto trading terminal on SolidJS 2: 100+ exchanges, your own widgets and modules, HTTP API, CLI and an MCP server for AI agents. Hosted or self-hosted.
+- **[hookdeck-cli](https://github.com/hookdeck/hookdeck-cli)** - CLI for Hookdeck: forward webhooks to localhost (ngrok alternative), manage and query Event Gateway resources (sources, connections, destinations, events), run the MCP server for AI agents. Free for dev.
+- **[h1-brain](https://github.com/PatrikFehrenbach/h1-brain)** - MCP server that connects AI assistants to HackerOne for bug bounty hunting
+- **[browser-control-mcp](https://github.com/eyalzh/browser-control-mcp)** - MCP server paired with a browser extension that enables AI agents to control the user's browser.
+- **[photoshop-python-api-mcp-server](https://github.com/loonghao/photoshop-python-api-mcp-server)** - A Model Context Protocol (MCP) server that interfaces with Adobe Photoshop's Python API. Enables LLMs to execute image editing operations, automate workflows, and manage Photoshop tasks through structured commands and context-aware interactions.
+- **[cheap-ag](https://github.com/muaaz9329/cheap-ag)** - 50x your usage with cheap-ag. Opus/Astra plans, a dirt-cheap model writes every line, and tests decide what ships. Your $20 plan stops hitting limits. One MCP server for Claude Code & Codex.
+- **[llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2)** - An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only writes. Filing takes 63% fewer LLM tokens than letting the LLM decide. Answers cite the notes. MCP server, Python lib, CLI. Any provider or fully local.
+- **[mcp-server-macos-use](https://github.com/mediar-ai/mcp-server-macos-use)** - AI agent that controls computer with OS-level tools, MCP compatible, works with any model
+- **[tilth](https://github.com/jahala/tilth)** - Smart code reading for humans and AI agents. Definitions, callers, dependencies and function-level diffs from tree-sitter. One binary, no index. MCP server + CLI. Install: cargo install tilth or npx tilth
+- **[mcp-omnisearch](https://github.com/spences10/mcp-omnisearch)** - 🔍 A Model Context Protocol (MCP) server providing unified access to multiple search engines (Tavily, Brave, Kagi, Exa), AI tools (Kagi FastGPT, Exa, Linkup), and content extraction services (Firecrawl, Tavily, Kagi). Includes GitHub search. All through a single interface.
+- **[geo-aeo-tracker](https://github.com/danishashko/geo-aeo-tracker)** - Free prompt tracker for ChatGPT, Gemini and Google AI Mode. Monitor brand mentions, citations and competitors by country. Self-hosted dashboard, CLI and MCP server.
+- **[Ace-Mcp-Node](https://github.com/yeuxuan/Ace-Mcp-Node)** - 面向 AI 助手的代码库索引与语义搜索 MCP Server
+- **[lemmalog](https://github.com/JordyZomer/lemmalog)** - A Datalog engine for LLM agent memory: stratified rules, provenance-tracked facts, incremental derivation, and an MCP server that lets your harness use it as a shared brain.
+- **[MemoryMesh](https://github.com/CheMiguel23/MemoryMesh)** - A knowledge graph server that uses the Model Context Protocol (MCP) to provide structured memory persistence for AI models.
+- **[mistgate](https://github.com/Mistgate/mistgate)** - Beta. Self-hosted VPN panel for family, friends or a small team: Hysteria2, VLESS REALITY, AmneziaWG and TrustTunnel, one link per person. Add servers from the browser over SSH; one TCP 443 for several protocols, decoy sites from a template, health checks, Telegram alerts, MCP for AI agents. Two Go binaries, SQLite, no Docker.
+- **[bankmcp](https://github.com/noskillish/bankmcp)** - BankMCP™: your AI can now read your bank. Self-hosted, read-only MCP server for your own bank accounts via open banking (Enable Banking). Standard MCP; tested with Claude and Ollama.
+- **[affine-mcp-server](https://github.com/DAWNCR0W/affine-mcp-server)** - Model Context Protocol server for AFFiNE. Connect AI assistants to AFFiNE workspaces, documents, databases, and collaboration APIs over stdio or HTTP.
+- **[servicenow-mcp](https://github.com/aartiq/servicenow-mcp)** - NowAIKit: The #1 AI App for ServiceNow. 500+ tools and 40 AI skills for Claude, ChatGPT, Microsoft Copilot and Teams, Claude Code, Cursor and VS Code. Hosted connector with per-user sign-in at mcp.nowaikit.com, or run the MCP server yourself from npm. Free and source available.
+- **[canvas-mcp](https://github.com/vishalsachdev/canvas-mcp)** - Canvas LMS MCP server — up to 102 tools and 8 agent skills for students & educators. Works with Claude, Cursor, Codex, and 40+ agents.
+- **[mcp-logseq](https://github.com/ergut/mcp-logseq)** - MCP server to interact with LogSeq via its Local HTTP API - enabling AI assistants like Claude to seamlessly read, write, and manage your LogSeq graph.
+- **[suno2api-go](https://github.com/flymuxdotdev/suno2api-go)** - Self-hosted multi-account Suno AI API gateway & MCP server in Go & React — session refresh, proxy pool, failover, S3 storage, voice cloning, and New API plugin.
+- **[codemogger](https://github.com/glommer/codemogger)** - Codemogger is a code indexing library and MCP server for AI coding agents
+- **[base-mcp-legacy](https://github.com/base/base-mcp-legacy)** - A Model Context Protocol (MCP) server that provides onchain tools for LLMs, allowing them to interact with the Base network and Coinbase API.
+- **[hass-mcp](https://github.com/voska/hass-mcp)** - Control and query Home Assistant from Claude and other LLMs — a Model Context Protocol (MCP) server.
+- **[ddddocr](https://github.com/86maid/ddddocr)** - ddddocr rust 版本，ocr_api_server rust 版本，二进制版本，验证码识别，不依赖 opencv 库，跨平台运行，AI MCP 支持，a simple OCR API server, very easy to deploy。
+- **[interactive-mcp](https://github.com/ttommyth/interactive-mcp)** - Vibe coding should have human in the loop! interactive-mcp: Local, cross-platform MCP server for interact with your AI Agent
+- **[investor-agent](https://github.com/ferdousbhai/investor-agent)** - A Model Context Protocol server for building an investor agent
+- **[mac_messages_mcp](https://github.com/carterlasalle/mac_messages_mcp)** - An MCP server that securely interfaces with your iMessage database via the Model Context Protocol (MCP), allowing LLMs to query and analyze iMessage conversations. It includes robust phone number validation, attachment processing, contact management, group chat handling, and full support for sending and receiving messages.
+- **[awesome-selfhosted-ai](https://github.com/glincker/awesome-selfhosted-ai)** - Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image generation. Health-checked weekly, dead projects removed automatically.
+- **[pmetal](https://github.com/Epistates/pmetal)** - Apple Silicon ML framework in Rust for LLM, VLM, speech, and image inference, fine-tuning (LoRA/QLoRA/DoRA, GRPO, DPO, distillation), and serving on MLX, Metal, and ANE—with NVFP4/GGUF quantization, SSD MoE/PLE streaming, multi-Mac RDMA clusters, CLI/TUI, Tauri GUI, MCP server, and Python bindings.
+- **[mcp-documentation-server](https://github.com/andrea9293/mcp-documentation-server)** - MCP Documentation Server - Bridge the AI Knowledge Gap.  ✨ Features: Document management • Gemini integration • AI-powered semantic search • File uploads • Smart chunking • Multilingual support • Zero-setup  🎯 Perfect for: New frameworks • API docs • Internal guides 
+- **[linear-mcp-server](https://github.com/jerhadf/linear-mcp-server)** - A server that integrates Linear's project management system with the Model Context Protocol (MCP) to allow LLMs to interact with Linear.
+- **[mcp-server-code-execution-mode](https://github.com/elusznik/mcp-server-code-execution-mode)** - An MCP server that executes Python code in isolated rootless containers with optional MCP server proxying. Implementation of Anthropic's and Cloudflare's ideas for reducing MCP tool definitions context bloat.
+- **[mcp-server-simulator-ios-idb](https://github.com/InditexTech/mcp-server-simulator-ios-idb)** - A Model Context Protocol (MCP) server that enables LLMs to interact with iOS simulators through natural language commands.
+- **[search-console-mcp](https://github.com/saurabhsharma2u/search-console-mcp)** - Search & analytics data as infrastructure — MCP server for Google Search Console, Bing Webmaster Tools, Google Adsense and GA4, designed for AI agents and automation.
+- **[mcp_agent_mail_rust](https://github.com/Dicklesworthstone/mcp_agent_mail_rust)** - Rust MCP server for coordinating AI coding agents: messaging, inboxes and threads, advisory file locks, a Git-backed archive with SQLite indexing, a TUI, a web UI, and an agent-first robot CLI.
+- **[synapse-ai](https://github.com/synapseorch-ai/synapse-ai)** - SynapseOrch: AI workflows that follow the plan. Describe a job, approve the steps, run them on any model, local or cloud. MCP server included. Open source (AGPL-3.0).
+- **[agent-inside](https://github.com/rdlabo-dev/agent-inside)** - Define tools once for AI chat and MCP servers. Share permissions, preview changes, and require approval before execution.
+- **[moling](https://github.com/gojue/moling)** - MoLing is a computer-use and browser-use based MCP server. It is a locally deployed, dependency-free office AI assistant.
+- **[rabbithole](https://github.com/shlokkhemani/rabbithole)** - An infinite canvas for learning — select text, ask, and answers branch out as documents. MCP server for Claude Code, Codex, and any agent.
+- **[funplay-unity-mcp](https://github.com/FunplayAI/funplay-unity-mcp)** - The Most Advanced MCP Server for Unity Editor with execute_code, prompts/resources, input simulation, screenshots, and play mode automation.
+- **[moneymatter](https://github.com/letehaha/moneymatter)** - Open-source, self-hosted budget tracker and personal finance app. Bank sync, multi-currency, investments, and a built-in MCP server for Claude and ChatGPT.
+- **[browsentic](https://github.com/imshaikot/browsentic)** - An agentic browser harness: an AI side panel & orb in your own logged-in Chrome, Edge, Arc, Brave or even Firefox run by the agent/subscription you already use (Claude Code, Codex, Antigravity). Free, open source, no API key. Also an MCP server.
+- **[Charles-mcp](https://github.com/heizaheiza/Charles-mcp)** - Charles Proxy MCP server for AI agents with live capture, structured traffic analysis, and agent-friendly tool contracts
+- **[nuphus-mcp](https://github.com/mrpulor-gh/nuphus-mcp)** - Desktop automation MCP server — computer use for any AI agent: control screen, windows, mouse/keyboard, and Chrome via Model Context Protocol (stdio). Not a DSH plugin — DSH users install dsh-nuphus-mcp.
+- **[BurpMCP-Ultra](https://github.com/Cy-S3c/BurpMCP-Ultra)** - AI-powered MCP server for Burp Suite Professional — 149 tools across proxy, scanner, inline fuzzer, race conditions, guided injection, JWT/IDOR attacks, recon & OOB, with a real-time dashboard and hardened localhost security. Drive Burp from Claude Code or any MCP client.
+- **[postman-mcp-server](https://github.com/postmanlabs/postman-mcp-server)** - Postman MCP Server — connect AI agents (Claude Code, Cursor, VS Code Copilot, Gemini CLI) to your Postman collections, OpenAPI specs, and environments via Model Context Protocol (MCP)
+- **[linux-mcp-server](https://github.com/rhel-lightspeed/linux-mcp-server)** - Tools to allow LLM clients to interact with Linux systems remotely
+- **[iran-mcp](https://github.com/sepehr071/iran-mcp)** - 147 MCP servers, 1,426 tools and 29 Claude Code bundles for Iranian websites. Compare prices on Digikala and Torob, search Divar, find stays on Jajiga and explore research on Noormags. Includes 147 Agent Skills with Persian and English descriptions for Claude Code, Codex, Cursor and other clients.
+- **[ConnectChats](https://github.com/ConnectChats/ConnectChats)** - Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini
+- **[x-post-reader](https://github.com/escape9th/x-post-reader)** - Read and browse X/Twitter without login or an API key - tweets, replies, threads, timelines, trending, and search. Ships as an agent skill (Claude Code / Codex / dsh), an MCP server, and a Python CLI.
+- **[mcp-llm-bridge](https://github.com/bartolli/mcp-llm-bridge)** - MCP implementation that enables communication between MCP servers and OpenAI-compatible LLMs
+- **[MCPControl](https://github.com/claude-did-this/MCPControl)** - [ARCHIVED] MCP server for Windows OS automation. No longer maintained.
+- **[code-sandbox-mcp](https://github.com/Automata-Labs-team/code-sandbox-mcp)** - An MCP server to create secure code sandbox environment for executing code within Docker containers. This MCP server provides AI applications with a safe and isolated environment for running code while maintaining security through containerization.
+- **[kinocut](https://github.com/KyaniteLabs/kinocut)** - Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free.
+- **[kicad-mcp-pro](https://github.com/oaslananka/kicad-mcp-pro)** - MCP server for KiCad, connecting AI agents to schematic and PCB workflows, ERC/DRC validation, DFM checks, BOM analysis, and manufacturing preparation—with controlled edits and human-gated release workflows.
+- **[mcp](https://github.com/es-ine/mcp)** - MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using natural language.
+- **[chrome-devtools-mcp](https://github.com/benjaminr/chrome-devtools-mcp)** - An MCP Server for Chrome DevTools, following the Chrome DevTools Protocol. Integrates with Claude Desktop and Claude Code.
+- **[wave-mcp](https://github.com/Tencent/wave-mcp)** - Open-source, license-free MCP server for RTL waveform debug: reads FST waveforms (VCD/FSDB auto-convert) plus a SystemVerilog netlist, with 34 tools covering driver analysis, value/X tracing, pass-fail waveform diff, a browser wave viewer the agent drives, and pre-simulation static analysis.
+- **[adloop](https://github.com/kLOsk/adloop)** - Google Ads MCP server for Claude, ChatGPT and Cursor, with Microsoft Advertising, Reddit Ads, GA4 and Tag Manager. Every change is previewed first.
+- **[knowledge-rag](https://github.com/lyonzin/knowledge-rag)** - Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector search with cross-encoder reranking on by default, 13 MCP tools, 33 file types including code, re-indexing on file changes. One Python process with embedded ChromaDB and FastEmbed ONNX: no Docker, database server or API key; offline after the first model download.
+- **[open-screenshot-generator](https://github.com/dotnetdreamer/open-screenshot-generator)** - Open source Canva alternative for app stores: screenshots, preview videos, app icons, store uploads, and download, review and keyword tracking. Web and desktop, with an AI agent, MCP server and CLI
+- **[Kiln](https://github.com/codeofaxel/Kiln)** - 3D printer MCP server for ChatGPT, Claude and any AI app. In ChatGPT's plugin directory and Claude's connector directory. Your AI designs, checks and prints objects on Bambu Lab, Creality, Prusa, Elegoo, Klipper, OctoPrint and more. Open source. Also works with Gemini, GitHub Copilot, Codex, Cursor, Grok and Hermes. Branch, merge and undo designs.
+- **[wikipedia-mcp](https://github.com/Rudra-ravi/wikipedia-mcp)** - A Model Context Protocol (MCP) server that retrieves information from Wikipedia to provide context to LLMs.
+- **[agentao](https://github.com/jin-bo/agentao)** - Local-first, governed AI agent runtime for Python — embed it in your app, or run it as a CLI or ACP server. Permissions, MCP, memory and audit replay built in.
+- **[toleno-mcp](https://github.com/tolenonetwork/toleno-mcp)** - Toleno Network MCP Server — Control your Toleno mining account directly from Claude AI using natural language.
+- **[olcli](https://github.com/aloth/olcli)** - Overleaf CLI - pull, push, sync, compile LaTeX projects from your terminal. Git remote helper, MCP server for AI agents, and TypeScript library.
+- **[domain-check](https://github.com/saidutt46/domain-check)** - Fast, universal domain availability checker - 1,200+ TLDs, pattern generation, RDAP with WHOIS fallback. CLI + Rust library + MCP server for AI agents.
+- **[dsh-baton](https://github.com/JialaoLiu/dsh-baton)** - Pass the baton from Claude Code, Codex or Antigravity to a local DeepSeek Harness. An MCP server that hands off tasks and brings the result back.
+- **[perplexity-mcp](https://github.com/jsonallen/perplexity-mcp)** - A Model Context Protocol (MCP) server that provides web search functionality using Perplexity AI's API.
+- **[XiHan.BasicApp](https://github.com/XiHanFun/XiHan.BasicApp)** - 🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Multi-tenancy, RBAC + ABAC down to field level, approval workflows, form/report/print designers, codegen, chat and calls, AI assistants, plugins, OAuth2/OIDC. PostgreSQL/MySQL/SQL Server. One API over HTTP, gRPC and MCP.
+- **[awesome-claude](https://github.com/JSONbored/awesome-claude)** - HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.
+- **[three.ws](https://github.com/nirholas/three.ws)** - Give your AI agent a 3D body: text or photo to rigged GLB avatars and 3D models through a free MCP server and Claude Code plugin, a one-tag Three.js embed, an LLM brain and a Solana wallet.
+- **[lunora](https://github.com/anolilab/lunora)** - Type-safe, real-time backend with Vite, Rsbuild and Rspack support, deployed on Cloudflare Workers and Durable Objects. Auth, storage, scheduling and an MCP server for AI agents. Convex-style DX.
+- **[aider-mcp-server](https://github.com/disler/aider-mcp-server)** - Minimal MCP Server for Aider
+- **[Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server)** - MCP server for the Wazuh SIEM: 56 tools for alert triage, threat hunting, vulnerabilities, compliance (PCI DSS, HIPAA, GDPR, NIST, ISO 27001) and active response. Connect Claude or any LLM to your SOC. Wazuh 4.8–4.14 and 5.0. OAuth 2.1, RBAC, multi-cluster, air-gap ready.
+- **[remote-desktop-commander](https://github.com/desktop-commander/remote-desktop-commander)** - Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer over OAuth
+- **[servicenow-mcp](https://github.com/echelon-ai-labs/servicenow-mcp)** - MCP Server for ServiceNow
+- **[damail](https://github.com/gopkg-dev/damail)** - Self-hosted mail hub: all your mailboxes on your own server, ready for AI agents via MCP and REST API
+- **[servers-archived](https://github.com/modelcontextprotocol/servers-archived)** - Reference MCP servers that are no longer maintained
+- **[automcp](https://github.com/NapthaAI/automcp)** - Easily convert tool, agents and orchestrators from existing agent frameworks to MCP servers
+- **[claudit-sec](https://github.com/HarmonicSecurity/claudit-sec)** - Security audit tool for Claude Desktop and Claude Code on macOS — single-command visibility into MCP servers, extensions, plugins, connectors, scheduled tasks, and permissions.
+- **[mnemos-mcp](https://github.com/Riley-Coyote/mnemos-mcp)** - Continuity for the agent itself. An MCP server that gives an AI agent a memory of its own, written in its own words and kept on your machine, so it wakes as itself every session.
+- **[mcp](https://github.com/Snowflake-Labs/mcp)** - MCP Server for Snowflake including Cortex AI, object management, SQL orchestration, semantic view consumption, and more
+- **[Scan-Spring-GO](https://github.com/sspsec/Scan-Spring-GO)** - Spring Boot & Spring Framework vulnerability scanner (17 modules + MCP server for AI-assisted pentesting) written in Go
+- **[rust-docs-mcp-server](https://github.com/Govcraft/rust-docs-mcp-server)** - 🦀 Prevents outdated Rust code suggestions from AI assistants. This MCP server fetches current crate docs, uses embeddings/LLMs, and provides accurate context via a tool call.
+- **[ableton-mcp-extended](https://github.com/uisato/ableton-mcp-extended)** - Ableton Live MCP (Model Context Protocol) server that allows control directly through AI assistants.
+- **[superlocalmemory](https://github.com/qualixar/superlocalmemory)** - Persistent local memory for AI agents. MCP server and plugins for Claude Code, Codex, Cursor, VS Code Copilot, Antigravity and more: your agents remember across sessions, on your machine. arXiv:2608.08253
+- **[Hatoba](https://github.com/scarletkc/Hatoba)** - Open-source desktop SSH client with an AI assistant and end-to-end encrypted sync through your own Cloudflare account or server
+- **[mcp-webresearch](https://github.com/mzxrai/mcp-webresearch)** - MCP web research server (give Claude real-time info from the web)
+- **[mcp-server](https://github.com/strands-agents/mcp-server)** - This MCP server provides documentation about Strands Agents to your GenAI tools, so you can use your favorite AI coding assistant to vibe-code Strands Agents.
+- **[mcp-manager](https://github.com/amxv/mcp-manager)** - simple web ui to manage mcp (model context protocol) servers in the claude app
+- **[perplexity-mcp](https://github.com/DaInfernalCoder/perplexity-mcp)** - A Model Context Protocol (MCP) server for research and documentation assistance using Perplexity AI. Won 1st @ Cline Hackathon
+- **[workopia-mcp](https://github.com/workopia/workopia-mcp)** - Workopia MCP Server — free job search, resume builder & career advice for Claude, ChatGPT, Cursor.
+- **[apple-mail-mcp](https://github.com/patrickfreyer/apple-mail-mcp)** - MCP server giving AI assistants full access to Apple Mail - read, search, compose, organize & analyze emails via natural language
+- **[aws-mcp](https://github.com/RafalWilinski/aws-mcp)** - Talk with your AWS using Claude. Model Context Protocol (MCP) server for AWS. Better Amazon Q alternative.
+- **[pasal](https://github.com/ilhamfp/pasal)** - Pasal.id - The first open, AI-native Indonesian legal platform. MCP server + REST API + web app giving AI grounded access Indonesian laws.
+- **[fury-antidetect-browser](https://github.com/furyteamtop/fury-antidetect-browser)** - Free, open-source anti-detect browser. A Chromium 158 fork that spoofs the fingerprint in C++ rather than with injected JavaScript, with per-profile personas and proxies, a built-in MCP server for AI assistants, and a self-hostable team server with per-project access. No seats, no per-profile pricing, no telemetry.
+- **[MovieClaw](https://github.com/movieclaw/MovieClaw)** - Next-gen AI media server. One container replaces Sonarr, Radarr, Prowlarr, Bazarr, Jellyseerr and Jellyfin, with a web app, a native iPhone app, and an AI agent that gets things done. Free for personal use.
+- **[ai-trading-agent](https://github.com/zeeekh35k/ai-trading-agent)** - AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.
+- **[ha-mcp-for-xiaozhi](https://github.com/c1pher-cn/ha-mcp-for-xiaozhi)** - Homeassistant MCP server for 小智AI
+- **[mini-harness](https://github.com/phuryn/mini-harness)** - An agent harness built for teaching: a ~1,400-line Python core with goal mode, permissions, skills, MCP, editors over ACP, GPT on your ChatGPT plan, and Claude's server-side compaction
+- **[awesome-legaltech](https://github.com/Vaquill-AI/awesome-legaltech)** - A curated list of awesome LegalTech resources - open source platforms, AI models, MCP servers, companies, datasets, and tools for the global legal ecosystem.
+- **[geminimcp](https://github.com/GuDaStudio/geminimcp)** - Gemini-MCP is an MCP server that encapsulates Google's Gemini CLI tool into a standard MCP protocol interface, enabling Claude Code to invoke Gemini for AI-assisted programming tasks.
+- **[gram](https://github.com/speakeasy-api/gram)** - The AI control plane for every agent in your enterprise, built around an enterprise-grade MCP gateway. Give each team one governed path to its MCP servers, provisioned by role from the IdP you already run, with security policy enforced on every action.
+- **[idx](https://github.com/fzn0x/idx)** - IDX - Analyze the Indonesian stock market (IDX/IHSG) from web terminal, CLI, or any AI agents via MCP server. IHSG Prices, Fundamentals, and Screening. Free and No API keys required.
+- **[docling-Studio](https://github.com/scub-france/docling-Studio)** - Chunkless RAG for AI agents, powered by Docling. Parse your PDFs, inspect every title, table and box on the page, then let any MCP client (Claude, Cursor…) read only the sections it needs under a token budget and cite exact, server-verified passages. No chunks, no embeddings, no vector store.
+- **[o3-search-mcp](https://github.com/yoshiko-pg/o3-search-mcp)** - MCP server for OpenAI o3 web search
+- **[claude-modular](https://github.com/oxygen-fragment/claude-modular)** - Production-ready modular Claude Code framework with 30+ commands, token optimization, and MCP server integration. Achieves 2-10x productivity gains through   systematic command organization and hierarchical configuration.
+- **[mcp-maigret](https://github.com/w0h1v/mcp-maigret)** - MCP server that lets AI agents run maigret, an OSINT tool that searches a username across thousands of sites
+- **[micu-image-mcp](https://github.com/Subaru486desuwa/micu-image-mcp)** - MCP server wrapping 米醋 gpt-image-2 / gpt-image-2-pro proxy. One-click install for Claude Code / Codex / Cursor.
+- **[saasmail](https://github.com/choyiny/saasmail)** - Self-hosted email server for SaaS teams on Cloudflare Workers with WebMCP support
+- **[mcp-1c](https://github.com/feenlace/mcp-1c)** - MCP server for 1С:Enterprise — AI assistant sees your configuration and generates accurate BSL code. One binary, zero dependencies, 19 tools.
+- **[laravel-claude-code-setup](https://github.com/laraben/laravel-claude-code-setup)** - One-command setup for AI-powered Laravel development with Claude Code and MCP servers
+- **[mcp-server-synology](https://github.com/atom2ueki/mcp-server-synology)** - 💾 Model Context Protocol (MCP) server for Synology NAS - Enables AI assistants (Claude, Cursor, Continue) to manage files, downloads, and system operations through secure API integration. Features Docker deployment, auto-authentication, and comprehensive file system tools.
+- **[llmtrim](https://github.com/fkiene/llmtrim)** - Local proxy that compresses your LLM API requests so you pay less, with no change to the answers. Trims wasted tokens from prompts, history, tool output, and code before they're sent: -31% input / -74% output, measured live. Any provider, no extra model calls. Also an MCP server and embeddable library (Rust, Python, Ruby, Kotlin, Swift, JS/TS).
+- **[gemini-mcp](https://github.com/RLabs-Inc/gemini-mcp)** - MCP Server that enables Claude code to interact with Gemini
+- **[OpenPhoneUse](https://github.com/joungminsung/OpenPhoneUse)** - Open-source AI phone agent for Android: it reads the screen, taps, types and switches apps for you. Works with ChatGPT, Claude, Gemini, Grok and OpenAI-compatible servers. No PC, root or ADB.
+- **[qc-meteo](https://github.com/xiaoguo123456/qc-meteo)** - 免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote MCP Server
+- **[awesome-finance-mcp](https://github.com/BlockRunAI/awesome-finance-mcp)** - A curated list of MCP servers for AI finance agents
+- **[logic-pro-mcp](https://github.com/MongLong0214/logic-pro-mcp)** - Local MCP server for stateful, fail-closed Logic Pro control and live project readback.
+- **[trap](https://github.com/buggregator/trap)** - Enough dumping. Let's trap! A local debug server and dump functions for PHP: dumps, logs, Sentry, emails, OpenTelemetry traces and profiles from XHProf, Xdebug, Excimer, SPX and pprof.
+- **[mcp-reasoner](https://github.com/Jacck/mcp-reasoner)** - A systematic reasoning MCP server implementation for Claude Desktop with beam search and thought evaluation.
+- **[deepcontext-mcp](https://github.com/Wildcard-Official/deepcontext-mcp)** - DeepContext is an MCP server that adds symbol-aware semantic search to Claude Code, Codex CLI, and other agents for faster, smarter context on large codebases.
+- **[collective-ai-tools](https://github.com/hanishrao/collective-ai-tools)** - Search across curated tools, MCP servers, prompts, skills, and trending repos, one query, every corner of the ecosystem.
+- **[Dataverse-skills](https://github.com/microsoft/Dataverse-skills)** - Microsoft Dataverse skills for AI coding agents. Wraps the Dataverse MCP server, Dataverse CLI, Python SDK, and PAC CLI behind specialist skills for building, querying, deploying, and administering Dataverse environments.
+- **[CAD-Agent-Hub](https://github.com/Cai-aa/CAD-Agent-Hub)** - MCP servers and automation bridges for CATIA, SolidWorks, Siemens NX, and Autodesk Fusion
+- **[SerpScrap](https://github.com/ecoron/SerpScrap)** - SerpScrap retrieves structured search results for SEO, research, and automation. It is available as a Python package, a CLI, a Docker application, and an MCP-compatible server. Results are JSON-compatible and preserve the source engine, rank, URL, title, snippets, result type, and typed failures.
+- **[jinni](https://github.com/smat-dev/jinni)** - Bring your project into LLM context - tool and MCP server
+- **[osp_marketing_tools](https://github.com/open-strategy-partners/osp_marketing_tools)** - A Model Context Protocol (MCP) server that empowers LLMs to use some of Open Srategy Partners' core writing and product marketing techniques.
+- **[netbox-mcp-server](https://github.com/netboxlabs/netbox-mcp-server)** - Model Context Protocol (MCP) server for read-only interaction with NetBox data in LLMs
+- **[zabbix-mcp-server](https://github.com/mpeirone/zabbix-mcp-server)** - 🔌 Complete MCP server for Zabbix integration — Connect AI assistants to Zabbix monitoring with a single unified tool covering 100% of Zabbix APIs. Includes read-only mode and documentation tools for seamless exploration of hosts, items, triggers, templates, problems, and more.
+- **[civ6-mcp](https://github.com/lmwilki/civ6-mcp)** - An MCP server that lets LLM agents play Civilization VI.
+- **[squeez](https://github.com/claudioemmanuel/squeez)** - Hook-based token compressor for 7 AI CLI hosts (Claude Code, Copilot CLI, OpenCode, Gemini CLI, Codex CLI, Pi, Hermes). Up to 95% bash compression, signature-mode for code reads, cross-call dedup, MCP server, self-teaching protocol. Zero runtime deps.
+- **[mcp-server-gemini](https://github.com/aliargun/mcp-server-gemini)** - MCP server implementation for Google's Gemini API
+- **[zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server)** - MCP server for the complete Zabbix API - 256 tools, Zabbix 5.0 to 8.0, multi-server, OAuth 2.1 + bearer auth, admin portal, PDF reports. Works with ChatGPT, Claude, VS Code, Codex, JetBrains and any MCP client.
+- **[Solidworks-MCP](https://github.com/alisamsam/Solidworks-MCP)** - MCP server to automate SolidWorks using Claude AI — 22 tools for parts, sketches & features

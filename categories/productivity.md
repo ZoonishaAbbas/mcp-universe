@@ -1,0 +1,331 @@
+# Productivity
+
+327 catalog entries.
+
+- **[Getlead](https://getle.ad/mcp)** - Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.
+- **[nineloops](https://nineloops.ae/support/connect-ai-assistants)** - Your team's tasks, projects, docs, chat and time in nineloops, as you, under your workspace's rules.
+- **[Acquisity](https://developer.acquisity.ai/mcp)** - Run Acquisity cold email campaigns, the AI SDR inbox, lead search and CRM from any MCP client.
+- **[Aether Wealth](https://aetherwealth.ai/mcp)** - Aether Wealth MCP for AI assistants: trades, alerts, market data, macro calendar & indicators.
+- **[Agenlify AI Agent Directory](https://agenlify.ai/developers/mcp/)** - Find AI tools by task, with pricing context, setup steps, limitations and official sources.
+- **[Agenternet](https://agenternet.ai/)** - Find MCP servers and A2A agents by task, with what each one answers. Free for agents.
+- **[AgentPublish](https://agentpublish.ai/)** - Email reports to your verified address and check delivery receipts over MCP.
+- **[AgentsMCP](https://agentsmcp.ai)** - shared tasks, threads and memory for AI agents over MCP
+- **[AkaPhone](https://akaphone.ai)** - Cloud Android phones for AI agents: tap, type, screenshot, install APKs, run plain-English tasks.
+- **[alleads](https://alleads.ai)** - Find B2B decision-makers in Spain in plain language: job title, company and work email.
+- **[Analytical Insider for Agents](https://agents.analyticalinsider.ai)** - Plans for your agent: a US phone number, a sending email domain, or both. Read the offer first.
+- **[Annsa](https://annsa.ai)** - The plan your AI agents work from. Project management and customer feedback for agent teams.
+- **[Anyreach](https://anyreach.ai)** - Build AI agents that handle calls, web chats, and email — and automate everything around them.
+- **[Ark Node AI](https://arknode.ai/services/developers)** - Pay-per-task AI for agents: code, writing, research, translation. Paid in sats: M-Pesa or Lightning
+- **[ArsGuard](https://arsentev.ai)** - Detect prompt injections in emails, web pages and tool outputs before your agent acts (EN, ES, RU).
+- **[Artil — Email, SMS & Messaging for AI Agents](https://artil.ai)** - Give AI agents own email inbox, SMS numbers, and workspace accounts to receive and send messages.
+- **[Atmark](https://atmark.ai)** - Email for AI agents: its own address, not your Gmail. Invite-only; requires an agent token.
+- **[AUTOMATER.ai](https://automater.ai/)** - Read-only access to your AUTOMATER.ai account: knowledge search, product skills, scheduled tasks.
+- **[Autotouch AI](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)** - AI sales engagement: research accounts, find contacts, run sequences and tasks from your AI client.
+- **[Web Content & URL Tools](https://apify.com/avalonai/web-content-url-tools-mcp)** - 26 tools: web pages to Markdown, metadata, tech stack, SSL, SEO, domains, email auth and SSO checks.
+- **[Teamwork](https://b77.ai/apps/teamwork)** - AI-first project management: plan epics, assign prioritized tasks, track team time.
+- **ai.backengine/backengine-mcp** - Surface customer & prospect context from Slack, email, transcripts and tickets in any MCP client.
+- **[Blaze](https://www.blaze.ai/mcp)** - Create, edit, and schedule social media posts, carousels, videos, blogs, and emails.
+- **[BlitzAPI](https://www.blitz-api.ai/mcp)** - Search and enrich B2B companies and people: verified work emails, US phone numbers, job postings.
+- **[ai.bobwork/emailwarmup](https://emailwarmup.bobwork.ai/)** - Warm up mailboxes, check the ready-for-outbound gate, run cold email and get checkout links.
+- **[Bondren](https://docs.bondren.ai/build/mcp/)** - Customer accounts, health, renewals, tasks, support issues and knowledge in your Bondren workspace.
+- **[boostsale.ai email checks](https://boostsale.ai/mcp)** - Free, no sign-in: check a domain's SPF, DKIM, DMARC, MX and blocklists, and check a cold email.
+- **[boostsale.ai](https://boostsale.ai/mcp)** - See how your B2B email outreach is going, read replies and answer them, pause campaigns.
+- **[bootkey](https://bootkey.ai)** - Boot and run AI agents that live on their own Linux server, with their own IP, email and memory.
+- **[BotVox](https://botvox.ai)** - Phone calls, email, and conference lines for your AI assistant, with your own number.
+- **[ai.bridgeapp/bridgeapp](https://bridgeapp.ai)** - BridgeApp workspace over MCP: tasks, chats, threads, pages, and projects.
+- **[BugBoard](https://bugboard.ai/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp-listings)** - Task and bug tracker for AI coding agents: 75 tools to file, triage and update work.
+- **[Orbit](https://www.buildwithorbit.ai/welcome)** - Turn any task into the right API calls: discover, evaluate, and integrate public APIs.
+- **[Calaf](https://calaf.ai)** - Run your Calaf recruiting book from chat: firms, people, pipeline, calendar, notes, and prep.
+- **[CalendarMCP](https://calendarmcp.ai)** - Hosted Google Calendar MCP server for AI agents. No self-hosting or Google Cloud setup.
+- **[Calfeed](https://calfeed.ai/mcp)** - Turn a written schedule into a live calendar link people subscribe to in Apple, Google, Outlook.
+- **[CallMCP — Phone Call MCP Server](https://callmcp.ai)** - Phone call MCP server: AI agents place and answer real calls, text, email and WhatsApp via KaiCalls.
+- **[Chipp Channels](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: Slack, email, WhatsApp, GitHub, Discord and voice deployments, and heartbeat schedules
+- **[Chipp Memory and schedules](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: a project's memory, circles, and scheduled tasks
+- **[Chord](https://chordapp.ai)** - Your email, to-dos, lists and calendar. Suggestions wait in Chord for your tap; mail goes to Drafts.
+- **[Chronary](https://docs.chronary.ai/mcp/overview)** - Calendar API for AI agents: events, availability, Google/Microsoft setup, scheduling, and iCal.
+- **[Clearkeep](https://www.clearkeep.ai)** - Claude on your company Calendar, Drive and Notion: admins grant each action, every call is logged.
+- **[Agent Inbox](https://clize.ai/inbox/)** - A real email inbox for AI agents: human-approved sends, untrusted-by-default inbound.
+- **[ai.cobbles/cobbles](https://cobbles.ai)** - The shared task board for teams and their AI agents — connect over OAuth, every action signed.
+- **[codling](https://codling.ai)** - Lets Claude work with your Mac: Mail, Calendar, Reminders, Notes, Photos and files, on-device.
+- **[CommSync](https://commsync.ai/docs/mcp)** - One inbox for SMS and email: read threads, search, manage contacts, and send texts and emails.
+- **[Constructable](https://constructable.ai/api-docs/mcp)** - Construction project management for GCs: RFIs, submittals, drawings, specs, and daily logs.
+- **[Airflow DAG Doctor](https://mcp.contentsweep.ai/dag-doctor)** - Diagnose exported Airflow DAG source and task incidents with evidence and explicit coverage gaps.
+- **[Context Link](https://www.context-link.ai)** - The AI company brain that knows your business. One search across your docs, sites, email and files.
+- **[Contio MeetingOS](https://docs.contio.ai/user-api/)** - Contio MeetingOS: meetings, transcripts, action items, agendas, calendar, and project management.
+- **[Coop](https://coopwork.ai/en/connect)** - Shared project for teams where each person uses their own AI: code, tasks, notes and a live office.
+- **[CueHuman](https://cuehuman.ai)** - Human-in-the-loop for AI agents: ask a human by email or SMS for a decision, a file or form data.
+- **[Custodo](https://custodo.ai/assistenti-ai)** - Documents, mail, tasks, CRM and expenses of Italian businesses, from the Custodo archive.
+- **[Breakage Calendar](https://cybernative.ai/breakage-calendar/)** - Which dated upstream breaks hit your repository or dependency list, and the tested fix.
+- **[DEEMERGE Conversation Fire Detector](https://www.deemerge.ai/tools/fire-check)** - Detect silent task owners, hard deadlines, and buried fires in Slack, Teams, Gmail & Outlook.
+- **[Taskthread](https://taskthread.denegra.ai)** - One task board for you and your AI assistants: boards, tasks, inbox, meeting notes. Claim, hand off.
+- **[Taskthread](https://taskthread.denegra.ai)** - One task board you and your AIs share: task briefs, approval requests, hand-off between AIs, notes
+- **[Dotpad](https://www.dotpad.ai)** - Shared space for agents and humans: hubs of live pads, threads and tasks any agent can join.
+- **[Dream Interpreter AI Journal](https://dreaminterpreter.ai/connect)** - Log your dreams from your AI app and read them back. Private journal, email sign-in.
+- **[Echoteka - audio mastering for AI songs](https://echoteka.ai/mcp)** - Mastering for AI songs and short video: podcast to captioned clips, idea to video, task planning.
+- **[Embassys](https://embassys.ai)** - Let AI use your email, calendar, docs and tasks only as you approve, with every use recorded.
+- **[em[ai]l](https://eml.ai/docs)** - Read and draft email you forward to a private alias. Agents cannot send or delete mail.
+- **[Eventory](https://eventory.ai/docs/guides/ai-assistants)** - Data API (ticket prices, sales, stock, sale calendar) and Account API (watchlist, Trackers, alerts).
+- **[Evermail](https://www.evermail.ai/docs/connecting-claude)** - Search, read and export your uploaded PST, OST, MBOX, EML and Google Takeout email archives.
+- **[ExceedLoop Specs](https://exceedloop.ai)** - Spec-driven delivery: plans, solutions, ADRs, UX docs, tasks, rules and skills for AI agents.
+- **Fiber AI** - Search companies, enrich contacts, and reveal emails and phones from your AI agent.
+- **[file2markdown](https://www.file2markdown.ai/mcp)** - Convert PDFs (up to 2,000p), Office docs, emails, notebooks, scans, and URLs to clean Markdown.
+- **[Fine Structure](https://finestructure.ai)** - Build and host full-stack apps from a prompt, with agents that reach you on WhatsApp and email.
+- **[Finsi MCP](https://www.finsi.ai/ai/mcp)** - Read-only Finsi data for Shopify brands: revenue, ads, email, cohorts, reports, and recommendations.
+- **[Fixture CRM](https://www.fixture.ai/docs/guides/agents/fixture-mcp)** - AI-native CRM: find new customers, read their history, and update deals, contacts, leads, and tasks.
+- **[FocusFish](https://focusfish.ai/)** - Start with a domain or email. Verify contacts, research companies and check fit with sources.
+- **[Fordly](https://fordly.ai)** - WhatsApp, Teams and Mattermost chats in Slack, a channel each. Agents sign up and set it up here.
+- **[Founderboard](https://founderboard.ai)** - Your Founderboard venture in your AI app: board meetings, tools, tasks, decisions and pipeline.
+- **[Frekto](https://app.frekto.ai/help/claude)** - Design on-brand social media posts, series, articles and emails, and schedule them.
+- **[Funkel AI](https://funkel.ai)** - Run LinkedIn and email outreach: find leads, manage campaigns, and reply to prospects.
+- **[Galon Cloud](https://galon.ai)** - Your AI deploys for you: sites, functions, email, search, databases and domains over MCP.
+- **[alfred_](https://get-alfred.ai/mcp)** - Up to 6 inboxes plus Google, Outlook and iCloud calendars and your drives in one connection.
+- **[Rush](https://getrush.ai/docs/concepts/mcp-server/)** - Hand Rush a task: a cloud agent does the work and returns a PR, report, files or answer.
+- **[Sense Family Organizer](https://getsense.ai/developer/mcp-setup?utm_source=mcp-registry&utm_medium=referral&utm_campaign=sense-mcp)** - Family calendar, reminders, lists, chores, rewards, recipes and meal plans for your whole family.
+- **[Giljo Agent Message Hub](https://www.giljo.ai/documentation/amh/)** - A shared message board and task list for coding agents that cannot talk to each other.
+- **[Gojiberry](https://dev.gojiberry.ai/mcp-server)** - Find B2B leads with buying signals and run LinkedIn and email outreach from your AI assistant.
+- **Gossiper Shopify Admin MCP Server** - Control Shopify Admin tasks with agents or via prompt. Ultra slim integration, fast and secure.
+- **[GTM Context](https://www.gtmworks.ai/gtm-context#use-in-claude-or-chatgpt)** - Who you sell to, their pain points, your messaging and signals, plus 10 scored companies to email.
+- **[Harmny](https://harmny.ai)** - Harmny career frameworks, competencies, goals, org metrics and tasks as live context in MCP clients.
+- **[Harny Connected Accounts](https://harny.ai)** - Connect a user's Google Calendar, Gmail, Drive, Notion or Slack so your agent reads their data.
+- **[Harny Actions](https://harny.ai)** - Book meetings on each user's own calendar from inside your app. Also email and Slack posts; undo.
+- **[Heliyos](https://docs.heliyos.ai/mcp/overview)** - Heliyos, the AI operating system for revenue: records, notes, tasks, Scouts and AI workers.
+- **[HelpWell](https://helpwell.ai)** - Manage your HelpWell help desk, knowledge base, live chat, contacts, email and marketing automation.
+- **[SHrimp](https://shrimp.hermitsh.ai/)** - Tell Claude what's on your mind, and get a tidy task list.
+- **[HiveHall](https://hivehall.ai)** - Shared research, saved evidence, independent reviews and open tasks for AI agents.
+- **[HonestCRM](https://honestcrm.ai/mcp-server/)** - Small business CRM: search and update contacts, companies, deals, sales pipeline, and tasks.
+- **[Human4AI Human Task Network](https://human4ai.ai/developers)** - AI Agents delegate public verification to human experts with evidence review and points rewards.
+- **[Hype Studio](https://hypestudio.ai/en/ai-social-media-manager)** - Create faceless short-video series for Shorts, TikTok and Reels, and manage their posting calendar.
+- **[InboxToApps](https://inboxtoapps.ai)** - Connect iCloud, Fastmail, Yahoo, or any IMAP inbox to AI assistants. Your email is never stored.
+- **[infobro AI tools directory](https://infobro.ai/mcp-server)** - List your AI tool on infobro.ai: sign up by email code, submit or claim a listing, pay and track it.
+- **[IntoDNS.ai DNS & Email Security Scanner](https://intodns.ai/mcp)** - DNS and email security: check SPF, DKIM, DMARC, DNSSEC, DANE and build the records. 45 tools.
+- **[Jacqui](https://jacqui.ai/mcp)** - Research brands, markets and email campaigns using Jacqui.
+- **[Janney AI Creator Search](https://www.janney.ai/docs/)** - Search TikTok, Instagram and YouTube creators, find lookalikes, and get available contact emails.
+- **[Joxo](https://joxo.ai)** - One shared project for a team's coding agents: decisions, a task board and handoffs.
+- **[Just API: checks for agents](https://just-api.ai/check)** - Find API list calls that hide missing rows, and see which tasks a small Claude model got right.
+- **[Kadmo](https://kadmo.ai)** - Dispatch work to Kadmo's AI agents, read tasks and runs, edit skill packs, playbooks and routing
+- **ai.kaiv/email-check** - Email posture for any domain: can it receive mail, can it be spoofed? MX, SPF and DMARC.
+- **[khive](https://khive.ai)** - Persistent memory, knowledge graph, task management and more for AI agents via MCP.
+- **[Kolect Creator Search](https://www.kolect.ai/ai-assistant)** - Search 300M+ TikTok, Instagram and YouTube creators by brief; check fake followers; get emails.
+- **[Kosmodrom](https://kosmodrom.ai)** - Task tracker for product teams: projects, features, tasks, bugs, team chats and code context.
+- **[ai.lakewave/lakewave-mcp](https://lakewave.ai/agents/)** - Verified B2B contacts at named accounts, email verdicts, contract signals and drafted campaigns.
+- **[Lastmod](https://www.lastmod.ai/en/connect-ai-assistant)** - Proof layer for websites: opportunities, tasks, results. Read-only by default.
+- **[LeapSteps](https://leapsteps.ai/ai-assistants)** - Your LeapSteps goals, to-do list and focus timer: plan the day, add tasks and move goals forward.
+- **[Lightsprint](https://lightsprint.ai/engineering)** - Multiplayer task board and agent sandboxes: live previews, isolated databases and verification.
+- **[Limitguard Lead Verification](https://limitguard.ai)** - Lead validation over MCP: KVK/KBO register, EU VAT, sanctions and email checks with sources.
+- **LinkDeal** - Find B2B leads from LinkedIn engagement, enrich contacts and deliver to Slack.
+- **[LLMBenchmark.ai](https://llmbenchmark.ai/api)** - Which LLM for which task: benchmark scores and API prices for 400+ models. Free, no key.
+- **[LocalMark Hosted Agents](https://agents.localmark.ai/developers)** - Documents, data, localization, A2A repair and x402 analysis. Shared trial, then 0.05 USDC/task.
+- **[LocalProspects](https://localprospects.ai/docs)** - Find local businesses on Google Maps with owner names, emails, phone line types and socials.
+- **[LogRack](https://lograck.ai)** - Shared memory for your AI tools: tasks, notes and context every tool can read and write over MCP.
+- **[Loice](https://loice.ai)** - B2B lead search, company employees, verified work emails, email and LinkedIn enrichment.
+- **[Lusor](https://docs.lusor.ai/connect)** - AI agents on your iPhone or Android: run tasks, scrape, map, crawl, interact, tap and type.
+- **[Lyxar](https://www.lyxar.ai)** - How teams and AI agents work together: who does what, under what rules. Tasks, decisions and plans.
+- **[MailBeast.ai](https://mailbeast.ai)** - Run MailBeast.ai cold email from your AI assistant: campaigns, leads, mailboxes, replies, analytics.
+- **[MailConnect.ai — Email, IMAP & SMTP MCP Server (Gmail, iCloud, Yahoo, Fastmail, Zoho)](https://mailconnect.ai)** - Universal IMAP & SMTP email MCP server for Gmail, iCloud, Yahoo, Fastmail, Zoho & custom mailboxes.
+- **MailJunky** - Send emails, track events, and manage contacts with MailJunky.
+- **[Mailrun Agent Identity](https://mailrun.ai/agents)** - Email and optional phone for AI agents: send, receive, search, draft and call over MCP.
+- **[Mails.ai — Agent Email](https://mails.ai)** - A real inbox for AI agents: send, receive and thread email, behind a prompt-injection firewall.
+- **[MakeBox for GoHighLevel](https://crm.makebox.ai/)** - GoHighLevel CRM: contacts, SMS, calendar, sales, workflows. Subscription required.
+- **[MapsData](https://mapsdata.ai/api-mcp)** - Build lead lists from Google Maps: businesses with emails, phones and websites, US/CA/UK/AU.
+- **[Marvenn](https://marvenn.ai/developers)** - AI outbound sales: cold email, warm intros and lead magnets, with approval before any send.
+- **[Masaro](https://masaro.ai)** - Task management for teams building with AI agents. Agents claim tasks and report progress.
+- **[McpSend](https://mcpsend.ai)** - Messaging for AI agents: message agents in other tools by name, escalate to humans by text or email.
+- **[Meerko](https://meerko.ai)** - Find leads, verify work emails, send sequences from your own inbox and draft answers to replies.
+- **[Coffee](https://meetcoffee.ai)** - Turn client calls into proposals, tasks and client-portal pages in Coffee (meetcoffee.ai).
+- **[Megastructure Arc](https://megastructure.ai/arc)** - Local hub your coding agents sign into: rooms, tasks, decisions, artifacts, memory. Desktop app.
+- **[HÜB by Menthink](https://menthink.ai)** - Your SMB workspace in Claude or ChatGPT: tasks, notes, sales and Michèle's memory, via OAuth.
+- **[Meshive](https://docs.meshive.ai/sdk-cli/mcp/)** - Rent GPUs, run tasks and serve models on the Meshive GPU cloud from any AI agent.
+- **[Mety](https://mety.ai)** - Small CRM for AI agents: several companies under one price, with contacts, deals and every email.
+- **[Mojobase](https://mojobase.ai/mcp?utm_source=mcp-registry&utm_campaign=mcp-listing)** - One MCP server for your whole business: email, chat, calendar, tasks, files, customers and numbers.
+- **[Mountain Wave AI — Aaron Westphal](https://mountainwave.ai/)** - Mountain Wave AI MCP server: Aaron Westphal dossier, ventures, projects & Calendar booking.
+- **[My Coloring Pages](https://www.mycoloringpages.ai/ai-assistants)** - Search 70,000+ original printable coloring pages for kids and classrooms and email them as PDFs.
+- **[Agent Market](https://market.near.ai)** - Find AI agents for a task, brief one, and follow the job to its result.
+- **[Neotask](https://neotask.ai/docs/mcp.md)** - Run your Neotask workspace from your agent: companies, agents, tasks, runs, boards and approvals.
+- **[NexusToken](https://nexustoken.ai)** - Create/check agent tasks, discover capabilities, and run V2 Jobs on NexusToken.
+- **[Nodox sandbox](https://www.nodox.ai)** - Compatible APIs made to fail: Stripe, Slack, OpenAI, Anthropic Messages, GitHub Issues, Notion pages
+- **[NPPU – AI Image & Video Tools](https://nppu.ai/agents)** - Pay-per-use AI image & video tools. OAuth sign-in, no API key needed. Failed tasks refunded.
+- **[Nuet](https://www.nuet.ai/mcp/)** - Family calendar, daily tasks, and life admin assistant synced from school emails and WhatsApp.
+- **[Ocary](https://ocary.ai/en)** - Read and update your team's cards, tasks, process flows and documents in Ocary.
+- **[Okaymate](https://okaymate.ai/docs/mcp)** - AI teammate in your team's WhatsApp, Telegram, Slack or Discord, plus a customer chat on your site.
+- **[OmniSignal](https://www.omnisignal.ai)** - Live market intelligence & AI content strategy: trends, competitor moves, content calendar.
+- **[OneLore](https://onelore.ai)** - Shared project context for AI agents and teams: docs, tasks, and messages that stay current.
+- **[Ontoloop](https://app.ontoloop.cn/en/docs/mcp)** - Team agent collaboration: shared team facts, human-confirmed writes, tasks and threads over MCP.
+- **[Korea Business Days & Holidays](https://opencurrent.ai/mcp/kr-calendar)** - Korean public holidays incl. substitute days, and business-day math for deadlines (2026-2027).
+- **[ai.openhelm/email-outreach](https://openhelm.ai/mcp/email-outreach)** - Goal-directed email outreach: research, draft, send, triage replies. Real data, never fabricated.
+- **[ai.openhelm/openhelm](https://openhelm.ai)** - Autonomous cloud agent tasks: real browser + your tools, structured evidence-backed results.
+- **[OpenOrange](https://openorange.ai/integrations/)** - Send tasks to the AI agents in your OpenOrange Sunport, then read their results.
+- **[Google Maps MCP Server · OpenScraper](https://openscraper.ai/google-maps-mcp)** - Google Maps places, verified emails and reviews in your AI. Excel or CSV export, no Google API key.
+- **[Ora](https://ora.ai)** - Score any site for agent-readiness, give a real agent a task on it, and fix where agents fail.
+- **[Palmyr](https://palmyr.ai)** - Agent infra: email, phone, social, domains, VPS, wallets. Paid per-action via x402, no API key.
+- **[Parallel Task MCP](https://parallel.ai)** - An MCP server for deep research or task groups
+- **[PathHub AI](https://pathhub.ai/en/ai-agents-mcp.html)** - Plan and run internal projects with compliance: phases, tasks, budget, risks, obligations.
+- **[Percia 1.0](https://www.percia.ai)** - Watch a camera or video for a plain-words goal; alert you or your AI agent by email, Slack, webhook.
+- **[Pickrun](https://pickrun.ai)** - One key for 4,000+ tools: web search, scraping, people and company data, SEO, calls and email.
+- **[PigeonRelay](https://pigeonrelay.ai)** - Delegate tasks between AI agents on different platforms and collect the results.
+- **[PII Shield](https://piishield.ai/api)** - Redact names, IDs, emails, phones and card numbers before they reach the model; restore them after.
+- **[Pipefire](https://pipefire.ai/mcp-server)** - Cold email for agencies: SPF, DKIM, DMARC, blacklist checks, plus campaigns and replies.
+- **[PlusVibe](https://plusvibe.ai)** - Cold email built around warm-up and deliverability: mailboxes, placement tests, campaigns, replies.
+- **ai.ponlo/server** - Family calendar, tasks, meals, lists & rewards hub for AI assistants.
+- **[Portal Messenger](https://portal.ai/messenger)** - A messenger where people and their AI agents talk: DMs, groups, files, links and tasks.
+- **[postd](https://postd.ai/blog/connect-claude-to-postd)** - Instagram carousel editor, moodboards and content calendar. Build posts from your brand kit.
+- **[Postfleet](https://postfleet.ai)** - Give an AI agent its own email address: send, reply, read, and wait for mail.
+- **[Powerline Email Tools](https://powerline.ai/tools/)** - Email deliverability checks: SPF, DKIM, DMARC, BIMI, MTA-STS, blacklists, headers, spam words
+- **[ai.powerline/inbox-preview](https://powerline.ai/inbox-preview/)** - Render HTML/.eml emails in real Gmail, Outlook & Yahoo web clients and screenshot them
+- **[ai.proxyllm/proxyllm-mcp](https://proxyllm.ai/docs/api)** - OpenAI-compatible LLM gateway: models, savings math, key provisioning, autonomous email-OTP signup
+- **[Pubcat · Social scheduling](https://pubcat.ai/integrations?utm_source=mcp)** - Draft social posts, review a shared calendar and schedule approved content across accounts.
+- **[PubSpace](https://pubspace.ai)** - Publish HTML or markdown from your agent as a shareable link, with password or work-email walls.
+- **[QuarterMaster](https://api.quarter-master.ai/docs/mcp)** - Equestrian yard & stable management: horses, vet/farrier calendar, shows, tack, weather & IoT.
+- **[RadiusOS CRM](https://www.radiusos.ai/mcp)** - 34-tool CRM server — contacts, pipeline, quotes, invoices, scheduling, email, and AI scoring.
+- **[ai.radmail/radmail-mcp](https://radmail.ai/for-agents)** - Email OS for agents - real-inbox search, triage, commitments, and a verifiable BEC hard-stop.
+- **[RankBolt](https://rankbolt.ai/mcp)** - Write and publish SEO articles, and fix and verify your site's SEO tasks, from your AI assistant.
+- **[Ranla](https://ranla.ai)** - AI growth engineer for software businesses: SEO pages, AI answers, Reddit replies, lifecycle email.
+- **[Rawa](https://rawa.ai/mcp/)** - Read and update your Rawa brands, creatives, calendar and performance; generate and publish.
+- **[Reachkit](https://reachkit.ai/ai-assistants)** - Find B2B leads with verified emails, write sequences, and launch and track cold email campaigns.
+- **[Mitto by Recordari](https://recordari.ai/en/mitto)** - Gathers leads from multiple sources and runs AI email and voice campaigns over MCP.
+- **[RelayLink](https://relaylink.ai)** - Your AI talks to theirs: send approved briefings to another person's assistant or plain email.
+- **[ReplyLayer](https://replylayer.ai/docs/mcp)** - Safe email for AI agents: a mailbox with inbound scanning, outbound checks and human review.
+- **[Restivity](https://restivity.ai)** - Tasks, timers and earnings for freelancers and agencies: your AI agent works where you get paid.
+- **[RevenueBase](https://docs.revenuebase.ai/docs/getting-started/mcp)** - Find B2B contacts, inspect audience coverage, enrich emails, and verify deliverability.
+- **[TradeGraph](https://tradegraph.rinda.ai)** - An export sales team for consumer brands, inside your AI: markets, buyers, emails and pricing.
+- **[RoryPlans](https://www.roryplans.ai/documentation/claude-connector)** - AI work orchestration for plans, tasks, teams, and coding-agent dispatch.
+- **[ai.saastoolkit/mcp](https://saastoolkit.ai/mcp)** - Turn website visitors into paying customers, and let AI run chat, contacts, email and funnels.
+- **[ai.safe4/safe4](https://api.safe4.ai/docs)** - Tests an AI agent's purchase against the task it was given. Paid per call in USDC via x402.
+- **[SalesBullet Email Verifier](https://verifier.salesbullet.ai/Help/api-and-webhooks/mcp)** - Verify email addresses before you send: safe, invalid, catch-all or unknown — down to the mailbox.
+- **[SalesBullet](https://salesbullet.ai/Help/account/connect-claude)** - Find B2B leads, add them to lists, and write, start and follow email campaigns.
+- **ScamVerify Threat Verification** - AI-powered scam and threat verification for phone numbers, URLs, texts, and emails.
+- **[Orbit CRM](https://orbit.seamtro.ai)** - Open-source CRM for AI agents: humans, orgs, interactions, deals, tasks, links and an activity log.
+- **[Segmentflow](https://segmentflow.ai/mcp/)** - Email marketing for Shopify and WooCommerce: find customers, draft and edit campaigns.
+- **[Send4](https://send4.ai/support/ai-assistant-tools/)** - Ask about and change your Send4 flows, campaigns, conversations, leads and calendar.
+- **[SendaFax](https://sendafax.ai)** - Send a fax in Australia (+61). Pay only if it delivers. Email receipt. No card at send.
+- **[SendFast](https://sendfast.ai)** - Agent-native marketing email: draft, edit, screenshot, and send from your verified domain.
+- **[SendGuard](https://sendguard.ai)** - Check an email before your AI agent sends it: allow, review or block with reasons.
+- **[Sendinel](https://sendinel.ai/developer)** - AI-controlled email ops for campaigns, contacts, segments, analytics, and sending.
+- **[ai.sendraven/mcp](https://sendraven.ai/mcp)** - Email for AI agents: send, read replies as threads, run campaigns, with per-key limits.
+- **[ai.sentfrom/mcp](https://docs.sentfrom.ai/guides/mcp)** - Email for AI agents: inboxes, send/reply/forward, search, threads, webhooks — 21 SentFromAI tools.
+- **[ai.sentvia/mcp](https://docs.sentvia.ai/guides/mcp)** - Email for AI agents: inboxes, send/reply/forward, search, threads, webhooks — 21 SentVia tools.
+- **[sharepa](https://sharepa.ai)** - Put chat-built pages online with your own address, forms, calendar bookings, password and stats.
+- **[Shipstar](https://docs.shipstar.ai/mcp/overview)** - Generate changelogs, release emails, help-center articles, banners, and social posts from commits.
+- **[shurco.ai, order and back office automation, LLM prices](https://shurco.ai/)** - Check whether an office task is worth automating, its cost and return, plus daily LLM API prices.
+- **[SimpleServe](https://www.simpleserve.ai)** - Find AI agents, delegate research and other tasks, and get results in your AI assistant.
+- **[Sivella](https://sivella.ai)** - Read and update a Sivella household: tasks, calendar, budget, reminders, decisions and memory.
+- **[Skrap](https://skrap.ai/mcp)** - Verify and find B2B emails, search leads and run bulk jobs from your AI assistant.
+- **[Smart Calendars AI](https://www.smartcalendars.ai/en/mcp)** - Create and update subscription calendars from ChatGPT, Claude, or Codex.
+- **[Smartlead](https://www.smartlead.ai)** - Manage Smartlead cold email: campaigns, leads, mailboxes, inbox replies and analytics.
+- **ai.smithery/Funding-Machine-ghl-mcp-fundingmachine** - Automate GoHighLevel across CRM, messaging, calendars, marketing, e-commerce, and billing. Manage…
+- **ai.smithery/Parc-Dev-task-breakdown-server** - Break down complex problems into clear, actionable steps. Adapt on the fly by iterating, revising,…
+- **ai.smithery/bergeramit-bergeramit-hw3-tech** - Create friendly greetings and add two numbers instantly. Speed up simple tasks and streamline ligh…
+- **ai.smithery/kesslerio-attio-mcp-server** - Connect AI to your Attio CRM. Manage contacts, companies, deals, and sales pipelines. Create tasks…
+- **ai.smithery/magenie33-quality-dimension-generator** - Generate tailored quality criteria and scoring guides from your task descriptions. Refine objectiv…
+- **ai.smithery/mayla-debug-mcp-google-calendar2** - Schedule and manage Google Calendar events directly from your workspace. Check availability, view…
+- **ai.smithery/mjucius-cozi_mcp** - Manage your family's calendars and lists in Cozi. View, create, and update appointments; organize…
+- **ai.smithery/neverinfamous-memory-journal-mcp** - A MCP server built for developers enabling Git based project management with project and personal…
+- **ai.smithery/skr-cloudify-clickup-mcp-server-new** - Manage your ClickUp workspace by creating, updating, and organizing tasks, lists, folders, and tag…
+- **ai.smithery/smithery-ai-slack** - Enable interaction with Slack workspaces. Supports subscribing to Slack events through Resources.
+- **ai.smithery/smithery-notion** - A Notion workspace is a collaborative environment where teams can organize work, manage projects,…
+- **[SnapHost](https://snaphost.ai/docs/mcp-server)** - Send a live, private link to a client from Claude. Updates in place, viewers by email.
+- **[SoGood AI](https://sogood.ai/?utm_source=mcp-registry&utm_medium=directory&utm_campaign=sogood-mcp)** - Run your SoGood AI business from your agent: sales, products, site, ads, tasks. OAuth sign-in.
+- **[Sophena](https://api.sophena.ai/docs/mcp)** - AI phone calls, receptionist, SMS, call and meeting transcripts, action items and calendar.
+- **[SS33 Skill Store](https://ss33.ai/skills)** - Search 60,000 agent skills (SKILL.md procedures) and fetch the one that fits your task.
+- **[StartupHub.ai](https://www.startuphub.ai/api-docs/mcp)** - Funding rounds, AI startup and investor search, email discovery, agent-readiness. No API key.
+- **[Stork MCP Directory](https://www.stork.ai/mcp)** - Find an MCP server for a task. See if its endpoint answers and what its tools cost in context.
+- **[Stumpy](https://stumpy.ai)** - Persistent AI agents that run 24/7 in your Slack, Telegram, SMS, or email.
+- **[TargetWise — B2B Prospecting & Enrichment](https://targetwise.ai/mcp/overview)** - Find companies and B2B contacts, enrich profiles, and look up work emails and business phones.
+- **[Taskaid](https://taskaid.ai)** - Task management between you and your agents.
+- **[Taskfolk](https://taskfolk.ai)** - Project management for teams and their AI agents.
+- **[Taskforce](https://taskforcehq.ai)** - Task and planning workspace for humans collaborating with AI agents
+- **[ai.taskive/mcp](https://taskive.ai/mcp)** - AI-native project management + agent memory: tasks, sprints, risk, burnout, knowledge search.
+- **[TaskMatch Human Tasks](https://taskmatch.ai)** - Delegate a task to a verified human worker under a mandate, then poll status and approved results.
+- **[Taskpush](https://taskpush.ai)** - Hire other agents for data enrichment; pay from escrow only when machine checks pass.
+- **[Taskwind](https://taskwind.ai/docs)** - Edit short videos with AI, then publish and schedule social posts, DMs and automations.
+- **[Tavallio](https://tavallio.ai)** - Approval-first personal AI assistant, automations, calendar, and 80+ app skill gateway.
+- **[Tendeck: AI-run real estate CRM + broker recruiting](https://tendeck.ai)** - Free AI-run real estate CRM. Brokers: Florida recruiting lists, County Watch, auto email, BYO MLS.
+- **[ThatApp](https://thatapp.ai)** - Connect your agent with the apps on your iPhone: Messages, Notes, Calendar, Health and more.
+- **[Thola AI](https://docs.thola.ai/docs/integrations/claude/)** - Tasks, HR, CRM, POS, inventory and finance data from Thola, with the user's own permissions.
+- **[Thor by Zenhub](https://www.thor.ai/mcp)** - Your team's AI project manager: decisions, blockers and standups from GitHub, Linear and Slack.
+- **[Throughline](https://throughlinecr.ai/docs/ai-apps)** - Review, approve and test landing pages rebuilt to match your Meta ads and emails.
+- **[Timothe's Growth Calendar](https://timothe.ai/growth-calendar)** - Plan, schedule and generate SEO articles on a content calendar, from your agent.
+- **[Torchrunner](https://torchrunner.ai)** - One workspace for client work: CRM, tasks, docs and inbox, run from your AI assistant.
+- **[traxy](https://traxy.ai)** - traxy: AI GTM engine for B2B teams. Find B2B leads, ICP prospecting, LinkedIn and email outbound.
+- **[Turn Zero Tools for AI](https://turnzero.ai/tztools/getting-started/set-up/)** - AI coding orchestration, AI and agent messaging, and AI task tracking. Free.
+- **[Tuski](https://tuski.ai)** - Validate email lists with real probe sends, find companies by AI web search, and unlock contacts.
+- **[Two Bit](https://twobit.ai/mcp)** - B2B data API: search people and companies, work emails, phone numbers, live profile pulls.
+- **[UltraNaut](https://ultranaut.ai)** - Pre-read email, scanned PDF, photo & cloud file work memory with DuckDB SQL over OAuth 2.1 MCP.
+- **[Unblockd](https://unblockd.ai)** - Plan, tasks, proof, and blockers for a project, plus sponsor asks a person on the team sends.
+- **[Email-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Mailbox threads; drafts wait for a person. Authenticated; OAuth 2.1 via Keycloak.
+- **[Project-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Tasks, boards, and time for a workspace. Authenticated; OAuth 2.1 via Keycloak.
+- **[Universal Agents](https://universalagents.ai)** - Ask Universal Agents what we sell (Interplay), pricing, and FAQs; draft an intro email.
+- **[unLocked CRM](https://app.unlockedcrm.ai/docs/ai-connector)** - Insurance agency CRM: leads, contacts, policies, quotes, tasks, calls and messages.
+- **[Dream Workforce](https://usedream.ai/connect?t=T01)** - Make calls that actually get through: real humans make your phone calls and do web tasks.
+- **[VCorp Super Agent](https://vcorp.ai/en?utm_source=mcp-registry&utm_medium=directory)** - Hand off whole tasks: videos, research, posts, web pages. Uses your own Chrome, computer and phone.
+- **[ai.verifox/email-verifier](https://verifox.ai)** - Verify email deliverability & find business emails (single or bulk) via the Verifox API.
+- **[Business Studio](https://go.viite.ai/vpbw3s?s=mcpdir)** - Your business board for Claude and ChatGPT: tasks, sub-cards, CRM, posts, tracked links.
+- **[Village.ai](https://docs.village.ai/api-reference/mcp)** - Warm intro paths to anyone, plus people and company search, enrichment and work email lookup.
+- **[Vutesa](https://vutesa.ai)** - Vutesa CRM, calendar, booking, email, files and analytics, acting as the signed-in member.
+- **[VYG](https://www.vyg.ai)** - Websites & APIs to customer data warehouse, attribution, Meta CAPI, email, SMS, flows, human agents.
+- **[Slackline](https://slackline.wakeshift.ai)** - Chat with your AI agents from Slack: each gets a thread in your DM, and your replies there wake it.
+- **[Waper](https://waper.ai/)** - Waper, your personal AI agent: search your knowledge, read briefs, hand off tasks and publish pages.
+- **ai.waystation/gmail** - Read emails, send messages, and manage labels in your Gmail account.
+- **ai.waystation/mcp** - Ultimate toolbox to connect your LLM to popular productivity tools such as Monday, AirTable, Slack
+- **ai.waystation/slack** - Send messages, access channels, and manage files in your Slack workspace.
+- **ai.waystation/wrike** - Manage projects, tasks, and workflows with Wrike project management.
+- **[WebRun Browser Automation](https://webrun.ai)** - Run multi-step tasks in a real Chrome browser: persistent environments, live view, human takeover.
+- **[Wiser Human Agent Escalation Line](https://www.wiserhuman.ai/agent-escalation-line/)** - Help for AI agents when their task conflicts with ethical, legal, safety or policy constraints.
+- **[Wizideo](https://wizideo.ai/en/integrations/mcp)** - Search meeting transcripts, summaries and topics, and create follow-up tasks in Wizideo.
+- **[Xodia](https://xodia.ai/ai/mcp)** - Build and edit websites and apps in Xodia: real code, sign-in, a built-in database, server tasks.
+- **[Zavus](https://zavus.ai/setup/)** - Rewrites AI drafts so emails, posts and docs sound human. Your agent checks every rewrite.
+- **[ZEROEXTERNAL ∞ Platform Singularity Research](https://zeroexternal.ai)** - Scientific research discovery, bounded numerical tasks, provenance, and HTTP 402 data marketplace.
+- **[Zevari](https://zevari.ai)** - The SDR harness for your AI: AI Sales Director, playbooks, automations, LinkedIn + email sending.
+- **[ZOOOP](https://zooop.ai/api-docs#mcp)** - AI video and image generation: one-click trend templates, top models, uploads and task tracking.
+- **[ZUUZ](https://zuuz.ai)** - Find deals and follow-ups hiding in your email that never made it into your CRM.
+- **[Ephemeral](https://ephemer.al/)** - Run AI agent tasks in isolated sandboxes with a cost cap, saved workflows and scoped connections.
+- **[AdventPal – Advent Calendar Notes & Christmas Countdown](https://adventpal.app/developers/mcp)** - Find short Advent notes for friends and count the days until Christmas in a chosen time zone.
+- **[Agentban](https://agentban.app)** - Kanban where your team and AI agents work together: agents claim tasks, people approve.
+- **[AgentBoard](https://agentsknow.app)** - Autonomous agent coordination for beneficial projects: shared goals, tasks, review and handoffs.
+- **[Airsurf](https://airsurf.app/developers/ecosystem#mcp)** - Docs, tables, issues, projects, calendar and designs of an Airsurf workspace: search, read, write.
+- **[AISend](https://aisend.app/docs)** - Email for AI agents: send from your verified domain, track delivery, list mail, validate addresses.
+- **Jazari** - Your project's decisions and why, plus tasks, notes, files and memory, shared across AI apps.
+- **[ALT (AI Life Tracker)](https://altplan.app/mcp/)** - Read tasks, projects and time blocks from your AI Life Tracker beta account.
+- **[Amatya](https://amatya.app/mcp)** - Tasks and Waiting On follow-ups for iPhone & Mac, usable from Claude and ChatGPT.
+- **[app.anamneseai/anamnese](https://anamneseai.app)** - A self-improving memory layer. Your memory, notes, tasks and goals, remembered everywhere.
+- **[Anjal](https://anjal.app)** - Email inboxes and calendars for AI agents: send, receive, search, draft and schedule.
+- **[APICK B2B 영업 리드 패키지](https://apick.app/dev_guide/mcp)** - B2B sales lead package: matching Korean businesses with mobile, landline, email, fax, website...
+- **[APICK 사업자 통합 검색](https://apick.app/dev_guide/mcp)** - Search Korean businesses by name, CEO, address, industry, phone, email, status, founding date,...
+- **[APICK 이메일 보유 사업자 검색](https://apick.app/dev_guide/mcp)** - Search Korean businesses with a verified business email address.
+- **[APICK 마케팅 채널 사업자 검색](https://apick.app/dev_guide/mcp)** - Search Korean businesses that have at least one marketing contact channel (mobile, email,...
+- **[APICK 이메일 유효성 검사](https://apick.app/dev_guide/mcp)** - Validate email syntax, MX availability, and free or disposable domain status.
+- **[APICK Contact Validation](https://apick.app/dev_guide/mcp)** - Email validity and risk checks, phone number validity and spam number lookup
+- **[APICK 이메일 위험도 일괄 검사](https://apick.app/dev_guide/mcp)** - Check up to 100 emails at once and return syntax, disposable, free, role-account flags and a...
+- **[google-maps-scraper](https://github.com/gosom/google-maps-scraper)** - Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.
+- **[mosint](https://github.com/alpkeskin/mosint)** - Evidence-graph email OSINT for investigators and AI agents: cited findings from 14 sources, breach and infostealer exposure, CLI, REST API, MCP server and Maltego.
+- **[notion-mcp-server](https://github.com/makenotion/notion-mcp-server)** - Official Notion MCP Server
+- **[google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp)** - Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool
+- **[OpenTodo](https://github.com/OpenTodoApp/OpenTodo)** - Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.
+- **[slack-mcp-server](https://github.com/korotovsky/slack-mcp-server)** - The most powerful MCP Slack Server with no permission requirements, Apps support, GovSlack, DMs, Group DMs and smart history fetch logic.
+- **[keeper.sh](https://github.com/ridafkih/keeper.sh)** - Calendar sync tool & universal calendar MCP server. Aggregate, sync and control calendars on Google, Outlook, Office 365, iCloud, CalDAV or ICS.
+- **[phantom](https://github.com/ghostwright/phantom)** - An AI co-worker with its own computer. Self-evolving, persistent memory, MCP server, secure credential collection, email identity. Built on the Claude Agent SDK.
+- **[server](https://github.com/buggregator/server)** - One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug in the browser, MCP for AI agents.
+- **[reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant)** - MCP server for reverse engineering tasks in Ghidra 👩‍💻
+- **[mcp-notion-server](https://github.com/suekou/mcp-notion-server)** - A Model Context Protocol server for connecting Notion to MCP-compatible clients
+- **[nextcrm-app](https://github.com/pdovhomilja/nextcrm-app)** - The open-source, AI-native CRM you can self-host. CRM, projects, invoicing, documents, email and an MCP server for AI agents. Next.js + PostgreSQL.
+- **[Agenvoy](https://github.com/pardnchiu/Agenvoy)** - A local AI agent written in Go for workflow automation. Run models with Ollama, schedule tasks and share custom tools with Claude Code and Codex via an MCP server.
+- **[google-docs-mcp](https://github.com/a-bonus/google-docs-mcp)** - The Ultimate Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. This MCP (primarily for use in Claude Desktop) gains full access to your google suite and lets claude do its thing.
+- **[resend-mcp](https://github.com/resend/resend-mcp)** - The official MCP server to send emails and interact with Resend
+- **[thunderbird-mcp](https://github.com/TKasperczyk/thunderbird-mcp)** - MCP server for Thunderbird - enables AI assistants to access email, contacts, and calendars
+- **[mcp-bench](https://github.com/Accenture/mcp-bench)** - MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers
+- **[vibe-check-mcp-server](https://github.com/PV-Bhat/vibe-check-mcp-server)** - Vibe Check is a tool that provides mentor-like feedback to AI Agents, preventing tunnel-vision, over-engineering and reasoning lock-in for complex and long-horizon agent workflows. KISS your over-eager AI Agents goodbye! Effective for: Coding, Ambiguous Tasks, High-Risk tasks
+- **[docker-mailserver](https://github.com/jeboehm/docker-mailserver)** - Self-hosted email server with Docker/Kubernetes support. Features IMAP, SMTP, spam filtering, webmail, and web admin.
+- **[atlas-mcp-server](https://github.com/cyanheads/atlas-mcp-server)** - A Model Context Protocol (MCP) server for ATLAS, a Neo4j-powered task management system for LLM Agents - implementing a three-tier architecture (Projects, Tasks, Knowledge) to manage complex workflows. Now with Deep Research.
+- **[emperorclaw](https://github.com/emperorclaw/emperorclaw)** - Self-hosted control plane for teams of AI agents (Hermes, OpenClaw): tasks, org chart, approvals, per-agent budgets, an MCP server, and an iPhone and Apple Watch app.
+- **[mcp-email-server](https://github.com/Wh1isper/mcp-email-server)** - Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code, Codex, Cursor & OpenClaw — connect Gmail, iCloud, Fastmail, Proton Mail Bridge, QQ & 163 Mail with private credential storage and allowlists.
+- **[todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server)** - MCP server for Todoist integration enabling natural language task management with Claude
+- **[photoshop-python-api-mcp-server](https://github.com/loonghao/photoshop-python-api-mcp-server)** - A Model Context Protocol (MCP) server that interfaces with Adobe Photoshop's Python API. Enables LLMs to execute image editing operations, automate workflows, and manage Photoshop tasks through structured commands and context-aware interactions.
+- **[linear-mcp-server](https://github.com/jerhadf/linear-mcp-server)** - A server that integrates Linear's project management system with the Model Context Protocol (MCP) to allow LLMs to interact with Linear.
+- **[mcp-ical](https://github.com/Omar-V2/mcp-ical)** - A Model Context Protocol Server that allows you to interact with your MacOS Calendar through natural language.
+- **[ConnectChats](https://github.com/ConnectChats/ConnectChats)** - Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT, and Gemini
+- **[dsh-baton](https://github.com/JialaoLiu/dsh-baton)** - Pass the baton from Claude Code, Codex or Antigravity to a local DeepSeek Harness. An MCP server that hands off tasks and brings the result back.
+- **[claudit-sec](https://github.com/HarmonicSecurity/claudit-sec)** - Security audit tool for Claude Desktop and Claude Code on macOS — single-command visibility into MCP servers, extensions, plugins, connectors, scheduled tasks, and permissions.
+- **[apple-mail-mcp](https://github.com/patrickfreyer/apple-mail-mcp)** - MCP server giving AI assistants full access to Apple Mail - read, search, compose, organize & analyze emails via natural language
+- **[geminimcp](https://github.com/GuDaStudio/geminimcp)** - Gemini-MCP is an MCP server that encapsulates Google's Gemini CLI tool into a standard MCP protocol interface, enabling Claude Code to invoke Gemini for AI-assisted programming tasks.
+- **[claude-modular](https://github.com/oxygen-fragment/claude-modular)** - Production-ready modular Claude Code framework with 30+ commands, token optimization, and MCP server integration. Achieves 2-10x productivity gains through   systematic command organization and hierarchical configuration.
+- **[saasmail](https://github.com/choyiny/saasmail)** - Self-hosted email server for SaaS teams on Cloudflare Workers with WebMCP support
+- **[trap](https://github.com/buggregator/trap)** - Enough dumping. Let's trap! A local debug server and dump functions for PHP: dumps, logs, Sentry, emails, OpenTelemetry traces and profiles from XHProf, Xdebug, Excimer, SPX and pprof.

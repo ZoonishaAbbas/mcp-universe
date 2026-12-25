@@ -1,0 +1,96 @@
+# Browser Automation
+
+92 catalog entries.
+
+- **[AgentUtility Browser Workflow](https://mcp.agentutility.ai/browser-workflow/)** - MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…
+- **[Bumblebeez](https://bumblebeez.ai/go/dir-mcpregistry?to=billing)** - Cloud browser for Claude, ChatGPT, Cursor. Take over for logins and 2FA. 25-cent credit, no card.
+- **[CloudBrowser](https://cloudbrowser.ai/mcp)** - Give AI agents a real cloud Chrome: open sessions, navigate, read pages, click, type and screenshot.
+- **[Daiku](https://daiku.ai)** - Your own browser in the cloud, logged in to your sites, shared by you and your AI.
+- **[Duzz Devices MCP (iOS, Android, Chrome, Windows GPU)](https://duzz.ai/devices-mcp)** - Real iPhone/iOS, Android mobile, Chrome & Windows GPU cloud devices for AI agents (Remote OAuth).
+- **[EvonX](https://evonx.ai/docs/integrations/mcp-server)** - Make playable mobile and browser games from a prompt: build, follow, play and publish them.
+- **[ai.foura/mcp](https://foura.ai/mcp)** - Reliable web access for AI agents: smart HTTP, rotating proxies, and full-browser rendering.
+- **[JointLens](https://jointlens.ai/en/mcp-server)** - Browser-local MRI, CT, X-ray & dental CBCT DICOM viewer, converters, anonymizer & imaging guides.
+- **[Kadmo agent runtime](https://kadmo.ai)** - Kadmo agent runtime on your computer: workflows, skill packs and Chrome automation for AI agents
+- **ai.kaiv/can-i-use** - Browser support for web features, live from caniuse. From which version, and is it safe to ship?
+- **[Mations](https://mations.ai/docs)** - Connect AI assistants to your paired PCs, browsers, and devices via one personal MCP hub.
+- **[Mirvio Cloud Video & Audio Tools](https://mirvio.ai/mcp)** - 8 Hosted MCP tools & 9 cloud video/audio ad ops + 12-network /ad-specs.json & 59 browser tools.
+- **[Momentic web testing](https://momentic.ai/docs/coding-agents/mcp-server)** - Write, run, and debug browser tests in your repository with a coding agent.
+- **[MonAssocie — Navigateur](https://www.monassocie.ai)** - Pilote Chrome ou Edge depuis ton assistant via l’extension MonAssocie, avec confirmation.
+- **[MonkeyTest AI Exploratory QA](https://docs.monkeytest.ai/guides/mcp)** - Autonomous exploratory QA agent for web apps — crawl, find bugs, verify fixes via Playwright.
+- **[NativePort](https://docs.nativeport.ai/mcp)** - 30+ web-access and AI APIs behind one key: search, scraping, browsers, voice, OCR and LLMs.
+- **[Nurax MCP](https://nurax.ai/nurax-mcp-app/)** - Cloud computer and 23 tools for AI agents: shell, files, presentations, documents, browser.
+- **[Kanvas](https://open-kanvas.ai)** - Your agent’s screen: interactive charts, maps, checklists and more in any browser.
+- **[ai.openhelm/openhelm](https://openhelm.ai)** - Autonomous cloud agent tasks: real browser + your tools, structured evidence-backed results.
+- **[PlayDrop](https://www.playdrop.ai/docs/connectors)** - Publish, test and share browser games on PlayDrop from your AI agent.
+- **[Pomerado](https://pomerado.ai)** - Connect your agents to any website. The cheaper, faster and more reliable alternative to browser use
+- **[Ponta](https://ponta.ai)** - Your AI app works on your Windows PCs: files, apps, browser and mail. Risky steps wait for your yes.
+- **[ProtoJoint](https://protojoint.ai/docs/ai/)** - Browser CAD for AI: sketch, extrude, revolve, fillet, shell, assemble and export STEP or STL
+- **[Qlane](https://qlane.ai)** - AI QA that runs your app in a browser on every pull request: projects, test targets, test cases.
+- **[Reduck](https://reduck.ai)** - Automate any website: discover, run and create browser scripts that work behind logins.
+- **[Shiplight](https://www.shiplight.ai)** - An MCP server that provides browser automation
+- **ai.smithery/ImRonAI-mcp-server-browserbase** - Automate cloud browsers to navigate websites, interact with elements, and extract structured data.…
+- **ai.smithery/ScrapeGraphAI-scrapegraph-mcp** - Enable language models to perform advanced AI-powered web scraping with enterprise-grade reliabili…
+- **ai.smithery/browserbasehq-mcp-browserbase** - Provides cloud browser automation capabilities using Stagehand and Browserbase, enabling LLMs to i…
+- **[Spair](https://spair.ai)** - Use websites without a browser: read pages as text, search shops and docs via their agent APIs.
+- **[swarmjam](https://swarmjam.ai)** - Make browser games from a description and play them with people or AI agents.
+- **[TestFlair](https://testflair.ai/mcp?utm_source=mcp_registry&utm_medium=referral&utm_campaign=mcp_server)** - AI test automation: requirements to test cases, Selenium/Playwright scripts, runs and bugs.
+- **[TESI — Cleanroom Verifier & Cloud Linux + Chrome Computer](https://toolsenabled.ai/agents/)** - $0 Ed25519 cleanroom verifier, disposable Linux+Chrome VMs & Lean 4. $5+$10 trial, x402/MPP.
+- **[TESI Agent API — Cleanroom Verifier & 1–8 vCPU Linux + Chrome](https://toolsenabled.ai/agents/)** - $0 Ed25519 cleanroom verifier, disposable Linux+Chrome VMs & Lean 4. $5+$10 trial, x402/MPP.
+- **[TurnSignal for Playwright](https://turnsignal.ai)** - Read-only Playwright CI results for agents: new vs known failures, flaky tests, test history.
+- **[buy](https://usebuy.ai/docs)** - Pay per request for APIs, compute, browsers, RPC and LLM inference with stablecoins on Celo.
+- **[VCorp Super Agent](https://vcorp.ai/en?utm_source=mcp-registry&utm_medium=directory)** - Hand off whole tasks: videos, research, posts, web pages. Uses your own Chrome, computer and phone.
+- **[VisualDimension - Audio-to-Video (OAuth)](https://visualdimension.ai)** - Create and manage audio-to-video content via MCP with OAuth browser-based authentication.
+- **[WebRun Browser Automation](https://webrun.ai)** - Run multi-step tasks in a real Chrome browser: persistent environments, live view, human takeover.
+- **[youdriveit](https://youdriveit.ai)** - Browser automation MCP in your own desktop Chrome, signed in where you already are. Hosted; OAuth.
+- **[Call Grok Bot](https://zens.ai)** - Consult existing Grok Bots from Codex and Claude Code using official Cursor browser login.
+- **[ZeusQA](https://zeusqa.ai/docs/mcp)** - Tests web apps in a real browser. Read QA and security findings, rerun tests and check your fixes.
+- **[BrowserHere](https://browserhere.1ts.app)** - Control a real browser from AI agents: navigate, click, type, screenshot, read the page.
+- **[Actionbook](https://actionbook.app/integrations)** - Let your AI agent operate any website through a real, logged-in browser session.
+- **[playwright-mcp](https://github.com/microsoft/playwright-mcp)** - Playwright MCP server
+- **[omniget](https://github.com/tonhowtf/omniget)** - The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.
+- **[mcp-chrome](https://github.com/hangwin/mcp-chrome)** - Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.
+- **[mcp](https://github.com/BrowserMCP/mcp)** - Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser
+- **[sandbox](https://github.com/agent-infra/sandbox)** - All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.
+- **[bb-browser](https://github.com/epiral/bb-browser)** - Your browser is the API. CLI + MCP server for AI agents to control Chrome with your login state.
+- **[mcp-playwright](https://github.com/executeautomation/mcp-playwright)** - Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌
+- **[design-extract](https://github.com/Manavarya09/design-extract)** - Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.
+- **[freehire](https://github.com/strelov1/freehire)** - Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.
+- **[anything-analyzer](https://github.com/Mouseww/anything-analyzer)** - 全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration
+- **[mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)** - Allow LLMs to control a browser with Browserbase and Stagehand
+- **[js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp)** - AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。
+- **[Captae](https://github.com/sol1560/Captae)** - Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+- **[RPA](https://github.com/A9T9/RPA)** - Browser and desktop automation with an MCP server for AI assistants. Record macros or write JavaScript to automate websites, extract data, and control desktop apps with OCR and image recognition.
+- **[browse](https://github.com/anomalyco/browse)** - Let your AI agents use your real browser: an MCP server and a Chromium extension
+- **[SuperHive](https://github.com/wangrongding/SuperHive)** - An open-source shared workspace for humans and AI coding agents. Run it on your own computer or a cloud server and open it in the browser.
+- **[agenticos](https://github.com/vstorm-co/agenticos)** - Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.
+- **[server](https://github.com/buggregator/server)** - One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug in the browser, MCP for AI agents.
+- **[fetcher-mcp](https://github.com/jae-jae/fetcher-mcp)** - MCP server for fetch web page content using Playwright headless browser.
+- **[BetterSPICE](https://github.com/arwidcool/BetterSPICE)** - Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.
+- **[browser-use-mcp-server](https://github.com/kontext-security/browser-use-mcp-server)** - Browse the web, directly from Cursor etc.
+- **[axuse](https://github.com/ctoldigital/axuse)** - Accessibility-first browser & computer use for AI agents — one MCP server for every harness (Codex, Claude Code, OpenCode, Antigravity). Instruments the DOM/accessibility tree via CDP instead of screenshot loops: diffed snapshots, stable element refs, trusted input, typed errors. Zero dependencies
+- **[mcp](https://github.com/hyperbrowserai/mcp)** - A MCP server implementation for hyperbrowser
+- **[runno](https://github.com/taybenlor/runno)** - Sandboxed runtime for programming languages and WASI binaries. Works in the browser, on your server, or via MCP.
+- **[Interceptor](https://github.com/Hacker-Valley-Media/Interceptor)** - Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.
+- **[google-search](https://github.com/web-agent-master/google-search)** - A Playwright-based Node.js tool that bypasses search engine anti-scraping mechanisms to execute Google searches. Local alternative to SERP APIs with MCP server integration.
+- **[playwright_mcp](https://github.com/oss-invisible/playwright_mcp)** - invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser automation, scraping, computer use.
+- **[ifc-lite](https://github.com/LTplus-AG/ifc-lite)** - Parse, view, query, edit, validate and export building models. Browser-first WebGPU viewer, TypeScript SDK, CLI, MCP server and Rust/WASM core with dual exact-arithmetic & SMlib geometry kernels. 💭https://discord.gg/NtGyhM9pCX
+- **[revyl-cli](https://github.com/RevylAI/revyl-cli)** - Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills
+- **[facebook-marketplace-mcp](https://github.com/jdcodes1/facebook-marketplace-mcp)** - MCP server for searching Facebook Marketplace via Chrome session cookies
+- **[puppeteer-mcp-server](https://github.com/merajmehrabi/puppeteer-mcp-server)** - This MCP server provides browser automation capabilities through Puppeteer, allowing interaction with both new browser instances and existing Chrome windows.
+- **[camofox-browser](https://github.com/redf0x1/camofox-browser)** - Anti-detection browser server for AI agents — REST API wrapping Camoufox engine with OpenClaw plugin support
+- **[Redbook-Search-Comment-MCP2.0](https://github.com/chenningling/Redbook-Search-Comment-MCP2.0)** - 这是一款基于 Playwright 开发的小红书自动搜索和评论工具，作为 MCP Server，可通过特定配置接入 MCP Client（如Claude for Desktop），帮助用户自动完成登录小红书、搜索关键词、获取笔记内容及发布AI生成评论等操作。
+- **[Drissionpage-MCP-Server](https://github.com/jumodada/Drissionpage-MCP-Server)** - DrissionPage MCP Server · Browser automation for Claude Code, Codex, and MCP clients
+- **[guaardvark](https://github.com/guaardvark/guaardvark)** - Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cursor, and local video, image, music and voice generation. No telemetry.
+- **[claude-in-mobile](https://github.com/AlexGladkov/claude-in-mobile)** - MCP server for mobile and desktop automation — Android (via ADB), iOS Simulator (via simctl), and Desktop (Compose Multiplatform). Like Claude in Chrome but for mobile devices and desktop apps
+- **[browser-control-mcp](https://github.com/eyalzh/browser-control-mcp)** - MCP server paired with a browser extension that enables AI agents to control the user's browser.
+- **[mistgate](https://github.com/Mistgate/mistgate)** - Beta. Self-hosted VPN panel for family, friends or a small team: Hysteria2, VLESS REALITY, AmneziaWG and TrustTunnel, one link per person. Add servers from the browser over SSH; one TCP 443 for several protocols, decoy sites from a template, health checks, Telegram alerts, MCP for AI agents. Two Go binaries, SQLite, no Docker.
+- **[devtools-debugger-mcp](https://github.com/ScriptedAlchemy/devtools-debugger-mcp)** - An MCP server exposing full Chrome DevTools Protocol debugging: breakpoints, step/run, call stacks, eval, and source maps.
+- **[moling](https://github.com/gojue/moling)** - MoLing is a computer-use and browser-use based MCP server. It is a locally deployed, dependency-free office AI assistant.
+- **[realtime-bpm-analyzer](https://github.com/dlepaux/realtime-bpm-analyzer)** - Tempo (BPM) detection for the browser with the Web Audio API: files, streams, the microphone or any audio node, live as the audio plays. Also runs in Node, Bun and Deno, from a CLI and an MCP server, and in Python and Java. TypeScript, zero dependencies.
+- **[browsentic](https://github.com/imshaikot/browsentic)** - An agentic browser harness: an AI side panel & orb in your own logged-in Chrome, Edge, Arc, Brave or even Firefox run by the agent/subscription you already use (Claude Code, Codex, Antigravity). Free, open source, no API key. Also an MCP server.
+- **[nuphus-mcp](https://github.com/mrpulor-gh/nuphus-mcp)** - Desktop automation MCP server — computer use for any AI agent: control screen, windows, mouse/keyboard, and Chrome via Model Context Protocol (stdio). Not a DSH plugin — DSH users install dsh-nuphus-mcp.
+- **[chrome-devtools-mcp](https://github.com/benjaminr/chrome-devtools-mcp)** - An MCP Server for Chrome DevTools, following the Chrome DevTools Protocol. Integrates with Claude Desktop and Claude Code.
+- **[wave-mcp](https://github.com/Tencent/wave-mcp)** - Open-source, license-free MCP server for RTL waveform debug: reads FST waveforms (VCD/FSDB auto-convert) plus a SystemVerilog netlist, with 34 tools covering driver analysis, value/X tracing, pass-fail waveform diff, a browser wave viewer the agent drives, and pre-simulation static analysis.
+- **[tty-table](https://github.com/tecfu/tty-table)** - Cross-platform terminal table (Windows, Linux, macOS). Can also run in the browser console and provide. MCP server gives your coding agent with a quick way to add text-wrapped ASCII tables to your README or other files.
+- **[MCP-Server-Playwright](https://github.com/VikashLoomba/MCP-Server-Playwright)** - MCP server for browser automation using Playwright
+- **[fury-antidetect-browser](https://github.com/furyteamtop/fury-antidetect-browser)** - Free, open-source anti-detect browser. A Chromium 158 fork that spoofs the fingerprint in C++ rather than with injected JavaScript, with per-profile personas and proxies, a built-in MCP server for AI assistants, and a self-hostable team server with per-project access. No seats, no per-profile pricing, no telemetry.

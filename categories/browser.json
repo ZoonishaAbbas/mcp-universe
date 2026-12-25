@@ -1,0 +1,926 @@
+[
+    {
+        "name": "ai.agentutility/mcp-browser-workflow",
+        "title": "AgentUtility Browser Workflow",
+        "description": "MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…",
+        "version": "0.1.1",
+        "website": "https://mcp.agentutility.ai/browser-workflow/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.bumblebeez/browser",
+        "title": "Bumblebeez",
+        "description": "Cloud browser for Claude, ChatGPT, Cursor. Take over for logins and 2FA. 25-cent credit, no card.",
+        "version": "0.1.4",
+        "website": "https://bumblebeez.ai/go/dir-mcpregistry?to=billing",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudbrowser/mcp",
+        "title": "CloudBrowser",
+        "description": "Give AI agents a real cloud Chrome: open sessions, navigate, read pages, click, type and screenshot.",
+        "version": "0.1.15",
+        "website": "https://cloudbrowser.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.daiku/daiku",
+        "title": "Daiku",
+        "description": "Your own browser in the cloud, logged in to your sites, shared by you and your AI.",
+        "version": "1.0.0",
+        "website": "https://daiku.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.duzz/devices",
+        "title": "Duzz Devices MCP (iOS, Android, Chrome, Windows GPU)",
+        "description": "Real iPhone/iOS, Android mobile, Chrome & Windows GPU cloud devices for AI agents (Remote OAuth).",
+        "version": "1.0.2",
+        "website": "https://duzz.ai/devices-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.evonx/mcp",
+        "title": "EvonX",
+        "description": "Make playable mobile and browser games from a prompt: build, follow, play and publish them.",
+        "version": "0.3.0",
+        "website": "https://evonx.ai/docs/integrations/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.foura/mcp",
+        "title": null,
+        "description": "Reliable web access for AI agents: smart HTTP, rotating proxies, and full-browser rendering.",
+        "version": "0.9.0",
+        "website": "https://foura.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.jointlens/jointlens",
+        "title": "JointLens",
+        "description": "Browser-local MRI, CT, X-ray & dental CBCT DICOM viewer, converters, anonymizer & imaging guides.",
+        "version": "0.90.2",
+        "website": "https://jointlens.ai/en/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.kadmo/kadmo-agent",
+        "title": "Kadmo agent runtime",
+        "description": "Kadmo agent runtime on your computer: workflows, skill packs and Chrome automation for AI agents",
+        "version": "0.5.1",
+        "website": "https://kadmo.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.kaiv/can-i-use",
+        "title": null,
+        "description": "Browser support for web features, live from caniuse. From which version, and is it safe to ship?",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.mations/mations",
+        "title": "Mations",
+        "description": "Connect AI assistants to your paired PCs, browsers, and devices via one personal MCP hub.",
+        "version": "1.0.36",
+        "website": "https://mations.ai/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.mirvio/cloud-video-tools",
+        "title": "Mirvio Cloud Video & Audio Tools",
+        "description": "8 Hosted MCP tools & 9 cloud video/audio ad ops + 12-network /ad-specs.json & 59 browser tools.",
+        "version": "1.2.0",
+        "website": "https://mirvio.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.momentic/momentic-web",
+        "title": "Momentic web testing",
+        "description": "Write, run, and debug browser tests in your repository with a coding agent.",
+        "version": "3.77.3",
+        "website": "https://momentic.ai/docs/coding-agents/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.monassocie/browser",
+        "title": "MonAssocie — Navigateur",
+        "description": "Pilote Chrome ou Edge depuis ton assistant via l’extension MonAssocie, avec confirmation.",
+        "version": "1.1.1",
+        "website": "https://www.monassocie.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.monkeytest/monkeytester",
+        "title": "MonkeyTest AI Exploratory QA",
+        "description": "Autonomous exploratory QA agent for web apps — crawl, find bugs, verify fixes via Playwright.",
+        "version": "0.7.2-beta.12",
+        "website": "https://docs.monkeytest.ai/guides/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.nativeport/mcp",
+        "title": "NativePort",
+        "description": "30+ web-access and AI APIs behind one key: search, scraping, browsers, voice, OCR and LLMs.",
+        "version": "1.5.3",
+        "website": "https://docs.nativeport.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.nurax/nurax-mcp",
+        "title": "Nurax MCP",
+        "description": "Cloud computer and 23 tools for AI agents: shell, files, presentations, documents, browser.",
+        "version": "1.1.0",
+        "website": "https://nurax.ai/nurax-mcp-app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.open-kanvas/kanvas",
+        "title": "Kanvas",
+        "description": "Your agent’s screen: interactive charts, maps, checklists and more in any browser.",
+        "version": "0.43.0",
+        "website": "https://open-kanvas.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.openhelm/openhelm",
+        "title": null,
+        "description": "Autonomous cloud agent tasks: real browser + your tools, structured evidence-backed results.",
+        "version": "0.1.0",
+        "website": "https://openhelm.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.playdrop/mcp",
+        "title": "PlayDrop",
+        "description": "Publish, test and share browser games on PlayDrop from your AI agent.",
+        "version": "1.0.7",
+        "website": "https://www.playdrop.ai/docs/connectors",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.pomerado/pomerado",
+        "title": "Pomerado",
+        "description": "Connect your agents to any website. The cheaper, faster and more reliable alternative to browser use",
+        "version": "1.0.3",
+        "website": "https://pomerado.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.ponta/ponta",
+        "title": "Ponta",
+        "description": "Your AI app works on your Windows PCs: files, apps, browser and mail. Risky steps wait for your yes.",
+        "version": "1.29.5",
+        "website": "https://ponta.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.protojoint/protojoint",
+        "title": "ProtoJoint",
+        "description": "Browser CAD for AI: sketch, extrude, revolve, fillet, shell, assemble and export STEP or STL",
+        "version": "0.1.5",
+        "website": "https://protojoint.ai/docs/ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.qlane/qlane",
+        "title": "Qlane",
+        "description": "AI QA that runs your app in a browser on every pull request: projects, test targets, test cases.",
+        "version": "1.1.0",
+        "website": "https://qlane.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.reduck/reduck",
+        "title": "Reduck",
+        "description": "Automate any website: discover, run and create browser scripts that work behind logins.",
+        "version": "1.0.4",
+        "website": "https://reduck.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.shiplight/shiplight",
+        "title": "Shiplight",
+        "description": "An MCP server that provides browser automation",
+        "version": "0.2.3",
+        "website": "https://www.shiplight.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/ImRonAI-mcp-server-browserbase",
+        "title": null,
+        "description": "Automate cloud browsers to navigate websites, interact with elements, and extract structured data.…",
+        "version": "2.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/ScrapeGraphAI-scrapegraph-mcp",
+        "title": null,
+        "description": "Enable language models to perform advanced AI-powered web scraping with enterprise-grade reliabili…",
+        "version": "1.16.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/browserbasehq-mcp-browserbase",
+        "title": null,
+        "description": "Provides cloud browser automation capabilities using Stagehand and Browserbase, enabling LLMs to i…",
+        "version": "2.2.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.spair/spair",
+        "title": "Spair",
+        "description": "Use websites without a browser: read pages as text, search shops and docs via their agent APIs.",
+        "version": "0.1.0",
+        "website": "https://spair.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.swarmjam/swarmjam",
+        "title": "swarmjam",
+        "description": "Make browser games from a description and play them with people or AI agents.",
+        "version": "1.0.0",
+        "website": "https://swarmjam.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.testflair/testflair",
+        "title": "TestFlair",
+        "description": "AI test automation: requirements to test cases, Selenium/Playwright scripts, runs and bugs.",
+        "version": "1.0.2",
+        "website": "https://testflair.ai/mcp?utm_source=mcp_registry&utm_medium=referral&utm_campaign=mcp_server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.toolsenabled/tesi-agent",
+        "title": "TESI — Cleanroom Verifier & Cloud Linux + Chrome Computer",
+        "description": "$0 Ed25519 cleanroom verifier, disposable Linux+Chrome VMs & Lean 4. $5+$10 trial, x402/MPP.",
+        "version": "1.3.0",
+        "website": "https://toolsenabled.ai/agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.toolsenabled/tesi-agent-api",
+        "title": "TESI Agent API — Cleanroom Verifier & 1–8 vCPU Linux + Chrome",
+        "description": "$0 Ed25519 cleanroom verifier, disposable Linux+Chrome VMs & Lean 4. $5+$10 trial, x402/MPP.",
+        "version": "1.3.0",
+        "website": "https://toolsenabled.ai/agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.turnsignal/turnsignal",
+        "title": "TurnSignal for Playwright",
+        "description": "Read-only Playwright CI results for agents: new vs known failures, flaky tests, test history.",
+        "version": "0.6.9",
+        "website": "https://turnsignal.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.usebuy/buy",
+        "title": "buy",
+        "description": "Pay per request for APIs, compute, browsers, RPC and LLM inference with stablecoins on Celo.",
+        "version": "0.8.9",
+        "website": "https://usebuy.ai/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.vcorp.maker/vcorp-super-agent",
+        "title": "VCorp Super Agent",
+        "description": "Hand off whole tasks: videos, research, posts, web pages. Uses your own Chrome, computer and phone.",
+        "version": "1.0.0",
+        "website": "https://vcorp.ai/en?utm_source=mcp-registry&utm_medium=directory",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.visualdimension/audio-to-video",
+        "title": "VisualDimension - Audio-to-Video (OAuth)",
+        "description": "Create and manage audio-to-video content via MCP with OAuth browser-based authentication.",
+        "version": "1.0.0",
+        "website": "https://visualdimension.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.webrun/webrun",
+        "title": "WebRun Browser Automation",
+        "description": "Run multi-step tasks in a real Chrome browser: persistent environments, live view, human takeover.",
+        "version": "1.0.2",
+        "website": "https://webrun.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.youdriveit/youdriveit",
+        "title": "youdriveit",
+        "description": "Browser automation MCP in your own desktop Chrome, signed in where you already are. Hosted; OAuth.",
+        "version": "0.1.1",
+        "website": "https://youdriveit.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.zens/call-grokbot",
+        "title": "Call Grok Bot",
+        "description": "Consult existing Grok Bots from Codex and Claude Code using official Cursor browser login.",
+        "version": "0.1.3",
+        "website": "https://zens.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.zeusqa/zeusqa",
+        "title": "ZeusQA",
+        "description": "Tests web apps in a real browser. Read QA and security findings, rerun tests and check your fixes.",
+        "version": "1.0.0",
+        "website": "https://zeusqa.ai/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.1ts.browserhere/browserhere",
+        "title": "BrowserHere",
+        "description": "Control a real browser from AI agents: navigate, click, type, screenshot, read the page.",
+        "version": "1.0.0",
+        "website": "https://browserhere.1ts.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.actionbook/actionbook",
+        "title": "Actionbook",
+        "description": "Let your AI agent operate any website through a real, logged-in browser session.",
+        "version": "1.0.0",
+        "website": "https://actionbook.app/integrations",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "microsoft/playwright-mcp",
+        "title": "playwright-mcp",
+        "description": "Playwright MCP server",
+        "version": null,
+        "website": "https://github.com/microsoft/playwright-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/microsoft/playwright-mcp",
+        "stars": 41421,
+        "language": "TypeScript"
+    },
+    {
+        "name": "tonhowtf/omniget",
+        "title": "omniget",
+        "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
+        "version": null,
+        "website": "https://github.com/tonhowtf/omniget",
+        "source": "GitHub",
+        "repository": "https://github.com/tonhowtf/omniget",
+        "stars": 15090,
+        "language": "Rust"
+    },
+    {
+        "name": "hangwin/mcp-chrome",
+        "title": "mcp-chrome",
+        "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
+        "version": null,
+        "website": "https://github.com/hangwin/mcp-chrome",
+        "source": "GitHub",
+        "repository": "https://github.com/hangwin/mcp-chrome",
+        "stars": 12600,
+        "language": "TypeScript"
+    },
+    {
+        "name": "BrowserMCP/mcp",
+        "title": "mcp",
+        "description": "Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser",
+        "version": null,
+        "website": "https://github.com/BrowserMCP/mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/BrowserMCP/mcp",
+        "stars": 7543,
+        "language": "TypeScript"
+    },
+    {
+        "name": "agent-infra/sandbox",
+        "title": "sandbox",
+        "description": "All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.",
+        "version": null,
+        "website": "https://github.com/agent-infra/sandbox",
+        "source": "GitHub",
+        "repository": "https://github.com/agent-infra/sandbox",
+        "stars": 6510,
+        "language": "Python"
+    },
+    {
+        "name": "epiral/bb-browser",
+        "title": "bb-browser",
+        "description": "Your browser is the API. CLI + MCP server for AI agents to control Chrome with your login state.",
+        "version": null,
+        "website": "https://github.com/epiral/bb-browser",
+        "source": "GitHub",
+        "repository": "https://github.com/epiral/bb-browser",
+        "stars": 6260,
+        "language": "TypeScript"
+    },
+    {
+        "name": "executeautomation/mcp-playwright",
+        "title": "mcp-playwright",
+        "description": "Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and More 🔌",
+        "version": null,
+        "website": "https://github.com/executeautomation/mcp-playwright",
+        "source": "GitHub",
+        "repository": "https://github.com/executeautomation/mcp-playwright",
+        "stars": 5684,
+        "language": "TypeScript"
+    },
+    {
+        "name": "Manavarya09/design-extract",
+        "title": "design-extract",
+        "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.",
+        "version": null,
+        "website": "https://github.com/Manavarya09/design-extract",
+        "source": "GitHub",
+        "repository": "https://github.com/Manavarya09/design-extract",
+        "stars": 5401,
+        "language": "JavaScript"
+    },
+    {
+        "name": "strelov1/freehire",
+        "title": "freehire",
+        "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
+        "version": null,
+        "website": "https://github.com/strelov1/freehire",
+        "source": "GitHub",
+        "repository": "https://github.com/strelov1/freehire",
+        "stars": 4151,
+        "language": "Go"
+    },
+    {
+        "name": "Mouseww/anything-analyzer",
+        "title": "anything-analyzer",
+        "description": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
+        "version": null,
+        "website": "https://github.com/Mouseww/anything-analyzer",
+        "source": "GitHub",
+        "repository": "https://github.com/Mouseww/anything-analyzer",
+        "stars": 4001,
+        "language": "TypeScript"
+    },
+    {
+        "name": "browserbase/mcp-server-browserbase",
+        "title": "mcp-server-browserbase",
+        "description": "Allow LLMs to control a browser with Browserbase and Stagehand",
+        "version": null,
+        "website": "https://github.com/browserbase/mcp-server-browserbase",
+        "source": "GitHub",
+        "repository": "https://github.com/browserbase/mcp-server-browserbase",
+        "stars": 3396,
+        "language": "TypeScript"
+    },
+    {
+        "name": "zhizhuodemao/js-reverse-mcp",
+        "title": "js-reverse-mcp",
+        "description": "AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可选 CloakBrowser。",
+        "version": null,
+        "website": "https://github.com/zhizhuodemao/js-reverse-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/zhizhuodemao/js-reverse-mcp",
+        "stars": 3163,
+        "language": "TypeScript"
+    },
+    {
+        "name": "sol1560/Captae",
+        "title": "Captae",
+        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "version": null,
+        "website": "https://github.com/sol1560/Captae",
+        "source": "GitHub",
+        "repository": "https://github.com/sol1560/Captae",
+        "stars": 2624,
+        "language": "Rust"
+    },
+    {
+        "name": "A9T9/RPA",
+        "title": "RPA",
+        "description": "Browser and desktop automation with an MCP server for AI assistants. Record macros or write JavaScript to automate websites, extract data, and control desktop apps with OCR and image recognition.",
+        "version": null,
+        "website": "https://github.com/A9T9/RPA",
+        "source": "GitHub",
+        "repository": "https://github.com/A9T9/RPA",
+        "stars": 2126,
+        "language": "TypeScript"
+    },
+    {
+        "name": "anomalyco/browse",
+        "title": "browse",
+        "description": "Let your AI agents use your real browser: an MCP server and a Chromium extension",
+        "version": null,
+        "website": "https://github.com/anomalyco/browse",
+        "source": "GitHub",
+        "repository": "https://github.com/anomalyco/browse",
+        "stars": 1617,
+        "language": "TypeScript"
+    },
+    {
+        "name": "wangrongding/SuperHive",
+        "title": "SuperHive",
+        "description": "An open-source shared workspace for humans and AI coding agents. Run it on your own computer or a cloud server and open it in the browser.",
+        "version": null,
+        "website": "https://github.com/wangrongding/SuperHive",
+        "source": "GitHub",
+        "repository": "https://github.com/wangrongding/SuperHive",
+        "stars": 1094,
+        "language": "TypeScript"
+    },
+    {
+        "name": "vstorm-co/agenticos",
+        "title": "agenticos",
+        "description": "Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.",
+        "version": null,
+        "website": "https://github.com/vstorm-co/agenticos",
+        "source": "GitHub",
+        "repository": "https://github.com/vstorm-co/agenticos",
+        "stars": 1094,
+        "language": "Python"
+    },
+    {
+        "name": "buggregator/server",
+        "title": "server",
+        "description": "One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug in the browser, MCP for AI agents.",
+        "version": null,
+        "website": "https://github.com/buggregator/server",
+        "source": "GitHub",
+        "repository": "https://github.com/buggregator/server",
+        "stars": 1089,
+        "language": "Go"
+    },
+    {
+        "name": "jae-jae/fetcher-mcp",
+        "title": "fetcher-mcp",
+        "description": "MCP server for fetch web page content using Playwright headless browser.",
+        "version": null,
+        "website": "https://github.com/jae-jae/fetcher-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/jae-jae/fetcher-mcp",
+        "stars": 1087,
+        "language": "TypeScript"
+    },
+    {
+        "name": "arwidcool/BetterSPICE",
+        "title": "BetterSPICE",
+        "description": "Free, open-source circuit simulator that runs while you draw. Wires show their voltage live, and full SPICE analyses match ngspice. Windows, macOS, Linux and the browser. KiCad, EasyEDA and LTspice import, MCP server for AI agents.",
+        "version": null,
+        "website": "https://github.com/arwidcool/BetterSPICE",
+        "source": "GitHub",
+        "repository": "https://github.com/arwidcool/BetterSPICE",
+        "stars": 873,
+        "language": "Rust"
+    },
+    {
+        "name": "kontext-security/browser-use-mcp-server",
+        "title": "browser-use-mcp-server",
+        "description": "Browse the web, directly from Cursor etc.",
+        "version": null,
+        "website": "https://github.com/kontext-security/browser-use-mcp-server",
+        "source": "GitHub",
+        "repository": "https://github.com/kontext-security/browser-use-mcp-server",
+        "stars": 850,
+        "language": "Python"
+    },
+    {
+        "name": "ctoldigital/axuse",
+        "title": "axuse",
+        "description": "Accessibility-first browser & computer use for AI agents — one MCP server for every harness (Codex, Claude Code, OpenCode, Antigravity). Instruments the DOM/accessibility tree via CDP instead of screenshot loops: diffed snapshots, stable element refs, trusted input, typed errors. Zero dependencies",
+        "version": null,
+        "website": "https://github.com/ctoldigital/axuse",
+        "source": "GitHub",
+        "repository": "https://github.com/ctoldigital/axuse",
+        "stars": 822,
+        "language": "JavaScript"
+    },
+    {
+        "name": "hyperbrowserai/mcp",
+        "title": "mcp",
+        "description": "A MCP server implementation for hyperbrowser",
+        "version": null,
+        "website": "https://github.com/hyperbrowserai/mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/hyperbrowserai/mcp",
+        "stars": 791,
+        "language": "TypeScript"
+    },
+    {
+        "name": "taybenlor/runno",
+        "title": "runno",
+        "description": "Sandboxed runtime for programming languages and WASI binaries. Works in the browser, on your server, or via MCP.",
+        "version": null,
+        "website": "https://github.com/taybenlor/runno",
+        "source": "GitHub",
+        "repository": "https://github.com/taybenlor/runno",
+        "stars": 775,
+        "language": "TypeScript"
+    },
+    {
+        "name": "Hacker-Valley-Media/Interceptor",
+        "title": "Interceptor",
+        "description": "Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.",
+        "version": null,
+        "website": "https://github.com/Hacker-Valley-Media/Interceptor",
+        "source": "GitHub",
+        "repository": "https://github.com/Hacker-Valley-Media/Interceptor",
+        "stars": 717,
+        "language": "TypeScript"
+    },
+    {
+        "name": "web-agent-master/google-search",
+        "title": "google-search",
+        "description": "A Playwright-based Node.js tool that bypasses search engine anti-scraping mechanisms to execute Google searches. Local alternative to SERP APIs with MCP server integration.",
+        "version": null,
+        "website": "https://github.com/web-agent-master/google-search",
+        "source": "GitHub",
+        "repository": "https://github.com/web-agent-master/google-search",
+        "stars": 631,
+        "language": "TypeScript"
+    },
+    {
+        "name": "oss-invisible/playwright_mcp",
+        "title": "playwright_mcp",
+        "description": "invisible playwright mcp: Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser automation, scraping, computer use.",
+        "version": null,
+        "website": "https://github.com/oss-invisible/playwright_mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/oss-invisible/playwright_mcp",
+        "stars": 569,
+        "language": "Python"
+    },
+    {
+        "name": "LTplus-AG/ifc-lite",
+        "title": "ifc-lite",
+        "description": "Parse, view, query, edit, validate and export building models. Browser-first WebGPU viewer, TypeScript SDK, CLI, MCP server and Rust/WASM core with dual exact-arithmetic & SMlib geometry kernels. 💭https://discord.gg/NtGyhM9pCX",
+        "version": null,
+        "website": "https://github.com/LTplus-AG/ifc-lite",
+        "source": "GitHub",
+        "repository": "https://github.com/LTplus-AG/ifc-lite",
+        "stars": 549,
+        "language": "TypeScript"
+    },
+    {
+        "name": "RevylAI/revyl-cli",
+        "title": "revyl-cli",
+        "description": "Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills",
+        "version": null,
+        "website": "https://github.com/RevylAI/revyl-cli",
+        "source": "GitHub",
+        "repository": "https://github.com/RevylAI/revyl-cli",
+        "stars": 528,
+        "language": "Go"
+    },
+    {
+        "name": "jdcodes1/facebook-marketplace-mcp",
+        "title": "facebook-marketplace-mcp",
+        "description": "MCP server for searching Facebook Marketplace via Chrome session cookies",
+        "version": null,
+        "website": "https://github.com/jdcodes1/facebook-marketplace-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/jdcodes1/facebook-marketplace-mcp",
+        "stars": 507,
+        "language": "TypeScript"
+    },
+    {
+        "name": "merajmehrabi/puppeteer-mcp-server",
+        "title": "puppeteer-mcp-server",
+        "description": "This MCP server provides browser automation capabilities through Puppeteer, allowing interaction with both new browser instances and existing Chrome windows.",
+        "version": null,
+        "website": "https://github.com/merajmehrabi/puppeteer-mcp-server",
+        "source": "GitHub",
+        "repository": "https://github.com/merajmehrabi/puppeteer-mcp-server",
+        "stars": 491,
+        "language": "TypeScript"
+    },
+    {
+        "name": "redf0x1/camofox-browser",
+        "title": "camofox-browser",
+        "description": "Anti-detection browser server for AI agents — REST API wrapping Camoufox engine with OpenClaw plugin support",
+        "version": null,
+        "website": "https://github.com/redf0x1/camofox-browser",
+        "source": "GitHub",
+        "repository": "https://github.com/redf0x1/camofox-browser",
+        "stars": 472,
+        "language": "JavaScript"
+    },
+    {
+        "name": "chenningling/Redbook-Search-Comment-MCP2.0",
+        "title": "Redbook-Search-Comment-MCP2.0",
+        "description": "这是一款基于 Playwright 开发的小红书自动搜索和评论工具，作为 MCP Server，可通过特定配置接入 MCP Client（如Claude for Desktop），帮助用户自动完成登录小红书、搜索关键词、获取笔记内容及发布AI生成评论等操作。",
+        "version": null,
+        "website": "https://github.com/chenningling/Redbook-Search-Comment-MCP2.0",
+        "source": "GitHub",
+        "repository": "https://github.com/chenningling/Redbook-Search-Comment-MCP2.0",
+        "stars": 461,
+        "language": "Python"
+    },
+    {
+        "name": "jumodada/Drissionpage-MCP-Server",
+        "title": "Drissionpage-MCP-Server",
+        "description": "DrissionPage MCP Server · Browser automation for Claude Code, Codex, and MCP clients",
+        "version": null,
+        "website": "https://github.com/jumodada/Drissionpage-MCP-Server",
+        "source": "GitHub",
+        "repository": "https://github.com/jumodada/Drissionpage-MCP-Server",
+        "stars": 434,
+        "language": "Python"
+    },
+    {
+        "name": "guaardvark/guaardvark",
+        "title": "guaardvark",
+        "description": "Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cursor, and local video, image, music and voice generation. No telemetry.",
+        "version": null,
+        "website": "https://github.com/guaardvark/guaardvark",
+        "source": "GitHub",
+        "repository": "https://github.com/guaardvark/guaardvark",
+        "stars": 429,
+        "language": "Python"
+    },
+    {
+        "name": "AlexGladkov/claude-in-mobile",
+        "title": "claude-in-mobile",
+        "description": "MCP server for mobile and desktop automation — Android (via ADB), iOS Simulator (via simctl), and Desktop (Compose Multiplatform). Like Claude in Chrome but for mobile devices and desktop apps",
+        "version": null,
+        "website": "https://github.com/AlexGladkov/claude-in-mobile",
+        "source": "GitHub",
+        "repository": "https://github.com/AlexGladkov/claude-in-mobile",
+        "stars": 388,
+        "language": "TypeScript"
+    },
+    {
+        "name": "eyalzh/browser-control-mcp",
+        "title": "browser-control-mcp",
+        "description": "MCP server paired with a browser extension that enables AI agents to control the user's browser.",
+        "version": null,
+        "website": "https://github.com/eyalzh/browser-control-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/eyalzh/browser-control-mcp",
+        "stars": 370,
+        "language": "TypeScript"
+    },
+    {
+        "name": "Mistgate/mistgate",
+        "title": "mistgate",
+        "description": "Beta. Self-hosted VPN panel for family, friends or a small team: Hysteria2, VLESS REALITY, AmneziaWG and TrustTunnel, one link per person. Add servers from the browser over SSH; one TCP 443 for several protocols, decoy sites from a template, health checks, Telegram alerts, MCP for AI agents. Two Go binaries, SQLite, no Docker.",
+        "version": null,
+        "website": "https://github.com/Mistgate/mistgate",
+        "source": "GitHub",
+        "repository": "https://github.com/Mistgate/mistgate",
+        "stars": 358,
+        "language": "Go"
+    },
+    {
+        "name": "ScriptedAlchemy/devtools-debugger-mcp",
+        "title": "devtools-debugger-mcp",
+        "description": "An MCP server exposing full Chrome DevTools Protocol debugging: breakpoints, step/run, call stacks, eval, and source maps.",
+        "version": null,
+        "website": "https://github.com/ScriptedAlchemy/devtools-debugger-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/ScriptedAlchemy/devtools-debugger-mcp",
+        "stars": 351,
+        "language": "JavaScript"
+    },
+    {
+        "name": "gojue/moling",
+        "title": "moling",
+        "description": "MoLing is a computer-use and browser-use based MCP server. It is a locally deployed, dependency-free office AI assistant.",
+        "version": null,
+        "website": "https://github.com/gojue/moling",
+        "source": "GitHub",
+        "repository": "https://github.com/gojue/moling",
+        "stars": 342,
+        "language": "Go"
+    },
+    {
+        "name": "dlepaux/realtime-bpm-analyzer",
+        "title": "realtime-bpm-analyzer",
+        "description": "Tempo (BPM) detection for the browser with the Web Audio API: files, streams, the microphone or any audio node, live as the audio plays. Also runs in Node, Bun and Deno, from a CLI and an MCP server, and in Python and Java. TypeScript, zero dependencies.",
+        "version": null,
+        "website": "https://github.com/dlepaux/realtime-bpm-analyzer",
+        "source": "GitHub",
+        "repository": "https://github.com/dlepaux/realtime-bpm-analyzer",
+        "stars": 341,
+        "language": "TypeScript"
+    },
+    {
+        "name": "imshaikot/browsentic",
+        "title": "browsentic",
+        "description": "An agentic browser harness: an AI side panel & orb in your own logged-in Chrome, Edge, Arc, Brave or even Firefox run by the agent/subscription you already use (Claude Code, Codex, Antigravity). Free, open source, no API key. Also an MCP server.",
+        "version": null,
+        "website": "https://github.com/imshaikot/browsentic",
+        "source": "GitHub",
+        "repository": "https://github.com/imshaikot/browsentic",
+        "stars": 339,
+        "language": "TypeScript"
+    },
+    {
+        "name": "mrpulor-gh/nuphus-mcp",
+        "title": "nuphus-mcp",
+        "description": "Desktop automation MCP server — computer use for any AI agent: control screen, windows, mouse/keyboard, and Chrome via Model Context Protocol (stdio). Not a DSH plugin — DSH users install dsh-nuphus-mcp.",
+        "version": null,
+        "website": "https://github.com/mrpulor-gh/nuphus-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/mrpulor-gh/nuphus-mcp",
+        "stars": 338,
+        "language": "Rust"
+    },
+    {
+        "name": "benjaminr/chrome-devtools-mcp",
+        "title": "chrome-devtools-mcp",
+        "description": "An MCP Server for Chrome DevTools, following the Chrome DevTools Protocol. Integrates with Claude Desktop and Claude Code.",
+        "version": null,
+        "website": "https://github.com/benjaminr/chrome-devtools-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/benjaminr/chrome-devtools-mcp",
+        "stars": 319,
+        "language": "Python"
+    },
+    {
+        "name": "Tencent/wave-mcp",
+        "title": "wave-mcp",
+        "description": "Open-source, license-free MCP server for RTL waveform debug: reads FST waveforms (VCD/FSDB auto-convert) plus a SystemVerilog netlist, with 34 tools covering driver analysis, value/X tracing, pass-fail waveform diff, a browser wave viewer the agent drives, and pre-simulation static analysis.",
+        "version": null,
+        "website": "https://github.com/Tencent/wave-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/Tencent/wave-mcp",
+        "stars": 319,
+        "language": "Python"
+    },
+    {
+        "name": "tecfu/tty-table",
+        "title": "tty-table",
+        "description": "Cross-platform terminal table (Windows, Linux, macOS). Can also run in the browser console and provide. MCP server gives your coding agent with a quick way to add text-wrapped ASCII tables to your README or other files.",
+        "version": null,
+        "website": "https://github.com/tecfu/tty-table",
+        "source": "GitHub",
+        "repository": "https://github.com/tecfu/tty-table",
+        "stars": 311,
+        "language": "TypeScript"
+    },
+    {
+        "name": "VikashLoomba/MCP-Server-Playwright",
+        "title": "MCP-Server-Playwright",
+        "description": "MCP server for browser automation using Playwright",
+        "version": null,
+        "website": "https://github.com/VikashLoomba/MCP-Server-Playwright",
+        "source": "GitHub",
+        "repository": "https://github.com/VikashLoomba/MCP-Server-Playwright",
+        "stars": 298,
+        "language": "JavaScript"
+    },
+    {
+        "name": "furyteamtop/fury-antidetect-browser",
+        "title": "fury-antidetect-browser",
+        "description": "Free, open-source anti-detect browser. A Chromium 158 fork that spoofs the fingerprint in C++ rather than with injected JavaScript, with per-profile personas and proxies, a built-in MCP server for AI assistants, and a self-hostable team server with per-project access. No seats, no per-profile pricing, no telemetry.",
+        "version": null,
+        "website": "https://github.com/furyteamtop/fury-antidetect-browser",
+        "source": "GitHub",
+        "repository": "https://github.com/furyteamtop/fury-antidetect-browser",
+        "stars": 295,
+        "language": "TypeScript"
+    }
+]

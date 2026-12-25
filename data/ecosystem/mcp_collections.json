@@ -1,0 +1,165 @@
+[
+    {
+        "name": "ai.mcpjunction/directory",
+        "title": "MCP Junction",
+        "description": "Search a nightly-refreshed directory of MCP servers by keyword, category or topic.",
+        "version": "1.0.0",
+        "website": "https://mcpjunction.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "punkpeye/awesome-mcp-servers",
+        "title": "awesome-mcp-servers",
+        "description": "A collection of MCP servers.",
+        "version": null,
+        "website": "https://github.com/punkpeye/awesome-mcp-servers",
+        "source": "GitHub",
+        "repository": "https://github.com/punkpeye/awesome-mcp-servers",
+        "stars": 99553,
+        "language": null
+    },
+    {
+        "name": "yzfly/Awesome-MCP-ZH",
+        "title": "Awesome-MCP-ZH",
+        "description": "MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients",
+        "version": null,
+        "website": "https://github.com/yzfly/Awesome-MCP-ZH",
+        "source": "GitHub",
+        "repository": "https://github.com/yzfly/Awesome-MCP-ZH",
+        "stars": 7940,
+        "language": null
+    },
+    {
+        "name": "appcypher/awesome-mcp-servers",
+        "title": "awesome-mcp-servers",
+        "description": "Awesome MCP Servers - A curated list of Model Context Protocol servers",
+        "version": null,
+        "website": "https://github.com/appcypher/awesome-mcp-servers",
+        "source": "GitHub",
+        "repository": "https://github.com/appcypher/awesome-mcp-servers",
+        "stars": 5868,
+        "language": null
+    },
+    {
+        "name": "wong2/awesome-mcp-servers",
+        "title": "awesome-mcp-servers",
+        "description": "A curated list of Model Context Protocol (MCP) servers",
+        "version": null,
+        "website": "https://github.com/wong2/awesome-mcp-servers",
+        "source": "GitHub",
+        "repository": "https://github.com/wong2/awesome-mcp-servers",
+        "stars": 4435,
+        "language": null
+    },
+    {
+        "name": "TensorBlock/awesome-mcp-servers",
+        "title": "awesome-mcp-servers",
+        "description": "Community-curated MCP server index with project profiles, install-config previews, and a public API. Maintained by TensorBlock.",
+        "version": null,
+        "website": "https://github.com/TensorBlock/awesome-mcp-servers",
+        "source": "GitHub",
+        "repository": "https://github.com/TensorBlock/awesome-mcp-servers",
+        "stars": 1511,
+        "language": "TypeScript"
+    },
+    {
+        "name": "YuzeHao2023/Awesome-MCP-Servers",
+        "title": "Awesome-MCP-Servers",
+        "description": "A curated list of Model Context Protocol (MCP) servers ",
+        "version": null,
+        "website": "https://github.com/YuzeHao2023/Awesome-MCP-Servers",
+        "source": "GitHub",
+        "repository": "https://github.com/YuzeHao2023/Awesome-MCP-Servers",
+        "stars": 1102,
+        "language": null
+    },
+    {
+        "name": "MobinX/awesome-mcp-list",
+        "title": "awesome-mcp-list",
+        "description": "A concise list for mcp servers",
+        "version": null,
+        "website": "https://github.com/MobinX/awesome-mcp-list",
+        "source": "GitHub",
+        "repository": "https://github.com/MobinX/awesome-mcp-list",
+        "stars": 933,
+        "language": null
+    },
+    {
+        "name": "Sagargupta16/awesome-mcp-servers",
+        "title": "awesome-mcp-servers",
+        "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+        "version": null,
+        "website": "https://github.com/Sagargupta16/awesome-mcp-servers",
+        "source": "GitHub",
+        "repository": "https://github.com/Sagargupta16/awesome-mcp-servers",
+        "stars": 872,
+        "language": "Python"
+    },
+    {
+        "name": "punkpeye/awesome-mcp-devtools",
+        "title": "awesome-mcp-devtools",
+        "description": "A curated list of developer tools, SDKs, libraries, and testing utilities for Model Context Protocol (MCP) server development.",
+        "version": null,
+        "website": "https://github.com/punkpeye/awesome-mcp-devtools",
+        "source": "GitHub",
+        "repository": "https://github.com/punkpeye/awesome-mcp-devtools",
+        "stars": 494,
+        "language": null
+    },
+    {
+        "name": "tolkonepiu/best-of-mcp-servers",
+        "title": "best-of-mcp-servers",
+        "description": "🏆  A ranked list of MCP servers. Updated weekly.",
+        "version": null,
+        "website": "https://github.com/tolkonepiu/best-of-mcp-servers",
+        "source": "GitHub",
+        "repository": "https://github.com/tolkonepiu/best-of-mcp-servers",
+        "stars": 436,
+        "language": null
+    },
+    {
+        "name": "PipedreamHQ/awesome-mcp-servers",
+        "title": "awesome-mcp-servers",
+        "description": "A collection of MCP servers",
+        "version": null,
+        "website": "https://github.com/PipedreamHQ/awesome-mcp-servers",
+        "source": "GitHub",
+        "repository": "https://github.com/PipedreamHQ/awesome-mcp-servers",
+        "stars": 286,
+        "language": null
+    },
+    {
+        "name": "Untru/1c-mcp",
+        "title": "1c-mcp",
+        "description": "Curated list of MCP servers for 1C:Enterprise ecosystem | Каталог MCP-серверов для экосистемы 1С:Предприятие",
+        "version": null,
+        "website": "https://github.com/Untru/1c-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/Untru/1c-mcp",
+        "stars": 282,
+        "language": "Python"
+    },
+    {
+        "name": "BlockRunAI/awesome-finance-mcp",
+        "title": "awesome-finance-mcp",
+        "description": "A curated list of MCP servers for AI finance agents",
+        "version": null,
+        "website": "https://github.com/BlockRunAI/awesome-finance-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/BlockRunAI/awesome-finance-mcp",
+        "stars": 278,
+        "language": null
+    },
+    {
+        "name": "darjeeling/awesome-mcp-korea",
+        "title": "awesome-mcp-korea",
+        "description": "A curated list of MCP servers for the Korean market, including legal, commerce, public data, and local services integrations.",
+        "version": null,
+        "website": "https://github.com/darjeeling/awesome-mcp-korea",
+        "source": "GitHub",
+        "repository": "https://github.com/darjeeling/awesome-mcp-korea",
+        "stars": 275,
+        "language": null
+    }
+]

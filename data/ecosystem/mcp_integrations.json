@@ -1,0 +1,31 @@
+[
+    {
+        "name": "ai.qr-manager/qr-manager",
+        "title": "QR Manager",
+        "description": "Dynamic QR codes and short links with real-time analytics and AI/MCP integration.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/PixdataOrg-coderide",
+        "title": null,
+        "description": "CodeRide eliminates the context reset cycle once and for all. Through MCP integration, it seamless…",
+        "version": "0.9.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "choyiny/saasmail",
+        "title": "saasmail",
+        "description": "Self-hosted email server for SaaS teams on Cloudflare Workers with WebMCP support",
+        "version": null,
+        "website": "https://github.com/choyiny/saasmail",
+        "source": "GitHub",
+        "repository": "https://github.com/choyiny/saasmail",
+        "stars": 285,
+        "language": "TypeScript"
+    }
+]

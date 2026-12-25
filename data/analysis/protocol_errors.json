@@ -1,0 +1,1238 @@
+[
+  {
+    "name": "academy.careercopilot/career-co-pilot",
+    "url": "https://careercopilot.academy/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "academy.mycontent/google-ads",
+    "url": "https://googleads-mcp.mycontent.academy/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "academy.serviceengineer/se-ai",
+    "url": "https://api.serviceengineer.academy/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Sign in to Service Engineer AI (OAuth), or use a personal key from serviceengineer.academy/ai, menu, Connect to Claude / ChatGPT."
+    ]
+  },
+  {
+    "name": "ad.apogee/apogee",
+    "url": "https://app.apogee.ad/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ad.spiral/spiral",
+    "url": "https://public-api.spiral.ad/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ad.tributs/mcp",
+    "url": "https://mcp.tributs.ad/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ae.begad/account",
+    "url": "https://begad.ae/api/agent/mcp/account",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Sign in with your Begad account to use this server."
+    ]
+  },
+  {
+    "name": "ae.employerofrecord/moha-account",
+    "url": "https://employerofrecord.ae/mcp/account",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ae.framerfy/store-builder",
+    "url": "https://mcp.framerfy.ae/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ae.nineloops/nineloops",
+    "url": "https://mcp.nineloops.ae/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "aero.avioverse/library",
+    "url": "https://mcp.avioverse.aero/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Sign in to Avioverse to use this connector."
+    ]
+  },
+  {
+    "name": "aero.nerd/data",
+    "url": "https://data.nerd.aero/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "aero.vibe/vibe-talk",
+    "url": "https://vibe.aero/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "africa.lomi/mcp",
+    "url": "https://mcp.lomi.africa/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "africa.lomi/mcp",
+    "url": "https://mcp.lomi.africa/mcp/guest",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "africa.startuplist/mcp",
+    "url": "https://mcp.startuplist.africa",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "africa.transfersco/transfers",
+    "url": "https://www.transfersco.africa/v1/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "africa.ugc/ugc",
+    "url": "https://api.ugc.africa/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ag.kaswari/kaswari-ag",
+    "url": "https://mcp.kaswari.ag/ag",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.oceantoken/mcp",
+    "url": "https://mcp.oceantoken.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.drillr/drillr",
+    "url": "https://gateway.drillr.ai/mcp/data",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.gsignals/gsignals",
+    "url": "https://api.gsignals.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.heycube/heycube",
+    "url": "https://api.heycube.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.ekaya.mcp/ekaya",
+    "url": "https://mcp.ekaya.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.varg/mcp",
+    "url": "https://mcp.varg.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "app.aboutthe/mcp",
+    "url": "https://aboutthe.app/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.asientos/asientos",
+    "url": "https://asientos.ai/mcp/",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.merchi/merchi",
+    "url": "https://mcp.merchi.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.songpilot/songpilot",
+    "url": "https://app.songpilot.ai/agents/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.withfelix/felix",
+    "url": "https://app.withfelix.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Missing Authorization: Bearer <token>"
+    ]
+  },
+  {
+    "name": "ai.adlio/meta-ads",
+    "url": "https://adlio.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.topy/cro",
+    "url": "https://topy.ai/mcp/cro",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.donethat/donethat",
+    "url": "https://mcp.donethat.ai/",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.realestatecontent/realestatecontent",
+    "url": "https://mcp.realestatecontent.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.timeml/time-machine",
+    "url": "https://api.timeml.ai/api/v1/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.bassethound/bassethound",
+    "url": "https://mcp.bassethound.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.tailortalk/tailortalk",
+    "url": "https://api.tailortalk.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.iam360.app/iam360",
+    "url": "https://app.iam360.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.surfia/surfia",
+    "url": "https://app.surfia.ai/api/agent/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.korhq/kor",
+    "url": "https://www.korhq.ai/api/v1/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: a valid Kor API key (Authorization: Bearer kor_…) or a Kor access token for this connection is required"
+    ]
+  },
+  {
+    "name": "ai.toolsenabled/tesi-agent",
+    "url": "https://toolsenabled.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": "tesi-agent-mcp-http",
+    "protocol_version": "2025-11-25",
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "ValidationError: 2 validation errors for ListToolsResult\ntools.9.outputSchema.properties.apiKey.dict[str,any]\n  Input should be a valid dictionary [type=dict_type, input_value='[REDACTED_OPAQUE_VAULT]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type\ntools.9.outputSchema.properties.apiKey.bool\n  Input should be a valid boolean, unable to interpret input [type=bool_parsing, input_value='[REDACTED_OPAQUE_VAULT]', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/bool_parsing"
+    ]
+  },
+  {
+    "name": "ai.atalay/mcp",
+    "url": "https://mcp.atalay.ai",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.vavio/hermes",
+    "url": "https://vavio.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.ottobet/mma",
+    "url": "https://mma.ottobet.ai/api/agent/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Sign in with OttoBet, or send an API key as Authorization: Bearer."
+    ]
+  },
+  {
+    "name": "ai.gtmworks/replies-for-reddit",
+    "url": "https://app.gtmworks.ai/reddit/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.postkeep/postkeep",
+    "url": "https://mcp.postkeep.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.specialx/specialx",
+    "url": "https://specialx.ai/api/mcp/apps",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.beefi/mcp",
+    "url": "https://mcp.beefi.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.customergpt/customergpt",
+    "url": "https://api.customergpt.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "app.aitranscription/ai-transcription",
+    "url": "https://aitranscription.app/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Sign in to AITranscription.app to continue."
+    ]
+  },
+  {
+    "name": "ai.novagentum/novagentum",
+    "url": "https://www.novagentum.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Sign in to novagentum to use these tools."
+    ]
+  },
+  {
+    "name": "ai.hookbird/hookbird",
+    "url": "https://app.hookbird.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.joinparley/parley",
+    "url": "https://mcp.joinparley.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Redirect to https://mcp.semaphore.link/mcp not followed; use that URL as the endpoint if it is the intended server"
+    ]
+  },
+  {
+    "name": "app.alterphone/phone-calls",
+    "url": "https://mcp.alterphone.app/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.academichumanizer/academic-humanizer",
+    "url": "https://academichumanizer.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.linkgents/linkgents",
+    "url": "https://api.linkgents.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.zestli/operator",
+    "url": "https://operator.zestli.ai/operator/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: This Zestli connector has moved. Add the Zestli connector at https://api.zestli.ai/commerce/mcp and sign in; your businesses and creator work are on the approval page."
+    ]
+  },
+  {
+    "name": "ai.xr-utilities/h-index",
+    "url": "https://h-index.xr-utilities.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Not Found"
+    ]
+  },
+  {
+    "name": "ai.taskaid/taskaid",
+    "url": "https://taskaid.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.createprints/createprints",
+    "url": "https://mcp.createprints.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.intangible/mcp",
+    "url": "https://mcp.intangible.ai/mcp?ref=mcp-registry",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.fgac/fgac",
+    "url": "https://fgac.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.codedesign/codedesign",
+    "url": "https://mcp.codedesign.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Sign in to CodeDesign to use this connector."
+    ]
+  },
+  {
+    "name": "ai.lifeisagame/conquer-fear",
+    "url": "https://api.lifeisagame.ai/mcp/conquer-fear",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.skryvo/mcp",
+    "url": "https://api.skryvo.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.mempipe/mempipe",
+    "url": "https://api.mempipe.ai/v1/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.ricecrm/rice",
+    "url": "https://mcp.ricecrm.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.village/village",
+    "url": "https://mcp.village.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.oddsockets/remote-mcp",
+    "url": "https://mcp.oddsockets.ai/sse",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Not Found"
+    ]
+  },
+  {
+    "name": "ai.voicecapture/voice-capture",
+    "url": "https://api.voicecapture.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.kaiv/version-truth",
+    "url": "https://api.kaiv.ai/api/bridge/mcp/version-truth-ca7b5b8c",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.trytofu/tofu",
+    "url": "https://app.trytofu.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.nexana/nexana",
+    "url": "https://mcp.nexana.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.filedone/filedone",
+    "url": "https://api.filedone.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "app.agentphone/agentphone",
+    "url": "https://agentphone.app/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Missing x-api-key header. Connect with OAuth (sign in to AgentPhone), or send your AgentPhone API key as 'Authorization: Bearer <key>'. Create one at https://agentphone.app/dashboard"
+    ]
+  },
+  {
+    "name": "ai.kwekuanansi/scam-check",
+    "url": "https://kwekuanansi.ai/mcp/scam-check",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.securenow/securenow",
+    "url": "https://api.securenow.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.veecle/chiplab",
+    "url": "https://chiplab.veecle.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.sogood/mcp",
+    "url": "https://mcp.sogood.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.swingfactor/mcp",
+    "url": "https://mcp.swingfactor.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.sydera/artemis",
+    "url": "https://artemis.sydera.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Connexion requise : connectez Artemis avec votre compte Sydera."
+    ]
+  },
+  {
+    "name": "ai.smartlead/smartlead",
+    "url": "https://mcp.smartlead.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.tenderhunt/agent",
+    "url": "https://tenderhunt.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Нужен API-ключ TenderHunt в заголовке Authorization: Bearer th_…. Ключ создаётся в кабинете: https://tenderhunt.ai/chat/account?tab=api"
+    ]
+  },
+  {
+    "name": "ai.dayora/dayora",
+    "url": "https://www.dayora.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.penholder/penholder",
+    "url": "https://api.penholder.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: invalid api key"
+    ]
+  },
+  {
+    "name": "ai.ironscout/ironscout",
+    "url": "https://mcp.ironscout.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.creditpolicy/creditpolicy",
+    "url": "https://creditpolicy.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.membase/membase",
+    "url": "https://api.app.membase.com/mcp-http",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.allgasnobrakes/agnb",
+    "url": "https://mcp.allgasnobrakes.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Redirect to https://mcp.allgas.ai/mcp not followed; use that URL as the endpoint if it is the intended server"
+    ]
+  },
+  {
+    "name": "ai.backcrm/backcrm",
+    "url": "https://mcp.backcrm.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.tryelip/hiring",
+    "url": "https://hiring.mcp.tryelip.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.generaldispatch/general-dispatch",
+    "url": "https://api.generaldispatch.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.getzolt/zolt",
+    "url": "https://app.getzolt.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.luw/studio",
+    "url": "https://mcp.luw.ai/studio",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.adplay/research",
+    "url": "https://app.adplay.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.simsense/mcp",
+    "url": "https://my.simsense.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.wavn/wavn",
+    "url": "https://my.wavn.app/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.myunite/unite",
+    "url": "https://mcp.myunite.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.travelminds/concierge",
+    "url": "https://mcp.travelminds.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.partsgraph/catalog",
+    "url": "https://partsgraph.ai/api/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.backrow/backrow",
+    "url": "https://backrow.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  },
+  {
+    "name": "ai.backengine/backengine-mcp",
+    "url": "https://backengine-prod.backengine.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Missing credentials"
+    ]
+  },
+  {
+    "name": "ai.maximem/synap",
+    "url": "https://synap-mcp.maximem.ai/mcp",
+    "status": "PROTOCOL_ERROR",
+    "server_name": null,
+    "protocol_version": null,
+    "tools_count": 0,
+    "tools": [],
+    "error": [
+      "MCPError: Server returned an error response"
+    ]
+  }
+]

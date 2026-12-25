@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-24T20:11:57.313502+00:00",
+  "total_tested": 260,
+  "status_counts": {
+    "VERIFIED": 130,
+    "AUTH_REQUIRED": 10,
+    "PROTOCOL_ERROR": 103,
+    "CONNECTION_FAILED": 16,
+    "TIMEOUT": 1
+  },
+  "verified_percentage": 50.0,
+  "verified_servers": 130,
+  "protocol_errors": 103,
+  "auth_required": 10,
+  "total_tools": 1582,
+  "average_tools_per_verified_server": 12.17,
+  "protocol_versions": {
+    "2025-11-25": 114,
+    "2025-06-18": 13,
+    "2025-03-26": 2,
+    "2024-11-05": 1
+  },
+  "most_common_errors": [
+    {
+      "error": "['MCPError: Server returned an error response']",
+      "count": 83
+    },
+    {
+      "error": "['MCPError: Not Found']",
+      "count": 2
+    },
+    {
+      "error": "['MCPError: Sign in to Service Engineer AI (OAuth), or use a personal key from serviceengineer.academy/ai, menu, Connect to Claude / ChatGPT.']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Sign in with your Begad account to use this server.']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Sign in to Avioverse to use this connector.']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Missing Authorization: Bearer <token>']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: a valid Kor API key (Authorization: Bearer kor_…) or a Kor access token for this connection is required']",
+      "count": 1
+    },
+    {
+      "error": "[\"ValidationError: 2 validation errors for ListToolsResult\\ntools.9.outputSchema.properties.apiKey.dict[str,any]\\n  Input should be a valid dictionary [type=dict_type, input_value='[REDACTED_OPAQUE_VAULT]', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.14/v/dict_type\\ntools.9.outputSchema.properties.apiKey.bool\\n  Input should be a valid boolean, unable to interpret input [type=bool_parsing, input_value='[REDACTED_OPAQUE_VAULT]', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.14/v/bool_parsing\"]",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Sign in with OttoBet, or send an API key as Authorization: Bearer.']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Sign in to AITranscription.app to continue.']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Sign in to novagentum to use these tools.']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Redirect to https://mcp.semaphore.link/mcp not followed; use that URL as the endpoint if it is the intended server']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: This Zestli connector has moved. Add the Zestli connector at https://api.zestli.ai/commerce/mcp and sign in; your businesses and creator work are on the approval page.']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Sign in to CodeDesign to use this connector.']",
+      "count": 1
+    },
+    {
+      "error": "[\"MCPError: Missing x-api-key header. Connect with OAuth (sign in to AgentPhone), or send your AgentPhone API key as 'Authorization: Bearer <key>'. Create one at https://agentphone.app/dashboard\"]",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Connexion requise : connectez Artemis avec votre compte Sydera.']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Нужен API-ключ TenderHunt в заголовке Authorization: Bearer th_…. Ключ создаётся в кабинете: https://tenderhunt.ai/chat/account?tab=api']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: invalid api key']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Redirect to https://mcp.allgas.ai/mcp not followed; use that URL as the endpoint if it is the intended server']",
+      "count": 1
+    },
+    {
+      "error": "['MCPError: Missing credentials']",
+      "count": 1
+    }
+  ]
+}

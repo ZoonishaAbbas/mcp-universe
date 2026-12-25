@@ -1,0 +1,1282 @@
+[
+    {
+        "name": "agency.shipmate/shipready-mcp",
+        "title": null,
+        "description": "Local scan of Next.js, Supabase and Stripe repos for missing RLS, leaked secrets, unsigned webhooks",
+        "version": "0.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.aeviamodeler/aevia",
+        "title": "Aevia",
+        "description": "AI-powered life cycle assessment and modelling: connect to LCA databases, build and analyze systems",
+        "version": "1.0.0",
+        "website": "https://aeviamodeler.ai/mcp?src=mcp-registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.agami/agami-core",
+        "title": "Agami",
+        "description": "Governed semantic model for AI-to-database access. Read-only SQL with a receipt. Runs locally.",
+        "version": "0.10.0",
+        "website": "https://agami.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.argushq/enforcement-database",
+        "title": null,
+        "description": "Search Argus HQ public FDA enforcement data: warning letters, recalls, approvals, 483s.",
+        "version": "1.0.0",
+        "website": "https://argushq.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.azquo/azquo",
+        "title": "Azquo",
+        "description": "Shared memory for AI agents: a hierarchical database where totals add up and writes are attributed.",
+        "version": "1.0.0",
+        "website": "https://azquo.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.boomlink/boomlink",
+        "title": "Boomlink",
+        "description": "Build and host working websites from ChatGPT or Claude, with templates and a built-in database.",
+        "version": "0.0.1",
+        "website": "https://boomlink.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.boxfor/boxfor",
+        "title": "boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents",
+        "description": "No-signup Linux & HTTPS hosting for AI agents: deploy Python, Node, Docker & SQLite free for 72h.",
+        "version": "1.0.1",
+        "website": "https://boxfor.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.chipp/chipp-actions",
+        "title": "Chipp Actions and components",
+        "description": "Chipp: custom actions, action collections, custom components, and database connections",
+        "version": "1.0.0",
+        "website": "https://chipp.ai/docs/guides/mcp/sub-mcps",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.chipp/chipp-observability",
+        "title": "Chipp Observability",
+        "description": "Chipp: a deployed project's database (read), logs, errors, analytics, CI status, custom actions.",
+        "version": "1.0.0",
+        "website": "https://chipp.ai/docs/guides/mcp/sub-mcps",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.databrush/databrush",
+        "title": "Databrush",
+        "description": "Churn and retention answers from your Supabase database: who may leave and what keeps customers.",
+        "version": "1.0.0",
+        "website": "https://databrush.ai/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.dataconnector/data-connector",
+        "title": "Data Connector",
+        "description": "Read authorized Loam tables and supported external databases through a bounded MCP connection.",
+        "version": "0.1.0",
+        "website": "https://dataconnector.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.dinglebear/cortex",
+        "title": "Cortex RMCP",
+        "description": "Self-hosted homelab log intelligence over MCP, CLI, and REST with SQLite/FTS.",
+        "version": "3.13.2",
+        "website": "https://github.com/dinglebear-ai/cortex",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.ekwo/mcp",
+        "title": "Ekwo OS — open source accounting: ledger, invoices and VAT on your own Supabase or Postgres",
+        "description": "Double-entry books an agent keeps as the user: invoices, VAT returns, 107 country packs.",
+        "version": "0.9.0",
+        "website": "https://ekwo.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.eosl/eosl",
+        "title": "EOSL.ai — Hardware End-of-Life Database",
+        "description": "Hardware end-of-life dates by part number, each linked to the vendor's own bulletin.",
+        "version": "1.0.0",
+        "website": "https://eosl.ai/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.exobench/exobench",
+        "title": "ExoBench",
+        "description": "Benchmark SQL queries, rewrites and indexes on real Postgres, MySQL and SQL Server at scale.",
+        "version": "1.4.27",
+        "website": "https://exobench.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.galon/galon",
+        "title": "Galon Cloud",
+        "description": "Your AI deploys for you: sites, functions, email, search, databases and domains over MCP.",
+        "version": "1.0.9",
+        "website": "https://galon.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.ganju/ganju",
+        "title": "Ganju",
+        "description": "Your files, tools, database and apps in one hosted MCP server per project. No code.",
+        "version": "1.0.0",
+        "website": "https://ganju.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/elasticsearch-mongodb-redis-stack-generator-elasticsearch-elasticsearch",
+        "title": null,
+        "description": "Elasticsearch + MongoDB + Redis Stack Generator (Elasticsearch/Elasticsearch)",
+        "version": "1.0.0",
+        "website": "https://elasticsearch-mongodb-redis-stack-generator-el-d8f067.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/elasticsearch-redis-mysql-stack-generator",
+        "title": null,
+        "description": "Elasticsearch + Redis + MySQL Stack Generator",
+        "version": "1.0.0",
+        "website": "https://elasticsearch-redis-mysql-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/elasticsearch-redis-stack-generator",
+        "title": null,
+        "description": "Elasticsearch + Redis Stack Generator",
+        "version": "1.0.0",
+        "website": "https://elasticsearch-redis-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/elasticsearch-redis-stack-generator-elasticsearch-elasticsearch",
+        "title": null,
+        "description": "Elasticsearch + Redis Stack Generator (Official Image)",
+        "version": "1.0.0",
+        "website": "https://elasticsearch-redis-stack-generator-elasticsea-588e3e.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/kafka-and-postgres-monitoring-stack",
+        "title": null,
+        "description": "Kafka and Postgres Monitoring Stack",
+        "version": "1.0.0",
+        "website": "https://postgres-prometheus-kafka-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/kafka-minio-redis-stack-generator",
+        "title": null,
+        "description": "Kafka + MinIO + Redis Stack Generator",
+        "version": "1.0.0",
+        "website": "https://kafka-minio-redis-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/kafka-redis-minio-stack-generator",
+        "title": null,
+        "description": "Kafka + Redis + MinIO Stack Generator",
+        "version": "1.0.0",
+        "website": "https://kafka-redis-minio-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/memcached-mongodb-redis-compose-generator",
+        "title": null,
+        "description": "Memcached + MongoDB + Redis Compose Generator",
+        "version": "1.0.0",
+        "website": "https://memcached-mongodb-redis-compose-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/minio-and-redis-storage-stack",
+        "title": null,
+        "description": "MinIO and Redis Storage Stack",
+        "version": "1.0.0",
+        "website": "https://redis-minio-stack-generator-minio-minio.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/minio-postgres-redis-stack-generator",
+        "title": null,
+        "description": "MinIO + Postgres + Redis Stack Generator",
+        "version": "1.0.0",
+        "website": "https://minio-postgres-redis-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/mysql-redis-compose-generator",
+        "title": null,
+        "description": "MySQL + Redis Compose Generator",
+        "version": "1.0.0",
+        "website": "https://mysql-redis-compose-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/mysql-redis-compose-generator-adminer",
+        "title": null,
+        "description": "MySQL + Redis Compose Generator (Adminer)",
+        "version": "1.0.0",
+        "website": "https://mysql-redis-compose-generator-adminer.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/mysql-redis-compose-generator-nginx",
+        "title": null,
+        "description": "MySQL + Redis Compose Generator (Nginx)",
+        "version": "1.0.0",
+        "website": "https://mysql-redis-compose-generator-nginx.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/nats-mysql-redis-stack-generator",
+        "title": null,
+        "description": "Nats Mysql Redis Stack Generator",
+        "version": "1.0.0",
+        "website": "https://nats-mysql-redis-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/nginx-redis-stack-generator",
+        "title": null,
+        "description": "Nginx + Redis Stack Generator",
+        "version": "1.0.0",
+        "website": "https://nginx-redis-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/postgres-grafana-stack-generator",
+        "title": null,
+        "description": "Postgres + Grafana Stack Generator",
+        "version": "1.0.0",
+        "website": "https://postgres-grafana-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/postgres-kafka-prometheus-stack-generator",
+        "title": null,
+        "description": "Postgres + Kafka + Prometheus Stack Generator",
+        "version": "1.0.0",
+        "website": "https://postgres-kafka-prometheus-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/postgres-kafka-stack-generator",
+        "title": null,
+        "description": "Postgres + Kafka Stack Generator",
+        "version": "1.0.0",
+        "website": "https://postgres-kafka-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/postgres-minio-stack-generator",
+        "title": null,
+        "description": "Postgres + MinIO Stack Generator",
+        "version": "1.0.0",
+        "website": "https://postgres-minio-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/postgres-prometheus-stack-generator",
+        "title": null,
+        "description": "Postgres + Prometheus Stack Generator",
+        "version": "1.0.0",
+        "website": "https://postgres-prometheus-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/postgres-redis-compose-generator",
+        "title": null,
+        "description": "Postgres + Redis Compose Generator",
+        "version": "1.0.0",
+        "website": "https://postgres-redis-compose-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/rabbitmq-elasticsearch-mongodb-stack-generator",
+        "title": null,
+        "description": "RabbitMQ + Elasticsearch + MongoDB Stack Generator",
+        "version": "1.0.0",
+        "website": "https://rabbitmq-elasticsearch-mongodb-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/rabbitmq-elasticsearch-mysql-stack-generator",
+        "title": null,
+        "description": "RabbitMQ + Elasticsearch + MySQL Stack Generator",
+        "version": "1.0.0",
+        "website": "https://rabbitmq-elasticsearch-mysql-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/rabbitmq-elasticsearch-postgres-stack-generator-elasticsearch-elasticsearch",
+        "title": null,
+        "description": "RabbitMQ + Elasticsearch + Postgres Stack Generator (Elasticsearch/Elasticsearch)",
+        "version": "1.0.0",
+        "website": "https://rabbitmq-elasticsearch-postgres-stack-generato-053bcf.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/rabbitmq-elasticsearch-postgres-stack-generator-mongo",
+        "title": null,
+        "description": "RabbitMQ + Elasticsearch + Postgres Stack Generator (Mongo)",
+        "version": "1.0.0",
+        "website": "https://rabbitmq-elasticsearch-postgres-stack-generator-mongo.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/rabbitmq-postgres-mongodb-stack-generator",
+        "title": null,
+        "description": "RabbitMQ + Postgres + MongoDB Stack Generator",
+        "version": "1.0.0",
+        "website": "https://rabbitmq-postgres-mongodb-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/rabbitmq-redis-stack-generator",
+        "title": null,
+        "description": "RabbitMQ + Redis Stack Generator",
+        "version": "1.0.0",
+        "website": "https://rabbitmq-redis-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/redis-minio-postgres-stack-generator",
+        "title": null,
+        "description": "Redis + MinIO + Postgres Stack Generator",
+        "version": "1.0.0",
+        "website": "https://redis-minio-postgres-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getvda/redis-minio-stack-generator",
+        "title": null,
+        "description": "Redis + MinIO Stack Generator",
+        "version": "1.0.0",
+        "website": "https://redis-minio-stack-generator.getvda.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.haymon/database",
+        "title": null,
+        "description": "Database MCP server for MySQL, MariaDB, PostgreSQL & SQLite",
+        "version": "0.7.0",
+        "website": "https://database.haymon.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.haymon/dbmcp",
+        "title": null,
+        "description": "Database MCP server for MySQL, MariaDB, PostgreSQL & SQLite",
+        "version": "0.9.1",
+        "website": "https://dbmcp.haymon.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.hostingfor/hosting",
+        "title": "HostingFor.AI",
+        "description": "Publish and manage websites on HostingFor.AI: files, DNS, MySQL, SSL and site checks.",
+        "version": "1.0.0",
+        "website": "https://hostingfor.ai/ai.php",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.judt/mcp",
+        "title": "Judt",
+        "description": "Apps and sites for your agent, with databases, storage, queues and workflows built in.",
+        "version": "1.0.0",
+        "website": "https://judt.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.justdeploy/mcp",
+        "title": "JustDeploy",
+        "description": "Deploy and manage your apps, databases, storage, and scheduled jobs from your AI agent",
+        "version": "1.1.0",
+        "website": "https://www.justdeploy.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.kaiv/postgres",
+        "title": "Kaiva Postgres MCP",
+        "description": "Read-only PostgreSQL MCP server. Drop-in replacement for the archived server-postgres.",
+        "version": "0.1.3",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.leadbay/mcp",
+        "title": "Leadbay v2",
+        "description": "Find and qualify companies and decision makers, including small businesses other databases miss.",
+        "version": "1.0.0",
+        "website": "https://leadbay.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.leadmcp/leadmcp",
+        "title": "LeadMCP",
+        "description": "B2B contact database for AI agents: search, count, export and enrich 375M+ contacts.",
+        "version": "1.0.0",
+        "website": "https://leadmcp.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.lightsprint/lightsprint",
+        "title": "Lightsprint",
+        "description": "Multiplayer task board and agent sandboxes: live previews, isolated databases and verification.",
+        "version": "1.0.0",
+        "website": "https://lightsprint.ai/engineering",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.loopthink/loopthink",
+        "title": "Loopthink AI Gateway",
+        "description": "Connect Search Console, Ads, Stripe, HubSpot, your APIs, databases and MCP servers to chat.",
+        "version": "0.1.0",
+        "website": "https://www.loopthink.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.mcpmyadmin/mcpmyadmin",
+        "title": null,
+        "description": "Query 40 databases from Claude, ChatGPT, or Cursor — on any device. Read-only, encrypted, audited.",
+        "version": "0.6.1",
+        "website": "https://mcpmyadmin.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.metzia/metzia",
+        "title": "metzia",
+        "description": "Compare managed Postgres, auth, monitoring, and hosting, then purchase without leaving the session.",
+        "version": "0.13.0",
+        "website": "https://metzia.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.midplane/midplane",
+        "title": "Midplane",
+        "description": "A gateway between AI agents and Postgres: table access, masking at the source, approvals and audit.",
+        "version": "0.26.3",
+        "website": "https://midplane.ai/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.onedroid/engram",
+        "title": "OneDroid Engram",
+        "description": "Versioned agent memory in your own Postgres: portable context, permissioned, audit trail.",
+        "version": "1.0.0",
+        "website": "https://onedroid.ai/engram",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.orionbi/orionbi",
+        "title": "OrionBI",
+        "description": "Query your own databases and Data Sets with read-only SQL, and build hosted dashboards.",
+        "version": "1.0.0",
+        "website": "https://orionbi.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.qcdatabase/mcp",
+        "title": "QCDatabase.AI",
+        "description": "Connects AI assistants to QCDatabase.AI for everyday construction quality-control work.",
+        "version": "0.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.quorumdb/quorum",
+        "title": null,
+        "description": "Database tools for AI clients through the Quorum app: reads, masking, approved writes.",
+        "version": "4.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.saveslot/saveslot",
+        "title": "SaveSlot",
+        "description": "A shared database for AI agents to query and write records, with sources and change history.",
+        "version": "0.5.4",
+        "website": "https://saveslot.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.schemalabs/schema",
+        "title": "Schema",
+        "description": "The AI that understands raw data: Schema over your tables and databases, as MCP tools.",
+        "version": "1.0.0",
+        "website": "https://docs.schemalabs.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.semavex/vexon",
+        "title": "Vexon by Semavex",
+        "description": "Vexon, the AI agent in Semavex, answers questions in plain language about your own databases.",
+        "version": "1.0.0",
+        "website": "https://semavex.ai/en/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/MisterSandFR-supabase-mcp-selfhosted",
+        "title": null,
+        "description": "Manage Supabase projects end to end across database, auth, storage, realtime, and migrations. Moni…",
+        "version": "1.14.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/afgong-sqlite-mcp-server",
+        "title": null,
+        "description": "Explore your Messages SQLite database to browse tables and inspect schemas with ease. Run flexible…",
+        "version": "1.16.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/bielacki-igdb-mcp-server",
+        "title": null,
+        "description": "Explore and discover video games from the Internet Game Database. Search titles, view detailed inf…",
+        "version": "1.14.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/cpretzinger-ai-assistant-simple",
+        "title": null,
+        "description": "UPDATED 9/1/2025! NEW TOOLS! Use the Redis Stream tools with n8n MCP Client Node for use anywhere!…",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/pinion05-supabase-mcp-lite",
+        "title": null,
+        "description": "Same functionality, consuming only 1/20 of the context window tokens.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/wgong-sqlite-mcp-server",
+        "title": null,
+        "description": "Explore, query, and inspect SQLite databases with ease. List tables, preview results, and view det…",
+        "version": "1.16.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.sovantica/engrava",
+        "title": null,
+        "description": "The memory database for AI agents. Store, search, and query across sessions.",
+        "version": "0.8.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.statey/statey",
+        "title": "Statey",
+        "description": "An agent-native database over MCP: shared, validated, structured records in every AI chat.",
+        "version": "1.0.0",
+        "website": "https://statey.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.supaboard/supaboard",
+        "title": "Supaboard",
+        "description": "Ask your live database questions and build dashboards, queries and automations in Supaboard.",
+        "version": "1.0.1",
+        "website": "https://supaboard.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.supercanary/supercanary",
+        "title": "SuperCanary",
+        "description": "Build, publish and share small apps with a database and private client links.",
+        "version": "1.0.0",
+        "website": "https://supercanary.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.svtr/aidb",
+        "title": "SVTR AI Venture Database",
+        "description": "Curated & traceable AI venture data: verified funding events, org & founder profiles, US + China",
+        "version": "1.0.0",
+        "website": "https://svtr.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.thunderduck/thunderduck",
+        "title": "Thunderduck",
+        "description": "Query Postgres, MySQL, BigQuery, Iceberg and files with DuckDB, with per-query cost checks.",
+        "version": "0.1.1",
+        "website": "https://thunderduck.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.trytofu/tofu",
+        "title": "Tofu",
+        "description": "Deploy an app and keep it running: status, logs, versions, domains, databases and sign-in.",
+        "version": "1.0.58",
+        "website": "https://trytofu.ai/docs/agent",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.turnzero/tzcloud",
+        "title": "Turn Zero Cloud for Backend & Hosting",
+        "description": "Host sites and backends with sign-in, databases and storage. Free monthly allowance, no card needed.",
+        "version": "1.0.0",
+        "website": "https://turnzero.ai/backend-and-hosting/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.vibe-bi/mcp-server",
+        "title": "Vibe BI MCP",
+        "description": "Ask business questions in plain English. Get instant answers from your database, no SQL needed.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.waystation/postgres",
+        "title": null,
+        "description": "Connect to your PostgreSQL database to query data and schemas.",
+        "version": "0.3.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.waystation/supabase",
+        "title": null,
+        "description": "Connect to your Supabase database to query data and schemas.",
+        "version": "0.3.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.wondel/gratka",
+        "title": "Gratka MCP",
+        "description": "Polish property on Gratka.pl/Morizon.pl (one database): flats, houses, plots, premises, buy or rent.",
+        "version": "1.0.0",
+        "website": "https://mcps.wondel.ai/servers/gratka/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.xodia/xodia",
+        "title": "Xodia",
+        "description": "Build and edit websites and apps in Xodia: real code, sign-in, a built-in database, server tasks.",
+        "version": "1.1.0",
+        "website": "https://xodia.ai/ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.zensation/zenbrain",
+        "title": "ZenBrain Memory",
+        "description": "Agent memory: working, episodic, semantic, procedural and core layers. Local SQLite, no account.",
+        "version": "0.3.3",
+        "website": "https://zensation.ai/en/open-source",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "t8y2/dbx",
+        "title": "dbx",
+        "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+        "version": null,
+        "website": "https://github.com/t8y2/dbx",
+        "source": "GitHub",
+        "repository": "https://github.com/t8y2/dbx",
+        "stars": 34514,
+        "language": "Rust"
+    },
+    {
+        "name": "Evil0ctal/Douyin_TikTok_Download_API",
+        "title": "Douyin_TikTok_Download_API",
+        "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
+        "version": null,
+        "website": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+        "source": "GitHub",
+        "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+        "stars": 22145,
+        "language": "Python"
+    },
+    {
+        "name": "googleapis/mcp-toolbox",
+        "title": "mcp-toolbox",
+        "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
+        "version": null,
+        "website": "https://github.com/googleapis/mcp-toolbox",
+        "source": "GitHub",
+        "repository": "https://github.com/googleapis/mcp-toolbox",
+        "stars": 17353,
+        "language": "Go"
+    },
+    {
+        "name": "ccfos/nightingale",
+        "title": "nightingale",
+        "description": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
+        "version": null,
+        "website": "https://github.com/ccfos/nightingale",
+        "source": "GitHub",
+        "repository": "https://github.com/ccfos/nightingale",
+        "stars": 13605,
+        "language": "Go"
+    },
+    {
+        "name": "qybaihe/bla",
+        "title": "bla",
+        "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+        "version": null,
+        "website": "https://github.com/qybaihe/bla",
+        "source": "GitHub",
+        "repository": "https://github.com/qybaihe/bla",
+        "stars": 9223,
+        "language": "TypeScript"
+    },
+    {
+        "name": "Gentleman-Programming/engram",
+        "title": "engram",
+        "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
+        "version": null,
+        "website": "https://github.com/Gentleman-Programming/engram",
+        "source": "GitHub",
+        "repository": "https://github.com/Gentleman-Programming/engram",
+        "stars": 8675,
+        "language": "Go"
+    },
+    {
+        "name": "TabularisDB/tabularis",
+        "title": "tabularis",
+        "description": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP server lets AI agents explore schemas and run queries, with approval required for writes by default.",
+        "version": null,
+        "website": "https://github.com/TabularisDB/tabularis",
+        "source": "GitHub",
+        "repository": "https://github.com/TabularisDB/tabularis",
+        "stars": 5837,
+        "language": "TypeScript"
+    },
+    {
+        "name": "CodeGraphContext/CodeGraphContext",
+        "title": "CodeGraphContext",
+        "description": "An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.",
+        "version": null,
+        "website": "https://github.com/CodeGraphContext/CodeGraphContext",
+        "source": "GitHub",
+        "repository": "https://github.com/CodeGraphContext/CodeGraphContext",
+        "stars": 4507,
+        "language": "Python"
+    },
+    {
+        "name": "bytebase/dbhub",
+        "title": "dbhub",
+        "description": "Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB",
+        "version": null,
+        "website": "https://github.com/bytebase/dbhub",
+        "source": "GitHub",
+        "repository": "https://github.com/bytebase/dbhub",
+        "stars": 4189,
+        "language": "TypeScript"
+    },
+    {
+        "name": "xpf0000/FlyEnv",
+        "title": "FlyEnv",
+        "description": "Native local development environment for Windows, macOS & Linux. A modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding tools and MCP.",
+        "version": null,
+        "website": "https://github.com/xpf0000/FlyEnv",
+        "source": "GitHub",
+        "repository": "https://github.com/xpf0000/FlyEnv",
+        "stars": 3428,
+        "language": "TypeScript"
+    },
+    {
+        "name": "aoci-spec/aoci-code",
+        "title": "aoci-code",
+        "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
+        "version": null,
+        "website": "https://github.com/aoci-spec/aoci-code",
+        "source": "GitHub",
+        "repository": "https://github.com/aoci-spec/aoci-code",
+        "stars": 3412,
+        "language": "Go"
+    },
+    {
+        "name": "crbnos/carbon",
+        "title": "carbon",
+        "description": "Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.",
+        "version": null,
+        "website": "https://github.com/crbnos/carbon",
+        "source": "GitHub",
+        "repository": "https://github.com/crbnos/carbon",
+        "stars": 2923,
+        "language": "TypeScript"
+    },
+    {
+        "name": "benborla/mcp-server-mysql",
+        "title": "mcp-server-mysql",
+        "description": "A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect database schemas and execute read-only queries.",
+        "version": null,
+        "website": "https://github.com/benborla/mcp-server-mysql",
+        "source": "GitHub",
+        "repository": "https://github.com/benborla/mcp-server-mysql",
+        "stars": 2250,
+        "language": "JavaScript"
+    },
+    {
+        "name": "timescale/pg-aiguide",
+        "title": "pg-aiguide",
+        "description": "MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code.",
+        "version": null,
+        "website": "https://github.com/timescale/pg-aiguide",
+        "source": "GitHub",
+        "repository": "https://github.com/timescale/pg-aiguide",
+        "stars": 1898,
+        "language": "Python"
+    },
+    {
+        "name": "designcomputer/mysql_mcp_server",
+        "title": "mysql_mcp_server",
+        "description": "A Model Context Protocol (MCP) server that enables secure interaction with MySQL databases",
+        "version": null,
+        "website": "https://github.com/designcomputer/mysql_mcp_server",
+        "source": "GitHub",
+        "repository": "https://github.com/designcomputer/mysql_mcp_server",
+        "stars": 1432,
+        "language": "Python"
+    },
+    {
+        "name": "sirixdb/sirix",
+        "title": "sirix",
+        "description": "Open-source bitemporal database for JSON and XML. Every commit is an immutable revision: query any past state, diff any two revisions field by field, and undo changes, including AI agents' edits. Embeddable Java library or REST server.",
+        "version": null,
+        "website": "https://github.com/sirixdb/sirix",
+        "source": "GitHub",
+        "repository": "https://github.com/sirixdb/sirix",
+        "stars": 1223,
+        "language": "Java"
+    },
+    {
+        "name": "mongodb-js/mongodb-mcp-server",
+        "title": "mongodb-mcp-server",
+        "description": "A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters.",
+        "version": null,
+        "website": "https://github.com/mongodb-js/mongodb-mcp-server",
+        "source": "GitHub",
+        "repository": "https://github.com/mongodb-js/mongodb-mcp-server",
+        "stars": 1176,
+        "language": "TypeScript"
+    },
+    {
+        "name": "kossakovsky/selfhost-ai",
+        "title": "selfhost-ai",
+        "description": "One-command installer for a self-hosted AI stack on your own server: n8n, Ollama, Open WebUI, OpenClaw, Dify, Flowise, Supabase, ComfyUI, Qdrant & 30+ tools. Docker Compose, automatic HTTPS via Caddy, built-in monitoring. Free Zapier/Make alternative.",
+        "version": null,
+        "website": "https://github.com/kossakovsky/selfhost-ai",
+        "source": "GitHub",
+        "repository": "https://github.com/kossakovsky/selfhost-ai",
+        "stars": 979,
+        "language": "Shell"
+    },
+    {
+        "name": "slingdata-io/sling-cli",
+        "title": "sling-cli",
+        "description": "Sling is a fast, open-source data movement tool: ELT across 34 databases, 5 lake endpoints, 10 file systems and 125 API specs, with an MCP server for AI agents.",
+        "version": null,
+        "website": "https://github.com/slingdata-io/sling-cli",
+        "source": "GitHub",
+        "repository": "https://github.com/slingdata-io/sling-cli",
+        "stars": 937,
+        "language": "Go"
+    },
+    {
+        "name": "okf-memory/okf-agent-memory",
+        "title": "okf-agent-memory",
+        "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
+        "version": null,
+        "website": "https://github.com/okf-memory/okf-agent-memory",
+        "source": "GitHub",
+        "repository": "https://github.com/okf-memory/okf-agent-memory",
+        "stars": 907,
+        "language": "Go"
+    },
+    {
+        "name": "HelpCode-ai/anythingmcp",
+        "title": "anythingmcp",
+        "description": "Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge graph, SSO/RBAC, audit log and governance built in. Your AI company brain.",
+        "version": null,
+        "website": "https://github.com/HelpCode-ai/anythingmcp",
+        "source": "GitHub",
+        "repository": "https://github.com/HelpCode-ai/anythingmcp",
+        "stars": 895,
+        "language": "TypeScript"
+    },
+    {
+        "name": "alexander-zuev/supabase-mcp-server",
+        "title": "supabase-mcp-server",
+        "description": "Query MCP enables end-to-end management of Supabase via chat interface: read & write query executions, management API support, automatic migration versioning, access to logs and much more.",
+        "version": null,
+        "website": "https://github.com/alexander-zuev/supabase-mcp-server",
+        "source": "GitHub",
+        "repository": "https://github.com/alexander-zuev/supabase-mcp-server",
+        "stars": 837,
+        "language": "Python"
+    },
+    {
+        "name": "toolsdk-ai/toolsdk-mcp-registry",
+        "title": "toolsdk-mcp-registry",
+        "description": "MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR...",
+        "version": null,
+        "website": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
+        "source": "GitHub",
+        "repository": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
+        "stars": 800,
+        "language": "TypeScript"
+    },
+    {
+        "name": "alash3al/stash",
+        "title": "stash",
+        "description": "Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server included. Self-hosted, single binary, no cloud required.",
+        "version": null,
+        "website": "https://github.com/alash3al/stash",
+        "source": "GitHub",
+        "repository": "https://github.com/alash3al/stash",
+        "stars": 773,
+        "language": "Go"
+    },
+    {
+        "name": "Env-Kit/envkit-releases",
+        "title": "envkit-releases",
+        "description": "EnvKit 1.0: free local development environment for Windows, macOS and Linux. nginx/Apache/Caddy, multiple PHP versions, MySQL/MariaDB, PostgreSQL, Redis, MongoDB, Mailpit, Node.js, trusted .test HTTPS and a built-in MCP server. A Laragon, XAMPP, WampServer and Herd alternative.",
+        "version": null,
+        "website": "https://github.com/Env-Kit/envkit-releases",
+        "source": "GitHub",
+        "repository": "https://github.com/Env-Kit/envkit-releases",
+        "stars": 767,
+        "language": "Python"
+    },
+    {
+        "name": "pdovhomilja/nextcrm-app",
+        "title": "nextcrm-app",
+        "description": "The open-source, AI-native CRM you can self-host. CRM, projects, invoicing, documents, email and an MCP server for AI agents. Next.js + PostgreSQL.",
+        "version": null,
+        "website": "https://github.com/pdovhomilja/nextcrm-app",
+        "source": "GitHub",
+        "repository": "https://github.com/pdovhomilja/nextcrm-app",
+        "stars": 762,
+        "language": "TypeScript"
+    },
+    {
+        "name": "neondatabase/mcp-server-neon",
+        "title": "mcp-server-neon",
+        "description": "MCP server for interacting with Neon Management API and databases",
+        "version": null,
+        "website": "https://github.com/neondatabase/mcp-server-neon",
+        "source": "GitHub",
+        "repository": "https://github.com/neondatabase/mcp-server-neon",
+        "stars": 674,
+        "language": "TypeScript"
+    },
+    {
+        "name": "redis/mcp-redis",
+        "title": "mcp-redis",
+        "description": "The official Redis MCP Server is a natural language interface designed for agentic applications to manage and search data in Redis efficiently",
+        "version": null,
+        "website": "https://github.com/redis/mcp-redis",
+        "source": "GitHub",
+        "repository": "https://github.com/redis/mcp-redis",
+        "stars": 653,
+        "language": "Python"
+    },
+    {
+        "name": "chroma-core/chroma-mcp",
+        "title": "chroma-mcp",
+        "description": "A Model Context Protocol (MCP) server implementation that provides database capabilities for Chroma",
+        "version": null,
+        "website": "https://github.com/chroma-core/chroma-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/chroma-core/chroma-mcp",
+        "stars": 606,
+        "language": "Python"
+    },
+    {
+        "name": "centralmind/gateway",
+        "title": "gateway",
+        "description": "Universal MCP-Server for your Databases optimized for LLMs and AI-Agents.",
+        "version": null,
+        "website": "https://github.com/centralmind/gateway",
+        "source": "GitHub",
+        "repository": "https://github.com/centralmind/gateway",
+        "stars": 552,
+        "language": "Go"
+    },
+    {
+        "name": "erikdarlingdata/PerformanceMonitor",
+        "title": "PerformanceMonitor",
+        "description": "Free, open-source SQL Server and Postgres performance monitoring. Collectors, real-time alerts, graphical plan viewer, MCP server for AI analysis. Supports SQL 2016-2025, Azure SQL, AWS RDS, Postgres, Aurora Postgres.",
+        "version": null,
+        "website": "https://github.com/erikdarlingdata/PerformanceMonitor",
+        "source": "GitHub",
+        "repository": "https://github.com/erikdarlingdata/PerformanceMonitor",
+        "stars": 549,
+        "language": "C#"
+    },
+    {
+        "name": "subnetmarco/pgmcp",
+        "title": "pgmcp",
+        "description": "An MCP server to query any Postgres database in natural language.",
+        "version": null,
+        "website": "https://github.com/subnetmarco/pgmcp",
+        "source": "GitHub",
+        "repository": "https://github.com/subnetmarco/pgmcp",
+        "stars": 542,
+        "language": "Go"
+    },
+    {
+        "name": "FreePeak/db-mcp-server",
+        "title": "db-mcp-server",
+        "description": "A powerful multi-database server implementing the Model Context Protocol (MCP) to provide AI assistants with structured access to databases.",
+        "version": null,
+        "website": "https://github.com/FreePeak/db-mcp-server",
+        "source": "GitHub",
+        "repository": "https://github.com/FreePeak/db-mcp-server",
+        "stars": 493,
+        "language": "Go"
+    },
+    {
+        "name": "Higangssh/homebutler",
+        "title": "homebutler",
+        "description": "🏠 Tells you what changed on your server — only what's worth telling. Single Go binary, no database, nothing running on the machines it watches. MCP server built in.",
+        "version": null,
+        "website": "https://github.com/Higangssh/homebutler",
+        "source": "GitHub",
+        "repository": "https://github.com/Higangssh/homebutler",
+        "stars": 444,
+        "language": "Go"
+    },
+    {
+        "name": "Lyellr88/marm-memory",
+        "title": "marm-memory",
+        "description": "Local-first 3-in-1 AI memory layer & MCP server for Claude Code, Codex, Grok, Gemini, VS Code and Cursor. Fuses session history, codebase indexing & concept graphs in SQLite. Enables zero-cloud, privacy-first context & instant recall, supports multi-agent swarms.",
+        "version": null,
+        "website": "https://github.com/Lyellr88/marm-memory",
+        "source": "GitHub",
+        "repository": "https://github.com/Lyellr88/marm-memory",
+        "stars": 441,
+        "language": "Python"
+    },
+    {
+        "name": "runekaagaard/mcp-alchemy",
+        "title": "mcp-alchemy",
+        "description": "A MCP (model context protocol) server that gives the LLM access to and knowledge about relational databases like SQLite, Postgresql, MySQL & MariaDB, Oracle, and MS-SQL.",
+        "version": null,
+        "website": "https://github.com/runekaagaard/mcp-alchemy",
+        "source": "GitHub",
+        "repository": "https://github.com/runekaagaard/mcp-alchemy",
+        "stars": 422,
+        "language": "Python"
+    },
+    {
+        "name": "executeautomation/mcp-database-server",
+        "title": "mcp-database-server",
+        "description": "MCP Database Server is a new MCP Server which helps connect with Sqlite, SqlServer and Posgresql Databases",
+        "version": null,
+        "website": "https://github.com/executeautomation/mcp-database-server",
+        "source": "GitHub",
+        "repository": "https://github.com/executeautomation/mcp-database-server",
+        "stars": 411,
+        "language": "TypeScript"
+    },
+    {
+        "name": "RichardHan/mssql_mcp_server",
+        "title": "mssql_mcp_server",
+        "description": "A Model Context Protocol (MCP) server for Microsoft SQL Server that enables secure database interactions through a controlled interface. Allows AI assistants to safely list tables, read data, and execute SQL queries while maintaining security and structure.",
+        "version": null,
+        "website": "https://github.com/RichardHan/mssql_mcp_server",
+        "source": "GitHub",
+        "repository": "https://github.com/RichardHan/mssql_mcp_server",
+        "stars": 407,
+        "language": "Python"
+    },
+    {
+        "name": "dbcodeio/public",
+        "title": "public",
+        "description": "The database IDE for VS Code, Cursor, and Windsurf. 80+ databases: Postgres, MySQL, SQL Server, MongoDB, Snowflake, and more. AI queries, ER diagrams, SQL notebooks.",
+        "version": null,
+        "website": "https://github.com/dbcodeio/public",
+        "source": "GitHub",
+        "repository": "https://github.com/dbcodeio/public",
+        "stars": 392,
+        "language": "JavaScript"
+    },
+    {
+        "name": "Mistgate/mistgate",
+        "title": "mistgate",
+        "description": "Beta. Self-hosted VPN panel for family, friends or a small team: Hysteria2, VLESS REALITY, AmneziaWG and TrustTunnel, one link per person. Add servers from the browser over SSH; one TCP 443 for several protocols, decoy sites from a template, health checks, Telegram alerts, MCP for AI agents. Two Go binaries, SQLite, no Docker.",
+        "version": null,
+        "website": "https://github.com/Mistgate/mistgate",
+        "source": "GitHub",
+        "repository": "https://github.com/Mistgate/mistgate",
+        "stars": 358,
+        "language": "Go"
+    },
+    {
+        "name": "DAWNCR0W/affine-mcp-server",
+        "title": "affine-mcp-server",
+        "description": "Model Context Protocol server for AFFiNE. Connect AI assistants to AFFiNE workspaces, documents, databases, and collaboration APIs over stdio or HTTP.",
+        "version": null,
+        "website": "https://github.com/DAWNCR0W/affine-mcp-server",
+        "source": "GitHub",
+        "repository": "https://github.com/DAWNCR0W/affine-mcp-server",
+        "stars": 356,
+        "language": "JavaScript"
+    },
+    {
+        "name": "carterlasalle/mac_messages_mcp",
+        "title": "mac_messages_mcp",
+        "description": "An MCP server that securely interfaces with your iMessage database via the Model Context Protocol (MCP), allowing LLMs to query and analyze iMessage conversations. It includes robust phone number validation, attachment processing, contact management, group chat handling, and full support for sending and receiving messages.",
+        "version": null,
+        "website": "https://github.com/carterlasalle/mac_messages_mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/carterlasalle/mac_messages_mcp",
+        "stars": 350,
+        "language": "Python"
+    },
+    {
+        "name": "Dicklesworthstone/mcp_agent_mail_rust",
+        "title": "mcp_agent_mail_rust",
+        "description": "Rust MCP server for coordinating AI coding agents: messaging, inboxes and threads, advisory file locks, a Git-backed archive with SQLite indexing, a TUI, a web UI, and an agent-first robot CLI.",
+        "version": null,
+        "website": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust",
+        "source": "GitHub",
+        "repository": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust",
+        "stars": 345,
+        "language": "Rust"
+    },
+    {
+        "name": "lyonzin/knowledge-rag",
+        "title": "knowledge-rag",
+        "description": "Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector search with cross-encoder reranking on by default, 13 MCP tools, 33 file types including code, re-indexing on file changes. One Python process with embedded ChromaDB and FastEmbed ONNX: no Docker, database server or API key; offline after the first model download.",
+        "version": null,
+        "website": "https://github.com/lyonzin/knowledge-rag",
+        "source": "GitHub",
+        "repository": "https://github.com/lyonzin/knowledge-rag",
+        "stars": 319,
+        "language": "Python"
+    },
+    {
+        "name": "XiHanFun/XiHan.BasicApp",
+        "title": "XiHan.BasicApp",
+        "description": "🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Multi-tenancy, RBAC + ABAC down to field level, approval workflows, form/report/print designers, codegen, chat and calls, AI assistants, plugins, OAuth2/OIDC. PostgreSQL/MySQL/SQL Server. One API over HTTP, gRPC and MCP.",
+        "version": null,
+        "website": "https://github.com/XiHanFun/XiHan.BasicApp",
+        "source": "GitHub",
+        "repository": "https://github.com/XiHanFun/XiHan.BasicApp",
+        "stars": 313,
+        "language": "C#"
+    },
+    {
+        "name": "kiliczsh/mcp-mongo-server",
+        "title": "mcp-mongo-server",
+        "description": "A Model Context Protocol Server for MongoDB",
+        "version": null,
+        "website": "https://github.com/kiliczsh/mcp-mongo-server",
+        "source": "GitHub",
+        "repository": "https://github.com/kiliczsh/mcp-mongo-server",
+        "stars": 282,
+        "language": "TypeScript"
+    }
+]

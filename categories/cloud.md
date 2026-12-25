@@ -1,0 +1,204 @@
+# Cloud & DevOps
+
+200 catalog entries.
+
+- **[AkaPhone](https://akaphone.ai)** - Cloud Android phones for AI agents: tap, type, screenshot, install APKs, run plain-English tasks.
+- **[Ankra](https://docs.ankra.ai/platform/mcp-server)** - Deploy and operate Kubernetes: clusters, stacks, apps, logs, metrics and security, with OAuth.
+- **[AskWatch Google Search Console MCP](https://askwatch.ai/free-tools/google-search-console-mcp)** - Ask Google Search Console in plain language. Hosted, free, no Google Cloud project.
+- **[AUTOMATER.ai](https://automater.ai/)** - Read-only access to your AUTOMATER.ai account: knowledge search, product skills, scheduled tasks.
+- **Arizona statutes and session laws** - Arizona statutes by year, joined with the session laws and bills that changed them.
+- **[boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents](https://boxfor.ai)** - No-signup Linux & HTTPS hosting for AI agents: deploy Python, Node, Docker & SQLite free for 72h.
+- **[Bumblebeez](https://bumblebeez.ai/go/dir-mcpregistry?to=billing)** - Cloud browser for Claude, ChatGPT, Cursor. Take over for logins and 2FA. 25-cent credit, no card.
+- **[CalendarMCP](https://calendarmcp.ai)** - Hosted Google Calendar MCP server for AI agents. No self-hosting or Google Cloud setup.
+- **[Celesto Cloud Computers](https://celesto.ai)** - Hosted MCP for Celesto cloud computers: create, exec, ports, start/stop/delete.
+- **[Alchemist Cloud Tickets](https://chipp.ai/docs/guides/alchemist-mcp-server)** - Dispatch and track Alchemist Cloud tickets, watch deploys, read logs, and query your project DB.
+- **[CloudBrowser](https://cloudbrowser.ai/mcp)** - Give AI agents a real cloud Chrome: open sessions, navigate, read pages, click, type and screenshot.
+- **[CloudCLI](https://cloudcli.ai/docs/mcp-servers/connect-cloudcli-to-ai-clients)** - Manage CloudCLI cloud dev environments and run Claude Code, Codex or OpenCode sessions in them.
+- **[CloudCrane](https://cloudcrane.ai)** - Ask your assistant for an app and it lands on your phone: offline, data on the phone.
+- **[Cloudish](https://cloudish.ai)** - Deploy containers with credits and API keys; builds, logs, status and claim links.
+- **[CloudPi MCP](https://cloudpi.ai)** - Ask about your cloud cost in CloudPi: cost, tags, dimensions, anomalies.
+- **[CloudSchool AI skills](https://mcp.cloudschool.ai/)** - Read-only access to the CloudSchool AI skills library (skills.cloudschool.ai) for agents.
+- **[CloudSwap](https://cloudswap.ai)** - Finds the cheapest cloud for a stateless CPU or GPU job across AWS, Vast.ai, RunPod and more.
+- **[Cloud World Model](https://www.cloudworldmodel.ai)** - Simulate cloud infrastructure and estimate cost before deploying or changing infrastructure.
+- **[CloudXray AI FinOps Directory](https://cloudxray.ai/developers)** - Search and compare 290+ FinOps and cloud cost vendors from the CloudXray AI directory.
+- **[Contabo (VPS) MCP Server](https://run.mcp.com.ai)** - Contabo API (v1.0.0) as MCP tools for cloud provisioning, and management. Powered by HAPI MCP server
+- **[Inspector](https://inspector.contentsweep.ai/)** - Static Python, FastAPI, Docker and Actions checks. Python 3.12 on arm64 macOS or x86_64 Linux.
+- **[Corvio](https://corvio.ai/help/corvio-mcp)** - Cloud notes and AI workspace: search your notes and save AI answers as editable, shareable docs.
+- **[COTAL actions (cotal.ai)](https://cotal.ai)** - cotal.ai actions: product overview, site search, build log, feedback, Cloud waitlist, updates, calls
+- **[DABYTE — Russian B2B SaaS & AI Visibility Index](https://dabyte.ai/)** - Weekly AI share-of-answer for 25 Russian B2B SaaS, Cloud & AI brands on ChatGPT & Perplexity.
+- **[Daiku](https://daiku.ai)** - Your own browser in the cloud, logged in to your sites, shared by you and your AI.
+- **[DarkFunnels documentation](https://docs.darkfunnels.ai)** - Search and read the DarkFunnels docs: WhatsApp AI sales agents connected by QR, no Meta Cloud API.
+- **[ai.dataecho/mcp](https://dataecho.ai)** - Deploy files, sites, and Dockerfile apps to live URLs + private drives for agent memory.
+- **[delega.ai for AWS Pricing Calculator](https://calculator.delega.ai/start/client)** - Create AWS cost estimates and shareable AWS Pricing Calculator URLs.
+- **[ai.dimetrics/dimetrics](https://www.dimetrics.ai/docs/mcp)** - HPC lease economics, datacenter power, debt linkage, and political risk for miners and neoclouds.
+- **[Arcane RMCP](https://rarcane.dinglebear.ai)** - Arcane Docker and Compose management over MCP and CLI with authenticated stdio and HTTP.
+- **[Synapse RMCP](https://github.com/dinglebear-ai/synapse)** - Host, Docker, Compose, SSH, logs, ZFS, and file operations over MCP and CLI.
+- **[Unraid RMCP](https://github.com/dinglebear-ai/unraid)** - Rust MCP server and CLI for Unraid GraphQL operations across NAS, Docker, VM, and storage workflows.
+- **[Druks](https://druks.ai)** - Run, approve and inspect durable agent runs on your Druks Cloud instance.
+- **[Duzz Devices MCP (iOS, Android, Chrome, Windows GPU)](https://duzz.ai/devices-mcp)** - Real iPhone/iOS, Android mobile, Chrome & Windows GPU cloud devices for AI agents (Remote OAuth).
+- **[EmpirioLabs AI](https://docs.empiriolabs.ai/mcp)** - Every EmpirioLabs model and platform feature as tools: chat, media, search, jobs, GPU Cloud, agents.
+- **[Enclave](https://docs.enclave.ai/integrations/mcp)** - Read and triage verified security findings, PR scans, workflows, cloud graph and the Threat Feed.
+- **[Everpod](https://everpod.ai/docs/api)** - Your own AI agent on an always-on cloud computer: Claude Code, Codex and more, or managed OpenClaw.
+- **[ExducerAI GPU cloud](https://exducer.ai/agents)** - Rent whole RTX PRO 6000 Blackwell GPUs in Montréal: quote, book, connect, stop, billing.
+- **[FlutterGo](https://fluttergo.ai/integrations/mcp/)** - Create, edit, preview, and build Flutter apps via FlutterGo.AI cloud MCP (OAuth).
+- **[Fluxmail Cloud](https://fluxmail.ai/cloud)** - Hosted MCP server for your Gmail, Outlook and IMAP mail, with mailboxes and scopes set per agent.
+- **[FutureInfra](https://futureinfra.ai/)** - Korean cloud for AI agents — servers, Docker apps with HTTPS, domains, scraping, 300+ AI models
+- **[Galon Cloud](https://galon.ai)** - Your AI deploys for you: sites, functions, email, search, databases and domains over MCP.
+- **[alfred_](https://get-alfred.ai/mcp)** - Up to 6 inboxes plus Google, Outlook and iCloud calendars and your drives in one connection.
+- **[Rush](https://getrush.ai/docs/concepts/mcp-server/)** - Hand Rush a task: a cloud agent does the work and returns a PR, report, files or answer.
+- **[GPU.ai](https://gpu.ai/docs/mcp)** - Launch and manage cloud GPUs on GPU.ai. Live prices, instances, fine-tuning, and inference.
+- **[Hlix](https://docs.hlix.ai/mcp/)** - Build software with your Hlix cloud team: start work, check progress, preview, review and ship.
+- **[InboxToApps](https://inboxtoapps.ai)** - Connect iCloud, Fastmail, Yahoo, or any IMAP inbox to AI assistants. Your email is never stored.
+- **[JackHamr](https://www.jackhamr.ai/docs/mcp)** - Your AI dev team: agents that build, test, review and ship, each on its own cloud machine.
+- **[JurisNet: Latin American legal data](https://www.jurisnet.ai/mcp)** - Search laws, gazettes and case law from Argentina, Brazil, Chile and Mexico. Read-only; API key.
+- **ai.kaiv/docker-facts** - Does that Docker tag actually exist? Real tags, sizes and platforms, live from Docker Hub.
+- **ai.kaiv/is-it-down** - Is GitHub, npm, Cloudflare or your AI provider down right now? 20 status pages, one call.
+- **[Keystone](https://keystonecloud.ai/connect-your-ai)** - Your AI does the work in your business apps: calls, Google Maps rankings, ads, reviews and websites.
+- **[ai.levelfour/levelfour-mcp](https://docs.levelfour.ai/mcp)** - Cloud, SaaS and AI spend in one system of record. Each saving applied for you or shipped as code.
+- **[Linkly AI](https://linkly.ai)** - Search and read the documents on your computer and your cloud libraries.
+- **[Locul Cloud Memory](https://locul.ai)** - Recall memories, entity profiles and source notes from your Locul cloud brain in any AI chat.
+- **[CometCloud AI](https://looloomi.ai)** - Crypto and TradFi intelligence with proof: CIS scores, cycle readings, anchored forward records.
+- **[LumiCage Sandboxes](https://lumicage.com/docs/mcp)** - LumiCage sandboxes for AI agents: commands, Python or JS, files, ports, pause. E2B-compatible.
+- **[MailConnect.ai — Email, IMAP & SMTP MCP Server (Gmail, iCloud, Yahoo, Fastmail, Zoho)](https://mailconnect.ai)** - Universal IMAP & SMTP email MCP server for Gmail, iCloud, Yahoo, Fastmail, Zoho & custom mailboxes.
+- **[mailmcp](https://mailmcp.ai)** - Your mailboxes in ChatGPT and Claude: Gmail, iCloud, Fastmail, any IMAP. Passwords stay yours.
+- **[Memocore](https://memocore.ai)** - Cloud memory for AI agents and teams — save, search, recall.
+- **[Mermaid Flow](https://mermaid.ai)** - Agentic workflows drawn as flowcharts: built and fixed by your AI assistant, run in our cloud.
+- **[Meshive](https://docs.meshive.ai/sdk-cli/mcp/)** - Rent GPUs, run tasks and serve models on the Meshive GPU cloud from any AI agent.
+- **[Mirvio Cloud Video & Audio Tools](https://mirvio.ai/mcp)** - 8 Hosted MCP tools & 9 cloud video/audio ad ops + 12-network /ad-specs.json & 59 browser tools.
+- **[Mobile Next MCP](https://mobilenext.ai/docs/cloud/introduction)** - Real iOS and Android devices in the cloud for AI agents. Remote server, nothing to install.
+- **[Monolithos](https://monolithos.ai)** - Recall authorized Vault notes with keyword and hybrid search, original excerpts, and source paths.
+- **[Nurax MCP](https://nurax.ai/nurax-mcp-app/)** - Cloud computer and 23 tools for AI agents: shell, files, presentations, documents, browser.
+- **[Agent Guild](https://github.com/oddessentials/agent-guild/blob/main/docs/mcp.md)** - See and steer Claude Code, Codex, Antigravity, Grok, Docker Agent and shell sessions in Agent Guild.
+- **[OhMyBug](https://ohmybug.ai/)** - Code review for your coding agent's changes: a cloud bug hunt. From $4; $0 if clean or minor-only.
+- **[OpenCloud](https://opencloud.ai)** - Build, preview, verify, deploy, and operate full-stack web apps on OpenCloud.
+- **[ai.openhelm/openhelm](https://openhelm.ai)** - Autonomous cloud agent tasks: real browser + your tools, structured evidence-backed results.
+- **[Open Meetings](https://openmeetings.ai/connector)** - Bring any AI agent into Google Meet, Zoom or Teams calls: it listens, talks, draws and more.
+- **[Organize with AI](https://organizewith.ai/en/guides/connect-ai-assistants)** - Search photos/videos; manage collections, people and duplicates. Requires paid OwAI Cloud Access.
+- **[Spaces by Peakflo](https://spaces.peakflo.ai)** - Hand off repetitive finance and ops work to cloud agents or people.
+- **[ai.plori/plori](https://plori.ai)** - Create and drive plori cloud agents and workflows over MCP; each agent has its own environment.
+- **[postkeep](https://postkeep.ai)** - Hosted MCP server for Gmail, Outlook, iCloud, Fastmail & Yahoo Mail with per-workspace controls.
+- **[ReasonGraph Cloud memory](https://memory.primaxiom.ai)** - Graph memory for AI agents: entities, cause-effect links, cross-session recall, time travel.
+- **[Pure Global AI: Medical Device Market Access](https://pureglobal.ai)** - Medical device registration requirements, timelines, registries, laws, news, classifier and costs.
+- **[Norma: AI Code Governance by Quality Clouds](https://qualityclouds.ai/norma)** - AI code governance and code review for Claude Code, Copilot and Cursor. Checks rules and security.
+- **[ai.radixia/blog](https://www.radixia.ai)** - Search and read the Radixia blog (enterprise AI, cloud, open source) via MCP.
+- **[Regulations.ai — Global AI Law Tracker](https://regulations.ai)** - AI laws worldwide: status, dates, sources, enforcement, glossary, and model rules (not law). No key.
+- **[CryptoPulse Data API](https://cryptopulse.saascloud.ai)** - Pay-per-call crypto market intelligence for AI agents. USDC on Base via x402.
+- **[SafeLaw: Uzbekistan Law](https://safelaw.ai/mcp)** - Official texts of Uzbekistan codes, laws and Supreme Court Plenum rulings, plus court practice
+- **[box by Simular](https://box.simular.ai/docs/mcp)** - A cloud Linux desktop for your AI: browse, click, type, read the screen and run commands.
+- **ai.smithery/ImRonAI-mcp-server-browserbase** - Automate cloud browsers to navigate websites, interact with elements, and extract structured data.…
+- **ai.smithery/browserbasehq-mcp-browserbase** - Provides cloud browser automation capabilities using Stagehand and Browserbase, enabling LLMs to i…
+- **ai.smithery/ctaylor86-mcp-video-download-server** - Connect your video workflows to cloud storage. Organize and access video assets across projects wi…
+- **ai.smithery/hithereiamaliff-mcp-nextcloud** - A comprehensive Model Context Protocol (MCP) server that enables AI assistants to interact with yo…
+- **ai.smithery/skr-cloudify-clickup-mcp-server-new** - Manage your ClickUp workspace by creating, updating, and organizing tasks, lists, folders, and tag…
+- **Synlake** - Unified API to query AWS, GCP, Azure and generate Terraform/CLI execution kits for AI agents.
+- **ai.thoughtbox.api/thoughts** - An MCP server that provides read access to your cloud storage providers, bank accounts and more.
+- **[TESI — Cleanroom Verifier & Cloud Linux + Chrome Computer](https://toolsenabled.ai/agents/)** - $0 Ed25519 cleanroom verifier, disposable Linux+Chrome VMs & Lean 4. $5+$10 trial, x402/MPP.
+- **[TrackRadar](https://trackradar.ai)** - Track ID for Instagram, SoundCloud, YouTube, TikTok, Mixcloud — incl. underground and unreleased.
+- **[Traxer Powersports Intelligence MCP (Zero-Auth)](https://www.traxer.ai)** - 5-category BuyCheck, diagnostics, OEM fluids, recalls & UTV laws (UTV/ATV/MX/Sled/PWC, 6 tools).
+- **[Montage (trymontage.ai)](https://trymontage.ai)** - Cloud video studio for coding agents: write films as code, render in the cloud, steer with notes.
+- **[Turn Zero Cloud for Backend & Hosting](https://turnzero.ai/backend-and-hosting/)** - Host sites and backends with sign-in, databases and storage. Free monthly allowance, no card needed.
+- **[UltraNaut](https://ultranaut.ai)** - Pre-read email, scanned PDF, photo & cloud file work memory with DuckDB SQL over OAuth 2.1 MCP.
+- **[GPU Cloud Prices](https://unitedcompute.ai/api)** - Live rental prices and real availability for 70+ GPUs (H100, B200, RTX 5090) across 50+ clouds.
+- **Willform Agent** - Deploy containers on Kubernetes with x402 billing. 9 workload types and source builds.
+- **[Wiv](https://wiv.ai)** - Automate FinOps workflows, cases, and cloud ops via the Wiv Workflow API.
+- **[Legal acts of Armenia (acts.am)](https://acts.am/en/developers)** - Search and read Armenian laws, codes, decisions and court rulings. Unofficial, updated nightly.
+- **[Action Log](https://www.actionlog.app/help/mcp-server)** - Executive status across Jira, Azure DevOps and Basecamp: workstreams, scorecard and actions.
+- **[Airbin](https://developer.airbin.app)** - Your Airbin AI cloud in any AI app: ask about your files, search them, reminders, documents.
+- **[Andock](https://andock.app)** - Search, read and sort IMAP mail (Yahoo, AOL, iCloud, GMX, IONOS), find open replies and save drafts.
+- **[APICK Image Analysis](https://apick.app/dev_guide/mcp)** - Unsafe image detection, image similarity and word cloud generation
+- **[dbx](https://github.com/t8y2/dbx)** - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
+- **[Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)** - 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.
+- **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** - Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+- **[docker-android](https://github.com/budtmo/docker-android)** - Android in docker solution with noVNC supported, video recording, mcp server and AI-agent
+- **[casdoor](https://github.com/casdoor/casdoor)** - An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD
+- **[pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server)** - The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.
+- **[openshorts](https://github.com/mutonby/openshorts)** - Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.
+- **[mcp](https://github.com/awslabs/mcp)** - Open source MCP Servers for AWS
+- **[webiny-js](https://github.com/webiny/webiny-js)** - Open-source, self-hosted CMS platform on AWS serverless (Lambda, DynamoDB, S3). TypeScript framework with multi-tenancy, lifecycle hooks, GraphQL API, and AI-assisted development via MCP server. Built for developers at large organizations.
+- **[ghidra-mcp](https://github.com/bethington/ghidra-mcp)** - Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.
+- **[sandbox](https://github.com/agent-infra/sandbox)** - All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.
+- **[agent-device](https://github.com/callstack/agent-device)** - Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.
+- **[mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare)** - Product specific Cloudflare MCP servers
+- **[radar](https://github.com/skyhook-io/radar)** - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.
+- **[agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws)** - Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
+- **[carbon](https://github.com/crbnos/carbon)** - Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.
+- **[crosspaste-desktop](https://github.com/CrossPaste/crosspaste-desktop)** - Cross-device clipboard sync for macOS, Windows & Linux — end-to-end encrypted, LAN-only, no cloud. OCR, CLI and MCP server built in.
+- **[nitrostack](https://github.com/nitrocloudofficial/nitrostack)** - The full-stack TypeScript framework to build, test, and deploy production-ready MCP servers and AI-native apps.
+- **[kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server)** - Model Context Protocol (MCP) server for Kubernetes and OpenShift
+- **[Unla](https://github.com/AmoyLab/Unla)** - 🧩 MCP Gateway - A lightweight gateway service that instantly transforms existing MCP Servers and APIs into MCP servers with zero code changes. Features Docker deployment and management UI, requiring no infrastructure modifications.
+- **[azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp)** - The MCP server for Azure DevOps, bringing the power of Azure DevOps directly to your agents.
+- **[mirobody](https://github.com/thetahealth/mirobody)** - Mirror your body in data. One standard, every source, one complete picture of you: a self-hosted health record built from lab reports, wearables and genetics, with every number traced to its source and a built-in MCP server. Run it with Docker and one LLM key, or keep every model local on llama.cpp.
+- **[deja-vu](https://github.com/vshulcz/deja-vu)** - Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.
+- **[azure-skills](https://github.com/microsoft/azure-skills)** - Official agent plugin providing skills and MCP server configurations for Azure scenarios.
+- **[terravision](https://github.com/patrickchugh/terravision)** - Cloud architecture diagrams in both directions: AI prompt or JSON to diagram, diagram to Terraform via MCP server, and Terraform to diagram via CLI or CI/CD. Using Official AWS, Azure and GCP icons.
+- **[docker-mcp-tutorial](https://github.com/theNetworkChuck/docker-mcp-tutorial)** - Complete tutorial materials for building MCP servers with Docker - from NetworkChuck's video
+- **[duckle](https://github.com/slothflowlabs/duckle)** - Open-source ETL/ELT on DuckDB for every environment: build data pipelines on a visual canvas, in Python or in SQL, then run them self-hosted on your servers, in Docker or Kubernetes, or in any cloud. 440+ components: dbt, CDC, data quality, reverse ETL, lineage, Talend job import, MCP for AI agents. No account, no per-row billing.
+- **[mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes)** - MCP Server for kubernetes management commands
+- **[ollaya](https://github.com/ollaya-dev/ollaya)** - Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 model families (Laya, pplx-decider, Clef, Winnow, coba...) locally or self-hosted behind /v1/systemone. The TypeSafe SDK works unchanged: set its base URL and pick an open model. CLI, desktop app, Docker, MCP server, public bench.
+- **[keeper.sh](https://github.com/ridafkih/keeper.sh)** - Calendar sync tool & universal calendar MCP server. Aggregate, sync and control calendars on Google, Outlook, Office 365, iCloud, CalDAV or ICS.
+- **[crw](https://github.com/fastcrw/crw)** - Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler & search API with MCP server for AI agents. Drop-in Firecrawl-compatible API (/scrape, /crawl, /search). 2.3x faster than Tavily, 1.5x faster than Firecrawl in 1K-URL benchmarks. 6 MB RAM, single binary. Self-host or use managed cloud.
+- **[mcp](https://github.com/cloudflare/mcp)** - MCP server for the Cloudflare API
+- **[azure-mcp](https://github.com/Azure/azure-mcp)** - The Azure MCP Server, bringing the power of Azure to your agents.
+- **[fess](https://github.com/codelibs/fess)** - Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web / file / DB / cloud sources, 20+ languages, REST API, and AI/RAG & semantic search. Apache-2.0.
+- **[SuperHive](https://github.com/wangrongding/SuperHive)** - An open-source shared workspace for humans and AI coding agents. Run it on your own computer or a cloud server and open it in the browser.
+- **[comfyui-mcp](https://github.com/artokun/comfyui-mcp)** - Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 38 MCP tools, 42 AI skills, 56 installer packs. Local, LAN, VPS, or Comfy Cloud.
+- **[AI-Gateway](https://github.com/Azure-Samples/AI-Gateway)** - Labs to explore AI Models, MCP servers, and Agents with the AI Gateway powered by Azure API Management and Microsoft Foundry 🚀
+- **[mcp-boilerplate](https://github.com/iannuttall/mcp-boilerplate)** - A remote Cloudflare MCP server boilerplate with user authentication and Stripe for paid tools.
+- **[devnors-data-mcp](https://github.com/DevnorsAI/devnors-data-mcp)** - MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data.
+- **[android-remote-control-mcp](https://github.com/danielealbano/android-remote-control-mcp)** - An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of the box in addition to cloudflare and ngrok).
+- **[kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server)** - Published in CNCF Landscape: A MCP server for Kubernetes.
+- **[selfhost-ai](https://github.com/kossakovsky/selfhost-ai)** - One-command installer for a self-hosted AI stack on your own server: n8n, Ollama, Open WebUI, OpenClaw, Dify, Flowise, Supabase, ComfyUI, Qdrant & 30+ tools. Docker Compose, automatic HTTPS via Caddy, built-in monitoring. Free Zapier/Make alternative.
+- **[gcloud-mcp](https://github.com/googleapis/gcloud-mcp)** - gcloud MCP server
+- **[mcp-gateway](https://github.com/microsoft/mcp-gateway)** - MCP Gateway is a reverse proxy and management layer for MCP servers, enabling scalable, session-aware stateful routing and lifecycle management of MCP servers in Kubernetes environments.
+- **[caldrin-search-oss](https://github.com/ankurmans/caldrin-search-oss)** - SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.
+- **[aseprite-ai-artist](https://github.com/with-pebbly/aseprite-ai-artist)** - Your coding agent paints pixel art in the Aseprite window you already have open. MCP server + skills for Claude Code, omp, Codex, Gemini CLI and Cursor — draws, looks at its work, animates and exports. Gallery and benchmark: pixeli.pebbly.space
+- **[master-fetch](https://github.com/dondai1234/master-fetch)** - MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no API keys.
+- **[purple](https://github.com/erickochen/purple)** - Free, open-source terminal SSH manager and SSH config editor in Rust for macOS and Linux that keeps ~/.ssh/config in sync with 18 cloud providers, monitors live SSH tunnels and manages Docker and Podman containers fleet-wide. Plus scp, Vault SSH certs and an MCP server for AI agents.
+- **[stash](https://github.com/alash3al/stash)** - Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server included. Self-hosted, single binary, no cloud required.
+- **[mcp-server-docker](https://github.com/ckreiling/mcp-server-docker)** - MCP server for Docker
+- **[cloud-run-mcp](https://github.com/GoogleCloudPlatform/cloud-run-mcp)** - MCP server to deploy apps to Cloud Run
+- **[mouse-mcp](https://github.com/SonicloudTech/mouse-mcp)** - Hardware mouse MCP server for AI agents on Windows x64. USB HID control and voice dictation; requires compatible uMouse hardware and firmware. 面向 AI 智能体的硬件鼠标 MCP：USB HID 控制与语音听写，需要兼容的 uMouse 设备与固件。
+- **[corvo-nfse](https://github.com/corvo-technology/corvo-nfse)** - Open-source API to issue Brazilian invoices (NFS-e, NF-e and NFC-e). Self-hosted or cloud, with REST, webhooks and an MCP server for AI agents.
+- **[floci-ui](https://github.com/floci-io/floci-ui)** - Any Cloud. Locally. Web console and MCP server for the Floci emulators: AWS, Azure, GCP and OCI.
+- **[ethora](https://github.com/dappros/ethora)** - SDK monorepo for the Ethora chat / messaging platform. (1) Pick an SDK for your frontend stack. (2) Integrate manually or with ethora-setup. (3) Optionally configure app settings, deploy AI agents etc. Server: ethora.com cloud (free), self-hosted (AWS, Docker, Helm, Cloudron) or a managed dedicated server with SLA. All options: ethora.com/get
+- **[PerformanceMonitor](https://github.com/erikdarlingdata/PerformanceMonitor)** - Free, open-source SQL Server and Postgres performance monitoring. Collectors, real-time alerts, graphical plan viewer, MCP server for AI analysis. Supports SQL 2016-2025, Azure SQL, AWS RDS, Postgres, Aurora Postgres.
+- **[revyl-cli](https://github.com/RevylAI/revyl-cli)** - Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills
+- **[mcp-server-gateway](https://github.com/harish-gaggar/mcp-server-gateway)** - MCP gateway & OAuth MCP servers. LangGraph agent: memory, eval/tracking, PII guard, context trimming. Docker quick start for enterprise agents.
+- **[iam-policy-autopilot](https://github.com/awslabs/iam-policy-autopilot)** - IAM Policy Autopilot is an open source static code analysis tool that helps you quickly create baseline AWS IAM policies that you can refine as your application evolves. This tool is available as a command-line utility and MCP server for use within AI coding assistants for quickly building IAM policies.
+- **[docker-mcp](https://github.com/QuantGeekDev/docker-mcp)** - A docker MCP Server (modelcontextprotocol)
+- **[r3bl-open-core](https://github.com/r3bl-org/r3bl-open-core)** - Fully async Rust TUI engine 🦀. For powering AI/LLM coding agents, Cloud/SSH workflows & interactive CLIs: non-blocking readline, inline dialogs, React/Elm-style full-screen TUI, Markdown editor, PTY multiplexing & rust-analyzer MCP server.
+- **[seo-monster](https://github.com/avansaber/seo-monster)** - SEOMonster: a local, user-credential-driven MCP server for SEO workflows over Google Search Console, GA4, PageSpeed Insights, and Cloudflare. Read-first, open source.
+- **[docker-mailserver](https://github.com/jeboehm/docker-mailserver)** - Self-hosted email server with Docker/Kubernetes support. Features IMAP, SMTP, spam filtering, webmail, and web admin.
+- **[kmcp](https://github.com/kagent-dev/kmcp)** - CLI tool and Kubernetes Controller for building, testing and deploying MCP servers
+- **[mcp-email-server](https://github.com/Wh1isper/mcp-email-server)** - Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code, Codex, Cursor & OpenClaw — connect Gmail, iCloud, Fastmail, Proton Mail Bridge, QQ & 163 Mail with private credential storage and allowlists.
+- **[nextcloud-mcp-server](https://github.com/cbcoutinho/nextcloud-mcp-server)** - Nextcloud MCP Server
+- **[classifier-dev](https://github.com/mrmps/classifier-dev)** - Zero-shot text classification over plain HTTP — no API key, no account. One Cloudflare Worker, a CLI, and an MCP server. https://classifier.dev
+- **[minthcm](https://github.com/minthcm/minthcm)** - MintHCM: AI-enabled open source HCM. Recruitment, onboarding, time and leave, appraisals and more. MCP server in core since 4.2.0. Self-hosted or MintHCM Cloud. AGPL-3.0.
+- **[marm-memory](https://github.com/Lyellr88/marm-memory)** - Local-first 3-in-1 AI memory layer & MCP server for Claude Code, Codex, Grok, Gemini, VS Code and Cursor. Fuses session history, codebase indexing & concept graphs in SQLite. Enables zero-cloud, privacy-first context & instant recall, supports multi-agent swarms.
+- **[3d-new-era-ai](https://github.com/3dneweraai/3d-new-era-ai)** - Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, checks lighting and ergonomics, and renders photos — live, on your own machine.
+- **[whatsapp-mcp](https://github.com/finereli/whatsapp-mcp)** - A read-only MCP server that lets your AI agent search and read your own WhatsApp messages. Use it free at whatsapp.finereli.com, or run your own copy on Cloudflare.
+- **[mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops)** - An MCP server for Azure DevOps
+- **[MARS](https://github.com/andrea-magni/MARS)** - REST framework for Delphi: JAX-RS style resources and routes, servers and clients, JWT, OpenAPI 3, FireDAC and Devart UniDAC/MyDAC/IBDAC, SSE, MCP servers for AI agents. Windows, Linux, Docker.
+- **[mcp-k8s-go](https://github.com/strowk/mcp-k8s-go)** - MCP server connecting to Kubernetes
+- **[mcp-proxy-for-aws](https://github.com/aws/mcp-proxy-for-aws)** - AWS MCP Proxy Server
+- **[run-model-context-protocol-servers-with-aws-lambda](https://github.com/awslabs/run-model-context-protocol-servers-with-aws-lambda)** - Run existing Model Context Protocol (MCP) stdio-based servers in AWS Lambda functions
+- **[localmind](https://github.com/abdulmominsakib/localmind)** - A mobile application designed to provide a beautiful, fast, and privacy-respecting interface for on device LLM and local LLM servers and cloud providers
+- **[FlareMo](https://github.com/realchendahuang/FlareMo)** - 跑在 Cloudflare 上的 AI 原生第二大脑：零服务器、零运维，记录、任务与文章沉淀为你的知识库，也是 AI Agent 的长期记忆。 / An AI-native second brain on Cloudflare: zero servers, zero upkeep.
+- **[mistgate](https://github.com/Mistgate/mistgate)** - Beta. Self-hosted VPN panel for family, friends or a small team: Hysteria2, VLESS REALITY, AmneziaWG and TrustTunnel, one link per person. Add servers from the browser over SSH; one TCP 443 for several protocols, decoy sites from a template, health checks, Telegram alerts, MCP for AI agents. Two Go binaries, SQLite, no Docker.
+- **[mcp-server-code-execution-mode](https://github.com/elusznik/mcp-server-code-execution-mode)** - An MCP server that executes Python code in isolated rootless containers with optional MCP server proxying. Implementation of Anthropic's and Cloudflare's ideas for reducing MCP tool definitions context bloat.
+- **[synapse-ai](https://github.com/synapseorch-ai/synapse-ai)** - SynapseOrch: AI workflows that follow the plan. Describe a job, approve the steps, run them on any model, local or cloud. MCP server included. Open source (AGPL-3.0).
+- **[iso-topology](https://github.com/NexusFox88/iso-topology)** - Draw and edit cloud architecture diagrams with a coding agent. Render a flat topology and a 2.5D isometric view from one project. Review changed connections in Git. Local CLI, MCP server and Studio.
+- **[code-sandbox-mcp](https://github.com/Automata-Labs-team/code-sandbox-mcp)** - An MCP server to create secure code sandbox environment for executing code within Docker containers. This MCP server provides AI applications with a safe and isolated environment for running code while maintaining security through containerization.
+- **[paws-on-mcp](https://github.com/hemanth/paws-on-mcp)** - A comprehensive Model Context Protocol (MCP) server implementing the latest specification.
+- **[knowledge-rag](https://github.com/lyonzin/knowledge-rag)** - Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector search with cross-encoder reranking on by default, 13 MCP tools, 33 file types including code, re-indexing on file changes. One Python process with embedded ChromaDB and FastEmbed ONNX: no Docker, database server or API key; offline after the first model download.
+- **[lunora](https://github.com/anolilab/lunora)** - Type-safe, real-time backend with Vite, Rsbuild and Rspack support, deployed on Cloudflare Workers and Durable Objects. Auth, storage, scheduling and an MCP server for AI agents. Convex-style DX.
+- **[Hatoba](https://github.com/scarletkc/Hatoba)** - Open-source desktop SSH client with an AI assistant and end-to-end encrypted sync through your own Cloudflare account or server
+- **[aws-mcp](https://github.com/RafalWilinski/aws-mcp)** - Talk with your AWS using Claude. Model Context Protocol (MCP) server for AWS. Better Amazon Q alternative.
+- **[pasal](https://github.com/ilhamfp/pasal)** - Pasal.id - The first open, AI-native Indonesian legal platform. MCP server + REST API + web app giving AI grounded access Indonesian laws.
+- **[comfy-skills](https://github.com/Comfy-Org/comfy-skills)** - Comfy Cloud product skills: slash commands for generating images, video, audio, and 3D with Comfy Cloud agents. Single source of truth for the installer and MCP server.
+- **[saasmail](https://github.com/choyiny/saasmail)** - Self-hosted email server for SaaS teams on Cloudflare Workers with WebMCP support
+- **[asobeast](https://github.com/AsoBeast/asobeast)** - Open-source ASO tool and keyword rank tracker for the App Store and Google Play. Try asobeast.com free for 7 days or self-host with Docker (AGPL-3.0). Built-in MCP server.
+- **[mcp-server-synology](https://github.com/atom2ueki/mcp-server-synology)** - 💾 Model Context Protocol (MCP) server for Synology NAS - Enables AI assistants (Claude, Cursor, Continue) to manage files, downloads, and system operations through secure API integration. Features Docker deployment, auto-authentication, and comprehensive file system tools.
+- **[remarkable-mcp](https://github.com/SamMorrowDrums/remarkable-mcp)** - MCP server for accessing reMarkable tablet data - sync files, extract text from highlights, and browse your reMarkable cloud
+- **[SerpScrap](https://github.com/ecoron/SerpScrap)** - SerpScrap retrieves structured search results for SEO, research, and automation. It is available as a Python package, a CLI, a Docker application, and an MCP-compatible server. Results are JSON-compatible and preserve the source engine, rank, URL, title, snippets, result type, and typed failures.
+- **[project-nova](https://github.com/dujonwalker/project-nova)** - Project NOVA is an agent-agnostic toolkit of 25 MCP servers with Docker/Compose deployments and optional skills. Use the servers with any MCP-compatible harness.

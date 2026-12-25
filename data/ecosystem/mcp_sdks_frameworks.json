@@ -1,0 +1,145 @@
+[
+    {
+        "name": "PrefectHQ/fastmcp",
+        "title": "fastmcp",
+        "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+        "version": null,
+        "website": "https://github.com/PrefectHQ/fastmcp",
+        "source": "GitHub",
+        "repository": "https://github.com/PrefectHQ/fastmcp",
+        "stars": 29109,
+        "language": "Python"
+    },
+    {
+        "name": "modelcontextprotocol/python-sdk",
+        "title": "python-sdk",
+        "description": "The official Python SDK for Model Context Protocol servers and clients",
+        "version": null,
+        "website": "https://github.com/modelcontextprotocol/python-sdk",
+        "source": "GitHub",
+        "repository": "https://github.com/modelcontextprotocol/python-sdk",
+        "stars": 25240,
+        "language": "Python"
+    },
+    {
+        "name": "modelcontextprotocol/typescript-sdk",
+        "title": "typescript-sdk",
+        "description": "The official TypeScript SDK for Model Context Protocol servers and clients",
+        "version": null,
+        "website": "https://github.com/modelcontextprotocol/typescript-sdk",
+        "source": "GitHub",
+        "repository": "https://github.com/modelcontextprotocol/typescript-sdk",
+        "stars": 13984,
+        "language": "TypeScript"
+    },
+    {
+        "name": "mcp-use/mcp-use",
+        "title": "mcp-use",
+        "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
+        "version": null,
+        "website": "https://github.com/mcp-use/mcp-use",
+        "source": "GitHub",
+        "repository": "https://github.com/mcp-use/mcp-use",
+        "stars": 11096,
+        "language": "TypeScript"
+    },
+    {
+        "name": "modelcontextprotocol/go-sdk",
+        "title": "go-sdk",
+        "description": "The official Go SDK for Model Context Protocol servers and clients. Maintained in collaboration with Google.",
+        "version": null,
+        "website": "https://github.com/modelcontextprotocol/go-sdk",
+        "source": "GitHub",
+        "repository": "https://github.com/modelcontextprotocol/go-sdk",
+        "stars": 5506,
+        "language": "Go"
+    },
+    {
+        "name": "modelcontextprotocol/csharp-sdk",
+        "title": "csharp-sdk",
+        "description": "The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft.",
+        "version": null,
+        "website": "https://github.com/modelcontextprotocol/csharp-sdk",
+        "source": "GitHub",
+        "repository": "https://github.com/modelcontextprotocol/csharp-sdk",
+        "stars": 4707,
+        "language": "C#"
+    },
+    {
+        "name": "modelcontextprotocol/java-sdk",
+        "title": "java-sdk",
+        "description": "The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI",
+        "version": null,
+        "website": "https://github.com/modelcontextprotocol/java-sdk",
+        "source": "GitHub",
+        "repository": "https://github.com/modelcontextprotocol/java-sdk",
+        "stars": 3786,
+        "language": "Java"
+    },
+    {
+        "name": "modelcontextprotocol/php-sdk",
+        "title": "php-sdk",
+        "description": "The official PHP SDK for Model Context Protocol servers and clients. Maintained in collaboration with The PHP Foundation.",
+        "version": null,
+        "website": "https://github.com/modelcontextprotocol/php-sdk",
+        "source": "GitHub",
+        "repository": "https://github.com/modelcontextprotocol/php-sdk",
+        "stars": 1701,
+        "language": "PHP"
+    },
+    {
+        "name": "modelcontextprotocol/swift-sdk",
+        "title": "swift-sdk",
+        "description": "The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple",
+        "version": null,
+        "website": "https://github.com/modelcontextprotocol/swift-sdk",
+        "source": "GitHub",
+        "repository": "https://github.com/modelcontextprotocol/swift-sdk",
+        "stars": 1677,
+        "language": "Swift"
+    },
+    {
+        "name": "modelcontextprotocol/kotlin-sdk",
+        "title": "kotlin-sdk",
+        "description": "The official Kotlin SDK for Model Context Protocol servers and clients. Maintained in collaboration with JetBrains",
+        "version": null,
+        "website": "https://github.com/modelcontextprotocol/kotlin-sdk",
+        "source": "GitHub",
+        "repository": "https://github.com/modelcontextprotocol/kotlin-sdk",
+        "stars": 1510,
+        "language": "Kotlin"
+    },
+    {
+        "name": "ArcadeAI/arcade-mcp",
+        "title": "arcade-mcp",
+        "description": "MCP Server Framework and Tool Development library for building custom capabilities into agents. ",
+        "version": null,
+        "website": "https://github.com/ArcadeAI/arcade-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/ArcadeAI/arcade-mcp",
+        "stars": 1126,
+        "language": "Python"
+    },
+    {
+        "name": "laravel/mcp",
+        "title": "mcp",
+        "description": "Rapidly build MCP servers for your Laravel applications.",
+        "version": null,
+        "website": "https://github.com/laravel/mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/laravel/mcp",
+        "stars": 898,
+        "language": "PHP"
+    },
+    {
+        "name": "golf-mcp/golf",
+        "title": "golf",
+        "description": "Production-Ready MCP Server Framework • Build, deploy & scale secure AI agent infrastructure • Includes Auth, Observability, Debugger, Telemetry & Runtime • Run real-world MCPs powering AI Agents ",
+        "version": null,
+        "website": "https://github.com/golf-mcp/golf",
+        "source": "GitHub",
+        "repository": "https://github.com/golf-mcp/golf",
+        "stars": 848,
+        "language": "Python"
+    }
+]

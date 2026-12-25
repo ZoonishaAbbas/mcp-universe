@@ -1,0 +1,703 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MCP Universe | Server Intelligence</title>
+<style>
+:root {
+    color-scheme: dark;
+    --bg: #090817;
+    --surface: #141329;
+    --surface2: #201b3b;
+    --line: #39315f;
+    --text: #f4f1ff;
+    --muted: #aaa4c8;
+    --accent: #a78bfa;
+    --blue: #67e8f9;
+    --red: #fb7185;
+    --yellow: #fbbf24;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 14px Inter, system-ui, sans-serif;
+}
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.container { max-width: 1380px; margin: auto; padding: 30px 24px 60px; }
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 26px;
+    border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: 13px; }
+.logo {
+    width: 46px; height: 46px;
+    display: grid; place-items: center;
+    background: #173c3b; color: var(--accent);
+    border: 1px solid #28645a;
+    border-radius: 13px;
+    font-size: 23px; font-weight: 800;
+}
+h1 { margin: 0; font-size: 24px; letter-spacing: -.7px; }
+.subtitle { color: var(--muted); margin: 5px 0 0; }
+.header-label {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--accent);
+    padding: 8px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+}
+.hero { padding: 35px 0 25px; }
+.eyebrow {
+    color: var(--accent);
+    font-size: 11px; font-weight: 800;
+    letter-spacing: 2px; text-transform: uppercase;
+}
+.hero h2 { font-size: clamp(27px, 4vw, 39px); margin: 10px 0; letter-spacing: -1.2px; }
+.hero p { max-width: 650px; color: var(--muted); line-height: 1.7; margin: 0; }
+.section { margin-top: 30px; }
+.section-heading {
+    display: flex; justify-content: space-between;
+    align-items: center; gap: 12px; margin-bottom: 14px;
+}
+.section-heading h2 { font-size: 17px; margin: 0; }
+.section-heading p { color: var(--muted); margin: 5px 0 0; font-size: 12px; }
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+    gap: 12px;
+}
+.stat {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    padding: 18px;
+    min-height: 105px;
+}
+.stat strong { display: block; font-size: 27px; letter-spacing: -.8px; margin-bottom: 7px; }
+.stat span { color: var(--muted); font-size: 12px; }
+.stat.green strong { color: var(--accent); }
+.stat.blue strong { color: var(--blue); }
+.stat.red strong { color: var(--red); }
+.stat.yellow strong { color: var(--yellow); }
+.method, .notice {
+    margin-top: 12px; padding: 12px 15px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    color: var(--muted);
+    font-size: 12px; line-height: 1.6;
+}
+.notice { border-left: 3px solid var(--yellow); }
+.controls {
+    display: grid;
+    grid-template-columns: minmax(220px, 2fr) repeat(4, minmax(130px, 1fr));
+    gap: 10px;
+    padding: 15px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 13px;
+}
+input, select {
+    width: 100%; min-width: 0;
+    padding: 12px;
+    color: var(--text);
+    background: #0d1525;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    outline: none;
+}
+input:focus, select:focus { border-color: var(--accent); }
+.toolbar {
+    display: flex; justify-content: space-between;
+    align-items: center; flex-wrap: wrap;
+    gap: 12px; margin: 14px 0;
+}
+.toolbar-left, .toolbar-right { display: flex; gap: 9px; align-items: center; flex-wrap: wrap; }
+button {
+    padding: 11px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    color: var(--text);
+    background: var(--surface2);
+}
+button.primary { background: var(--accent); color: #071b18; border-color: var(--accent); font-weight: 750; }
+button:hover { filter: brightness(1.12); }
+#count { color: var(--muted); font-size: 12px; }
+#results { display: grid; gap: 12px; }
+.server-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 190px;
+    gap: 20px;
+    padding: 19px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    transition: border-color .2s, transform .2s;
+}
+.server-card:hover { border-color: #48617f; transform: translateY(-1px); }
+.server-title { font-size: 17px; font-weight: 750; margin: 0 0 7px; }
+.server-id { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+.description { color: #b6c3d6; line-height: 1.6; margin: 13px 0; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag {
+    padding: 5px 9px;
+    background: #202d42;
+    border: 1px solid #30415a;
+    color: #b8c9e2;
+    border-radius: 20px;
+    font-size: 11px;
+}
+.status {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .4px;
+    margin: 10px 5px 0 0;
+    background: #26344b;
+    color: var(--blue);
+}
+.status.VERIFIED { background: #153b35; color: var(--accent); }
+.status.PROTOCOL_ERROR, .status.CONNECTION_FAILED { background: #40252d; color: var(--red); }
+.status.TIMEOUT, .status.AUTH_REQUIRED { background: #403621; color: var(--yellow); }
+.card-side {
+    border-left: 1px solid var(--line);
+    padding-left: 18px;
+    display: flex; flex-direction: column; gap: 12px;
+}
+.score-line { display: flex; justify-content: space-between; color: var(--muted); font-size: 12px; }
+.score-line strong { color: var(--text); }
+.score-bar { height: 5px; background: #29364b; border-radius: 10px; overflow: hidden; margin-top: 6px; }
+.score-fill { height: 100%; background: var(--accent); border-radius: 10px; }
+.compare-label { color: var(--muted); font-size: 12px; }
+.compare-label input { width: auto; accent-color: var(--accent); vertical-align: middle; }
+.findings {
+    margin-top: 13px;
+    padding: 12px;
+    background: #101a2a;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+}
+.findings h4 { margin: 0 0 9px; font-size: 12px; }
+.finding { padding: 8px 0; border-top: 1px solid var(--line); font-size: 12px; line-height: 1.5; }
+.finding:first-of-type { border-top: 0; }
+.severity { font-size: 10px; font-weight: 800; margin-right: 7px; }
+.severity.HIGH { color: var(--red); }
+.severity.MEDIUM { color: var(--yellow); }
+.evidence { color: var(--muted); margin-top: 4px; }
+.card-links { display: flex; gap: 13px; margin-top: 12px; font-size: 12px; }
+.empty, .loading {
+    text-align: center; color: var(--muted);
+    padding: 35px; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 12px;
+}
+.comparison { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.compare-col {
+    padding: 17px; background: var(--surface);
+    border: 1px solid var(--line); border-radius: 12px;
+}
+.compare-col h3 { margin-top: 0; }
+.compare-col li { color: var(--muted); margin: 8px 0; line-height: 1.5; }
+footer { margin-top: 45px; border-top: 1px solid var(--line); padding-top: 18px; color: var(--muted); font-size: 11px; }
+@media(max-width: 900px) {
+    .controls { grid-template-columns: repeat(2, 1fr); }
+}
+@media(max-width: 650px) {
+    .container { padding: 20px 14px 40px; }
+    header { align-items: flex-start; }
+    .header-label { display: none; }
+    .server-card { grid-template-columns: 1fr; }
+    .card-side { border-left: 0; border-top: 1px solid var(--line); padding: 13px 0 0; }
+    .controls { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Premium purple + cyan visual refresh */
+body {
+    background:
+        radial-gradient(ellipse at 12% 0%, rgba(124, 58, 237, .20), transparent 36%),
+        radial-gradient(ellipse at 92% 8%, rgba(6, 182, 212, .13), transparent 32%),
+        var(--bg);
+    background-attachment: fixed;
+}
+.container { max-width: 1460px; }
+header {
+    border-bottom-color: rgba(167, 139, 250, .22);
+    padding-bottom: 22px;
+}
+.logo {
+    background: linear-gradient(135deg, #7c3aed, #0891b2);
+    color: #fff;
+    border: 1px solid rgba(196, 181, 253, .45);
+    box-shadow: 0 8px 28px rgba(124, 58, 237, .28);
+}
+h1 { letter-spacing: -.9px; }
+.header-label {
+    color: #c4b5fd;
+    border-color: rgba(167, 139, 250, .35);
+    background: rgba(124, 58, 237, .12);
+}
+.hero {
+    padding: 48px 0 30px;
+    position: relative;
+}
+.eyebrow {
+    color: #67e8f9;
+    letter-spacing: 2.4px;
+}
+.hero h2 {
+    max-width: 800px;
+    font-size: clamp(32px, 5vw, 50px);
+    line-height: 1.08;
+    background: linear-gradient(100deg, #fff 12%, #c4b5fd 55%, #67e8f9 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+.hero p { max-width: 720px; font-size: 14px; }
+.section { margin-top: 36px; }
+.section-heading h2 { font-size: 18px; letter-spacing: -.3px; }
+.section-heading h2::before {
+    content: "";
+    display: inline-block;
+    width: 7px;
+    height: 17px;
+    margin-right: 10px;
+    vertical-align: -3px;
+    border-radius: 8px;
+    background: linear-gradient(#a78bfa, #22d3ee);
+}
+.stat {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(145deg, rgba(30, 27, 59, .96), rgba(17, 18, 39, .96));
+    border: 1px solid rgba(167, 139, 250, .20);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .14);
+    transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+}
+.stat::after {
+    content: "";
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    right: -38px;
+    top: -42px;
+    border-radius: 50%;
+    background: rgba(167, 139, 250, .09);
+    filter: blur(2px);
+}
+.stat:hover {
+    transform: translateY(-3px);
+    border-color: rgba(103, 232, 249, .42);
+    box-shadow: 0 12px 30px rgba(76, 29, 149, .18);
+}
+.stat strong { font-size: 30px; }
+.stat.green strong { color: #6ee7b7; }
+.stat.blue strong { color: #67e8f9; }
+.stat.red strong { color: #fb7185; }
+.stat.yellow strong { color: #fbbf24; }
+.method, .notice, .controls, .findings, .comparison .compare-col {
+    background: rgba(20, 19, 41, .88);
+    border-color: rgba(167, 139, 250, .20);
+}
+.notice { border-left-color: #fbbf24; }
+.controls {
+    border-radius: 16px;
+    padding: 17px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+}
+input, select {
+    background: #0e0d20;
+    border-color: #39315f;
+    border-radius: 10px;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+input:focus, select:focus {
+    border-color: #67e8f9;
+    box-shadow: 0 0 0 3px rgba(103, 232, 249, .10);
+}
+button {
+    border-radius: 10px;
+    background: #211d3e;
+    border-color: #44396f;
+    transition: transform .18s ease, filter .18s ease, box-shadow .18s ease;
+}
+button:hover {
+    filter: brightness(1.16);
+    transform: translateY(-1px);
+}
+button.primary {
+    color: #100b25;
+    background: linear-gradient(100deg, #a78bfa, #67e8f9);
+    border-color: transparent;
+    box-shadow: 0 6px 20px rgba(124, 58, 237, .22);
+}
+.server-card {
+    background: linear-gradient(145deg, rgba(24, 22, 49, .98), rgba(16, 17, 37, .98));
+    border-color: rgba(167, 139, 250, .20);
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, .12);
+    transition: border-color .22s ease, transform .22s ease, box-shadow .22s ease;
+}
+.server-card:hover {
+    border-color: rgba(103, 232, 249, .48);
+    transform: translateY(-3px);
+    box-shadow: 0 14px 34px rgba(76, 29, 149, .18);
+}
+.server-title { font-size: 18px; }
+.description { color: #c4bfdc; }
+.tag {
+    background: rgba(103, 232, 249, .07);
+    border-color: rgba(103, 232, 249, .17);
+    color: #b8f3fa;
+}
+.status { background: rgba(103, 232, 249, .10); color: #67e8f9; }
+.status.VERIFIED { background: rgba(52, 211, 153, .12); color: #6ee7b7; }
+.status.PROTOCOL_ERROR, .status.CONNECTION_FAILED { background: rgba(251, 113, 133, .12); color: #fda4af; }
+.status.TIMEOUT, .status.AUTH_REQUIRED { background: rgba(251, 191, 36, .12); color: #fcd34d; }
+.card-side { border-left-color: rgba(167, 139, 250, .20); }
+.score-bar { background: #30294e; height: 7px; }
+.score-fill { background: linear-gradient(90deg, #8b5cf6, #22d3ee); }
+.compare-label input { accent-color: #a78bfa; }
+.findings { background: rgba(10, 10, 27, .72); border-radius: 12px; }
+.severity.HIGH { color: #fb7185; }
+.severity.MEDIUM { color: #fbbf24; }
+a { color: #67e8f9; }
+a:hover { color: #c4b5fd; }
+.empty, .loading {
+    background: rgba(20, 19, 41, .88);
+    border-color: rgba(167, 139, 250, .20);
+    border-radius: 14px;
+}
+.compare-col {
+    background: linear-gradient(145deg, rgba(30, 27, 59, .96), rgba(17, 18, 39, .96));
+    border-color: rgba(167, 139, 250, .20);
+    border-radius: 15px;
+}
+footer { border-top-color: rgba(167, 139, 250, .20); }
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}
+@media(max-width: 650px) {
+    .hero { padding-top: 34px; }
+    .hero h2 { font-size: 34px; }
+    .server-card { padding: 17px; }
+}
+
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+    <div class="brand">
+        <div class="logo">M</div>
+        <div>
+            <h1>MCP Universe</h1>
+            <p class="subtitle">MCP Server Discovery & Intelligence</p>
+        </div>
+    </div>
+    <span class="header-label">● CATALOG DASHBOARD</span>
+</header>
+
+<section class="hero">
+    <div class="eyebrow">Discover · Verify · Evaluate</div>
+    <h2>Explore the MCP ecosystem.</h2>
+    <p>Discover MCP servers, inspect their capabilities, review protocol verification results and understand potential security risks using collected evidence.</p>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <div><h2>Catalog Overview</h2><p>Your MCP server discovery database</p></div>
+    </div>
+    <div class="stats-grid" id="catalog-stats"><div class="loading">Loading catalog...</div></div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <div><h2>Protocol Verification</h2><p>MCP initialization and tool-list test results</p></div>
+    </div>
+    <div class="stats-grid" id="protocol-stats"><div class="loading">Loading protocol results...</div></div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <div><h2>Server Health Monitoring</h2><p>Summary of saved MCP protocol verification results</p></div>
+    </div>
+    <div class="stats-grid" id="health-stats"><div class="loading">Loading health results...</div></div>
+    <div class="notice">Health percentage is based on saved protocol verification results. It is not a live availability check or a safety certification.</div>
+</section>
+
+
+<section class="section">
+    <div class="section-heading">
+        <div><h2>Security Audit</h2><p>Heuristic analysis of collected server information</p></div>
+    </div>
+    <div class="stats-grid" id="security-stats"><div class="loading">Loading security results...</div></div>
+    <div class="method" id="security-method"></div>
+    <div class="notice">Security findings are heuristic indicators, not confirmed vulnerabilities. A clean result does not certify a server as safe.</div>
+</section>
+
+<section class="section" id="discovery">
+    <div class="section-heading">
+        <div><h2>Discover MCP Servers</h2><p>Search, filter and compare catalog entries</p></div>
+    </div>
+    <section class="controls">
+        <input id="q" placeholder="Search servers or descriptions..." aria-label="Search">
+        <select id="category"><option value="">All categories</option></select>
+        <select id="status">
+            <option value="">All protocol statuses</option>
+            <option>VERIFIED</option>
+            <option>AUTH_REQUIRED</option>
+            <option>PROTOCOL_ERROR</option>
+            <option>CONNECTION_FAILED</option>
+            <option>NOT_TESTED</option>
+            <option>TIMEOUT</option>
+        </select>
+        <input id="min_security" type="number" min="0" max="100" placeholder="Minimum security">
+        <input id="min_quality" type="number" min="0" max="100" placeholder="Minimum quality">
+    </section>
+
+    <div class="toolbar">
+        <div class="toolbar-left">
+            <button class="primary" id="search">Search servers</button>
+            <button id="reset">Reset filters</button>
+        </div>
+        <div class="toolbar-right">
+            <span id="count">Loading...</span>
+            <button id="compare">Compare selected</button>
+        </div>
+    </div>
+    <section id="results"><div class="loading">Loading servers...</div></section>
+</section>
+
+<footer>MCP Universe · Evidence-based discovery and evaluation · Security scores are heuristic, not certifications.</footer>
+</div>
+
+<script>
+const el = id => document.getElementById(id);
+
+const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+}[char]));
+
+function statCard(label, value, color = '') {
+    return `<div class="stat ${color}">
+        <strong>${Number(value || 0).toLocaleString()}</strong>
+        <span>${esc(label)}</span>
+    </div>`;
+}
+
+function safeUrl(value) {
+    if (!value) return '';
+    try {
+        const url = new URL(value);
+        return ['http:', 'https:'].includes(url.protocol) ? esc(url.href) : '';
+    } catch {
+        return '';
+    }
+}
+
+function renderFindings(server) {
+    const findings = server.security_audit_findings || server.security_findings || [];
+    if (!findings.length) return '';
+
+    return `<div class="findings">
+        <h4>Security findings (${findings.length})</h4>
+        ${findings.slice(0, 5).map(f => {
+            const severity = String(f.severity || 'UNKNOWN').toUpperCase();
+            return `<div class="finding">
+                <span class="severity ${esc(severity)}">${esc(severity)}</span>
+                <strong>${esc(f.title || f.rule || f.category || 'Potential risk')}</strong>
+                <div class="evidence">${esc(f.evidence || f.description || 'No additional evidence available.')}</div>
+            </div>`;
+        }).join('')}
+        ${findings.length > 5 ? `<div class="evidence">And ${findings.length - 5} more findings.</div>` : ''}
+    </div>`;
+}
+
+function renderServer(server) {
+    const status = String(server.protocol_status || 'NOT_TESTED').toUpperCase();
+    const website = safeUrl(server.website) || safeUrl(server.repository);
+    const categories = (server.categories || []).map(c =>
+        `<span class="tag">${esc(c)}</span>`
+    ).join('');
+
+    const security = Number(server.security_score || 0);
+    const quality = Number(server.quality_score || 0);
+
+    return `<article class="server-card">
+        <div>
+            <h3 class="server-title">${esc(server.title || server.name)}</h3>
+            <div class="server-id">${esc(server.name)} · ${esc(server.source)}</div>
+            <span class="status ${esc(status)}">${esc(status)}</span>
+            <p class="description">${esc(server.description || 'No description available.')}</p>
+            <div class="tags">
+                ${categories}
+                <span class="tag">${Number(server.tools_count || 0)} tools</span>
+            </div>
+            ${renderFindings(server)}
+            <div class="card-links">
+                ${website ? `<a href="${website}" target="_blank" rel="noopener noreferrer">Project page ↗</a>` : '<span class="muted">Project link unavailable</span>'}
+                ${server.repository && safeUrl(server.repository) ? `<a href="${safeUrl(server.repository)}" target="_blank" rel="noopener noreferrer">Repository ↗</a>` : ''}
+            </div>
+        </div>
+        <aside class="card-side">
+            <label class="compare-label"><input class="pick" type="checkbox" value="${esc(server.id)}"> Select to compare</label>
+            <div>
+                <div class="score-line"><span>Security score</span><strong>${security}/100</strong></div>
+                <div class="score-bar"><div class="score-fill" style="width:${Math.min(100, Math.max(0, security))}%"></div></div>
+            </div>
+            <div>
+                <div class="score-line"><span>Quality score</span><strong>${quality}/100</strong></div>
+                <div class="score-bar"><div class="score-fill" style="width:${Math.min(100, Math.max(0, quality))}%"></div></div>
+            </div>
+            <span class="muted" style="font-size:11px">Scores are heuristic estimates.</span>
+        </aside>
+    </article>`;
+}
+
+async function load() {
+    const response = await fetch('/api/stats');
+    if (!response.ok) throw new Error('Could not load dashboard statistics.');
+    const stats = await response.json();
+
+    el('catalog-stats').innerHTML =
+        statCard('Catalog records', stats.total, 'green') +
+        statCard('Protocol verified', stats.verified, 'blue') +
+        statCard('Servers with findings', stats.with_findings, 'yellow');
+
+    const p = stats.protocol || {};
+    el('protocol-stats').innerHTML =
+        statCard('Total test results', p.total_test_results) +
+        statCard('Verified', p.verified, 'green') +
+        statCard('Protocol errors', p.protocol_error, 'red') +
+        statCard('Timeouts', p.timeout, 'yellow') +
+        statCard('Auth required', p.auth_required) +
+        statCard('Connection failed', p.connection_failed);
+
+
+    const h = stats.health || {};
+    const healthStatuses = h.status_counts || {};
+    el('health-stats').innerHTML =
+    
+        statCard('Healthy servers (VERIFIED)', h.healthy_servers, 'blue') +
+        statCard('Servers tested', h.total_servers) +
+        statCard('Protocol errors', healthStatuses.PROTOCOL_ERROR, 'red') +
+        statCard('Timeouts', healthStatuses.TIMEOUT, 'yellow');
+
+    const s = stats.security || {};
+    el('security-stats').innerHTML =
+        statCard('Servers scanned', s.total_servers_scanned) +
+        statCard('Servers with findings', s.servers_with_findings, 'yellow') +
+        statCard('Total findings', s.total_findings, 'red') +
+        statCard('Scan errors', s.scan_errors, 'green');
+
+    el('security-method').textContent = 'Audit method: ' + (s.method || 'Not available');
+
+    for (const [id, label] of Object.entries(stats.categories || {})) {
+        el('category').insertAdjacentHTML('beforeend',
+            `<option value="${esc(id)}">${esc(label)}</option>`);
+    }
+    await search();
+}
+
+async function search() {
+    el('results').innerHTML = '<div class="loading">Searching catalog...</div>';
+
+    const params = new URLSearchParams({
+        q: el('q').value,
+        category: el('category').value,
+        protocol_status: el('status').value,
+        min_security: el('min_security').value || 0,
+        min_quality: el('min_quality').value || 0,
+        limit: 6065
+    });
+
+    const response = await fetch('/api/servers?' + params);
+    if (!response.ok) throw new Error('Server search failed.');
+    const data = await response.json();
+
+    el('count').textContent = `${Number(data.total).toLocaleString()} matches · Showing ${data.items.length}`;
+    el('results').innerHTML = data.items.map(renderServer).join('') ||
+        '<div class="empty">No servers match your search. Try changing your filters.</div>';
+}
+
+function showError(error) {
+    el('results').innerHTML = `<div class="empty">Unable to load data: ${esc(error.message)}</div>`;
+}
+
+el('search').onclick = () => search().catch(showError);
+
+el('reset').onclick = () => {
+    el('q').value = '';
+    el('category').value = '';
+    el('status').value = '';
+    el('min_security').value = '';
+    el('min_quality').value = '';
+    search().catch(showError);
+};
+
+for (const id of ['category', 'status', 'min_security', 'min_quality']) {
+    el(id).addEventListener('change', () => search().catch(showError));
+}
+el('q').addEventListener('keydown', event => {
+    if (event.key === 'Enter') search().catch(showError);
+});
+
+el('compare').onclick = async () => {
+    const ids = [...document.querySelectorAll('.pick:checked')].map(x => x.value);
+    if (!ids.length) return alert('Select at least one server to compare.');
+    if (ids.length > 5) return alert('Select up to 5 servers.');
+
+    try {
+        const response = await fetch('/api/compare?ids=' + encodeURIComponent(ids.join(',')));
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.detail || 'Comparison failed.');
+
+        el('results').innerHTML =
+            '<h2>Server comparison</h2><div class="comparison">' +
+            result.items.map(server => {
+                const evidence = server.score_evidence || {};
+                const tools = server.tools || [];
+                const findings = server.security_audit_findings || server.security_findings || [];
+                return `<article class="compare-col">
+                    <h3>${esc(server.title || server.name)}</h3>
+                    <div class="server-id">${esc(server.name)} · ${esc(server.protocol_status)}</div>
+                    <p class="description">${esc(server.description || 'No description available.')}</p>
+                    <p><strong>${Number(server.tools_count || 0)} tools</strong></p>
+                    <ul>${tools.map(t => `<li><strong>${esc(t.name)}</strong>${t.description ? ': ' + esc(t.description) : ''}</li>`).join('') || '<li>Tool names unavailable</li>'}</ul>
+                    <p>Security: <strong>${server.security_score}/100</strong></p>
+                    <p>Quality: <strong>${server.quality_score}/100</strong></p>
+                    <p class="muted">Protocol: ${esc(evidence.protocol_test || 'Unknown')} · ${evidence.https_endpoint ? 'HTTPS endpoint' : 'HTTPS not confirmed'}</p>
+                    <p>Heuristic findings: <strong>${findings.length}</strong></p>
+                </article>`;
+            }).join('') + '</div>';
+    } catch (error) {
+        alert(error.message);
+    }
+};
+
+load().catch(showError);
+</script>
+</body>
+</html>

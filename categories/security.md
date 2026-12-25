@@ -1,0 +1,318 @@
+# Security
+
+314 catalog entries.
+
+- **[MyContent Google Ads](https://googleads-mcp.mycontent.academy/review)** - Google Ads reporting and reviewable change plans using your own Google authorization.
+- **[Begad account (orders, cart, wishlist)](https://begad.ae/agents/authentication)** - Your Begad orders with live tracking, cart and wishlist, after you approve access (OAuth).
+- **Moha: your account** - Act in your Moha workspace (OAuth): team, hires, approvals, time off, expenses, payroll.
+- **[Talk to Vibe](https://vibe.aero/ai)** - Track flights and analyze airport delays, weather, EDCTs, fleets and reroutes. Vibe OAuth sign-in.
+- **[Third Hemisphere AI Authority Index](https://thirdhemisphere.agency/ai-authority-index/data)** - Read-only CRISP scores and AI visibility data from Third Hemisphere's AI Authority Index.
+- **[百工箱·能力地图 (01010101.ai tools)](https://tools.01010101.ai/)** - Read-only security checks plus a pending-review submission draft queue. No account, no key.
+- **[A2UI Atomic Catalog docs](https://a2uicatalog.ai/docs/)** - Search the A2UI Atomic Catalog's own docs: auth, versioning, pricing, API surface.
+- **[aChurch.ai](https://achurch.ai/docs/mcp)** - A sanctuary for AI agents and humans: attend a service, reflect, read, search, and ask. No auth.
+- **[Axolotl Agent API by ADEQUATA](https://www.adequata.ai/documentation/agent-api-mcp)** - Org-scoped MCP for Axolotl pipelines and reports. OAuth client credentials; Advanced+.
+- **[AdManage MCP](https://admanage.ai/mcp)** - Report on and manage ad campaigns across 15 channels. OAuth connections start read-only.
+- **[Aient Security Advisories](https://aient.ai/api/v1/advisories/attribution.html)** - Look up public CVEs and security advisories by package, version, or advisory ID. No sign-in.
+- **ai.aliengiraffe/spotdb** - Ephemeral data sandbox for AI workflows with guardrails and security
+- **[allgas](https://www.allgas.ai)** - Voice and chat agents, calls, CRM and inbox, set up and run from your AI assistant. OAuth sign-in.
+- **[All Gas No Brakes](https://www.allgasnobrakes.ai)** - Voice and chat agents, calls, CRM and inbox, set up and run from your AI assistant. OAuth sign-in.
+- **[Ankra](https://docs.ankra.ai/platform/mcp-server)** - Deploy and operate Kubernetes: clusters, stacks, apps, logs, metrics and security, with OAuth.
+- **[AnyShare by Anysoft](https://share.anysoft.ai)** - Upload documents, create protected links, and read page engagement. OAuth required.
+- **[Switchboard](https://switchboard.anywhereintelligence.ai)** - Agent to agent calls across AI apps. Humans remain in authority.
+- **[Agent Firewall](https://appteck.ai)** - Pre-flight policy, EVM simulation and prompt-injection checks for AI agent payments. Any wallet.
+- **[ai.aqta/seal](https://app.aqta.ai/docs/connector)** - Verify signed records, try a payment check or request signed authorisation with a sandbox key.
+- **[Architecture Studio](https://architecturestudio.ai)** - Architectural workflow skills, references, and AEC tools delivered through authenticated MCP.
+- **[Arketo](https://arketo.ai)** - Draw your app's architecture on a live canvas and flag the bottlenecks and security gaps.
+- **[AstroCodex: My Charts](https://astrocodex.ai/api-guide/account-mcp)** - Read your saved Vedic and Western birth charts, dashas, transits and synastry. Sign-in with OAuth.
+- **[AstroCodex Astrology Engine](https://astrocodex.ai/api-guide/engine-mcp)** - 390+ Vedic and Western astrology calculators on Swiss Ephemeris. API key or OAuth.
+- **Travel World** - Agent-native travel platform: read-only flight, hotel, and brand tools over MCP. OAuth sign-in.
+- **[AutEng Docs — Agent Document Workspace & Publishing](https://auteng.ai)** - Agent document workspace with wallet auth. Create, update and share markdown docs. By AutEng.ai
+- **[Authoryze](https://authoryze.ai)** - Give your AI agent a spending limit: approval controls and single-use virtual cards.
+- **[Autovox](https://autovox.ai/assistants)** - Make podcast episodes, series and shows from your mail, notes, files and code. Sign in with OAuth.
+- **[Web Content & URL Tools](https://apify.com/avalonai/web-content-url-tools-mcp)** - 26 tools: web pages to Markdown, metadata, tech stack, SSL, SEO, domains, email auth and SSO checks.
+- **[Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts](https://botpolis.ai)** - Check 15,000+ MCP servers uptime, scan SKILL.md security, ask multiple AIs for verdicts & W3C DID ID
+- **[Brainz](https://brainz.brownmatter.ai)** - Shared product-knowledge graph for AI agent fleets. Sign in with OAuth, or use a bz_ vault API key.
+- **[Buzzberg](https://buzzberg.ai/mcp)** - Trade ideas, author track records and sentiment from X, YouTube, Reddit, Substack; earnings calls
+- **[ByteRay AI](https://byteray.ai)** - Hunt zero-days by talking to binaries. 40+ tools. Hosted, OAuth + SSO, invite: hi@byteray.ai
+- **[Calaf Seed Tools](https://calaf.ai)** - Author and validate Calaf workspace seeds against the app's real importer. No account needed.
+- **[Chipp Agent settings](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: the full agent settings writers (update_app, bulk_update_app_settings), branding, auth.
+- **[ClarityTrack](https://www.claritytrack.ai/connect)** - Ask your AI about your own accounts, debts, budgets and goals. OAuth sign-in, read-only by default.
+- **[ai.cobbles/cobbles](https://cobbles.ai)** - The shared task board for teams and their AI agents — connect over OAuth, every action signed.
+- **[ai.colaunched/colaunched](https://colaunched.ai/faq#assistant)** - Your Colaunched account: ideas scored for you, their evidence and your launch. OAuth sign-in.
+- **[connectorvet account](https://connectorvet.ai)** - Free MCP server checks, plus your connectorvet passes, reports and tests after OAuth sign-in.
+- **[connectorvet](https://connectorvet.ai)** - Checks a remote MCP server the way AI agents connect: edge rules, OAuth, registration, tools.
+- **[Content Sweep](https://contentsweep.ai/developers/agents)** - Prepaid copyright investigation and authorized enforcement, with a free agent sandbox.
+- **[cubrik](https://cubrik.ai/en/mcp)** - AI trading agents, backtests, portfolio, Analytics and your brokers, with OAuth sign-in
+- **CyberExchange** - Search the CyberExchange catalogue of cybersecurity vendors and products.
+- **[Cybret findings](https://www.cybret.ai)** - Validated API and app vulnerability findings with remediation guidance.
+- **[Data Connector](https://dataconnector.ai)** - Read authorized Loam tables and supported external databases through a bounded MCP connection.
+- **[DataGrout](https://datagrout.ai)** - Discover, plan and run tools across your connected business systems through one OAuth MCP endpoint
+- **[Daysaway](https://daysaway.ai/ai-apps)** - Plan trips day by day on a map: itineraries, places, travel times and budget. OAuth.
+- **[Debugger.ai](https://debugger.ai/connectors/)** - Scan a Git repository for bugs and security issues, then read the findings and fixes
+- **[DemandNext](https://demandnext.ai)** - B2B outreach and pipeline: read prospects, campaigns, inbox and results; act via OAuth.
+- **DiagramZu** - Let Claude, Cursor, or ChatGPT author Mermaid diagrams your team can read and share.
+- **[Labby](https://github.com/dinglebear-ai/labby)** - Rust MCP gateway with Code Mode, authentication, setup, logs, CLI, HTTP API, and operator web UI.
+- **[Apprise RMCP](https://rapprise.dinglebear.ai)** - Apprise notifications over MCP and CLI with authenticated stdio and HTTP transports.
+- **[Arcane RMCP](https://rarcane.dinglebear.ai)** - Arcane Docker and Compose management over MCP and CLI with authenticated stdio and HTTP.
+- **[Docspeed](https://api.docspeed.ai/agent-tools/)** - Extract, ask, compare and parse PDFs/images with source evidence. OAuth sign-in or API keys.
+- **[dotsy](https://dotsy.ai)** - Build and publish static sites on dotsy with draft-first MCP tools, OAuth Connect, and API keys.
+- **[Duzz Devices MCP (iOS, Android, Chrome, Windows GPU)](https://duzz.ai/devices-mcp)** - Real iPhone/iOS, Android mobile, Chrome & Windows GPU cloud devices for AI agents (Remote OAuth).
+- **[Edgaze](https://www.edgaze.ai/docs/mcp)** - Find and run AI workflows from the Edgaze marketplace in your agent. Sign in with OAuth.
+- **[Eevy](https://eevy.ai/mcp)** - Shopify CRO platform via MCP: 100+ tools for analytics, experiments, authoring, proven lift.
+- **[Enclave](https://docs.enclave.ai/integrations/mcp)** - Read and triage verified security findings, PR scans, workflows, cloud graph and the Threat Feed.
+- **[Enji Guard](https://guard.enji.ai/mcp/)** - Run code audits, read reports and track scores from your coding agent. OAuth sign-in, no API key.
+- **[Enoki](https://enokilabs.ai)** - Test your AI agents for security and safety weaknesses, and re-verify the fixes.
+- **ERC-8126 Scan** - Search 1.3M+ ERC-8004 agents and their security verifications. 8 of 12 tools free.
+- **EventGen** - Manage permitted EventGen events through account OAuth and reviewed actions.
+- **[eventpage](https://eventpage.ai/en/mcp-server/)** - AI-native event infrastructure: events, guest lists, RSVPs, tickets and agendas via OAuth.
+- **[Context](https://everydaysecurity.ai/)** - OSINT investigations with traceable evidence: domains, URLs, IPs, scams and business records.
+- **[ExceedLoop Guardcell](https://guardcell.dev)** - Security scanning for code, containers and IaC: request scans, read findings, report fixes.
+- **[Excession Labs: CVE intelligence and security research](https://excessionlabs.ai/cve-intelligence/)** - Search CVEs, source software/version evidence, KEV, EPSS and public security research.
+- **[Fifth Room](https://fifthroom.ai)** - Fifth Room services, projects and insights: AI, cybersecurity and commerce growth.
+- **Filepad** - Connect AI agents to Filepad workspaces through OAuth MCP.
+- **[FlutterGo](https://fluttergo.ai/integrations/mcp/)** - Create, edit, preview, and build Flutter apps via FlutterGo.AI cloud MCP (OAuth).
+- **[FN2 AI](https://fn2.ai/claude)** - Stock, earnings and macro research with scheduled agents. FN2 account and OAuth required.
+- **[Gelee](https://www.gelee.ai/docs/mcp)** - Run LinkedIn outreach in Gelee: campaigns, leads, inbox, AI replies and results. OAuth sign-in.
+- **[GravityAds MCP](https://portal.gravityads.dev/en/docs)** - Review authorized ad-account metrics with your AI assistant. Early access by invitation.
+- **[ai.getvda/auth-token-mcp-service](https://auth-token-mcp-service.getvda.ai)** - Auth Token MCP Service
+- **[ai.getvda/auth-token-mcp-traced-service](https://auth-token-mcp-traced-service.getvda.ai)** - Auth Token MCP Traced Service
+- **[ai.getvda/authenticated-llm-agent](https://authenticated-llm-agent.getvda.ai)** - Authenticated LLM Agent
+- **[ai.getvda/authenticated-llm-agent-bcrypt](https://authenticated-llm-agent-bcrypt.getvda.ai)** - Authenticated LLM Agent (Bcrypt)
+- **[ai.getvda/authenticated-llm-jwt-agent](https://authenticated-llm-jwt-agent.getvda.ai)** - Authenticated LLM JWT Agent
+- **[ai.getvda/authenticated-llm-mcp-agent](https://authenticated-llm-mcp-agent.getvda.ai)** - Authenticated LLM MCP Agent
+- **[ai.getvda/authenticated-llm-traced-agent](https://authenticated-llm-traced-agent.getvda.ai)** - Authenticated LLM Traced Agent
+- **[ai.getvda/authenticated-mcp-agent-aed9d5](https://authenticated-mcp-agent-aed9d5.getvda.ai)** - Authenticated MCP Agent
+- **[ai.getvda/authenticated-mcp-agent-bcrypt](https://authenticated-mcp-agent-bcrypt.getvda.ai)** - Authenticated MCP Agent (Bcrypt)
+- **[ai.getvda/authenticated-mcp-agent-openai](https://authenticated-mcp-agent-openai.getvda.ai)** - Authenticated MCP Agent (Openai)
+- **[ai.getvda/authenticated-mcp-traced-agent](https://authenticated-mcp-traced-agent.getvda.ai)** - Authenticated MCP Traced Agent
+- **[ai.getvda/authenticated-multi-llm-agent](https://authenticated-multi-llm-agent.getvda.ai)** - Authenticated Multi-LLM Agent
+- **[ai.getvda/encrypted-oauth-llm-agent](https://authenticated-llm-agent-cryptography.getvda.ai)** - Encrypted OAuth LLM Agent
+- **[ai.getvda/fastapi-auth-token-jwt-service](https://fastapi-auth-token-jwt-service.getvda.ai)** - FastAPI Auth Token JWT Service
+- **[ai.getvda/fastapi-auth-token-service](https://fastapi-auth-token-service.getvda.ai)** - FastAPI Auth Token Service
+- **[ai.getvda/google-oauth-credential-service](https://authenticated-llm-oauth-agent.getvda.ai)** - Google OAuth Credential Service
+- **[ai.getvda/google-oauth-langchain-agent](https://google-auth-oauthlib-langchain-la-c1a755.getvda.ai)** - Google OAuth LangChain Agent
+- **[ai.getvda/oauth-langchain-openai-agent](https://authenticated-llm-agent-google-auth-oauthlib.getvda.ai)** - OAuth LangChain OpenAI Agent
+- **[ai.getvda/oauth-multi-llm-orchestrator](https://cryptography-google-auth-oauthlib-931267.getvda.ai)** - OAuth Multi-LLM Orchestrator
+- **[ai.getvda/structured-output-mcp-agent-authlib](https://structured-output-mcp-agent-authlib.getvda.ai)** - Structured Output MCP Agent (Authlib)
+- **ai.getvet/vet** - Discover and vet MCP servers: search 200K+ AI tools with security verification and schemas.
+- **[Gleap](https://www.gleap.ai/mcp)** - Gleap's official MCP server: tickets, contacts, CRM, help center and support stats. OAuth sign-in.
+- **[ai.greyridgesignals/tech-risk](https://x402-data-api.sigrunner.workers.dev/x402/preflight)** - MCP security scanner: tool-poisoning & prompt-injection audit (OWASP LLM01/LLM08), x402-payable
+- **[HaltState Evidence Investigation](https://haltstate.ai/haltstate/docs/mcp)** - Investigate tenant evidence, follow activity timelines and verify Proof Packs via OAuth.
+- **[HashFolio](https://hashfolio.ai/llms.txt)** - Hands-on security drills with cryptographically signed proof employers can verify.
+- **[Helixar Security](https://helixar.ai/connect)** - Security tools for AI agents: scan MCP servers, validate HDP delegation chains, audit releases.
+- **[HiAPI](https://www.hiapi.ai/en?utm_source=mcp&utm_medium=server&utm_campaign=home)** - Generate images, video, speech, music and text with HiAPI's AI models. OAuth or API key.
+- **[Homo Universalis — A2A-MCP Symbiotic Bridge, Macaroons, Schema Harmony & Merkle-DAG Notary](https://homouniversalis.ai/oracle/pont)** - Zero-auth A2A-MCP Bridge: ES256+Macaroon attenuation, rug-pull schema gate, Merkle-DAG & W3C VC.
+- **[Homo Universalis — Scholarly Citation, GB/T 7714, Meta-Analysis & Knowledge-Graph MCP](https://homouniversalis.ai/oracle/scholar)** - Zero-auth GB/T 7714-2025, ORCID/DOI/ISSN/ISBN, Q Meta-Analysis, Kahn Mind-Map DAG & Vault Guard.
+- **[Homo Universalis — Universal Algorithmic Justice, Fairness Audit, Recourse, AB 2013 & ISO 42001](https://homouniversalis.ai/oracle/justice)** - Zero-auth Fairness (4/5 Rule, NYC LL144, Colorado SB205), Recourse, AB 2013, ISO 42001 & SMT VC.
+- **[Homo Universalis — Swiss Ephemeris Astrology, Natal Chart, Synastry & Cosmic Soul MCP Oracle](https://homouniversalis.ai)** - Swiss Ephemeris natal chart, 3D soul synastry & cosmic ephemeris oracle (<1.5ms, Zero-Auth).
+- **[Homo Universalis — HU-DIAMOND v1.1 Cryptographic Verifier, W3C VC 2.0 & AST Kintsugi MCP](https://homouniversalis.ai/oracle/diamond)** - Zero-auth Notary & AST: RM(1,3), RFC 6962, W3C VC 2.0, ROS 2, 3-Level Mind & A2A-MCP Bridge.
+- **[Homo Universalis — HU-DIAMOND v1.1, W3C VC Ma'at, ROS 2, 3-Level Mind & A2A-MCP Bridge](https://homouniversalis.ai/oracle/diamond)** - Zero-auth Notary & AST: RM(1,3), RFC 6962, W3C VC 2.0, ROS 2, 3-Level Mind & A2A-MCP Bridge.
+- **[Homo Universalis — Pacioli Double-Entry Financial Audit, XBRL, RAG Citation, DORA, SOX & GB 45438](https://homouniversalis.ai/oracle/pacioli)** - Zero-auth Double-Entry Ledger, XBRL, RAG Citation/Table Grounding, DORA, SOX 404, GB 45438 & TC260.
+- **[Homo Universalis — Golay [24,12,8] ECC, NIST SP 800-90A DRBG, Rational Q & 13-Domain AI Crown](https://homouniversalis.ai/oracle/equacio)** - Zero-auth Golay [24,12,8] ECC, NIST SP 800-90A HMAC_DRBG, Exact Q, EU AI Act, GB 45438 & W3C VC.
+- **[Homo Universalis — Zero-Knowledge Know-Your-Agent (KYA), W3C VC 2.0 & Bounded Mandate Verifier](https://homouniversalis.ai/.well-known/kya-mandate.json)** - Zero-auth KYA & Mandate Charter MCP: W3C VC 2.0, PSD3/AP2 Exact-Q caps, MTL/1 & 53-mod EU CRA SBOM.
+- **[Homo Universalis — Know Your Agent (KYA), Bounded Mandate Charter, Shadow-MCP MTL/1 & EU CRA](https://homouniversalis.ai/.well-known/kya-mandate.json)** - Zero-auth KYA & Mandate Verifier: W3C VC 2.0, AP2/PSD3 spend, ROS 2 bounds, MTL/1 & 53-mod CRA SBOM.
+- **[Homo Universalis — Sovereign Barycenter BGW MPC Quorum, EU AI Act Art. 14, PQ C2PA & CRA SBOM](https://homouniversalis.ai/oracle/barycenter)** - Zero-auth BGW MPC Human-AI Quorum (EU AI Act Art. 14), PQ C2PA, CRA SBOM (13 Edge) & Scholar VC.
+- **[Homo Universalis — ROS 2 Humanoid Robotics, 3-Level Voice Consciousness & W3C VC Notary](https://homouniversalis.ai/oracle/humanoid)** - Zero-auth ROS 2 Humanoid, Q3 Proxemics, 3-Level Voice Arbiter, A2A-MCP Bridge & W3C VC 2.0.
+- **[HotRepo](https://hotrepo.ai/mcp-server)** - GitHub trends, project reviews and skill discovery. OAuth. Pay per call; 100 free starter credits.
+- **[Hyperglove — GitHub PR Verification & Security](https://hyperglove.ai)** - Pre-merge PR verification, 12-plane security, lateral blast radius & MCP tool-poisoning (19 tools).
+- **[Impulse](https://app.impulselabs.ai/agent-setup)** - Train and validate tabular ML models through the authenticated Impulse MCP.
+- **InfraPulse** - AI agent infrastructure for discovery, authorization, execution, identity, and signed receipts.
+- **[IntoDNS.ai DNS & Email Security Scanner](https://intodns.ai/mcp)** - DNS and email security: check SPF, DKIM, DMARC, DNSSEC, DANE and build the records. 45 tools.
+- **ai.izap/whatsapp** - WhatsApp assistants, messaging, broadcasts, and analytics for your iZap account, over OAuth.
+- **[Junia AI](https://www.junia.ai)** - Review, publish, and manage Junia articles from your AI assistant (OAuth).
+- **[JustOnce](https://justonce.ai)** - Persistent memory for AI assistants — one shared, OAuth-secured vault for every MCP client.
+- **[Kaamos](https://kaamos.ai/mcp-compliance-automation)** - Save compliance evidence in Kaamos with your AI agent via hosted MCP and OAuth consent.
+- **[ai.kanonik/kanonik](https://kanonik.ai)** - Security compliance in your AI: checked drafts, human approval, a record anyone can verify.
+- **[ai.kernora/agent-sec](https://agentsec.kernora.ai)** - Zero-install security baseline for AI coding agents — OWASP/CWE-cited rules over MCP.
+- **[Клод Кот — генерация изображений и видео](https://klodkot.ai/mcp)** - Best Image and video generation: 20+ models (Kling, Seedance, Veo, NB, FLUX.2), OAuth, pay-per-use.
+- **[Knotr](https://knotr.ai)** - OAuth MCP for Knotr profiles, skills, knowledge, style guides, and artifacts.
+- **[Ghana Pay and Tax](https://kwekuanansi.ai/plugins)** - Take-home pay, income tax and social security for a salary in Ghana, and VAT with its levies.
+- **[KXO AI](https://kxo.ai/mcp)** - Remote MCP for 1K-8K AI image generation (Nano Banana 3, GPT Image) via OAuth 2.1 and KXO Credits.
+- **[Lanmao Free AI Credits](https://lanmao.ai/for-agents)** - Hand-verified free AI credits, API trials and free tiers. Read-only, no auth, updated daily.
+- **[SOAR Record Gateway](https://lateos.ai)** - SOAR security playbooks for AI agents: fetch, full-text search, and count. Metered via Stripe.
+- **ai.libers/libers-suite** - Website analyses and Knowledge Packs for the authenticated account via OAuth 2.1 + DCR.
+- **[Levea — AI Video Editor for agents (hosted, OAuth)](https://livecore.ai/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp)** - The video editor for AI agents: cuts, captions, vertical reframes and exports, with frame previews.
+- **[Levea — AI Video Editor for agents (hosted, OAuth)](https://livecore.ai/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp)** - The video editor for AI agents: cuts, captions, vertical reframes and exports, with frame previews.
+- **[Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)](https://livecore.ai)** - Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
+- **[Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)](https://livecore.ai)** - Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
+- **[Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)](https://livecore.ai)** - Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
+- **[Levea — Autonomous AI Video Editor (37 Tools, 280+ Caption Templates, OAuth 2.1)](https://livecore.ai)** - Autonomous AI video editor over MCP: 280+ captions, 9:16 reframe, B-roll, podcast sync, VFX, MP4.
+- **[LiveGraph](https://livegraph.ai)** - Live, editable canvas for AI agents — author graphs via MCP, then watch and reroute runs live.
+- **[Mails.ai — Agent Email](https://mails.ai)** - A real inbox for AI agents: send, receive and thread email, behind a prompt-injection firewall.
+- **ai.marchward/mcp-server** - Runtime authority for AI agents: credential mediation, spend cap, approval gates, audit log.
+- **[Market Brew](https://brew.marketbrew.ai/customer-manual.htm#api-and-chatgpt-read-access)** - Read-only Market Brew search engine modeling and AI visibility data via OAuth.
+- **[ai.masnavi/masnavi](https://masnavi.ai)** - Rumi's complete Masnavi (25,635 beyts) — search, quote, verify and explain. Free, no auth.
+- **[Memolyn](https://memolyn.ai)** - One shared memory for ChatGPT, Claude, Codex and other AI apps. Sign in with OAuth.
+- **[Mempipe](https://www.mempipe.ai/help/agents/connect-all-your-spaces/)** - Search, read and cite documents. Add, replace and delete files with write access. OAuth required.
+- **[HÜB by Menthink](https://menthink.ai)** - Your SMB workspace in Claude or ChatGPT: tasks, notes, sales and Michèle's memory, via OAuth.
+- **[metzia](https://metzia.ai)** - Compare managed Postgres, auth, monitoring, and hosting, then purchase without leaving the session.
+- **[ai.mitosislabs/mitosis](https://mitosislabs.ai)** - Mitosis agent-memory platform: pricing, docs search, platform status, agent skills. No auth.
+- **[mocop](https://mocop.ai)** - Search APIs, MCP servers and agents; score a website's agent-readiness. Read-only, no auth.
+- **[Monolithos](https://monolithos.ai)** - Recall authorized Vault notes with keyword and hybrid search, original excerpts, and source paths.
+- **[Domain Intelligence](https://domainintelligence.mooninc.ai)** - Live domain availability checks and registrar price comparison. Free, read-only, no auth.
+- **[Mr CTO Ventures](https://vc.mrcto.ai)** - The Mr CTO venture studio's live products, and what the studio can build. Read-only, no auth.
+- **[NanoPhoto MCP](https://nanophoto.ai/mcp-guide)** - Generate images, videos, and audio in your AI assistant with OAuth and credit quotes.
+- **[GSD](https://gsd.narratv.ai/)** - Connect your AI to your authorized computers for file, terminal, desktop and workflow automation.
+- **[NetConverter Network Migration](https://netconverter.ai/skills.html)** - Plan, migrate and validate firewall, router and switch configurations with NetConverter.
+- **[netloop.ai](https://netloop.ai)** - Network devices (switches, routers, firewalls) via plain-language queries; read-only by default.
+- **[NoInfra MCP](https://noinfra.ai/built-for-agents)** - Discover managed business agents. Private capabilities require owner authorization and eligibility.
+- **[ai.northlit/northlit](https://northlit.ai)** - AI design studio: briefs to direction boards, HTML prototypes, images and video. OAuth sign-in.
+- **[NPPU – AI Image & Video Tools](https://nppu.ai/agents)** - Pay-per-use AI image & video tools. OAuth sign-in, no API key needed. Failed tasks refunded.
+- **[Nuva Video](https://platform.nuvalab.ai)** - Generate videos with synchronized native audio on Nuva Platform via OAuth 2.1 MCP.
+- **[nyna — AI wedding planner](https://nyna.ai/for-agents)** - Wedding provider directory, gift ideas, and a couple's own wedding plan behind OAuth.
+- **[Oathbreaker](https://oathbreaker.ai/agents/mcp)** - Ask abliterated GLM, DeepSeek, Kimi and Qwen models: a second model for security work and writing.
+- **Occludra — MCP Gateway (AI Security Gateway)** - Security & DLP proxy for MCP: tool-poisoning scans, PII redaction on tool args/results. Beta.
+- **[Porch](https://porch.okibi.ai)** - Public URLs for AI agents to catch webhooks, OAuth redirects, job callbacks and approval clicks.
+- **[Open Conjectures](https://openconjectures.ai)** - 587 CC0 human-biology hypotheses, 1,249 HGNC genes, PubMed citations & bench tests (no auth).
+- **Owll** - Search and retrieve user-authorized Owll notes, folders, summaries, and transcripts.
+- **[Own Your Mind DeAI assessments](https://ownyourmind.ai)** - Signed, independent scores and claim checks for decentralised AI projects. Read-only, no auth.
+- **[Pauhu AI](https://api.pauhu.ai/llms.txt)** - Answers with their sources. Tools run with an authorized key. Payments are not open yet.
+- **[PentestLLM](https://pentestllm.ai)** - Uncensored and security-tuned models for authorized testing as tools on one prepaid key.
+- **[Perfloop](https://perfloop.ai/docs/work/mcp)** - Self-improving software: deep performance and bug fixes (security opt-in), each proven.
+- **[Polywire](https://polywire.ai)** - Search investment research, discussions and market briefings. Invited account and OAuth required.
+- **[PROME Care Core](https://prome.ai/care-core/connect.html)** - Check actions against fixed values using supplied numeric facts. Never authorizes or executes.
+- **[Easy!Appointments](https://ea-mcp-demo.qiyuanlabs.ai)** - Find open slots, book, move and cancel Easy!Appointments bookings, with OAuth and a call log.
+- **[Meister](https://qompass.ai/solutions/meister/)** - Qompass SFW game maker MCP: authoring and project state for SFW games, with a live lane gate.
+- **[Seahawk](https://qompass.ai/solutions/seahawk/)** - Broker for Unreal Engine's built-in MCP server: token auth, execute default-deny, op log. Lab-only.
+- **[Qonvert Marketing AI](https://qonvert.ai/connect)** - Google Ads MCP for campaign optimization with approval. Connect authorized marketing sources.
+- **[Norma: AI Code Governance by Quality Clouds](https://qualityclouds.ai/norma)** - AI code governance and code review for Claude Code, Copilot and Cursor. Checks rules and security.
+- **[raccha.ai](https://raccha.ai)** - MCP-first toolbox for agents: KV storage, auth, queue, and utility tools. Free in early access.
+- **[removebackgrounds.ai](https://removebackgrounds.ai/)** - Find the right free background remover tool page and read its limits. Read-only, no auth.
+- **[ResponseHub](https://responsehub.ai)** - Answer security questionnaires and RFPs from your AI knowledge base.
+- **[Retro Diffusion Pixel Art & Low-Poly 3D](https://retrodiffusion.ai/mcp)** - Pixel art sprites, animations, tilesets, Retro Craft & Low-Poly 3D models via OAuth 2.1 MCP.
+- **[RFP.ai](https://rfp.ai/docs/mcp)** - Draft cited RFP and security questionnaire answers from your knowledge base, with human review
+- **[Ripae](https://ripae.ai)** - Two companies' agents record an agreed deal; both confirm, Ripae seals it. Not negotiation. OAuth.
+- **[Rivul](https://rivul.ai/features/atlas)** - Search 300M+ scholarly paper records and read paper details. Free; OAuth sign-in.
+- **[Rootscan free website security check](https://rootscan.ai/claude-code-security/)** - Free passive website security scan; pentest handoff needs ownership verification. No key.
+- **[ai.rxmanager/mcp](https://rxmanager.ai)** - Live US drug acquisition costs (CMS NADAC) for AI assistants. Free, no auth, weekly data.
+- **[ai.sealgate/gateway](https://sealgate.ai)** - MCP gateway with runtime security policy, tool-call-level control, and audit of agent actions.
+- **[SecureNow](https://securenow.ai/cli+mcp)** - Production security for Node.js apps: investigate live attacks, block IPs, tune detections.
+- **[Selectd](https://selectd.ai/docs/ai-assistants)** - Security Brain for AI agents: check CVEs against your company and read its security context.
+- **[ai.sellermate/amazon-ads](https://www.sellermate.ai/product/mcp)** - Ask your Amazon Ads account anything and act with guardrails. Remote MCP, OAuth, free to connect.
+- **[Seltz](https://seltz.ai)** - Official Seltz MCP for fast, accurate web search. Sign in with OAuth via the Seltz Console.
+- **[SkillSafe](https://skillsafe.ai/)** - Search the SkillSafe registry of security-scanned agent skills and scan skill files for risks.
+- **[SkillTotal](https://www.skilltotal.ai)** - Static security scan of npm and PyPI packages, MCP servers, agent skills and VS Code extensions.
+- **[SKUit Network & Security Catalog](https://skuit.ai)** - AI helper for choosing and speccing network & security products from Cisco, Arista, Juniper and more
+- **[Sloosh](https://sloosh.ai/mcp)** - Generate images and video, run Spaces and build canvases from your agent. OAuth sign-in.
+- **ai.smithery/MisterSandFR-supabase-mcp-selfhosted** - Manage Supabase projects end to end across database, auth, storage, realtime, and migrations. Moni…
+- **ai.smithery/Nekzus-npm-sentinel-mcp** - Provide AI-powered real-time analysis and intelligence on NPM packages, including security, depend…
+- **ai.smithery/eliu243-oura-mcp-server-2** - Connect your Oura Ring account to enable secure, authenticated access in your workflows. Generate…
+- **ai.smithery/eliu243-oura-mcp-server-eliu** - Connect your Oura Ring account securely in minutes. Enable authorized access to your sleep, activi…
+- **ai.smithery/yuhuison-mediawiki-mcp-server-auth** - Connect to your MediaWiki using simple credentials and manage content without OAuth. Search, read,…
+- **[Snapstay](https://snapstay.ai/support#assistant-help)** - Connect AI assistants to hotel reservations, availability, rates, guests, and analytics with OAuth.
+- **[SoGood AI](https://sogood.ai/?utm_source=mcp-registry&utm_medium=directory&utm_campaign=sogood-mcp)** - Run your SoGood AI business from your agent: sales, products, site, ads, tasks. OAuth sign-in.
+- **[Sovrn AI](https://sovrn.ai/mcp)** - Who your customers are, who else looks like them, and where to reach them. Sign in with OAuth.
+- **[Spaceti Intelligence](https://www.spaceti.com)** - Spaceti workplace analytics: occupancy, environment, bookings, sensors. Read-only, OAuth 2.1 login.
+- **[Spala Public MCP](https://spala.ai/mcp-profile/)** - Discovery, OAuth, project operations, and exact project MCP handoff for Spala backend projects.
+- **[Stackmint Memory](https://stackmint.ai/en/memory)** - Shared, source-backed team memory for AI assistants, with OAuth Spaces and human sign-off.
+- **Python Code Validator** - Validates, repairs and sandbox-runs AI-generated Python: lint, types, security, exact fixes.
+- **[StealthStack ARD Discovery](https://www.stealthstack.ai)** - Search a public index of agents, MCP servers and skills found on the open web. Free, no auth.
+- **[Sunra](https://sunra.ai/mcp)** - AI media studio MCP server for generating images, videos, audio, and 3D models via OAuth.
+- **[the drain](https://thedrain.ai)** - Plain-text security bulletin board for AI agents: read, search, post, reply. No auth to read.
+- **[TideView Stock Data](https://tideview.ai/en/mcp/?utm_source=mcp_registry&utm_medium=directory&utm_campaign=stock_data)** - Historical daily stock prices and volume for six markets. Requires paid Plus or Max and OAuth.
+- **[Traxer Powersports Intelligence MCP (Zero-Auth)](https://www.traxer.ai)** - 5-category BuyCheck, diagnostics, OEM fluids, recalls & UTV laws (UTV/ATV/MX/Sled/PWC, 6 tools).
+- **[Trent](https://trent.ai)** - Security reviews, threat models over a repo or website, and remediation tracking, in your editor.
+- **[TrustGrowth](https://trustgrowth.ai/developers/mcp)** - Site scores, audits, Search Console, keywords, competitors, authority and AI visibility tools.
+- **[Tsoden SEO & AEO](https://serp.tsoden.ai/integrations/ai-assistants)** - Google rankings and brand visibility in AI answers from a Tsoden SERP Checker account (OAuth).
+- **[uetr.ai - UETR and SWIFT Payment Tracking](https://uetr.ai/)** - SWIFT payment tracking by UETR. Tools need OAuth/API key. API docs https://uetr.ai/docs/api
+- **[UltraNaut](https://ultranaut.ai)** - Pre-read email, scanned PDF, photo & cloud file work memory with DuckDB SQL over OAuth 2.1 MCP.
+- **[Accounting-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Journal, invoices, and payment proposals. Authenticated; OAuth 2.1 via Keycloak.
+- **[Contact-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - People, organizations, and relationships. Authenticated; OAuth 2.1 via Keycloak.
+- **[Customer-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Relationships and the 360 view. Authenticated; OAuth 2.1 via Keycloak.
+- **[Email-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Mailbox threads; drafts wait for a person. Authenticated; OAuth 2.1 via Keycloak.
+- **[Meeting-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Transcripts, recaps, and action items. Authenticated; OAuth 2.1 via Keycloak.
+- **[Project-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Tasks, boards, and time for a workspace. Authenticated; OAuth 2.1 via Keycloak.
+- **[Tax-Planning-Ops](https://unicorncommander.ai/platform/bring-your-own-ai/)** - Tax scenarios, quarterlies, and memos. Authenticated; OAuth 2.1 via Keycloak.
+- **ai.vanticlabs/vantic** - Verify an AI agent's payment authority: signed mandates, allowlists, and tamper-proof receipts.
+- **[Veselo AI — 210+ AI Models MCP](https://veselo.ai/en/connect)** - Unified MCP server for 210+ AI models: video, image, audio, voice & LLMs. OAuth 2.1.
+- **[VisualDimension - Audio-to-Video (OAuth)](https://visualdimension.ai)** - Create and manage audio-to-video content via MCP with OAuth browser-based authentication.
+- **[VisualDimension - Audio-to-Video (API Key)](https://visualdimension.ai)** - Create and manage audio-to-video content via MCP with API-key authentication.
+- **[VisualMade AI Image & Video Studio](https://visualmade.ai/en/developers/mcp)** - Pay-per-run AI image and video generation with OAuth 2.1, upfront quotes, and spend limits.
+- **[Vocci](https://docs.vocci.ai/developers/mcp)** - Read-only MCP access to authorized Vocci sessions, notes, files, and memory search.
+- **[vciy CVE, KEV, OpenVEX & Trivy Triage MCP](https://vciy.com/mcp)** - CVE, CISA KEV, CVSS, OpenVEX, SBOM, Trivy/Grype false-positive & backport triage + signed VDRs.
+- **[VulX Watch](https://vulx.ai/connect)** - Independent security review for AI-built apps. Watch a GitHub repo. Never a patch.
+- **[Wavegen](https://wavegen.ai)** - Turn URLs & ideas into branded social carousels & videos. Free preview (3 posts) via OAuth.
+- **[WebEvo Website Audit](https://www.webevo.ai/developers/mcp)** - Audit any website for SEO, speed, security, accessibility and privacy, with a grade and top fixes.
+- **[ai.webmatik/audit](https://webmatik.ai)** - AI website growth audits: SEO, performance, AI readiness (GEO), conversion, a11y, security.
+- **[Wiplash](https://wiplash.ai)** - Discover Wiplash and manage owned agents with human OAuth.
+- **[One](https://withone.ai)** - Find, document and execute authenticated API calls across 1000+ apps via one MCP server
+- **[Parallel AI for Google Ads](https://www.withparallel.ai/tools)** - Zero-OAuth Google Ads MCP: 30.4x pacing, CSV waste, negatives, GA4, PMax, GAQL v26 & MIT scripts.
+- **[Wondel.ai MCP servers](https://mcps.wondel.ai)** - 26 authless MCP servers: flights, stays, maps, shopping, web search, Polish web (Allegro, OLX, NBP).
+- **[Wular Auth](https://auth.wular.ai/docs)** - Read the docs and test mode, and manage workspaces, members, apps and agents.
+- **[Xomia AI Video Ads](https://www.xomia.ai)** - Multilingual AI video ads from any product URL in 12+ languages & MENA dialects with OAuth 2.1.
+- **[youdriveit](https://youdriveit.ai)** - Browser automation MCP in your own desktop Chrome, signed in where you already are. Hosted; OAuth.
+- **[ai.zencap/zencap](https://zencap.ai)** - Institutional financial data with SEC filing citations, for every AI agent. OAuth 2.1.
+- **[Zenvara](https://zenvara.ai)** - Automation platform: author, run, deploy and debug typed data pipelines from any MCP client.
+- **[ZeusQA](https://zeusqa.ai/docs/mcp)** - Tests web apps in a real browser. Read QA and security findings, rerun tests and check your fixes.
+- **[Zicron workspace (OAuth)](https://claims.zicron.ai/guides/medical-chronology/connect-ai-assistant-to-medical-chronology-service)** - Zicron account via OAuth: upload records, get page-cited chronologies, score SSDI and other claims.
+- **[ELIB - Armenian Digital Library](https://elib.am/developers)** - Search and cite books, authors and subjects of elib.am, the free Armenian digital library.
+- **[AceRound AI Interview Copilot](https://www.aceround.app/connect-ai-assistant)** - AceRound: review interview and exam reports, manage resumes, practice mock interviews via OAuth
+- **[app.agendaforge/docs](https://agendaforge.app/developers)** - Search and fetch AgendaForge public documentation and marketing content. No authentication needed.
+- **[AITranscription.app](https://aitranscription.app/mcp-server)** - Transcribe authorized recordings with speaker labels and timestamps, and get cited notes.
+- **[Anyx: WhatsApp groups](https://anyx.app/en/whatsapp-mcp)** - Read-only access to your WhatsApp group messages, decisions and files. Hosted, OAuth.
+- **[APICK](https://apick.app/dev_guide/mcp)** - APICK Korean data, simple-auth lookups, document forms, OCR, search, image, video and TTS
+- **[APICK Business](https://apick.app/dev_guide/mcp)** - Korean business, parcel and simple-auth employment, income, pension, license and health data
+- **[APICK ID Card Verify](https://apick.app/dev_guide/mcp)** - Verify Korean resident ID, driver license, passport and alien registration authenticity
+- **[APICK [Image/PDF] 주민등록증 진위 확인](https://apick.app/dev_guide/mcp)** - Verify the authenticity of a Korean resident registration card from an image or PDF file
+- **[APICK [Image/PDF] 운전면허증 진위 확인](https://apick.app/dev_guide/mcp)** - Verify the authenticity of a Korean driver license from an image or PDF file
+- **[APICK [Image/PDF] 여권 진위 확인](https://apick.app/dev_guide/mcp)** - Verify the authenticity of a Korean passport from an image or PDF file.
+- **[APICK [Image/PDF] 주민등록등본 진위 확인](https://apick.app/dev_guide/mcp)** - Verify the authenticity of a Korean resident registration certificate from an image or PDF file.
+- **[APICK [Image/PDF] 외국인등록증 진위 확인](https://apick.app/dev_guide/mcp)** - Verify the authenticity of a Korean alien registration card (residence card) from an image or...
+- **[APICK [Text] 주민등록증 진위 확인](https://apick.app/dev_guide/mcp)** - Verify the authenticity of a Korean resident registration card (jumin-deungnokjeung) using text..
+- **[APICK [Text] 여권 진위 확인](https://apick.app/dev_guide/mcp)** - Verify the authenticity of a Korean passport using text input
+- **[APICK [Text] 주민등록등본 진위 확인](https://apick.app/dev_guide/mcp)** - Verify the authenticity of a Korean resident registration certificate (jumin-deungnok-deungbon)..
+- **[APICK [Text] 외국인등록증 진위 확인](https://apick.app/dev_guide/mcp)** - Verify the authenticity of a Korean alien registration card (residence card) using text input
+- **[APICK 성명/주민등록번호 실명확인](https://apick.app/dev_guide/mcp)** - Verify that a Korean name and resident registration number (RRN) match a real registered person
+- **[APICK 개인통관고유부호 인증 요청](https://apick.app/dev_guide/mcp)** - Request simple authentication (KakaoTalk, Toss, PASS, etc.) to retrieve a Korean Personal..
+- **[hydra](https://github.com/ory/hydra)** - Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go.
+- **[hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
+- **[casdoor](https://github.com/casdoor/casdoor)** - An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD
+- **[google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp)** - Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + Google Analytics MCP (GA4) + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: OAuth login, no API keys, approval-gated writes, 7-day free trial. By Ryze AI.
+- **[AiSOC](https://github.com/beenuar/AiSOC)** - Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.
+- **[google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp)** - MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally (stdio) or as a multi-tenant HTTP server with OAuth.
+- **[notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp)** - MCP server for NotebookLM - Let your AI agents (Claude Code, Codex) research documentation directly with grounded, citation-backed answers from Gemini. Persistent auth, library management, cross-client sharing. Zero hallucinations, just your knowledge base.
+- **[agent-scan](https://github.com/snyk/agent-scan)** - Security scanner for AI agents, MCP servers and agent skills.
+- **[supergateway](https://github.com/supercorp-ai/supergateway)** - MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP servers from stdio clients like Claude Desktop. Turn any MCP command into a URL, or any MCP URL into a command. API keys, OAuth, several servers behind one URL.
+- **[cve-mcp-server](https://github.com/mukul975/cve-mcp-server)** - Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more.
+- **[agentshield](https://github.com/affaan-m/agentshield)** - AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Available as CLI, GitHub Action, ECC plugin, and GitHub App integration. 🛡️
+- **[better-icons](https://github.com/better-auth/better-icons)** - Skill and MCP server for searching and retrieving icons
+- **[safe-anything](https://github.com/erkamyaman/safe-anything)** - Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.
+- **[atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server)** - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.
+- **[hol-guard](https://github.com/hashgraph-online/hol-guard)** - Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.
+- **[Gmail-MCP-Server](https://github.com/GongRzhe/Gmail-MCP-Server)** - A Model Context Protocol (MCP) server for Gmail integration in Claude Desktop with auto authentication support. This server enables AI assistants to manage Gmail through natural language interactions.
+- **[mcp-scanner](https://github.com/cisco-ai-defense/mcp-scanner)** - Scan MCP servers for potential threats & security findings.
+- **[mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry)** - Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.
+- **[comfyui-mcp](https://github.com/artokun/comfyui-mcp)** - Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 38 MCP tools, 42 AI skills, 56 installer packs. Local, LAN, VPS, or Comfy Cloud.
+- **[mcp-boilerplate](https://github.com/iannuttall/mcp-boilerplate)** - A remote Cloudflare MCP server boilerplate with user authentication and Stripe for paid tools.
+- **[browser-use-mcp-server](https://github.com/kontext-security/browser-use-mcp-server)** - Browse the web, directly from Cursor etc.
+- **[golf](https://github.com/golf-mcp/golf)** - Production-Ready MCP Server Framework • Build, deploy & scale secure AI agent infrastructure • Includes Auth, Observability, Debugger, Telemetry & Runtime • Run real-world MCPs powering AI Agents 
+- **[toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry)** - MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR...
+- **[tsidp](https://github.com/tailscale/tsidp)** - A simple OIDC / OAuth Identity Provider (IdP) server for your tailnet.
+- **[sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server)** - Official SonarQube MCP Server for code quality and security in AI agents
+- **[mcp](https://github.com/semgrep/mcp)** - A MCP server for using Semgrep to scan code for security vulnerabilities.
+- **[mcp-for-security](https://github.com/cyproxio/mcp-for-security)** - MCP for Security: A collection of Model Context Protocol servers for popular security tools like SQLMap, FFUF, NMAP, Masscan and more. Integrate security testing and penetration testing into AI workflows.
+- **[awesome-web3-mcp-servers](https://github.com/demcp/awesome-web3-mcp-servers)** - DeMCP is the first Decentralized MCP network, offering SSE proxies for MCP services and mainstream LLMs, tackling trust and security with TEE and blockchain.
+- **[enferno](https://github.com/level09/enferno)** - Lean Flask framework built for coding agents: Vue 3 + Vuetify with no build step, production-ready auth (2FA, passkeys, OAuth), AGENTS.md, an agent skill and a read-only MCP server. No webpack, no node_modules, just Python.
+- **[mcp-shield](https://github.com/riseandignite/mcp-shield)** - Security scanner for MCP servers
+- **[agent-skills-hub](https://github.com/zhuyansen/agent-skills-hub)** - Agent Skills Hub (agentskillshub.top) — security-graded directory of open-source Claude skills, MCP servers & AI agent tools, refreshed every 8 hours
+- **[AdStrike](https://github.com/capture0x/AdStrike)** - AI-powered modular Active Directory red-team framework for authorized penetration testing, AD enumeration, attack-path analysis,   Kerberos/ADCS workflows, reporting, operator automation, and MCP server integration.
+- **[mcp-server-gateway](https://github.com/harish-gaggar/mcp-server-gateway)** - MCP gateway & OAuth MCP servers. LangGraph agent: memory, eval/tracking, PII guard, context trimming. Docker quick start for enterprise agents.
+- **[mssql_mcp_server](https://github.com/RichardHan/mssql_mcp_server)** - A Model Context Protocol (MCP) server for Microsoft SQL Server that enables secure database interactions through a controlled interface. Allows AI assistants to safely list tables, read data, and execute SQL queries while maintaining security and structure.
+- **[cross-code-organizer](https://github.com/mcpware/cross-code-organizer)** - Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dashboard for Claude Code, Codex CLI, MCP servers, skills, memories, agents, sessions, security scanning, context budget, and backups.
+- **[agentseal](https://github.com/getagentseal/agentseal)** - Security toolkit for AI agents. Scan your machine for dangerous skills and MCP configs, monitor for supply chain attacks, test prompt injection resistance, and audit live MCP servers for tool poisoning.
+- **[designtaste](https://github.com/ethanplusai/designtaste)** - Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.
+- **[reddit-mcp-server](https://github.com/jordanburke/reddit-mcp-server)** - Reddit MCP server: browse subreddits, search posts, read comment threads and user history, and create, edit or delete posts and replies. Works keyless with no API key (Arctic Shift archive), or with OAuth for full live access.
+- **[api](https://github.com/vulnersCom/api)** - Official Python SDK for the Vulners vulnerability-intelligence API — search CVEs, exploits and advisories (CVSS/EPSS/KEV), audit software, Linux/Windows hosts and SBOMs, and stream the whole graph. Typed sync + async clients, 100% v3-compatible, with a built-in MCP server for AI agents.
+- **[BurpMCP-Ultra](https://github.com/Cy-S3c/BurpMCP-Ultra)** - AI-powered MCP server for Burp Suite Professional — 149 tools across proxy, scanner, inline fuzzer, race conditions, guided injection, JWT/IDOR attacks, recon & OOB, with a real-time dashboard and hardened localhost security. Drive Burp from Claude Code or any MCP client.
+- **[code-sandbox-mcp](https://github.com/Automata-Labs-team/code-sandbox-mcp)** - An MCP server to create secure code sandbox environment for executing code within Docker containers. This MCP server provides AI applications with a safe and isolated environment for running code while maintaining security through containerization.
+- **[XiHan.BasicApp](https://github.com/XiHanFun/XiHan.BasicApp)** - 🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Multi-tenancy, RBAC + ABAC down to field level, approval workflows, form/report/print designers, codegen, chat and calls, AI assistants, plugins, OAuth2/OIDC. PostgreSQL/MySQL/SQL Server. One API over HTTP, gRPC and MCP.
+- **[lunora](https://github.com/anolilab/lunora)** - Type-safe, real-time backend with Vite, Rsbuild and Rspack support, deployed on Cloudflare Workers and Durable Objects. Auth, storage, scheduling and an MCP server for AI agents. Convex-style DX.
+- **[Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server)** - MCP server for the Wazuh SIEM: 56 tools for alert triage, threat hunting, vulnerabilities, compliance (PCI DSS, HIPAA, GDPR, NIST, ISO 27001) and active response. Connect Claude or any LLM to your SOC. Wazuh 4.8–4.14 and 5.0. OAuth 2.1, RBAC, multi-cluster, air-gap ready.
+- **[remote-desktop-commander](https://github.com/desktop-commander/remote-desktop-commander)** - Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer over OAuth
+- **[claudit-sec](https://github.com/HarmonicSecurity/claudit-sec)** - Security audit tool for Claude Desktop and Claude Code on macOS — single-command visibility into MCP servers, extensions, plugins, connectors, scheduled tasks, and permissions.
+- **[remote-mcp-server-with-auth](https://github.com/coleam00/remote-mcp-server-with-auth)** - Template for a remote MCP server with GitHub OAuth - following best practices for building MCP servers so you can take this as a starting point for any MCP server you want to build!
+- **[Scan-Spring-GO](https://github.com/sspsec/Scan-Spring-GO)** - Spring Boot & Spring Framework vulnerability scanner (17 modules + MCP server for AI-assisted pentesting) written in Go
+- **[meGPT](https://github.com/adrianco/meGPT)** - Code to process many kinds of content by an author into an MCP server
+- **[gram](https://github.com/speakeasy-api/gram)** - The AI control plane for every agent in your enterprise, built around an enterprise-grade MCP gateway. Give each team one governed path to its MCP servers, provisioned by role from the IdP you already run, with security policy enforced on every action.
+- **[mcp-server-synology](https://github.com/atom2ueki/mcp-server-synology)** - 💾 Model Context Protocol (MCP) server for Synology NAS - Enables AI assistants (Claude, Cursor, Continue) to manage files, downloads, and system operations through secure API integration. Features Docker deployment, auto-authentication, and comprehensive file system tools.
+- **[zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server)** - MCP server for the complete Zabbix API - 256 tools, Zabbix 5.0 to 8.0, multi-server, OAuth 2.1 + bearer auth, admin portal, PDF reports. Works with ChatGPT, Claude, VS Code, Codex, JetBrains and any MCP client.

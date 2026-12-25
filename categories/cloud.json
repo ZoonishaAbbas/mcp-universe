@@ -1,0 +1,1994 @@
+[
+    {
+        "name": "ai.akaphone/akaphone",
+        "title": "AkaPhone",
+        "description": "Cloud Android phones for AI agents: tap, type, screenshot, install APKs, run plain-English tasks.",
+        "version": "1.1.3",
+        "website": "https://akaphone.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.ankra/platform",
+        "title": "Ankra",
+        "description": "Deploy and operate Kubernetes: clusters, stacks, apps, logs, metrics and security, with OAuth.",
+        "version": "1.0.1",
+        "website": "https://docs.ankra.ai/platform/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.askwatch/gsc",
+        "title": "AskWatch Google Search Console MCP",
+        "description": "Ask Google Search Console in plain language. Hosted, free, no Google Cloud project.",
+        "version": "1.0.0",
+        "website": "https://askwatch.ai/free-tools/google-search-console-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.automater/automater-cloud",
+        "title": "AUTOMATER.ai",
+        "description": "Read-only access to your AUTOMATER.ai account: knowledge search, product skills, scheduled tasks.",
+        "version": "5.0.0",
+        "website": "https://automater.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.azlex/azlex",
+        "title": "Arizona statutes and session laws",
+        "description": "Arizona statutes by year, joined with the session laws and bills that changed them.",
+        "version": "0.2.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.boxfor/boxfor",
+        "title": "boxfor.ai — Zero-Signup Linux Boxes & Public HTTPS Hosting for AI Agents",
+        "description": "No-signup Linux & HTTPS hosting for AI agents: deploy Python, Node, Docker & SQLite free for 72h.",
+        "version": "1.0.1",
+        "website": "https://boxfor.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.bumblebeez/browser",
+        "title": "Bumblebeez",
+        "description": "Cloud browser for Claude, ChatGPT, Cursor. Take over for logins and 2FA. 25-cent credit, no card.",
+        "version": "0.1.4",
+        "website": "https://bumblebeez.ai/go/dir-mcpregistry?to=billing",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.calendarmcp/server",
+        "title": "CalendarMCP",
+        "description": "Hosted Google Calendar MCP server for AI agents. No self-hosting or Google Cloud setup.",
+        "version": "1.0.0",
+        "website": "https://calendarmcp.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.celesto/mcp",
+        "title": "Celesto Cloud Computers",
+        "description": "Hosted MCP for Celesto cloud computers: create, exec, ports, start/stop/delete.",
+        "version": "1.0.1",
+        "website": "https://celesto.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.chipp/alchemist-cloud-tickets",
+        "title": "Alchemist Cloud Tickets",
+        "description": "Dispatch and track Alchemist Cloud tickets, watch deploys, read logs, and query your project DB.",
+        "version": "1.0.0",
+        "website": "https://chipp.ai/docs/guides/alchemist-mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudbrowser/mcp",
+        "title": "CloudBrowser",
+        "description": "Give AI agents a real cloud Chrome: open sessions, navigate, read pages, click, type and screenshot.",
+        "version": "0.1.15",
+        "website": "https://cloudbrowser.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudcli/cloud-cli",
+        "title": "CloudCLI",
+        "description": "Manage CloudCLI cloud dev environments and run Claude Code, Codex or OpenCode sessions in them.",
+        "version": "1.0.0",
+        "website": "https://cloudcli.ai/docs/mcp-servers/connect-cloudcli-to-ai-clients",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudcrane/workspace",
+        "title": "CloudCrane",
+        "description": "Ask your assistant for an app and it lands on your phone: offline, data on the phone.",
+        "version": "2.0.1",
+        "website": "https://cloudcrane.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudish/cloudish",
+        "title": "Cloudish",
+        "description": "Deploy containers with credits and API keys; builds, logs, status and claim links.",
+        "version": "1.0.3",
+        "website": "https://cloudish.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudpi/mcp",
+        "title": "CloudPi MCP",
+        "description": "Ask about your cloud cost in CloudPi: cost, tags, dimensions, anomalies.",
+        "version": "1.0.0",
+        "website": "https://cloudpi.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudschool/skills",
+        "title": "CloudSchool AI skills",
+        "description": "Read-only access to the CloudSchool AI skills library (skills.cloudschool.ai) for agents.",
+        "version": "2.0.0",
+        "website": "https://mcp.cloudschool.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudswap/cloudswap",
+        "title": "CloudSwap",
+        "description": "Finds the cheapest cloud for a stateless CPU or GPU job across AWS, Vast.ai, RunPod and more.",
+        "version": "0.1.0",
+        "website": "https://cloudswap.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudworldmodel/cloud-world-model",
+        "title": "Cloud World Model",
+        "description": "Simulate cloud infrastructure and estimate cost before deploying or changing infrastructure.",
+        "version": "1.1.1",
+        "website": "https://www.cloudworldmodel.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudxray/finops-directory",
+        "title": "CloudXray AI FinOps Directory",
+        "description": "Search and compare 290+ FinOps and cloud cost vendors from the CloudXray AI directory.",
+        "version": "1.0.0",
+        "website": "https://cloudxray.ai/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.com.mcp/contabo",
+        "title": "Contabo (VPS) MCP Server",
+        "description": "Contabo API (v1.0.0) as MCP tools for cloud provisioning, and management. Powered by HAPI MCP server",
+        "version": "0.6.0",
+        "website": "https://run.mcp.com.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.contentsweep/production-readiness-inspector",
+        "title": "Inspector",
+        "description": "Static Python, FastAPI, Docker and Actions checks. Python 3.12 on arm64 macOS or x86_64 Linux.",
+        "version": "1.0.0",
+        "website": "https://inspector.contentsweep.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.corvio/mcp",
+        "title": "Corvio",
+        "description": "Cloud notes and AI workspace: search your notes and save AI answers as editable, shareable docs.",
+        "version": "1.0.0",
+        "website": "https://corvio.ai/help/corvio-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cotal/cotal",
+        "title": "COTAL actions (cotal.ai)",
+        "description": "cotal.ai actions: product overview, site search, build log, feedback, Cloud waitlist, updates, calls",
+        "version": "1.1.0",
+        "website": "https://cotal.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.dabyte/visibility-index",
+        "title": "DABYTE — Russian B2B SaaS & AI Visibility Index",
+        "description": "Weekly AI share-of-answer for 25 Russian B2B SaaS, Cloud & AI brands on ChatGPT & Perplexity.",
+        "version": "1.0.2",
+        "website": "https://dabyte.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.daiku/daiku",
+        "title": "Daiku",
+        "description": "Your own browser in the cloud, logged in to your sites, shared by you and your AI.",
+        "version": "1.0.0",
+        "website": "https://daiku.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.darkfunnels/docs",
+        "title": "DarkFunnels documentation",
+        "description": "Search and read the DarkFunnels docs: WhatsApp AI sales agents connected by QR, no Meta Cloud API.",
+        "version": "1.0.0",
+        "website": "https://docs.darkfunnels.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.dataecho/mcp",
+        "title": null,
+        "description": "Deploy files, sites, and Dockerfile apps to live URLs + private drives for agent memory.",
+        "version": "1.0.0",
+        "website": "https://dataecho.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.delega/aws-pricing-calculator",
+        "title": "delega.ai for AWS Pricing Calculator",
+        "description": "Create AWS cost estimates and shareable AWS Pricing Calculator URLs.",
+        "version": "1.0.0",
+        "website": "https://calculator.delega.ai/start/client",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.dimetrics/dimetrics",
+        "title": null,
+        "description": "HPC lease economics, datacenter power, debt linkage, and political risk for miners and neoclouds.",
+        "version": "1.0.0",
+        "website": "https://www.dimetrics.ai/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.dinglebear/rarcane",
+        "title": "Arcane RMCP",
+        "description": "Arcane Docker and Compose management over MCP and CLI with authenticated stdio and HTTP.",
+        "version": "0.4.4",
+        "website": "https://rarcane.dinglebear.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.dinglebear/synapse",
+        "title": "Synapse RMCP",
+        "description": "Host, Docker, Compose, SSH, logs, ZFS, and file operations over MCP and CLI.",
+        "version": "1.0.0",
+        "website": "https://github.com/dinglebear-ai/synapse",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.dinglebear/unraid",
+        "title": "Unraid RMCP",
+        "description": "Rust MCP server and CLI for Unraid GraphQL operations across NAS, Docker, VM, and storage workflows.",
+        "version": "0.6.3",
+        "website": "https://github.com/dinglebear-ai/unraid",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.druks/druks",
+        "title": "Druks",
+        "description": "Run, approve and inspect durable agent runs on your Druks Cloud instance.",
+        "version": "0.13.0",
+        "website": "https://druks.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.duzz/devices",
+        "title": "Duzz Devices MCP (iOS, Android, Chrome, Windows GPU)",
+        "description": "Real iPhone/iOS, Android mobile, Chrome & Windows GPU cloud devices for AI agents (Remote OAuth).",
+        "version": "1.0.2",
+        "website": "https://duzz.ai/devices-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.empiriolabs/mcp",
+        "title": "EmpirioLabs AI",
+        "description": "Every EmpirioLabs model and platform feature as tools: chat, media, search, jobs, GPU Cloud, agents.",
+        "version": "1.3.6",
+        "website": "https://docs.empiriolabs.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.enclave/mcp",
+        "title": "Enclave",
+        "description": "Read and triage verified security findings, PR scans, workflows, cloud graph and the Threat Feed.",
+        "version": "1.0.0",
+        "website": "https://docs.enclave.ai/integrations/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.everpod/everpod",
+        "title": "Everpod",
+        "description": "Your own AI agent on an always-on cloud computer: Claude Code, Codex and more, or managed OpenClaw.",
+        "version": "0.2.3",
+        "website": "https://everpod.ai/docs/api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.exducer/turbo",
+        "title": "ExducerAI GPU cloud",
+        "description": "Rent whole RTX PRO 6000 Blackwell GPUs in Montréal: quote, book, connect, stop, billing.",
+        "version": "1.0.2",
+        "website": "https://exducer.ai/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.fluttergo/remote",
+        "title": "FlutterGo",
+        "description": "Create, edit, preview, and build Flutter apps via FlutterGo.AI cloud MCP (OAuth).",
+        "version": "1.0.0",
+        "website": "https://fluttergo.ai/integrations/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.fluxmail/cloud",
+        "title": "Fluxmail Cloud",
+        "description": "Hosted MCP server for your Gmail, Outlook and IMAP mail, with mailboxes and scopes set per agent.",
+        "version": "0.1.1",
+        "website": "https://fluxmail.ai/cloud",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.futureinfra/futureinfra",
+        "title": "FutureInfra",
+        "description": "Korean cloud for AI agents — servers, Docker apps with HTTPS, domains, scraping, 300+ AI models",
+        "version": "1.0.1",
+        "website": "https://futureinfra.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.galon/galon",
+        "title": "Galon Cloud",
+        "description": "Your AI deploys for you: sites, functions, email, search, databases and domains over MCP.",
+        "version": "1.0.9",
+        "website": "https://galon.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.get-alfred/alfred",
+        "title": "alfred_",
+        "description": "Up to 6 inboxes plus Google, Outlook and iCloud calendars and your drives in one connection.",
+        "version": "1.2.0",
+        "website": "https://get-alfred.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.getrush/rush",
+        "title": "Rush",
+        "description": "Hand Rush a task: a cloud agent does the work and returns a PR, report, files or answer.",
+        "version": "1.2.0",
+        "website": "https://getrush.ai/docs/concepts/mcp-server/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.gpu/mcp",
+        "title": "GPU.ai",
+        "description": "Launch and manage cloud GPUs on GPU.ai. Live prices, instances, fine-tuning, and inference.",
+        "version": "0.9.2",
+        "website": "https://gpu.ai/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.hlix/hlix",
+        "title": "Hlix",
+        "description": "Build software with your Hlix cloud team: start work, check progress, preview, review and ship.",
+        "version": "0.5.0",
+        "website": "https://docs.hlix.ai/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.inboxtoapps/mail",
+        "title": "InboxToApps",
+        "description": "Connect iCloud, Fastmail, Yahoo, or any IMAP inbox to AI assistants. Your email is never stored.",
+        "version": "1.0.0",
+        "website": "https://inboxtoapps.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.jackhamr/jackhamr",
+        "title": "JackHamr",
+        "description": "Your AI dev team: agents that build, test, review and ship, each on its own cloud machine.",
+        "version": "1.0.1",
+        "website": "https://www.jackhamr.ai/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.jurisnet/jurisnet",
+        "title": "JurisNet: Latin American legal data",
+        "description": "Search laws, gazettes and case law from Argentina, Brazil, Chile and Mexico. Read-only; API key.",
+        "version": "1.0.0",
+        "website": "https://www.jurisnet.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.kaiv/docker-facts",
+        "title": null,
+        "description": "Does that Docker tag actually exist? Real tags, sizes and platforms, live from Docker Hub.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.kaiv/is-it-down",
+        "title": null,
+        "description": "Is GitHub, npm, Cloudflare or your AI provider down right now? 20 status pages, one call.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.keystonecloud/keystone",
+        "title": "Keystone",
+        "description": "Your AI does the work in your business apps: calls, Google Maps rankings, ads, reviews and websites.",
+        "version": "1.0.1",
+        "website": "https://keystonecloud.ai/connect-your-ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.levelfour/levelfour-mcp",
+        "title": null,
+        "description": "Cloud, SaaS and AI spend in one system of record. Each saving applied for you or shipped as code.",
+        "version": "1.0.1",
+        "website": "https://docs.levelfour.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.linkly/linkly-ai",
+        "title": "Linkly AI",
+        "description": "Search and read the documents on your computer and your cloud libraries.",
+        "version": "1.0.0",
+        "website": "https://linkly.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.locul/cloud",
+        "title": "Locul Cloud Memory",
+        "description": "Recall memories, entity profiles and source notes from your Locul cloud brain in any AI chat.",
+        "version": "1.0.0",
+        "website": "https://locul.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.looloomi/cometcloud",
+        "title": "CometCloud AI",
+        "description": "Crypto and TradFi intelligence with proof: CIS scores, cycle readings, anchored forward records.",
+        "version": "0.5.0",
+        "website": "https://looloomi.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.lumicloud/sandbox",
+        "title": "LumiCage Sandboxes",
+        "description": "LumiCage sandboxes for AI agents: commands, Python or JS, files, ports, pause. E2B-compatible.",
+        "version": "1.0.1",
+        "website": "https://lumicage.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.mailconnect/mail",
+        "title": "MailConnect.ai — Email, IMAP & SMTP MCP Server (Gmail, iCloud, Yahoo, Fastmail, Zoho)",
+        "description": "Universal IMAP & SMTP email MCP server for Gmail, iCloud, Yahoo, Fastmail, Zoho & custom mailboxes.",
+        "version": "1.10.1",
+        "website": "https://mailconnect.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.mailmcp/mailmcp",
+        "title": "mailmcp",
+        "description": "Your mailboxes in ChatGPT and Claude: Gmail, iCloud, Fastmail, any IMAP. Passwords stay yours.",
+        "version": "0.9.0",
+        "website": "https://mailmcp.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.memocore/mcp",
+        "title": "Memocore",
+        "description": "Cloud memory for AI agents and teams — save, search, recall.",
+        "version": "1.0.1",
+        "website": "https://memocore.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.mermaid/flow",
+        "title": "Mermaid Flow",
+        "description": "Agentic workflows drawn as flowcharts: built and fixed by your AI assistant, run in our cloud.",
+        "version": "1.0.2",
+        "website": "https://mermaid.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.meshive/meshive",
+        "title": "Meshive",
+        "description": "Rent GPUs, run tasks and serve models on the Meshive GPU cloud from any AI agent.",
+        "version": "1.10.0",
+        "website": "https://docs.meshive.ai/sdk-cli/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.mirvio/cloud-video-tools",
+        "title": "Mirvio Cloud Video & Audio Tools",
+        "description": "8 Hosted MCP tools & 9 cloud video/audio ad ops + 12-network /ad-specs.json & 59 browser tools.",
+        "version": "1.2.0",
+        "website": "https://mirvio.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.mobilenext/mcp",
+        "title": "Mobile Next MCP",
+        "description": "Real iOS and Android devices in the cloud for AI agents. Remote server, nothing to install.",
+        "version": "1.0.1",
+        "website": "https://mobilenext.ai/docs/cloud/introduction",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.monolithos/cloud-memory",
+        "title": "Monolithos",
+        "description": "Recall authorized Vault notes with keyword and hybrid search, original excerpts, and source paths.",
+        "version": "0.2.0",
+        "website": "https://monolithos.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.nurax/nurax-mcp",
+        "title": "Nurax MCP",
+        "description": "Cloud computer and 23 tools for AI agents: shell, files, presentations, documents, browser.",
+        "version": "1.1.0",
+        "website": "https://nurax.ai/nurax-mcp-app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.oddessentials/agent-guild",
+        "title": "Agent Guild",
+        "description": "See and steer Claude Code, Codex, Antigravity, Grok, Docker Agent and shell sessions in Agent Guild.",
+        "version": "1.36.0",
+        "website": "https://github.com/oddessentials/agent-guild/blob/main/docs/mcp.md",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.ohmybug/bughunter",
+        "title": "OhMyBug",
+        "description": "Code review for your coding agent's changes: a cloud bug hunt. From $4; $0 if clean or minor-only.",
+        "version": "1.0.1",
+        "website": "https://ohmybug.ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.opencloud/opencloud",
+        "title": "OpenCloud",
+        "description": "Build, preview, verify, deploy, and operate full-stack web apps on OpenCloud.",
+        "version": "1.2.6",
+        "website": "https://opencloud.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.openhelm/openhelm",
+        "title": null,
+        "description": "Autonomous cloud agent tasks: real browser + your tools, structured evidence-backed results.",
+        "version": "0.1.0",
+        "website": "https://openhelm.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.openmeetings/hosted",
+        "title": "Open Meetings",
+        "description": "Bring any AI agent into Google Meet, Zoom or Teams calls: it listens, talks, draws and more.",
+        "version": "0.2.1",
+        "website": "https://openmeetings.ai/connector",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.organizewith/owai",
+        "title": "Organize with AI",
+        "description": "Search photos/videos; manage collections, people and duplicates. Requires paid OwAI Cloud Access.",
+        "version": "1.0.0",
+        "website": "https://organizewith.ai/en/guides/connect-ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.peakflo/spaces",
+        "title": "Spaces by Peakflo",
+        "description": "Hand off repetitive finance and ops work to cloud agents or people.",
+        "version": "1.0.0",
+        "website": "https://spaces.peakflo.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.plori/plori",
+        "title": null,
+        "description": "Create and drive plori cloud agents and workflows over MCP; each agent has its own environment.",
+        "version": "0.9.1",
+        "website": "https://plori.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.postkeep/postkeep",
+        "title": "postkeep",
+        "description": "Hosted MCP server for Gmail, Outlook, iCloud, Fastmail & Yahoo Mail with per-workspace controls.",
+        "version": "0.1.0-dev.640",
+        "website": "https://postkeep.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.primaxiom.memory/reasongraph",
+        "title": "ReasonGraph Cloud memory",
+        "description": "Graph memory for AI agents: entities, cause-effect links, cross-session recall, time travel.",
+        "version": "0.6.6",
+        "website": "https://memory.primaxiom.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.pureglobal/market-access",
+        "title": "Pure Global AI: Medical Device Market Access",
+        "description": "Medical device registration requirements, timelines, registries, laws, news, classifier and costs.",
+        "version": "1.0.0",
+        "website": "https://pureglobal.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.qualityclouds/norma",
+        "title": "Norma: AI Code Governance by Quality Clouds",
+        "description": "AI code governance and code review for Claude Code, Copilot and Cursor. Checks rules and security.",
+        "version": "1.0.3",
+        "website": "https://qualityclouds.ai/norma",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.radixia/blog",
+        "title": null,
+        "description": "Search and read the Radixia blog (enterprise AI, cloud, open source) via MCP.",
+        "version": "1.0.0",
+        "website": "https://www.radixia.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.regulations/regulations-ai",
+        "title": "Regulations.ai — Global AI Law Tracker",
+        "description": "AI laws worldwide: status, dates, sources, enforcement, glossary, and model rules (not law). No key.",
+        "version": "1.1.0",
+        "website": "https://regulations.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.saascloud/cryptopulse",
+        "title": "CryptoPulse Data API",
+        "description": "Pay-per-call crypto market intelligence for AI agents. USDC on Base via x402.",
+        "version": "1.0.0",
+        "website": "https://cryptopulse.saascloud.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.safelaw/uzbekistan-law",
+        "title": "SafeLaw: Uzbekistan Law",
+        "description": "Official texts of Uzbekistan codes, laws and Supreme Court Plenum rulings, plus court practice",
+        "version": "1.0.0",
+        "website": "https://safelaw.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.simular/box",
+        "title": "box by Simular",
+        "description": "A cloud Linux desktop for your AI: browse, click, type, read the screen and run commands.",
+        "version": "1.0.2",
+        "website": "https://box.simular.ai/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/ImRonAI-mcp-server-browserbase",
+        "title": null,
+        "description": "Automate cloud browsers to navigate websites, interact with elements, and extract structured data.…",
+        "version": "2.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/browserbasehq-mcp-browserbase",
+        "title": null,
+        "description": "Provides cloud browser automation capabilities using Stagehand and Browserbase, enabling LLMs to i…",
+        "version": "2.2.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/ctaylor86-mcp-video-download-server",
+        "title": null,
+        "description": "Connect your video workflows to cloud storage. Organize and access video assets across projects wi…",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/hithereiamaliff-mcp-nextcloud",
+        "title": null,
+        "description": "A comprehensive Model Context Protocol (MCP) server that enables AI assistants to interact with yo…",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.smithery/skr-cloudify-clickup-mcp-server-new",
+        "title": null,
+        "description": "Manage your ClickUp workspace by creating, updating, and organizing tasks, lists, folders, and tag…",
+        "version": "0.8.5",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.synlake/synlake",
+        "title": "Synlake",
+        "description": "Unified API to query AWS, GCP, Azure and generate Terraform/CLI execution kits for AI agents.",
+        "version": "0.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.thoughtbox.api/thoughts",
+        "title": null,
+        "description": "An MCP server that provides read access to your cloud storage providers, bank accounts and more.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.toolsenabled/tesi-agent",
+        "title": "TESI — Cleanroom Verifier & Cloud Linux + Chrome Computer",
+        "description": "$0 Ed25519 cleanroom verifier, disposable Linux+Chrome VMs & Lean 4. $5+$10 trial, x402/MPP.",
+        "version": "1.3.0",
+        "website": "https://toolsenabled.ai/agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.trackradar/trackradar",
+        "title": "TrackRadar",
+        "description": "Track ID for Instagram, SoundCloud, YouTube, TikTok, Mixcloud — incl. underground and unreleased.",
+        "version": "1.0.1",
+        "website": "https://trackradar.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.traxer/powersports-public-mcp",
+        "title": "Traxer Powersports Intelligence MCP (Zero-Auth)",
+        "description": "5-category BuyCheck, diagnostics, OEM fluids, recalls & UTV laws (UTV/ATV/MX/Sled/PWC, 6 tools).",
+        "version": "0.6.0",
+        "website": "https://www.traxer.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.trymontage/montage",
+        "title": "Montage (trymontage.ai)",
+        "description": "Cloud video studio for coding agents: write films as code, render in the cloud, steer with notes.",
+        "version": "1.0.0",
+        "website": "https://trymontage.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.turnzero/tzcloud",
+        "title": "Turn Zero Cloud for Backend & Hosting",
+        "description": "Host sites and backends with sign-in, databases and storage. Free monthly allowance, no card needed.",
+        "version": "1.0.0",
+        "website": "https://turnzero.ai/backend-and-hosting/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.ultranaut/ultranaut",
+        "title": "UltraNaut",
+        "description": "Pre-read email, scanned PDF, photo & cloud file work memory with DuckDB SQL over OAuth 2.1 MCP.",
+        "version": "1.0.0",
+        "website": "https://ultranaut.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.unitedcompute/gpu-prices",
+        "title": "GPU Cloud Prices",
+        "description": "Live rental prices and real availability for 70+ GPUs (H100, B200, RTX 5090) across 50+ clouds.",
+        "version": "1.0.2",
+        "website": "https://unitedcompute.ai/api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.willform/willform-agent",
+        "title": "Willform Agent",
+        "description": "Deploy containers on Kubernetes with x402 billing. 9 workload types and source builds.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.wiv/mcp",
+        "title": "Wiv",
+        "description": "Automate FinOps workflows, cases, and cloud ops via the Wiv Workflow API.",
+        "version": "5.0.1",
+        "website": "https://wiv.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "am.acts/legal-acts",
+        "title": "Legal acts of Armenia (acts.am)",
+        "description": "Search and read Armenian laws, codes, decisions and court rulings. Unofficial, updated nightly.",
+        "version": "1.0.0",
+        "website": "https://acts.am/en/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.actionlog/action-log",
+        "title": "Action Log",
+        "description": "Executive status across Jira, Azure DevOps and Basecamp: workstreams, scorecard and actions.",
+        "version": "1.0.0",
+        "website": "https://www.actionlog.app/help/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.airbin.mcp/airbin",
+        "title": "Airbin",
+        "description": "Your Airbin AI cloud in any AI app: ask about your files, search them, reminders, documents.",
+        "version": "1.0.1",
+        "website": "https://developer.airbin.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.andock/mail",
+        "title": "Andock",
+        "description": "Search, read and sort IMAP mail (Yahoo, AOL, iCloud, GMX, IONOS), find open replies and save drafts.",
+        "version": "0.2.3",
+        "website": "https://andock.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.apick/image-analysis",
+        "title": "APICK Image Analysis",
+        "description": "Unsafe image detection, image similarity and word cloud generation",
+        "version": "1.0.0",
+        "website": "https://apick.app/dev_guide/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "t8y2/dbx",
+        "title": "dbx",
+        "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+        "version": null,
+        "website": "https://github.com/t8y2/dbx",
+        "source": "GitHub",
+        "repository": "https://github.com/t8y2/dbx",
+        "stars": 34514,
+        "language": "Rust"
+    },
+    {
+        "name": "Evil0ctal/Douyin_TikTok_Download_API",
+        "title": "Douyin_TikTok_Download_API",
+        "description": "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
+        "version": null,
+        "website": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+        "source": "GitHub",
+        "repository": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
+        "stars": 22145,
+        "language": "Python"
+    },
+    {
+        "name": "kajisho5/ffmpeg-skill",
+        "title": "ffmpeg-skill",
+        "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+        "version": null,
+        "website": "https://github.com/kajisho5/ffmpeg-skill",
+        "source": "GitHub",
+        "repository": "https://github.com/kajisho5/ffmpeg-skill",
+        "stars": 18670,
+        "language": "Python"
+    },
+    {
+        "name": "budtmo/docker-android",
+        "title": "docker-android",
+        "description": "Android in docker solution with noVNC supported, video recording, mcp server and AI-agent",
+        "version": null,
+        "website": "https://github.com/budtmo/docker-android",
+        "source": "GitHub",
+        "repository": "https://github.com/budtmo/docker-android",
+        "stars": 16343,
+        "language": "Python"
+    },
+    {
+        "name": "casdoor/casdoor",
+        "title": "casdoor",
+        "description": "An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD",
+        "version": null,
+        "website": "https://github.com/casdoor/casdoor",
+        "source": "GitHub",
+        "repository": "https://github.com/casdoor/casdoor",
+        "stars": 15161,
+        "language": "Go"
+    },
+    {
+        "name": "BeehiveInnovations/pal-mcp-server",
+        "title": "pal-mcp-server",
+        "description": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
+        "version": null,
+        "website": "https://github.com/BeehiveInnovations/pal-mcp-server",
+        "source": "GitHub",
+        "repository": "https://github.com/BeehiveInnovations/pal-mcp-server",
+        "stars": 11936,
+        "language": "Python"
+    },
+    {
+        "name": "mutonby/openshorts",
+        "title": "openshorts",
+        "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
+        "version": null,
+        "website": "https://github.com/mutonby/openshorts",
+        "source": "GitHub",
+        "repository": "https://github.com/mutonby/openshorts",
+        "stars": 10820,
+        "language": "Python"
+    },
+    {
+        "name": "awslabs/mcp",
+        "title": "mcp",
+        "description": "Open source MCP Servers for AWS",
+        "version": null,
+        "website": "https://github.com/awslabs/mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/awslabs/mcp",
+        "stars": 10062,
+        "language": "Python"
+    },
+    {
+        "name": "webiny/webiny-js",
+        "title": "webiny-js",
+        "description": "Open-source, self-hosted CMS platform on AWS serverless (Lambda, DynamoDB, S3). TypeScript framework with multi-tenancy, lifecycle hooks, GraphQL API, and AI-assisted development via MCP server. Built for developers at large organizations.",
+        "version": null,
+        "website": "https://github.com/webiny/webiny-js",
+        "source": "GitHub",
+        "repository": "https://github.com/webiny/webiny-js",
+        "stars": 8054,
+        "language": "TypeScript"
+    },
+    {
+        "name": "bethington/ghidra-mcp",
+        "title": "ghidra-mcp",
+        "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+        "version": null,
+        "website": "https://github.com/bethington/ghidra-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/bethington/ghidra-mcp",
+        "stars": 6567,
+        "language": "Java"
+    },
+    {
+        "name": "agent-infra/sandbox",
+        "title": "sandbox",
+        "description": "All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.",
+        "version": null,
+        "website": "https://github.com/agent-infra/sandbox",
+        "source": "GitHub",
+        "repository": "https://github.com/agent-infra/sandbox",
+        "stars": 6510,
+        "language": "Python"
+    },
+    {
+        "name": "callstack/agent-device",
+        "title": "agent-device",
+        "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
+        "version": null,
+        "website": "https://github.com/callstack/agent-device",
+        "source": "GitHub",
+        "repository": "https://github.com/callstack/agent-device",
+        "stars": 5882,
+        "language": "TypeScript"
+    },
+    {
+        "name": "cloudflare/mcp-server-cloudflare",
+        "title": "mcp-server-cloudflare",
+        "description": "Product specific Cloudflare MCP servers",
+        "version": null,
+        "website": "https://github.com/cloudflare/mcp-server-cloudflare",
+        "source": "GitHub",
+        "repository": "https://github.com/cloudflare/mcp-server-cloudflare",
+        "stars": 4553,
+        "language": "TypeScript"
+    },
+    {
+        "name": "skyhook-io/radar",
+        "title": "radar",
+        "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+        "version": null,
+        "website": "https://github.com/skyhook-io/radar",
+        "source": "GitHub",
+        "repository": "https://github.com/skyhook-io/radar",
+        "stars": 4549,
+        "language": "Go"
+    },
+    {
+        "name": "aws/agent-toolkit-for-aws",
+        "title": "agent-toolkit-for-aws",
+        "description": "Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS",
+        "version": null,
+        "website": "https://github.com/aws/agent-toolkit-for-aws",
+        "source": "GitHub",
+        "repository": "https://github.com/aws/agent-toolkit-for-aws",
+        "stars": 3864,
+        "language": "Python"
+    },
+    {
+        "name": "crbnos/carbon",
+        "title": "carbon",
+        "description": "Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, quality and lot/serial traceability on one Postgres schema, with a REST API and MCP server. Self-host or use Carbon Cloud.",
+        "version": null,
+        "website": "https://github.com/crbnos/carbon",
+        "source": "GitHub",
+        "repository": "https://github.com/crbnos/carbon",
+        "stars": 2923,
+        "language": "TypeScript"
+    },
+    {
+        "name": "CrossPaste/crosspaste-desktop",
+        "title": "crosspaste-desktop",
+        "description": "Cross-device clipboard sync for macOS, Windows & Linux — end-to-end encrypted, LAN-only, no cloud. OCR, CLI and MCP server built in.",
+        "version": null,
+        "website": "https://github.com/CrossPaste/crosspaste-desktop",
+        "source": "GitHub",
+        "repository": "https://github.com/CrossPaste/crosspaste-desktop",
+        "stars": 2811,
+        "language": "Rust"
+    },
+    {
+        "name": "nitrocloudofficial/nitrostack",
+        "title": "nitrostack",
+        "description": "The full-stack TypeScript framework to build, test, and deploy production-ready MCP servers and AI-native apps.",
+        "version": null,
+        "website": "https://github.com/nitrocloudofficial/nitrostack",
+        "source": "GitHub",
+        "repository": "https://github.com/nitrocloudofficial/nitrostack",
+        "stars": 2560,
+        "language": "TypeScript"
+    },
+    {
+        "name": "containers/kubernetes-mcp-server",
+        "title": "kubernetes-mcp-server",
+        "description": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+        "version": null,
+        "website": "https://github.com/containers/kubernetes-mcp-server",
+        "source": "GitHub",
+        "repository": "https://github.com/containers/kubernetes-mcp-server",
+        "stars": 2355,
+        "language": "Go"
+    },
+    {
+        "name": "AmoyLab/Unla",
+        "title": "Unla",
+        "description": "🧩 MCP Gateway - A lightweight gateway service that instantly transforms existing MCP Servers and APIs into MCP servers with zero code changes. Features Docker deployment and management UI, requiring no infrastructure modifications.",
+        "version": null,
+        "website": "https://github.com/AmoyLab/Unla",
+        "source": "GitHub",
+        "repository": "https://github.com/AmoyLab/Unla",
+        "stars": 2284,
+        "language": "TypeScript"
+    },
+    {
+        "name": "microsoft/azure-devops-mcp",
+        "title": "azure-devops-mcp",
+        "description": "The MCP server for Azure DevOps, bringing the power of Azure DevOps directly to your agents.",
+        "version": null,
+        "website": "https://github.com/microsoft/azure-devops-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/microsoft/azure-devops-mcp",
+        "stars": 2123,
+        "language": "TypeScript"
+    },
+    {
+        "name": "thetahealth/mirobody",
+        "title": "mirobody",
+        "description": "Mirror your body in data. One standard, every source, one complete picture of you: a self-hosted health record built from lab reports, wearables and genetics, with every number traced to its source and a built-in MCP server. Run it with Docker and one LLM key, or keep every model local on llama.cpp.",
+        "version": null,
+        "website": "https://github.com/thetahealth/mirobody",
+        "source": "GitHub",
+        "repository": "https://github.com/thetahealth/mirobody",
+        "stars": 2024,
+        "language": "Python"
+    },
+    {
+        "name": "vshulcz/deja-vu",
+        "title": "deja-vu",
+        "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
+        "version": null,
+        "website": "https://github.com/vshulcz/deja-vu",
+        "source": "GitHub",
+        "repository": "https://github.com/vshulcz/deja-vu",
+        "stars": 1988,
+        "language": "Go"
+    },
+    {
+        "name": "microsoft/azure-skills",
+        "title": "azure-skills",
+        "description": "Official agent plugin providing skills and MCP server configurations for Azure scenarios.",
+        "version": null,
+        "website": "https://github.com/microsoft/azure-skills",
+        "source": "GitHub",
+        "repository": "https://github.com/microsoft/azure-skills",
+        "stars": 1729,
+        "language": "JavaScript"
+    },
+    {
+        "name": "patrickchugh/terravision",
+        "title": "terravision",
+        "description": "Cloud architecture diagrams in both directions: AI prompt or JSON to diagram, diagram to Terraform via MCP server, and Terraform to diagram via CLI or CI/CD. Using Official AWS, Azure and GCP icons.",
+        "version": null,
+        "website": "https://github.com/patrickchugh/terravision",
+        "source": "GitHub",
+        "repository": "https://github.com/patrickchugh/terravision",
+        "stars": 1718,
+        "language": "Python"
+    },
+    {
+        "name": "theNetworkChuck/docker-mcp-tutorial",
+        "title": "docker-mcp-tutorial",
+        "description": "Complete tutorial materials for building MCP servers with Docker - from NetworkChuck's video",
+        "version": null,
+        "website": "https://github.com/theNetworkChuck/docker-mcp-tutorial",
+        "source": "GitHub",
+        "repository": "https://github.com/theNetworkChuck/docker-mcp-tutorial",
+        "stars": 1649,
+        "language": null
+    },
+    {
+        "name": "slothflowlabs/duckle",
+        "title": "duckle",
+        "description": "Open-source ETL/ELT on DuckDB for every environment: build data pipelines on a visual canvas, in Python or in SQL, then run them self-hosted on your servers, in Docker or Kubernetes, or in any cloud. 440+ components: dbt, CDC, data quality, reverse ETL, lineage, Talend job import, MCP for AI agents. No account, no per-row billing.",
+        "version": null,
+        "website": "https://github.com/slothflowlabs/duckle",
+        "source": "GitHub",
+        "repository": "https://github.com/slothflowlabs/duckle",
+        "stars": 1629,
+        "language": "Rust"
+    },
+    {
+        "name": "Flux159/mcp-server-kubernetes",
+        "title": "mcp-server-kubernetes",
+        "description": "MCP Server for kubernetes management commands",
+        "version": null,
+        "website": "https://github.com/Flux159/mcp-server-kubernetes",
+        "source": "GitHub",
+        "repository": "https://github.com/Flux159/mcp-server-kubernetes",
+        "stars": 1622,
+        "language": "TypeScript"
+    },
+    {
+        "name": "ollaya-dev/ollaya",
+        "title": "ollaya",
+        "description": "Jev-compatible API server for open decision models. Ollama for decision models: pull and serve 29 model families (Laya, pplx-decider, Clef, Winnow, coba...) locally or self-hosted behind /v1/systemone. The TypeSafe SDK works unchanged: set its base URL and pick an open model. CLI, desktop app, Docker, MCP server, public bench.",
+        "version": null,
+        "website": "https://github.com/ollaya-dev/ollaya",
+        "source": "GitHub",
+        "repository": "https://github.com/ollaya-dev/ollaya",
+        "stars": 1542,
+        "language": "Rust"
+    },
+    {
+        "name": "ridafkih/keeper.sh",
+        "title": "keeper.sh",
+        "description": "Calendar sync tool & universal calendar MCP server. Aggregate, sync and control calendars on Google, Outlook, Office 365, iCloud, CalDAV or ICS.",
+        "version": null,
+        "website": "https://github.com/ridafkih/keeper.sh",
+        "source": "GitHub",
+        "repository": "https://github.com/ridafkih/keeper.sh",
+        "stars": 1516,
+        "language": "TypeScript"
+    },
+    {
+        "name": "fastcrw/crw",
+        "title": "crw",
+        "description": "Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler & search API with MCP server for AI agents. Drop-in Firecrawl-compatible API (/scrape, /crawl, /search). 2.3x faster than Tavily, 1.5x faster than Firecrawl in 1K-URL benchmarks. 6 MB RAM, single binary. Self-host or use managed cloud.",
+        "version": null,
+        "website": "https://github.com/fastcrw/crw",
+        "source": "GitHub",
+        "repository": "https://github.com/fastcrw/crw",
+        "stars": 1413,
+        "language": "Rust"
+    },
+    {
+        "name": "cloudflare/mcp",
+        "title": "mcp",
+        "description": "MCP server for the Cloudflare API",
+        "version": null,
+        "website": "https://github.com/cloudflare/mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/cloudflare/mcp",
+        "stars": 1305,
+        "language": "TypeScript"
+    },
+    {
+        "name": "Azure/azure-mcp",
+        "title": "azure-mcp",
+        "description": "The Azure MCP Server, bringing the power of Azure to your agents.",
+        "version": null,
+        "website": "https://github.com/Azure/azure-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/Azure/azure-mcp",
+        "stars": 1224,
+        "language": "C#"
+    },
+    {
+        "name": "codelibs/fess",
+        "title": "fess",
+        "description": "Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web / file / DB / cloud sources, 20+ languages, REST API, and AI/RAG & semantic search. Apache-2.0.",
+        "version": null,
+        "website": "https://github.com/codelibs/fess",
+        "source": "GitHub",
+        "repository": "https://github.com/codelibs/fess",
+        "stars": 1167,
+        "language": "Java"
+    },
+    {
+        "name": "wangrongding/SuperHive",
+        "title": "SuperHive",
+        "description": "An open-source shared workspace for humans and AI coding agents. Run it on your own computer or a cloud server and open it in the browser.",
+        "version": null,
+        "website": "https://github.com/wangrongding/SuperHive",
+        "source": "GitHub",
+        "repository": "https://github.com/wangrongding/SuperHive",
+        "stars": 1094,
+        "language": "TypeScript"
+    },
+    {
+        "name": "artokun/comfyui-mcp",
+        "title": "comfyui-mcp",
+        "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 38 MCP tools, 42 AI skills, 56 installer packs. Local, LAN, VPS, or Comfy Cloud.",
+        "version": null,
+        "website": "https://github.com/artokun/comfyui-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/artokun/comfyui-mcp",
+        "stars": 1036,
+        "language": "TypeScript"
+    },
+    {
+        "name": "Azure-Samples/AI-Gateway",
+        "title": "AI-Gateway",
+        "description": "Labs to explore AI Models, MCP servers, and Agents with the AI Gateway powered by Azure API Management and Microsoft Foundry 🚀",
+        "version": null,
+        "website": "https://github.com/Azure-Samples/AI-Gateway",
+        "source": "GitHub",
+        "repository": "https://github.com/Azure-Samples/AI-Gateway",
+        "stars": 1021,
+        "language": "Jupyter Notebook"
+    },
+    {
+        "name": "iannuttall/mcp-boilerplate",
+        "title": "mcp-boilerplate",
+        "description": "A remote Cloudflare MCP server boilerplate with user authentication and Stripe for paid tools.",
+        "version": null,
+        "website": "https://github.com/iannuttall/mcp-boilerplate",
+        "source": "GitHub",
+        "repository": "https://github.com/iannuttall/mcp-boilerplate",
+        "stars": 1016,
+        "language": "TypeScript"
+    },
+    {
+        "name": "DevnorsAI/devnors-data-mcp",
+        "title": "devnors-data-mcp",
+        "description": "MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data.",
+        "version": null,
+        "website": "https://github.com/DevnorsAI/devnors-data-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/DevnorsAI/devnors-data-mcp",
+        "stars": 988,
+        "language": "Python"
+    },
+    {
+        "name": "danielealbano/android-remote-control-mcp",
+        "title": "android-remote-control-mcp",
+        "description": "An MCP Server for Android running on the phone, optmized for token usage, supports also files downloads, camera, a privacy mode (to anonymize/pseudononymize your PII) and support various tunnelling (included a free E2E HTTPS tunnel out of the box in addition to cloudflare and ngrok).",
+        "version": null,
+        "website": "https://github.com/danielealbano/android-remote-control-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/danielealbano/android-remote-control-mcp",
+        "stars": 980,
+        "language": "Kotlin"
+    },
+    {
+        "name": "rohitg00/kubectl-mcp-server",
+        "title": "kubectl-mcp-server",
+        "description": "Published in CNCF Landscape: A MCP server for Kubernetes.",
+        "version": null,
+        "website": "https://github.com/rohitg00/kubectl-mcp-server",
+        "source": "GitHub",
+        "repository": "https://github.com/rohitg00/kubectl-mcp-server",
+        "stars": 979,
+        "language": "Python"
+    },
+    {
+        "name": "kossakovsky/selfhost-ai",
+        "title": "selfhost-ai",
+        "description": "One-command installer for a self-hosted AI stack on your own server: n8n, Ollama, Open WebUI, OpenClaw, Dify, Flowise, Supabase, ComfyUI, Qdrant & 30+ tools. Docker Compose, automatic HTTPS via Caddy, built-in monitoring. Free Zapier/Make alternative.",
+        "version": null,
+        "website": "https://github.com/kossakovsky/selfhost-ai",
+        "source": "GitHub",
+        "repository": "https://github.com/kossakovsky/selfhost-ai",
+        "stars": 979,
+        "language": "Shell"
+    },
+    {
+        "name": "googleapis/gcloud-mcp",
+        "title": "gcloud-mcp",
+        "description": "gcloud MCP server",
+        "version": null,
+        "website": "https://github.com/googleapis/gcloud-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/googleapis/gcloud-mcp",
+        "stars": 971,
+        "language": "TypeScript"
+    },
+    {
+        "name": "microsoft/mcp-gateway",
+        "title": "mcp-gateway",
+        "description": "MCP Gateway is a reverse proxy and management layer for MCP servers, enabling scalable, session-aware stateful routing and lifecycle management of MCP servers in Kubernetes environments.",
+        "version": null,
+        "website": "https://github.com/microsoft/mcp-gateway",
+        "source": "GitHub",
+        "repository": "https://github.com/microsoft/mcp-gateway",
+        "stars": 947,
+        "language": "C#"
+    },
+    {
+        "name": "ankurmans/caldrin-search-oss",
+        "title": "caldrin-search-oss",
+        "description": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+        "version": null,
+        "website": "https://github.com/ankurmans/caldrin-search-oss",
+        "source": "GitHub",
+        "repository": "https://github.com/ankurmans/caldrin-search-oss",
+        "stars": 942,
+        "language": "TypeScript"
+    },
+    {
+        "name": "with-pebbly/aseprite-ai-artist",
+        "title": "aseprite-ai-artist",
+        "description": "Your coding agent paints pixel art in the Aseprite window you already have open. MCP server + skills for Claude Code, omp, Codex, Gemini CLI and Cursor — draws, looks at its work, animates and exports. Gallery and benchmark: pixeli.pebbly.space",
+        "version": null,
+        "website": "https://github.com/with-pebbly/aseprite-ai-artist",
+        "source": "GitHub",
+        "repository": "https://github.com/with-pebbly/aseprite-ai-artist",
+        "stars": 914,
+        "language": "TypeScript"
+    },
+    {
+        "name": "dondai1234/master-fetch",
+        "title": "master-fetch",
+        "description": "MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no API keys.",
+        "version": null,
+        "website": "https://github.com/dondai1234/master-fetch",
+        "source": "GitHub",
+        "repository": "https://github.com/dondai1234/master-fetch",
+        "stars": 911,
+        "language": "Python"
+    },
+    {
+        "name": "erickochen/purple",
+        "title": "purple",
+        "description": "Free, open-source terminal SSH manager and SSH config editor in Rust for macOS and Linux that keeps ~/.ssh/config in sync with 18 cloud providers, monitors live SSH tunnels and manages Docker and Podman containers fleet-wide. Plus scp, Vault SSH certs and an MCP server for AI agents.",
+        "version": null,
+        "website": "https://github.com/erickochen/purple",
+        "source": "GitHub",
+        "repository": "https://github.com/erickochen/purple",
+        "stars": 827,
+        "language": "Rust"
+    },
+    {
+        "name": "alash3al/stash",
+        "title": "stash",
+        "description": "Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server included. Self-hosted, single binary, no cloud required.",
+        "version": null,
+        "website": "https://github.com/alash3al/stash",
+        "source": "GitHub",
+        "repository": "https://github.com/alash3al/stash",
+        "stars": 773,
+        "language": "Go"
+    },
+    {
+        "name": "ckreiling/mcp-server-docker",
+        "title": "mcp-server-docker",
+        "description": "MCP server for Docker",
+        "version": null,
+        "website": "https://github.com/ckreiling/mcp-server-docker",
+        "source": "GitHub",
+        "repository": "https://github.com/ckreiling/mcp-server-docker",
+        "stars": 764,
+        "language": "Python"
+    },
+    {
+        "name": "GoogleCloudPlatform/cloud-run-mcp",
+        "title": "cloud-run-mcp",
+        "description": "MCP server to deploy apps to Cloud Run",
+        "version": null,
+        "website": "https://github.com/GoogleCloudPlatform/cloud-run-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/GoogleCloudPlatform/cloud-run-mcp",
+        "stars": 650,
+        "language": "JavaScript"
+    },
+    {
+        "name": "SonicloudTech/mouse-mcp",
+        "title": "mouse-mcp",
+        "description": "Hardware mouse MCP server for AI agents on Windows x64. USB HID control and voice dictation; requires compatible uMouse hardware and firmware. 面向 AI 智能体的硬件鼠标 MCP：USB HID 控制与语音听写，需要兼容的 uMouse 设备与固件。",
+        "version": null,
+        "website": "https://github.com/SonicloudTech/mouse-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/SonicloudTech/mouse-mcp",
+        "stars": 649,
+        "language": "TypeScript"
+    },
+    {
+        "name": "corvo-technology/corvo-nfse",
+        "title": "corvo-nfse",
+        "description": "Open-source API to issue Brazilian invoices (NFS-e, NF-e and NFC-e). Self-hosted or cloud, with REST, webhooks and an MCP server for AI agents.",
+        "version": null,
+        "website": "https://github.com/corvo-technology/corvo-nfse",
+        "source": "GitHub",
+        "repository": "https://github.com/corvo-technology/corvo-nfse",
+        "stars": 579,
+        "language": "TypeScript"
+    },
+    {
+        "name": "floci-io/floci-ui",
+        "title": "floci-ui",
+        "description": "Any Cloud. Locally. Web console and MCP server for the Floci emulators: AWS, Azure, GCP and OCI.",
+        "version": null,
+        "website": "https://github.com/floci-io/floci-ui",
+        "source": "GitHub",
+        "repository": "https://github.com/floci-io/floci-ui",
+        "stars": 571,
+        "language": "TypeScript"
+    },
+    {
+        "name": "dappros/ethora",
+        "title": "ethora",
+        "description": "SDK monorepo for the Ethora chat / messaging platform. (1) Pick an SDK for your frontend stack. (2) Integrate manually or with ethora-setup. (3) Optionally configure app settings, deploy AI agents etc. Server: ethora.com cloud (free), self-hosted (AWS, Docker, Helm, Cloudron) or a managed dedicated server with SLA. All options: ethora.com/get",
+        "version": null,
+        "website": "https://github.com/dappros/ethora",
+        "source": "GitHub",
+        "repository": "https://github.com/dappros/ethora",
+        "stars": 558,
+        "language": "JavaScript"
+    },
+    {
+        "name": "erikdarlingdata/PerformanceMonitor",
+        "title": "PerformanceMonitor",
+        "description": "Free, open-source SQL Server and Postgres performance monitoring. Collectors, real-time alerts, graphical plan viewer, MCP server for AI analysis. Supports SQL 2016-2025, Azure SQL, AWS RDS, Postgres, Aurora Postgres.",
+        "version": null,
+        "website": "https://github.com/erikdarlingdata/PerformanceMonitor",
+        "source": "GitHub",
+        "repository": "https://github.com/erikdarlingdata/PerformanceMonitor",
+        "stars": 549,
+        "language": "C#"
+    },
+    {
+        "name": "RevylAI/revyl-cli",
+        "title": "revyl-cli",
+        "description": "Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills",
+        "version": null,
+        "website": "https://github.com/RevylAI/revyl-cli",
+        "source": "GitHub",
+        "repository": "https://github.com/RevylAI/revyl-cli",
+        "stars": 528,
+        "language": "Go"
+    },
+    {
+        "name": "harish-gaggar/mcp-server-gateway",
+        "title": "mcp-server-gateway",
+        "description": "MCP gateway & OAuth MCP servers. LangGraph agent: memory, eval/tracking, PII guard, context trimming. Docker quick start for enterprise agents.",
+        "version": null,
+        "website": "https://github.com/harish-gaggar/mcp-server-gateway",
+        "source": "GitHub",
+        "repository": "https://github.com/harish-gaggar/mcp-server-gateway",
+        "stars": 519,
+        "language": "Python"
+    },
+    {
+        "name": "awslabs/iam-policy-autopilot",
+        "title": "iam-policy-autopilot",
+        "description": "IAM Policy Autopilot is an open source static code analysis tool that helps you quickly create baseline AWS IAM policies that you can refine as your application evolves. This tool is available as a command-line utility and MCP server for use within AI coding assistants for quickly building IAM policies.",
+        "version": null,
+        "website": "https://github.com/awslabs/iam-policy-autopilot",
+        "source": "GitHub",
+        "repository": "https://github.com/awslabs/iam-policy-autopilot",
+        "stars": 513,
+        "language": "Rust"
+    },
+    {
+        "name": "QuantGeekDev/docker-mcp",
+        "title": "docker-mcp",
+        "description": "A docker MCP Server (modelcontextprotocol)",
+        "version": null,
+        "website": "https://github.com/QuantGeekDev/docker-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/QuantGeekDev/docker-mcp",
+        "stars": 505,
+        "language": "Python"
+    },
+    {
+        "name": "r3bl-org/r3bl-open-core",
+        "title": "r3bl-open-core",
+        "description": "Fully async Rust TUI engine 🦀. For powering AI/LLM coding agents, Cloud/SSH workflows & interactive CLIs: non-blocking readline, inline dialogs, React/Elm-style full-screen TUI, Markdown editor, PTY multiplexing & rust-analyzer MCP server.",
+        "version": null,
+        "website": "https://github.com/r3bl-org/r3bl-open-core",
+        "source": "GitHub",
+        "repository": "https://github.com/r3bl-org/r3bl-open-core",
+        "stars": 491,
+        "language": "Rust"
+    },
+    {
+        "name": "avansaber/seo-monster",
+        "title": "seo-monster",
+        "description": "SEOMonster: a local, user-credential-driven MCP server for SEO workflows over Google Search Console, GA4, PageSpeed Insights, and Cloudflare. Read-first, open source.",
+        "version": null,
+        "website": "https://github.com/avansaber/seo-monster",
+        "source": "GitHub",
+        "repository": "https://github.com/avansaber/seo-monster",
+        "stars": 486,
+        "language": "Python"
+    },
+    {
+        "name": "jeboehm/docker-mailserver",
+        "title": "docker-mailserver",
+        "description": "Self-hosted email server with Docker/Kubernetes support. Features IMAP, SMTP, spam filtering, webmail, and web admin.",
+        "version": null,
+        "website": "https://github.com/jeboehm/docker-mailserver",
+        "source": "GitHub",
+        "repository": "https://github.com/jeboehm/docker-mailserver",
+        "stars": 485,
+        "language": "Shell"
+    },
+    {
+        "name": "kagent-dev/kmcp",
+        "title": "kmcp",
+        "description": "CLI tool and Kubernetes Controller for building, testing and deploying MCP servers",
+        "version": null,
+        "website": "https://github.com/kagent-dev/kmcp",
+        "source": "GitHub",
+        "repository": "https://github.com/kagent-dev/kmcp",
+        "stars": 479,
+        "language": "Go"
+    },
+    {
+        "name": "Wh1isper/mcp-email-server",
+        "title": "mcp-email-server",
+        "description": "Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code, Codex, Cursor & OpenClaw — connect Gmail, iCloud, Fastmail, Proton Mail Bridge, QQ & 163 Mail with private credential storage and allowlists.",
+        "version": null,
+        "website": "https://github.com/Wh1isper/mcp-email-server",
+        "source": "GitHub",
+        "repository": "https://github.com/Wh1isper/mcp-email-server",
+        "stars": 461,
+        "language": "Python"
+    },
+    {
+        "name": "cbcoutinho/nextcloud-mcp-server",
+        "title": "nextcloud-mcp-server",
+        "description": "Nextcloud MCP Server",
+        "version": null,
+        "website": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+        "source": "GitHub",
+        "repository": "https://github.com/cbcoutinho/nextcloud-mcp-server",
+        "stars": 451,
+        "language": "Python"
+    },
+    {
+        "name": "mrmps/classifier-dev",
+        "title": "classifier-dev",
+        "description": "Zero-shot text classification over plain HTTP — no API key, no account. One Cloudflare Worker, a CLI, and an MCP server. https://classifier.dev",
+        "version": null,
+        "website": "https://github.com/mrmps/classifier-dev",
+        "source": "GitHub",
+        "repository": "https://github.com/mrmps/classifier-dev",
+        "stars": 444,
+        "language": "TypeScript"
+    },
+    {
+        "name": "minthcm/minthcm",
+        "title": "minthcm",
+        "description": "MintHCM: AI-enabled open source HCM. Recruitment, onboarding, time and leave, appraisals and more. MCP server in core since 4.2.0. Self-hosted or MintHCM Cloud. AGPL-3.0.",
+        "version": null,
+        "website": "https://github.com/minthcm/minthcm",
+        "source": "GitHub",
+        "repository": "https://github.com/minthcm/minthcm",
+        "stars": 443,
+        "language": "PHP"
+    },
+    {
+        "name": "Lyellr88/marm-memory",
+        "title": "marm-memory",
+        "description": "Local-first 3-in-1 AI memory layer & MCP server for Claude Code, Codex, Grok, Gemini, VS Code and Cursor. Fuses session history, codebase indexing & concept graphs in SQLite. Enables zero-cloud, privacy-first context & instant recall, supports multi-agent swarms.",
+        "version": null,
+        "website": "https://github.com/Lyellr88/marm-memory",
+        "source": "GitHub",
+        "repository": "https://github.com/Lyellr88/marm-memory",
+        "stars": 441,
+        "language": "Python"
+    },
+    {
+        "name": "3dneweraai/3d-new-era-ai",
+        "title": "3d-new-era-ai",
+        "description": "Open-source home design and floor plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP server: your AI agent draws walls, furnishes rooms, checks lighting and ergonomics, and renders photos — live, on your own machine.",
+        "version": null,
+        "website": "https://github.com/3dneweraai/3d-new-era-ai",
+        "source": "GitHub",
+        "repository": "https://github.com/3dneweraai/3d-new-era-ai",
+        "stars": 434,
+        "language": "Rust"
+    },
+    {
+        "name": "finereli/whatsapp-mcp",
+        "title": "whatsapp-mcp",
+        "description": "A read-only MCP server that lets your AI agent search and read your own WhatsApp messages. Use it free at whatsapp.finereli.com, or run your own copy on Cloudflare.",
+        "version": null,
+        "website": "https://github.com/finereli/whatsapp-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/finereli/whatsapp-mcp",
+        "stars": 430,
+        "language": "TypeScript"
+    },
+    {
+        "name": "Tiberriver256/mcp-server-azure-devops",
+        "title": "mcp-server-azure-devops",
+        "description": "An MCP server for Azure DevOps",
+        "version": null,
+        "website": "https://github.com/Tiberriver256/mcp-server-azure-devops",
+        "source": "GitHub",
+        "repository": "https://github.com/Tiberriver256/mcp-server-azure-devops",
+        "stars": 409,
+        "language": "TypeScript"
+    },
+    {
+        "name": "andrea-magni/MARS",
+        "title": "MARS",
+        "description": "REST framework for Delphi: JAX-RS style resources and routes, servers and clients, JWT, OpenAPI 3, FireDAC and Devart UniDAC/MyDAC/IBDAC, SSE, MCP servers for AI agents. Windows, Linux, Docker.",
+        "version": null,
+        "website": "https://github.com/andrea-magni/MARS",
+        "source": "GitHub",
+        "repository": "https://github.com/andrea-magni/MARS",
+        "stars": 400,
+        "language": "Pascal"
+    },
+    {
+        "name": "strowk/mcp-k8s-go",
+        "title": "mcp-k8s-go",
+        "description": "MCP server connecting to Kubernetes",
+        "version": null,
+        "website": "https://github.com/strowk/mcp-k8s-go",
+        "source": "GitHub",
+        "repository": "https://github.com/strowk/mcp-k8s-go",
+        "stars": 384,
+        "language": "Go"
+    },
+    {
+        "name": "aws/mcp-proxy-for-aws",
+        "title": "mcp-proxy-for-aws",
+        "description": "AWS MCP Proxy Server",
+        "version": null,
+        "website": "https://github.com/aws/mcp-proxy-for-aws",
+        "source": "GitHub",
+        "repository": "https://github.com/aws/mcp-proxy-for-aws",
+        "stars": 384,
+        "language": "Python"
+    },
+    {
+        "name": "awslabs/run-model-context-protocol-servers-with-aws-lambda",
+        "title": "run-model-context-protocol-servers-with-aws-lambda",
+        "description": "Run existing Model Context Protocol (MCP) stdio-based servers in AWS Lambda functions",
+        "version": null,
+        "website": "https://github.com/awslabs/run-model-context-protocol-servers-with-aws-lambda",
+        "source": "GitHub",
+        "repository": "https://github.com/awslabs/run-model-context-protocol-servers-with-aws-lambda",
+        "stars": 383,
+        "language": "Python"
+    },
+    {
+        "name": "abdulmominsakib/localmind",
+        "title": "localmind",
+        "description": "A mobile application designed to provide a beautiful, fast, and privacy-respecting interface for on device LLM and local LLM servers and cloud providers",
+        "version": null,
+        "website": "https://github.com/abdulmominsakib/localmind",
+        "source": "GitHub",
+        "repository": "https://github.com/abdulmominsakib/localmind",
+        "stars": 380,
+        "language": "Dart"
+    },
+    {
+        "name": "realchendahuang/FlareMo",
+        "title": "FlareMo",
+        "description": "跑在 Cloudflare 上的 AI 原生第二大脑：零服务器、零运维，记录、任务与文章沉淀为你的知识库，也是 AI Agent 的长期记忆。 / An AI-native second brain on Cloudflare: zero servers, zero upkeep.",
+        "version": null,
+        "website": "https://github.com/realchendahuang/FlareMo",
+        "source": "GitHub",
+        "repository": "https://github.com/realchendahuang/FlareMo",
+        "stars": 376,
+        "language": "TypeScript"
+    },
+    {
+        "name": "Mistgate/mistgate",
+        "title": "mistgate",
+        "description": "Beta. Self-hosted VPN panel for family, friends or a small team: Hysteria2, VLESS REALITY, AmneziaWG and TrustTunnel, one link per person. Add servers from the browser over SSH; one TCP 443 for several protocols, decoy sites from a template, health checks, Telegram alerts, MCP for AI agents. Two Go binaries, SQLite, no Docker.",
+        "version": null,
+        "website": "https://github.com/Mistgate/mistgate",
+        "source": "GitHub",
+        "repository": "https://github.com/Mistgate/mistgate",
+        "stars": 358,
+        "language": "Go"
+    },
+    {
+        "name": "elusznik/mcp-server-code-execution-mode",
+        "title": "mcp-server-code-execution-mode",
+        "description": "An MCP server that executes Python code in isolated rootless containers with optional MCP server proxying. Implementation of Anthropic's and Cloudflare's ideas for reducing MCP tool definitions context bloat.",
+        "version": null,
+        "website": "https://github.com/elusznik/mcp-server-code-execution-mode",
+        "source": "GitHub",
+        "repository": "https://github.com/elusznik/mcp-server-code-execution-mode",
+        "stars": 347,
+        "language": "Python"
+    },
+    {
+        "name": "synapseorch-ai/synapse-ai",
+        "title": "synapse-ai",
+        "description": "SynapseOrch: AI workflows that follow the plan. Describe a job, approve the steps, run them on any model, local or cloud. MCP server included. Open source (AGPL-3.0).",
+        "version": null,
+        "website": "https://github.com/synapseorch-ai/synapse-ai",
+        "source": "GitHub",
+        "repository": "https://github.com/synapseorch-ai/synapse-ai",
+        "stars": 345,
+        "language": "Python"
+    },
+    {
+        "name": "NexusFox88/iso-topology",
+        "title": "iso-topology",
+        "description": "Draw and edit cloud architecture diagrams with a coding agent. Render a flat topology and a 2.5D isometric view from one project. Review changed connections in Git. Local CLI, MCP server and Studio.",
+        "version": null,
+        "website": "https://github.com/NexusFox88/iso-topology",
+        "source": "GitHub",
+        "repository": "https://github.com/NexusFox88/iso-topology",
+        "stars": 330,
+        "language": "Go"
+    },
+    {
+        "name": "Automata-Labs-team/code-sandbox-mcp",
+        "title": "code-sandbox-mcp",
+        "description": "An MCP server to create secure code sandbox environment for executing code within Docker containers. This MCP server provides AI applications with a safe and isolated environment for running code while maintaining security through containerization.",
+        "version": null,
+        "website": "https://github.com/Automata-Labs-team/code-sandbox-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/Automata-Labs-team/code-sandbox-mcp",
+        "stars": 329,
+        "language": "Go"
+    },
+    {
+        "name": "hemanth/paws-on-mcp",
+        "title": "paws-on-mcp",
+        "description": "A comprehensive Model Context Protocol (MCP) server implementing the latest specification.",
+        "version": null,
+        "website": "https://github.com/hemanth/paws-on-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/hemanth/paws-on-mcp",
+        "stars": 326,
+        "language": "Python"
+    },
+    {
+        "name": "lyonzin/knowledge-rag",
+        "title": "knowledge-rag",
+        "description": "Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector search with cross-encoder reranking on by default, 13 MCP tools, 33 file types including code, re-indexing on file changes. One Python process with embedded ChromaDB and FastEmbed ONNX: no Docker, database server or API key; offline after the first model download.",
+        "version": null,
+        "website": "https://github.com/lyonzin/knowledge-rag",
+        "source": "GitHub",
+        "repository": "https://github.com/lyonzin/knowledge-rag",
+        "stars": 319,
+        "language": "Python"
+    },
+    {
+        "name": "anolilab/lunora",
+        "title": "lunora",
+        "description": "Type-safe, real-time backend with Vite, Rsbuild and Rspack support, deployed on Cloudflare Workers and Durable Objects. Auth, storage, scheduling and an MCP server for AI agents. Convex-style DX.",
+        "version": null,
+        "website": "https://github.com/anolilab/lunora",
+        "source": "GitHub",
+        "repository": "https://github.com/anolilab/lunora",
+        "stars": 312,
+        "language": "TypeScript"
+    },
+    {
+        "name": "scarletkc/Hatoba",
+        "title": "Hatoba",
+        "description": "Open-source desktop SSH client with an AI assistant and end-to-end encrypted sync through your own Cloudflare account or server",
+        "version": null,
+        "website": "https://github.com/scarletkc/Hatoba",
+        "source": "GitHub",
+        "repository": "https://github.com/scarletkc/Hatoba",
+        "stars": 299,
+        "language": "Rust"
+    },
+    {
+        "name": "RafalWilinski/aws-mcp",
+        "title": "aws-mcp",
+        "description": "Talk with your AWS using Claude. Model Context Protocol (MCP) server for AWS. Better Amazon Q alternative.",
+        "version": null,
+        "website": "https://github.com/RafalWilinski/aws-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/RafalWilinski/aws-mcp",
+        "stars": 296,
+        "language": "TypeScript"
+    },
+    {
+        "name": "ilhamfp/pasal",
+        "title": "pasal",
+        "description": "Pasal.id - The first open, AI-native Indonesian legal platform. MCP server + REST API + web app giving AI grounded access Indonesian laws.",
+        "version": null,
+        "website": "https://github.com/ilhamfp/pasal",
+        "source": "GitHub",
+        "repository": "https://github.com/ilhamfp/pasal",
+        "stars": 295,
+        "language": "TypeScript"
+    },
+    {
+        "name": "Comfy-Org/comfy-skills",
+        "title": "comfy-skills",
+        "description": "Comfy Cloud product skills: slash commands for generating images, video, audio, and 3D with Comfy Cloud agents. Single source of truth for the installer and MCP server.",
+        "version": null,
+        "website": "https://github.com/Comfy-Org/comfy-skills",
+        "source": "GitHub",
+        "repository": "https://github.com/Comfy-Org/comfy-skills",
+        "stars": 290,
+        "language": null
+    },
+    {
+        "name": "choyiny/saasmail",
+        "title": "saasmail",
+        "description": "Self-hosted email server for SaaS teams on Cloudflare Workers with WebMCP support",
+        "version": null,
+        "website": "https://github.com/choyiny/saasmail",
+        "source": "GitHub",
+        "repository": "https://github.com/choyiny/saasmail",
+        "stars": 285,
+        "language": "TypeScript"
+    },
+    {
+        "name": "AsoBeast/asobeast",
+        "title": "asobeast",
+        "description": "Open-source ASO tool and keyword rank tracker for the App Store and Google Play. Try asobeast.com free for 7 days or self-host with Docker (AGPL-3.0). Built-in MCP server.",
+        "version": null,
+        "website": "https://github.com/AsoBeast/asobeast",
+        "source": "GitHub",
+        "repository": "https://github.com/AsoBeast/asobeast",
+        "stars": 283,
+        "language": "TypeScript"
+    },
+    {
+        "name": "atom2ueki/mcp-server-synology",
+        "title": "mcp-server-synology",
+        "description": "💾 Model Context Protocol (MCP) server for Synology NAS - Enables AI assistants (Claude, Cursor, Continue) to manage files, downloads, and system operations through secure API integration. Features Docker deployment, auto-authentication, and comprehensive file system tools.",
+        "version": null,
+        "website": "https://github.com/atom2ueki/mcp-server-synology",
+        "source": "GitHub",
+        "repository": "https://github.com/atom2ueki/mcp-server-synology",
+        "stars": 282,
+        "language": "Python"
+    },
+    {
+        "name": "SamMorrowDrums/remarkable-mcp",
+        "title": "remarkable-mcp",
+        "description": "MCP server for accessing reMarkable tablet data - sync files, extract text from highlights, and browse your reMarkable cloud",
+        "version": null,
+        "website": "https://github.com/SamMorrowDrums/remarkable-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/SamMorrowDrums/remarkable-mcp",
+        "stars": 282,
+        "language": "Python"
+    },
+    {
+        "name": "ecoron/SerpScrap",
+        "title": "SerpScrap",
+        "description": "SerpScrap retrieves structured search results for SEO, research, and automation. It is available as a Python package, a CLI, a Docker application, and an MCP-compatible server. Results are JSON-compatible and preserve the source engine, rank, URL, title, snippets, result type, and typed failures.",
+        "version": null,
+        "website": "https://github.com/ecoron/SerpScrap",
+        "source": "GitHub",
+        "repository": "https://github.com/ecoron/SerpScrap",
+        "stars": 273,
+        "language": "Python"
+    },
+    {
+        "name": "dujonwalker/project-nova",
+        "title": "project-nova",
+        "description": "Project NOVA is an agent-agnostic toolkit of 25 MCP servers with Docker/Compose deployments and optional skills. Use the servers with any MCP-compatible harness.",
+        "version": null,
+        "website": "https://github.com/dujonwalker/project-nova",
+        "source": "GitHub",
+        "repository": "https://github.com/dujonwalker/project-nova",
+        "stars": 272,
+        "language": "JavaScript"
+    }
+]

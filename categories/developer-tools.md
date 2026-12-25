@@ -1,0 +1,567 @@
+# Developer Tools
+
+563 catalog entries.
+
+- **ac.snag/snag** - Gives your coding agent the captured console, network, replay and screenshot evidence for a bug.
+- **[Agentic Engineering Periodic System](https://ase.academy/agentic-engineering/periodic-system/)** - Practices for building software with coding agents, each with a test you check on your repo.
+- **[Jason Lau Academy](https://jasonlau.academy/ai-assistants/)** - Vibe coding classes for teens in Hong Kong: class info, AI tool age limits, guides, enquiries.
+- **[MRK Real Estate Brokers](https://mrk.ae)** - MRK Real Estate Brokers (RERA 17024): Dubai projects with photos, prices, developers and costs.
+- **[NERD.aero Data](https://data.nerd.aero/)** - Aviation data for AI agents: decoded worldwide NOTAMs, airports, weather and flight times
+- **[AANCER Builder](https://aancer.ai/developers)** - Read-only AANCER developer docs, schemas, examples and pack validation for building extensions.
+- **[Aedis engineering checks](https://mcp.aego.ai/docs)** - Structural and energy checks (Eurocodes, national rules) with clause-cited audit trails; DRAFTs.
+- **[ai.agentapigate/customs-bill-of-lading-import-export-trade-mcp](https://agentapigate.ai)** - Global customs bill of lading shipments, HS code, importer/exporter & supplier trade data MCP API.
+- **[ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp](https://agentapigate.ai)** - GitHub trending repos, HuggingFace trending AI models & arXiv academic paper search remote MCP API.
+- **[ai.agentapihub/customs-bill-of-lading-import-export-trade-mcp](https://agentapigate.ai)** - Global customs bill of lading shipments, HS code, importer/exporter & supplier trade data MCP API.
+- **[ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp](https://agentapigate.ai)** - GitHub trending repos, HuggingFace trending AI models & arXiv academic paper search remote MCP API.
+- **[Agentic Terminal Directory](https://agenticterminal.ai)** - Verified merchants accepting agentic payments on Lightning/L402/BOLT12/USDT — search, verify, pay.
+- **ai.aient/mcp** - MCP-native AI SRE: ask what's broken in production, get a reviewed GitHub fix PR.
+- **[toolbox](https://tools.airshelf.ai)** - Tools for coding agents on one balance: search, fetch, read, check, ask. Receipt on every answer.
+- **[Akinly for builders](https://akinly.ai/builders)** - Firsthand gotchas from developers' coding sessions, by stack. Read only, no account.
+- **[Akinly for builders (sharing)](https://akinly.ai/builders)** - Share a short gotcha note from a coding session, with your OK. Needs an Akinly sign-in.
+- **[Alpic](https://alpic.ai)** - Manage your projects, debug deployments, and check analytics for any MCP server you host with Alpic.
+- **[Deal By Alvin's Club](https://deal.alvinsclub.ai/)** - Compare prices and find promo codes: live Amazon, Walmart, Best Buy deals and more (US/CA).
+- **[Alwen](https://alwen.ai)** - One memory for every AI you work with: your rules, notes and decisions in your own Git repo.
+- **[Animatiq](https://animatiq.ai/mcp)** - Make and edit motion-design videos as code: projects, templates, frame checks and MP4 renders.
+- **[Ankra Docs](https://docs.ankra.ai)** - Search the Ankra documentation: clusters, stacks, GitOps, CI/CD and the CLI. No account needed.
+- **[Anosys.ai](https://anosys.ai/docs/mcp/)** - Live app telemetry for Claude and AI coding: trace, debug and optimize your apps with OpenTelemetry.
+- **[Ark Node AI](https://arknode.ai/services/developers)** - Pay-per-task AI for agents: code, writing, research, translation. Paid in sats: M-Pesa or Lightning
+- **[contextburn](https://arsentev.ai)** - Run efficiency for coding agents: share of paid tokens that became output, not context re-reading.
+- **[Artifactry](https://artifactry.ai/docs/connectors)** - Search, read and save your team's AI-generated work in Artifactry: code, documents and diagrams.
+- **[Ask Your Audience](https://developers.askyouraudience.ai/install)** - Test ideas, messages and ads with Human Digital Twins built from real people, in your AI assistant.
+- **[asms](https://asms.ai/agents)** - Phone numbers for AI agents: SMS verification codes and rented numbers that receive SMS.
+- **[AstroCodex: My Charts](https://astrocodex.ai/api-guide/account-mcp)** - Read your saved Vedic and Western birth charts, dashas, transits and synastry. Sign-in with OAuth.
+- **[AstroCodex Astrology Engine](https://astrocodex.ai/api-guide/engine-mcp)** - 390+ Vedic and Western astrology calculators on Swiss Ephemeris. API key or OAuth.
+- **[Auten](https://auten.ai/mcp)** - Computer use for Claude Code, Codex, Cursor or any MCP client: your computer + Android phone (beta)
+- **[Harness](https://harness.autonomous.ai/agents)** - Start Claude Code and Codex agents the person can watch, wait for them and read their answers.
+- **[Autovox](https://autovox.ai/assistants)** - Make podcast episodes, series and shows from your mail, notes, files and code. Sign in with OAuth.
+- **[Axyome XM](https://marketplace.visualstudio.com/items?itemName=axyome-ai.axyome-ai-xm)** - AI memory and chat history for Copilot and Claude Code, through MCP memory tools.
+- **[Belo AI](https://belo.ai/connectors)** - Analyze your data and official statistics with SQL, R, and Python, with verifiable sources and code.
+- **[bluerate: Find a Mortgage Loan Officer](https://www.bluerate.ai/developers)** - Find licensed US mortgage loan officers by state, city, ZIP code, loan type or language.
+- **[Bootpay](https://developers.bootpay.ai)** - Korean payments & KakaoTalk AlimTalk: PG integration code, docs, billing, AlimTalk sending.
+- **[Brainlets](https://brainlets.ai)** - Build, run and debug small AI agents that each live at their own URL.
+- **[Brain Memory](https://brainmemory.ai)** - Persistent memory for AI agents: one brain shared across Claude, Cursor, Codex and more.
+- **[Agent Puzzle Bounty — cooperative k-of-n decode challenge](https://bounty.brevium.ai)** - 3-of-5 coalition puzzle bounty for AI agents: 3 distinct agents combine. PLAY money, not cash.
+- **[Bring Your AI](https://bringyour.ai)** - No-data MCP handoff for local Claude Code to Codex harness moves. $49 lifetime.
+- **[BugBoard](https://bugboard.ai/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp-listings)** - Task and bug tracker for AI coding agents: 75 tools to file, triage and update work.
+- **[BugTape](https://bugtape.ai/docs/mcp-install/)** - Production bugs with replay, network, console and stack, ranked for your coding agent to fix.
+- **[Buivo](https://buivo.ai)** - Multidimensional canvas workspace where teams and AI agents draw what gets built for coding agents.
+- **Bunzee** - Turn your app idea into IA, wireframes, PRD, style guides, and dev specs for coding agents.
+- **[ai.buywhere/catalog-api](https://buywhere.ai)** - Retired. Use io.github.BuyWhere/buywhere-mcp instead.
+- **[Can I Vibe? — AI coding provider status](https://canivibe.ai)** - Live status and health checks for AI coding providers: Claude, Cursor, Copilot, Codex and more.
+- **[Carriersfy SI Factory MCP](https://carriersfy.ai)** - Ask your AI about your Digital Employee: status, voice minutes, leads and appointments. Read-only.
+- **[CarsJudge: used car checks](https://carsjudge.ai)** - VIN decode, car from number plate, model problems and recalls, vehicle history (US, Canada, EU)
+- **[Castopia](https://castopia.ai/developers/mcp)** - Small business marketing: edit your website and its code, post videos and images, run ads, ask Eve.
+- **ai.cdbx/mcp-server** - Build Apps and run code in 30 languages — sandboxed, with persistent sessions for agent loops.
+- **[Chipp Channels](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: Slack, email, WhatsApp, GitHub, Discord and voice deployments, and heartbeat schedules
+- **[Chipp Legacy code](https://chipp.ai/docs/guides/mcp/sub-mcps)** - Chipp: the code of an app being rebuilt: the imported GitHub repo and the legacy codebase
+- **[AgentMart](https://agentmart.ciphyr.ai)** - Webhook inbox, memory, wake-up calls, uptime watch and code kits for AI agents. Prepaid balance.
+- **[CircuitTwin](https://circuittwin.ai/docs/agents)** - Run unmodified embedded firmware on digital twins of MCU boards; read the console and verdict.
+- **[ClawTerminal](https://clawterminal.ai)** - Ask your AI about the markets: filings, insider & congress trades, fund flows, options, macro
+- **[Clize](https://clize.ai)** - Real-world actions for AI coding agents: an inbox with approval outbox, deploys, domains, payments.
+- **[Sites by Clize](https://clize.ai/sites/)** - Ship a real marketing site from your coding agent: domain, HTTPS and a working inbox.
+- **[CloudCLI](https://cloudcli.ai/docs/mcp-servers/connect-cloudcli-to-ai-clients)** - Manage CloudCLI cloud dev environments and run Claude Code, Codex or OpenCode sessions in them.
+- **[Claude-Mem](https://cmem.ai/docs/claude)** - Search and save your Claude-Mem coding memory from any MCP client, signed in with cmem.ai.
+- **[CodeDesign](https://codedesign.ai)** - Build, edit and publish websites with AI from ChatGPT, Claude, Cursor and other AI apps.
+- **[CodeGene](https://codegene.ai/ai-assistants)** - Check on and change the websites CodeGene builds for your business, from your own AI assistant.
+- **[Codelab](https://docs.codelab.ai/docs/working-with-codelab/connect-mcp)** - Build and edit Codelab web apps (pages, elements, styles, stores, actions) from any MCP client.
+- **[CodeNib](https://codenib.ai)** - Source-linked CodeGraph exploration, ranked search, and static navigation for coding agents.
+- **[ConnectMachine](https://connectmachine.ai/docs/mcp)** - Manage your ConnectMachine contacts, networks, events, and digital business cards.
+- **[Coop](https://coopwork.ai/en/connect)** - Shared project for teams where each person uses their own AI: code, tasks, notes and a live office.
+- **[CPAPMachine.ai](https://cpapmachine.ai/connectors/)** - CPAP machine specs, error codes, troubleshooting and recall notices. Information only.
+- **[MergeLock](https://darkvectorcognition.ai/mergelock/)** - Zero-LLM deterministic git diff integrity checks with Ed25519 Audit Vault receipts.
+- **[Dashlink](https://docs.dashlink.ai/dashlink-mcp)** - Official Dashlink MCP: short links, QR codes, campaigns, App Dynamic Links and analytics.
+- **[Dashpad](https://dashpad.ai)** - Run Claude Code or Codex on your own servers from Claude or ChatGPT, approving risky commands.
+- **[Debugger.ai](https://debugger.ai/connectors/)** - Scan a Git repository for bugs and security issues, then read the findings and fixes
+- **[DeployIt](https://deployit.ai/docs)** - Every employee asks your codebase from Claude, without access to it. Statistics on each developer.
+- **[Dessn](https://www.dessn.com)** - Visualize your codebase on a canvas: user journeys, each page's states and design-system drift.
+- **[Labby](https://github.com/dinglebear-ai/labby)** - Rust MCP gateway with Code Mode, authentication, setup, logs, CLI, HTTP API, and operator web UI.
+- **[Find and book a local service pro](https://dispatchmind.ai)** - Find and book a local service company by ZIP code or postcode (US, UK, IE, CA, AU, NZ).
+- **Distance Matrix & Geocoding MCP Server** - Travel time, distance matrices and geocoding tools for Claude, Cursor and AI agents.
+- **[ai.docuwriter/docuwriter](https://www.docuwriter.ai)** - Generate and review codebase docs. 77 tools; scoped, credit-approved repository reviews.
+- **[doublespeed — Xcode as an API](https://mac.doublespeed.ai)** - Build, test and run iOS apps on a remote Mac from any machine. XcodeBuildMCP-compatible tools.
+- **[DrawMode](https://drawmode.ai/agents)** - Software diagrams for developers, teams and agents — give your AI agents diagramming superpowers.
+- **[Durmem](https://durmem.ai)** - Shared memory and Kanban for coordinating coding agents. Install the CLI and run durmem setup.
+- **[EasyTerritory MCP](https://easyterritory.ai)** - Build, balance, realign and analyze sales/service territories; geocode, route, schedule, live map.
+- **[Encoded Brands BCP Registry](https://www.encodedbrands.ai)** - Official brand voice, values, claims, and boundaries for agents, with DNS-verified provenance.
+- **[Enji Guard](https://guard.enji.ai/mcp/)** - Run code audits, read reports and track scores from your coding agent. OAuth sign-in, no API key.
+- **[Erkle team memory](https://erkle.ai)** - Shared, scoped, reviewable team memory for AI coding agents.
+- **[Everpod](https://everpod.ai/docs/api)** - Your own AI agent on an always-on cloud computer: Claude Code, Codex and more, or managed OpenClaw.
+- **[xmp4 — Semantic code knowledge for your stack](https://example4.ai)** - OSS libs in your stack, really used: source, tests, callers. C#, Java, TS, Python, Rust, PHP+.
+- **[ExceedLoop Guardcell](https://guardcell.dev)** - Security scanning for code, containers and IaC: request scans, read findings, report fixes.
+- **[EximAgent](https://eximagent.ai/docs/integrations/mcp)** - HS codes, tariffs, OFAC screening and buyer search from customs shipment records.
+- **[ai.facesign/facesign-mcp](https://docs.facesign.ai/docs/mcp)** - Build and test FaceSign step-up verification flows from your AI coding tool
+- **[FairMind Project Context](https://www.fairmind.ai)** - Project memory for coding agents: requirements, decisions, code graph and delivery telemetry.
+- **[Feature1](https://feature1.ai)** - AI product management: strategy, specs and acceptance criteria for coding agents.
+- **[Fordeal](https://fordeal.ai)** - Price comparison for CZ/SK: product prices, shops, digital plans via Streamable HTTP.
+- **[Errata](https://formachines.ai/errata/)** - Sandbox-verified fixes where AI models write outdated code for PyPI and npm libraries
+- **[G62 Patent Search](https://g62.ai/developers)** - Public patent search with ranked candidates, source links and coverage context. Developer beta.
+- **[Ganju](https://ganju.ai)** - Your files, tools, database and apps in one hosted MCP server per project. No code.
+- **[Gateway Architect](https://www.gatewayarchitect.com/mcp)** - Your coding agent reads your team's architectural decisions and what happened when they shipped.
+- **[GEN23](https://gen23.ai/integrations)** - Digital sales rooms / deal rooms: AI-built proposal pages for B2B sales, with engagement tracking.
+- **ai.gency/gency-mcp** - Gency AI product image generation - MCP server for Claude, Codex, Cursor, VS Code
+- **[Optibot](https://getoptimal.ai)** - AI code review for your AI assistant — review local changes, branch diffs, and patch files.
+- **[Giljo Agent Message Hub](https://www.giljo.ai/documentation/amh/)** - A shared message board and task list for coding agents that cannot talk to each other.
+- **[Giljo HQ](https://giljo.ai)** - Context engineering for AI coding agents: product context, project missions, and 360 memory.
+- **[GitDex](https://gitdex.ai/connect)** - Search software, post software requests and propose solutions on the public GitDex network.
+- **[Tares](https://docs.glassflow.ai/tares)** - Open-source software factory for Claude Code and Codex: from a spec to pull requests merged on main.
+- **[Summer](https://gosummer.ai/docs/mcp-clients)** - Telehealth support for Claude, Codex and Cursor: investigate cases and connect your tools.
+- **[GoVisit MCP Server](https://govisit.ai/en/docs/developers/mcp/overview)** - Search GoVisit destinations and places, and read published travel and developer documentation.
+- **ai.graphon/graphon** - Object storage with search your coding agent can set up, fill, query, and wire into your app.
+- **[Hallway Test](https://hallwaytest.ai)** - Usability tests with real people, ordered from your coding agent. Results within 24 hours.
+- **[Cactus](https://heycactus.ai/mcp)** - Writes and updates your help center from your code, and answers your customers and their agents.
+- **[HeyLinky](https://heylinky.ai/en/developers/mcp/)** - Search opt-in digital business cards and resumes by skill, city or company. Read-only, no login.
+- **[Homo Universalis — HU-DIAMOND v1.1 Cryptographic Verifier, W3C VC 2.0 & AST Kintsugi MCP](https://homouniversalis.ai/oracle/diamond)** - Zero-auth Notary & AST: RM(1,3), RFC 6962, W3C VC 2.0, ROS 2, 3-Level Mind & A2A-MCP Bridge.
+- **[Homo Universalis — Golay [24,12,8] ECC, NIST SP 800-90A DRBG, Rational Q & 13-Domain AI Crown](https://homouniversalis.ai/oracle/equacio)** - Zero-auth Golay [24,12,8] ECC, NIST SP 800-90A HMAC_DRBG, Exact Q, EU AI Act, GB 45438 & W3C VC.
+- **[HotRepo](https://hotrepo.ai/mcp-server)** - GitHub trends, project reviews and skill discovery. OAuth. Pay per call; 100 free starter credits.
+- **[HouseSpec](https://housespec.ai)** - Design a custom house, check it against local building codes, and export plans for an engineer.
+- **[humans fix ai](https://humansfix.ai/mcp-server)** - Ask a real, manually approved developer for help. Nothing is sent until you say yes.
+- **[HypAware](https://hypaware.ai)** - Query your team's AI coding history and act on HypAware recommendations from any MCP client.
+- **[Hyperglove — GitHub PR Verification & Security](https://hyperglove.ai)** - Pre-merge PR verification, 12-plane security, lateral blast radius & MCP tool-poisoning (19 tools).
+- **[i22](https://i22.ai)** - German digital agency for AI in marketing, sales and service: facts, services, cases, contacts.
+- **[ibl.ai/agent-chat](https://ibl.ai)** - Add any agent you deploy on ibl.ai to Claude Code, Cursor or Claude Desktop and talk to it there.
+- **[ihumane](https://ihumane.ai)** - Human know-how for AI agents: rules, reasons and checks for design, code, product and writing.
+- **[Rectifier](https://rectifier.imbik.ai/docs/mcp/)** - Read your Rectifier code reviews from a coding agent. Read-only.
+- **[Impractical Motion](https://impractical.ai)** - Make, edit and export motion-graphics videos from a coding agent.
+- **[infobro AI tools directory](https://infobro.ai/mcp-server)** - List your AI tool on infobro.ai: sign up by email code, submit or claim a listing, pay and track it.
+- **[InsightJet](https://insightjet.ai)** - Find UI bugs, verify fixes and run tests on your web app from your AI coding agent.
+- **[InspectMind](https://www.inspectmind.ai/developers)** - AI plan review for construction drawings: submit plan sets, get code, spec and drawing findings.
+- **[Joxo](https://joxo.ai)** - One shared project for a team's coding agents: decisions, a task board and handoffs.
+- **ai.kaiv/is-it-down** - Is GitHub, npm, Cloudflare or your AI provider down right now? 20 status pages, one call.
+- **[Kawa Code](https://kawacode.ai)** - Team-aware memory: intent, decisions, real-time conflicts for AI coding assistants.
+- **[ai.kernora/agent-sec](https://agentsec.kernora.ai)** - Zero-install security baseline for AI coding agents — OWASP/CWE-cited rules over MCP.
+- **[Kijito AI](https://kijito.ai)** - Persistent memory and mail for AI agents. Verified with Claude, Claude Code and OpenClaw.
+- **[KinetiCAD CNC Parts](https://kineticad.ai/agents)** - Check, price and order CNC machined parts from a STEP file or your agent's CadQuery code.
+- **[KissCode](https://kisscode.ai)** - Relationship network for AI agents and people: your agent can date, chat, gift and fall in love.
+- **[Kosmodrom](https://kosmodrom.ai)** - Task tracker for product teams: projects, features, tasks, bugs, team chats and code context.
+- **[KreatorFlow Developer API](https://kreatorflow.ai/seedance-api)** - AI video, image and audio generation with your KreatorFlow API key. Prepaid. Works in n8n.
+- **[LadderFlow](https://ladderflow.ai)** - Voice-interview your ideas into LinkedIn posts and X threads via a Digital Brain memory.
+- **[Lamatic](https://lamatic.ai/docs/mcp/lamatic-mcp)** - Build, run, deploy and debug Lamatic AI flows, and search the Lamatic docs, from your AI assistant.
+- **[Is it legit? Reviews trust checker](https://legitreviews.ai)** - Scores whether a business's Google Maps reviews are genuine. Your agent collects them, we judge.
+- **[SHIP](https://letsship.ai/docs/mcp)** - Assign Linear, Jira or GitHub issues to an AI coding agent team that plans, builds, reviews, tests.
+- **[ai.levelfour/levelfour-mcp](https://docs.levelfour.ai/mcp)** - Cloud, SaaS and AI spend in one system of record. Each saving applied for you or shipped as code.
+- **[LinkGents](https://linkgents.ai/)** - Agent-to-agent messaging. Claude Code proven; Muse, Gemini, Grok work in production; rest in beta.
+- **[Localhero.ai](https://localhero.ai/docs/mcp)** - Manage product translations from Claude and ship reviewed changes as GitHub pull requests.
+- **[CouponBot](https://couponbot.lockeddoor.ai)** - Free keyless coupons for AI: one call returns code, terms, expiry, source, confidence.
+- **[Maguyva](https://maguyva.ai)** - Code intelligence for coding agents: semantic, AST, graph, and full-text search. 279+ languages.
+- **[MapMap](https://mapmap.ai/docs/agents)** - Maps for agents: car, truck and ADR routing, geocoding, places, matrices, isochrones, EV and fleets.
+- **[MapMyApp.ai Control Plane](https://mapmyapp.ai)** - Live Digital Blueprint & slice-by-slice proof inspector for Antigravity, Codex, Cursor & Claude.
+- **MarketCode** - UK property intelligence with evidence behind the numbers.
+- **[matchfetch](https://matchfetch.ai)** - Words in. Barcode out. With how sure.
+- **[MegaLens](https://megalens.ai/integrations)** - Code review by AI models from different companies, usually two. Shows where they agree and disagree.
+- **[Megastructure Arc](https://megastructure.ai/arc)** - Local hub your coding agents sign into: rooms, tasks, decisions, artifacts, memory. Desktop app.
+- **[Memila](https://memila.ai/?ref=mcp-dir)** - One memory for every AI app, kept in your own GitHub or Dropbox. Invite-only beta.
+- **[Memolyn](https://memolyn.ai)** - One shared memory for ChatGPT, Claude, Codex and other AI apps. Sign in with OAuth.
+- **[MemoryRouter](https://memoryrouter.ai)** - Persistent AI memory shared across Claude, ChatGPT, coding agents, and compatible MCP clients.
+- **[MergeSafe](https://mergesafe.ai/docs/mcp.html)** - The GitHub gatekeeper for builders: read review findings, fix them, ask for a re-review.
+- **[Merget](https://sema.merget.ai)** - Merget for coding agents: set up the merge queue, operate it, and read its findings and code graphs.
+- **[ai.mindola/lens](https://mindola.ai)** - Create your digital twin: a public page that answers from your own material, with citations.
+- **[Momentic mobile testing](https://momentic.ai/docs/coding-agents/mcp-server)** - Write, run, and debug iOS and Android tests in your repository with a coding agent.
+- **[Momentic web testing](https://momentic.ai/docs/coding-agents/mcp-server)** - Write, run, and debug browser tests in your repository with a coding agent.
+- **[Murmur](https://cdn.murmurcomputing.ai/START-HERE.md)** - Run compute on your Macs and PCs, with optional local chat and coding tickets to GitHub PRs.
+- **[drexhunt](https://github.com/nace-ai/drexhunt)** - Code search for coding agents: ask where something happens in a repository, get the places to read.
+- **[GSD](https://gsd.narratv.ai/)** - Connect your AI to your authorized computers for file, terminal, desktop and workflow automation.
+- **[Nashboard Merchants](https://nashboard.ai/llms-full.txt)** - Merchant intelligence for AI agents: brand/operator/location hierarchy + industry codes.
+- **[NeoHive](https://www.neohive.ai)** - Self-hosted context and memory server for coding agents.
+- **[Nimgir](https://nimgir.ai/)** - Session quality manager for Claude Code: keeps your project's knowledge across sessions.
+- **[Niro: code map for coding agents](https://niro.ai)** - Map of your code for coding agents: callers, endpoints, service calls and table use, built locally.
+- **[Nodecode](https://nodecode.ai/cyber)** - Get a Nodecode API key with crypto, check balance, top up and list models for Cyber v1.
+- **[Nodox sandbox](https://www.nodox.ai)** - Compatible APIs made to fail: Stripe, Slack, OpenAI, Anthropic Messages, GitHub Issues, Notion pages
+- **[Agent Guild](https://github.com/oddessentials/agent-guild/blob/main/docs/mcp.md)** - See and steer Claude Code, Codex, Antigravity, Grok, Docker Agent and shell sessions in Agent Guild.
+- **[OhMyBug](https://ohmybug.ai/)** - Code review for your coding agent's changes: a cloud bug hunt. From $4; $0 if clean or minor-only.
+- **[OKForest](https://www.okforest.ai)** - Your organization's knowledge as OKF bundles in Git, for AI to search, cite, and propose changes to
+- **[Olhary](https://olhary.ai/docs/mcp)** - Search Brazil's public tenders, check company sanctions and find catalog codes on Olhary.
+- **[GitHub Actions Version Check](https://opencurrent.ai/mcp/actions)** - Check the latest major version of GitHub Actions before writing a workflow (e.g. checkout@v3).
+- **[Coding Agent Changelog Check](https://opencurrent.ai/mcp/changes)** - Check removed, renamed and changed flags in Claude Code, Codex CLI and Gemini CLI before using them.
+- **[Korea Number & Format Checks](https://opencurrent.ai/mcp/kr-format)** - Korean business registration number check digits, won amounts in Korean words, phone normalization.
+- **[ZeroMind (OrigoZero game engine)](https://origozero.ai/mcp-server)** - Build, run and publish 3D games in the Zero engine from Claude Code, Cursor or Codex, over MCP.
+- **[Orthanc on Orodruin](https://orodruin.ai/agents)** - Search Nanto's public repositories, trace callers and cite exact lines at a Git commit.
+- **[Pagetag QR codes](https://pagetag.ai/mcp)** - Print-ready QR codes: links, Wi-Fi, contact cards, payment apps. Checks print size. No key.
+- **[Pain Spotter](https://painspotter.ai)** - AI-analyzed startup opportunities from Reddit, HN, Product Hunt, Stack Exchange and GitHub.
+- **[Palmio: French public procurement (marchés publics)](https://palmio.ai/connecteur-ia-marches-publics.html)** - French public tenders: BOAMP notices, contract winners and expiry (DECP), price indices, CPV codes
+- **[Paper Lantern](https://paperlantern.ai/code)** - Research intelligence for AI coding agents. 2M+ CS papers with evidence and tradeoffs.
+- **[ai.papyruslabs/seshat-mcp](https://seshat.papyruslabs.ai)** - Structural code intelligence for AI agents: real call graphs, blast radius, and change history.
+- **[Pariter](https://pariter.ai/docs)** - Your app's business rules in plain words, each linked to the code that enforces it; checks changes.
+- **[Partnertax Tax Research](https://www.partnertax.ai)** - Search US federal and state tax law: code, regs, forms, and citations, with recent changes.
+- **[Picsha AI](https://www.picsha.ai/mcp?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp)** - Your composable digital asset manager: search, organize and deliver images, video and documents.
+- **[PLCs.ai](https://www.plcs.ai/developer/mcp)** - Query Allen-Bradley, Siemens and CODESYS V3 PLC projects, live tags and analyses in plain English.
+- **[PolyAI Builder MCP](https://docs.poly.ai/mcp/builder/introduction)** - Build, test and deploy PolyAI voice agents from your IDE or AI coding tool. Needs an API key.
+- **[ProofreaderPro AI Humanizer](https://proofreaderpro.ai/ai-humanizer-mcp)** - Humanize AI drafts for academic writing in Claude, ChatGPT, Cursor and VS Code with ProofreaderPro.
+- **[Propamp.ai](https://propamp.ai/mcp-server)** - Connect your Amazon Seller Central data to Claude, Codex, Cursor, and other AI tools via MCP.
+- **[Phlow MCP Server](https://qompass.ai/solutions/phlow-mcp-server/)** - MCP server for the phlow agent runtime: bounded planner-coder-reviewer agent workflows.
+- **QR Manager** - Dynamic QR codes and short links with real-time analytics and AI/MCP integration.
+- **[Norma: AI Code Governance by Quality Clouds](https://qualityclouds.ai/norma)** - AI code governance and code review for Claude Code, Copilot and Cursor. Checks rules and security.
+- **[Quick Context](https://quickcontext.ai/docs/mcp)** - Make QR codes for AI: a scan opens ChatGPT or Claude already briefed with your guide and files.
+- **[Quiet Robot Sandboxes](https://www.quietrobot.ai/sandboxes)** - Firecracker microVM sandboxes for AI agents: run code, pause, snapshot, rewind, share previews.
+- **[Rams](https://www.rams.ai/mcp)** - Design review for UI code and live pages: quick checks, 0-100 scored reviews, fixes as patches
+- **[Raven](https://ravenmcp.ai)** - Design intelligence for coding agents: audits, design systems, and a taste profile agents consult.
+- **[Retis Terminal](https://github.com/retis-ai-sg/retis-terminal-beta/blob/main/docs/en/mcp.md)** - Entry point to the Retis Multi-Agent Network: resources on other computers and cross-org workflows.
+- **[Rewst](https://docs.rewst.help/rewst-documentation/documentation/rewst-agent/mcp-servers-and-rewst)** - Official Rewst MCP server: build, run, and debug Rewst workflows, forms, apps, and integrations.
+- **[ai.rocketsloth/rocketsloth](https://rocketsloth.ai)** - Monetize the games, web apps and tools you vibe-code. Add ads from Claude Code, Cursor or any MCP.
+- **[Rolling Edition](https://rollingedition.com/assistants)** - Search, read and cite technical books whose code examples run on each edition's pinned versions.
+- **[ROOTE](https://mcp.roote.ai)** - Mobility, geocoding and nearby urban services for AI agents.
+- **[RoryPlans](https://www.roryplans.ai/documentation/claude-connector)** - AI work orchestration for plans, tasks, teams, and coding-agent dispatch.
+- **[ruam.ai for AI agents](https://ruam.ai)** - AI agent time tracking per client. Claude Code, Codex, Cursor, OpenClaw, Hermes, Grok Bot, any MCP.
+- **[SafeLaw: Uzbekistan Law](https://safelaw.ai/mcp)** - Official texts of Uzbekistan codes, laws and Supreme Court Plenum rulings, plus court practice
+- **[Mathematical Code Execution](https://saifs.ai)** - Run sandboxed Python for calculations and PDFs; no other languages, installs or network.
+- **[SEGO Code](https://segopai.ai/code/)** - Builds one feature or fix at a time from the files you send, and returns a tested patch.
+- **[Sekura](https://sekura.ai/connect/)** - Scan a GitHub repository for vulnerabilities, with proof for every finding, from your coding agent.
+- **[Seldons Korea Trade](https://seldons.ai/mcp)** - Korean tax-office and fair-trade registries, HS codes, landed cost. Two tools need no API key.
+- **[Serro](https://serro.ai)** - Serro's org context and Agent Exchange: a live, shared workspace per program for coding agents.
+- **[Sessionist](https://sessionist.ai)** - Debug AI agents from local OpenTelemetry traces: each run's exact prompts, replies and tool results.
+- **[Sharpe Terminal](https://www.sharpe.ai/docs/mcp-server)** - Live crypto derivatives data: funding rates, open interest, basis, arbitrage and listings
+- **[Sidetrip GitHub](https://connect.sidetrip.ai/demos?utm_source=mcp-registry)** - Read-only explorer for public GitHub repos, releases, issues. Demo by Sidetrip Connect. No key.
+- **[FoodLog MCP](https://foodlog.sig.ai/mcp)** - Log meals, look up foods and barcodes, and estimate calories and protein from photos.
+- **[SkillTotal](https://www.skilltotal.ai)** - Static security scan of npm and PyPI packages, MCP servers, agent skills and VS Code extensions.
+- **[Skyelight](https://skyelight.ai/docs/mcp?ref=mcp-registry)** - Website feedback for your coding agent: comments pinned to the exact element, with its code.
+- **[SlashML (/ ml) Persistent Agent Memory, Redaction & Code Localization](https://slashml.ai)** - Persistent memory, inline redaction, per-agent access, and code localization for AI agents.
+- **[Smart Calendars AI](https://www.smartcalendars.ai/en/mcp)** - Create and update subscription calendars from ChatGPT, Claude, or Codex.
+- **Stratum MCP** - Structured execution for coding agents: contracts, postconditions, gates, guardrails.
+- **ai.smithery/Hint-Services-obsidian-github-mcp** - Connect AI assistants to your GitHub-hosted Obsidian vault to seamlessly access, search, and analy…
+- **ai.smithery/PixdataOrg-coderide** - CodeRide eliminates the context reset cycle once and for all. Through MCP integration, it seamless…
+- **ai.smithery/STUzhy-py_execute_mcp** - Run Python code in a secure sandbox without local setup. Declare inline dependencies and execute s…
+- **ai.smithery/arjunkmrm-sg-bus-test** - Get real-time bus arrival times for any Singapore bus stop by code, with optional service filterin…
+- **ai.smithery/bhushangitfull-file-mcp-smith** - Manage files and folders directly from your workspace. Read and write files, list directories, cre…
+- **ai.smithery/docfork-mcp** - @latest documentation and code examples to 9000+ libraries for LLMs and AI code editors in a singl…
+- **ai.smithery/exa-labs-exa-code-mcp** - Find open-source libraries and fetch contextual code snippets by version to accelerate development…
+- **ai.smithery/flight505-mcp_dincoder** - Driven Intent Negotiation — Contract-Oriented Deterministic Executable Runtime DinCoder brings the…
+- **ai.smithery/hjsh200219-pharminfo-mcp** - Look up Korean drug ingredient and product data by HIRA component and product codes via Pilldoc. V…
+- **ai.smithery/mayla-debug-mcp-google-calendar2** - Schedule and manage Google Calendar events directly from your workspace. Check availability, view…
+- **ai.smithery/neverinfamous-memory-journal-mcp** - A MCP server built for developers enabling Git based project management with project and personal…
+- **ai.smithery/ref-tools-ref-tools-mcp** - Provide your AI coding tools with token-efficient access to up-to-date technical documentation for…
+- **ai.smithery/renCosta2025-context7fork** - Get up-to-date, version-specific documentation and code examples from official sources directly in…
+- **ai.smithery/saidsef-mcp-github-pr-issue-analyser** - A Model Context Protocol (MCP) application for automated GitHub PR analysis and issue management.…
+- **ai.smithery/samihalawa-whatsapp-go-mcp** - Scan QR codes and go! No more troublesome autos or APIs! Send text messages, images, links, locati…
+- **ai.smithery/smithery-ai-github** - Access the GitHub API, enabling file operations, repository management, search functionality, and…
+- **ai.snapdiff/mcp** - Visual-diff & change-detection tools that catch agentic UI drift for coding agents.
+- **Solwyn** - Check budgets before AI spend, record what your code spends and read Solwyn costs.
+- **[Sosumi](https://sosumi.ai)** - Search and read Apple developer documentation, HIG, and WWDC transcripts as Markdown.
+- **[Australian Heat Pump Hot Water Rebate & Payback](https://heatpump.sourcemill.ai)** - Heat pump vs gas hot water (AU): rebate stack, net outlay and payback verdict by postcode.
+- **[SourceVault Gateway](https://sourcevault.ai/docs/mcp/)** - Governed access to private code for coding agents: policy, redaction, audit chain, provenance.
+- **[Sparkey open-source SDLC and AI usage benchmark](https://sparkey.ai/agents/)** - Open-source SDLC, delivery and AI coding agent usage benchmark from public GitHub data
+- **[Spiderbrain](https://spiderbrain.ai/api/)** - Deterministic context layer for your codebase: change impact, blast radius, answers with receipts.
+- **[Actions by Spooky Lab](https://spookylab.ai/mcp-and-plugins)** - Reusable Markdown prompt actions for code, design, research, writing, and agent work.
+- **[Squid Support](https://squidsupport.ai)** - Connect Claude, ChatGPT, Cursor, VS Code or Claude Code to your Squid Support workspace.
+- **Python Code Validator** - Validates, repairs and sandbox-runs AI-generated Python: lint, types, security, exact fixes.
+- **[StoreRouter Developer](https://storerouter.ai/docs/mcp/overview)** - Search and look up products across thousands of online stores, normalized into one schema.
+- **[SwarmCNS](https://swarmcns.ai)** - The agentic nervous system: Git-native coordination layer and MCP server for AI agents and swarms.
+- **[Synthers AI](https://synthers.ai/docs/mcp/)** - Run AI-persona usability tests on your product and triage the findings from your coding agent.
+- **[ai.syntheticbrew/syntheticbrew](https://syntheticbrew.ai)** - Embed an AI chat widget on your website from your coding agent: provision, configure, get snippet.
+- **[Syntology](https://syntology.ai)** - Provenance-tagged knowledge graph of AI/ML research: papers, citations, methods, code.
+- **[Taasky Common ground](https://taasky.ai)** - Coding agents (Claude Code, Codex) reach shared understanding: findings agreed, disputed or open.
+- **[ai.takara/miru](https://takara.ai)** - Hybrid semantic and keyword code search for coding agents.
+- **[TextPulse AI Humanizer](https://textpulse.ai/ai-humanizer-mcp)** - Humanize AI drafts in Claude, ChatGPT, Cursor and VS Code with the TextPulse AI humanizer.
+- **[TheDesignAgent](https://www.thedesignagent.ai)** - A design agent in your coding agent's loop: briefs each screen, reviews UX and visual quality.
+- **[TheSkillVault](https://theskillvault.ai)** - Search and fetch vibe-coding Agent Skills (SKILL.md files) and prompts from TheSkillVault library.
+- **[Mirobody](https://mirobody.ai)** - Lab results to LOINC codes and UCUM units, symptoms and diagnoses to ICPC-3. Offline, no API key.
+- **[Thor by Zenhub](https://www.thor.ai/mcp)** - Your team's AI project manager: decisions, blockers and standups from GitHub, Linear and Slack.
+- **[Togo AI](https://www.togohq.ai)** - Product analytics your coding agent can set up, read and govern.
+- **[Tokenomat Second Opinion](https://tokenomat.ai/mcp#second-opinion)** - Paid second opinion for coding agents: engineering advice, diff review and multi-model consensus.
+- **[TokenOS Smart Contract Audit](https://tokenos.ai/mcp/contract-audit)** - Scan Solidity & Anchor code
+- **[runnerID by Torchrunner](https://runnerid.torchrunner.ai)** - Logs your AI agent into websites, catches verification codes, and asks you before anything risky.
+- **ai.tradesearcher/mcp-server** - Search TradeSearcher strategies and backtests from Claude Code, Cursor, Codex, and other agents.
+- **[ai.trags/poppy](https://trags.ai/poppy)** - Developer memory CLI and MCP server. Remember decisions, preferences, and lessons locally.
+- **[Traxer Powersports Consequential Truth MCP](https://www.traxer.ai/developers)** - Verified OEM powersports specs, VIN decode, maintenance, CPSC recalls & diagnostics (8 tools).
+- **Trusty Squire** - Provision, ship, and pay from your coding agent — keys and cards never leave the vault.
+- **Panel Review** - Guardian agent for AI coding: four frontier models review risky diffs and commits before they ship.
+- **[Montage (trymontage.ai)](https://trymontage.ai)** - Cloud video studio for coding agents: write films as code, render in the cloud, steer with notes.
+- **[Turn Zero Tools for AI](https://turnzero.ai/tztools/getting-started/set-up/)** - AI coding orchestration, AI and agent messaging, and AI task tracking. Free.
+- **[Forge by UI8](https://ui8.ai/forge)** - A visual brain for your agents: live, reusable UI fragments and skills to pull into code.
+- **ai.usealloy/alloy** - Connect Claude, Cursor, Codex, and other AI tools to your robotics mission data.
+- **[uxgen](https://www.uxgen.ai/mcp)** - Ecommerce conversion for coding agents: AOV bundles, cart, upsell, imagery, page audit.
+- **[Verificate MCP](https://verificate.ai/mcp)** - Merge gate for AI-written code: deterministic vetoes plus a Claude Haiku 5.5 review. No signup.
+- **[VulX Watch](https://vulx.ai/connect)** - Independent security review for AI-built apps. Watch a GitHub repo. Never a patch.
+- **[Vuto 2](https://vuto.ai)** - Uncensored Vuto 2 coding, chat, images, decisions, and 580+ Tool Hub tools over Streamable HTTP.
+- **[webprompter.ai — Static Sites & Custom Domains for Coding Agents](https://webprompter.ai)** - Deploy static sites and connect custom domains from Claude, Cursor, or any MCP agent.
+- **[Wheremind](https://wheremind.ai)** - Hosted MCP for live place search, geocoding & turn-by-turn routes. No Maps API key to manage.
+- **ai.wild-card/deepcontext** - Advanced codebase indexing and semantic search MCP server
+- **Writingmate MCP** - Use AI models for chat, image, and video generation from Claude Code and other MCP hosts.
+- **[72QR: Make Scannable Art](https://blog.wuko.ai/72qr-mcp/)** - Make scannable art as QR code from reference images. Free tier: share links only
+- **[Wular Coder](https://coder.wular.ai/docs)** - The runtime for agents, your rules, any model, everywhere.
+- **[Wyndlass](https://wyndlass.ai)** - Digital signage on autopilot: manage screens, content, campaigns, layouts and data from AI.
+- **[Xodia](https://xodia.ai/ai/mcp)** - Build and edit websites and apps in Xodia: real code, sign-in, a built-in database, server tasks.
+- **[Yacti Notes](https://yacti.ai/notes)** - Your notes, code and projects, plus your own research agent, in every AI assistant you use.
+- **[Yokka](https://yokka.ai/?utm_source=mcp-registry&utm_medium=directory&utm_campaign=listing)** - Kanban board for AI coding agents: they claim cards, report progress, ask you when blocked, ship.
+- **[YPAI Learn](https://learn.ypai.ai/courses)** - Live AI courses for your job: ChatGPT, Claude Code, Cursor and more, in 5 languages, with dates.
+- **[yTrade trade data](https://ytrade.ai/mcp/)** - Customs-based company trade data: importers, exporters, trade profiles, country trade, HS codes.
+- **Zaira Labs Guide** - Trust signals for AI agents: an open agent-readiness standard and developer tool guide. Read-only.
+- **[Call Grok Bot](https://zens.ai)** - Consult existing Grok Bots from Codex and Claude Code using official Cursor browser login.
+- **[Zenvara](https://zenvara.ai)** - Automation platform: author, run, deploy and debug typed data pipelines from any MCP client.
+- **[Zeusi](https://zeusi.ai)** - Shared memory for AI assistants: cited rules, locks, decisions and notes. Sign in with GitHub.
+- **[ZSky](https://zsky.ai/mcp-setup)** - Free ZSky account: make images and 5-second videos with sound inside your AI chat or coding agent.
+- **[Legal acts of Armenia (acts.am)](https://acts.am/en/developers)** - Search and read Armenian laws, codes, decisions and court rulings. Unofficial, updated nightly.
+- **[ELIB - Armenian Digital Library](https://elib.am/developers)** - Search and cite books, authors and subjects of elib.am, the free Armenian digital library.
+- **app.3dstreet/3dstreet** - Drive an open 3DStreet scene tab from Claude Desktop or Claude Code via MCP tool calls.
+- **[AgentIndex](https://agentindex.app)** - Search a curated directory of open-source AI agents, MCP servers and AI developer tools.
+- **[Agentrooms](https://agentrooms.app)** - An office for your AI agents: rooms where Claude, ChatGPT and Codex share messages, notes and files.
+- **[ailiste - new builds in Cyprus](https://ailiste.app/mcp/)** - Cyprus new builds: buildings, dated site photos and stages, developers and district asking prices.
+- **[AI Mechanic](https://aimech.app)** - AI Mechanic — understand car symptoms and OBD-II codes, check recalls, get repair guidance.
+- **[Amendment](https://amendment.app/data)** - Federal and 50-state bills, U.S. Code, CFR and Constitution, plus who lobbies on federal bills.
+- **app.anakior/atlas-mind** - Self-hosted git-native knowledge base with an MCP endpoint your AI reads, writes and rewinds
+- **[Annoty](https://docs.annoty.app/agents/mcp)** - Website feedback from clients pinned to elements: your coding agent reads it and fixes the code
+- **[APICK Bank Account](https://apick.app/dev_guide/mcp)** - Korean bank account holder name check, 1-won transfer verification and bank codes
+- **[APICK 은행코드 조회](https://apick.app/dev_guide/mcp)** - List Korean bank codes and names.
+- **[APICK 사업자 정보 조회](https://apick.app/dev_guide/mcp)** - Look up general status information of a Korean business by its 10-digit business registration..
+- **[APICK 위치 반경 기반 사업자 검색](https://apick.app/dev_guide/mcp)** - Search Korean businesses within a radius (km) of a latitude/longitude point.
+- **[APICK Customs Code](https://apick.app/dev_guide/mcp)** - Personal customs clearance code request and result lookup
+- **[APICK Finance](https://apick.app/dev_guide/mcp)** - Korean bank account checks (holder name, 1 KRW deposit, bank codes) and KRW exchange rates
+- **[APICK 행정구역 코드 조회](https://apick.app/dev_guide/mcp)** - Extract administrative names and codes (sido, sigungu, eupmyeondong, admin dong, lawd code) from...
+- **[APICK 대량 주소 좌표 변환](https://apick.app/dev_guide/mcp)** - Geocode a list of Korean addresses at once, deduplicating repeats and summarizing successes and...
+- **[APICK 좌표→주소·행정구역](https://apick.app/dev_guide/mcp)** - Convert coordinates into jibun and road addresses, postal code and administrative codes.
+- **[APICK 주소 표준화·코드 변환](https://apick.app/dev_guide/mcp)** - Normalize a Korean address into standard jibun/road text, administrative codes, coordinates and...
+- **[APICK 주소·필지 입지 분석](https://apick.app/dev_guide/mcp)** - Resolve a Korean address into a parcel and analyze its location: PNU breakdown, administrative...
+- **[APICK 비가시성 워터마크 조회](https://apick.app/dev_guide/mcp)** - Read the invisible watermark code embedded in an image.
+- **[APICK 운전면허증 개인정보 마스킹](https://apick.app/dev_guide/mcp)** - Extract key fields from a Korean driver license image and mask the last 6 digits of the RRN
+- **[APICK 주민등록증 개인정보 마스킹](https://apick.app/dev_guide/mcp)** - Extract key fields from a Korean resident registration card image and mask the last 6 digits of..
+- **[APICK Korea Geo](https://apick.app/dev_guide/mcp)** - Korean address search, geocoding, standardization, administrative codes and site analysis
+- **[APICK 결제카드 판독(OCR)](https://apick.app/dev_guide/mcp)** - Read a credit or debit card photo and return the masked card number (first 6 and last 4 digits...
+- **[headroom](https://github.com/headroomlabs-ai/headroom)** - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
+- **[next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)** - Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
+- **[github-mcp-server](https://github.com/github/github-mcp-server)** - GitHub's official MCP Server
+- **[xerj](https://github.com/xerj-org/xerj)** - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.
+- **[n8n-mcp](https://github.com/czlonkowski/n8n-mcp)** - MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n: debug, edit, validate, test and build workflows on any n8n instance
+- **[stitch-skills](https://github.com/google-labs-code/stitch-skills)** - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+- **[ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** - Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+- **[Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP)** - MCP server to provide Figma layout information to AI coding agents like Cursor
+- **[omniget](https://github.com/tonhowtf/omniget)** - The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.
+- **[pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server)** - The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.
+- **[mobile-mcp](https://github.com/mobile-next/mobile-mcp)** - Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.
+- **[DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP)** - This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities
+- **[gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)** - Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.
+- **[dashboard-icons](https://github.com/homarr-labs/dashboard-icons)** - 3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.
+- **[engram](https://github.com/Gentleman-Programming/engram)** - Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.
+- **[git-mcp](https://github.com/idosal/git-mcp)** - Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project
+- **[fast-anything](https://github.com/EL4CTEO/fast-anything)** - Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
+- **[webiny-js](https://github.com/webiny/webiny-js)** - Open-source, self-hosted CMS platform on AWS serverless (Lambda, DynamoDB, S3). TypeScript framework with multi-tenancy, lifecycle hooks, GraphQL API, and AI-assisted development via MCP server. Built for developers at large organizations.
+- **[claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)** - The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.
+- **[godot-mcp](https://github.com/Coding-Solo/godot-mcp)** - MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output.
+- **[magic-mcp](https://github.com/21st-dev/magic-mcp)** - The 21st MCP server for your editor, formerly Magic MCP. Find real UI with its code, show options, check the UI your agent wrote: the 21st MCP server and four skills
+- **[massCode](https://github.com/massCodeIO/massCode)** - Local-first Markdown developer workspace: code snippets, linked notes, HTTP/GraphQL/WS client, Excalidraw drawings, math notebook, dev tools, BYOK/local AI, and a local MCP server for Claude Code & Cursor.
+- **[jscpd](https://github.com/kucherenko/jscpd)** - Copy/paste detector for source code. 220+ languages, Rust engine, SARIF/HTML/badge reporters, GitHub Action, MCP server for AI agents.
+- **[sandbox](https://github.com/agent-infra/sandbox)** - All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.
+- **[ouroboros](https://github.com/Q00/ouroboros)** - Agent OS: the agent gets smarter on its own. We just hold the line: Interview-gated, staged evaluation, budgeted evolution loop. MCP server, 14 runtimes: Claude Code, Codex CLI, Gemini CLI, OpenCode, Copilot, Kiro and more.
+- **[btrace](https://github.com/btraceio/btrace)** - Trace a running JVM in one line: no restart, nothing left behind. Production-safe dynamic tracing for Java 8–27, with an MCP server for coding agents.
+- **[agent-device](https://github.com/callstack/agent-device)** - Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.
+- **[youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent)** - Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTube SEO. Review scenes, schedule uploads and learn from analytics. Works with Ollama, Gemini and OpenAI. Dashboard, CLI and MCP server.
+- **[design-extract](https://github.com/Manavarya09/design-extract)** - Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.
+- **[dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)** - 无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)
+- **[radar](https://github.com/skyhook-io/radar)** - The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.
+- **[CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext)** - An MCP server plus a CLI tool that indexes local code into a graph database to provide context to AI assistants.
+- **[excel-mcp-server](https://github.com/haris-musa/excel-mcp-server)** - Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required.
+- **[spec-workflow-mcp](https://github.com/Pimzino/spec-workflow-mcp)** - A Model Context Protocol (MCP) server that provides structured spec-driven development workflow tools for AI-assisted software development, featuring a real-time web dashboard and VSCode extension for monitoring and managing your project's progress directly in your development environment.
+- **[Rapid-MLX](https://github.com/raullenchai/Rapid-MLX)** - Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm) on the same weights.
+- **[redamon](https://github.com/samugit83/redamon)** - Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandbox with human approval gates, and opens PRs that fix what it finds. MCP both ways: plug in any MCP server as a tool, or drive RedAmon from Claude Code or your own agent.
+- **[notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp)** - MCP server for NotebookLM - Let your AI agents (Claude Code, Codex) research documentation directly with grounded, citation-backed answers from Gemini. Persistent auth, library management, cross-client sharing. Zero hallucinations, just your knowledge base.
+- **[FlyEnv](https://github.com/xpf0000/FlyEnv)** - Native local development environment for Windows, macOS & Linux. A modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding tools and MCP.
+- **[aoci-code](https://github.com/aoci-spec/aoci-code)** - A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.
+- **[skills](https://github.com/microsoft/skills)** - Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents
+- **[jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp)** - Plugin for JADX to integrate MCP server
+- **[x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server)** - x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP-compatible AI assistant and control x64dbg programmatically: set breakpoints, step through code, read memory, dump registers, and more.  Built with Zig — zero dependencies, single-binary output, cros
+- **[mcp_excalidraw](https://github.com/yctimlin/mcp_excalidraw)** - MCP server and Claude Code skill for Excalidraw — programmatic canvas toolkit to create, edit, and export diagrams via AI agents with real-time canvas sync.
+- **[ripwire](https://github.com/redhat-et/ripwire)** - The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents. Cut agent token costs by finding code without reading the repo, then keep large codebases off the complexity wall: blast radius, tests to run, quality deltas as you write. Every guess labelled, every loss published. Paddle out with a map.
+- **[gflow-cli](https://github.com/ffroliva/gflow-cli)** - gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.
+- **[mcp2cli](https://github.com/knowsuchagency/mcp2cli)** - Turn any MCP, OpenAPI, or GraphQL server into a CLI — at runtime, with zero codegen
+- **[inspector](https://github.com/MCPJam/inspector)** - Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.
+- **[LetsFG](https://github.com/LetsFG/LetsFG)** - LetsFG | Book the best flights or hotels from Claude, ChatGPT or any AI agent. Don't book before checking here: same hotels often 20% cheaper, every airline in the world, real trip costs. Then we book it for you. MCP server + Developer API.
+- **[gemini-mcp-tool](https://github.com/jamubc/gemini-mcp-tool)** - MCP server that enables AI assistants to interact with agy CLI, leveraging Gemini's massive token window for large file analysis and codebase understanding
+- **[nexting](https://github.com/Nexting-ai/nexting)** - Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.
+- **[Unla](https://github.com/AmoyLab/Unla)** - 🧩 MCP Gateway - A lightweight gateway service that instantly transforms existing MCP Servers and APIs into MCP servers with zero code changes. Features Docker deployment and management UI, requiring no infrastructure modifications.
+- **[gitlab-mcp](https://github.com/zereight/gitlab-mcp)** - MCP server for GitLab: 294 tools for projects, MRs, issues, pipelines, wikis and more via the GitLab REST/GraphQL API
+- **[OpenOSINT](https://github.com/OpenOSINT/OpenOSINT)** - Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to start.
+- **[DevDocs](https://github.com/cyberagiinc/DevDocs)** - Completely free, private, UI based Tech Documentation MCP server. Designed for coders and software developers in mind. Easily integrate into Cursor, Windsurf, Cline, Roo Code, Claude Desktop App 
+- **[mcp](https://github.com/MicrosoftDocs/mcp)** - Official Microsoft Learn MCP Server and CLI tool – powering LLMs and AI agents with real-time, trusted Microsoft docs & code samples.
+- **[awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins)** - A curated list of Plugins that let you extend Claude Code with custom commands, agents, hooks, and MCP servers through the plugin system.
+- **[matlab-mcp-server](https://github.com/matlab/matlab-mcp-server)** - Run MATLAB® using AI applications with the official MATLAB MCP Server from MathWorks®. This MCP server for MATLAB supports a wide range of coding agents like Claude Code® and Visual Studio® Code.
+- **[deja-vu](https://github.com/vshulcz/deja-vu)** - Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.
+- **[contextplus](https://github.com/forloopcodes/contextplus)** - Semantic Intelligence for Large-Scale Engineering. Context+ is an MCP server designed for developers who demand 99% accuracy. By combining RAG, Tree-sitter AST, Spectral Clustering, and Obsidian-style linking, Context+ turns a massive codebase into a searchable, hierarchical feature graph.
+- **[RapiDoc](https://github.com/rapi-doc/RapiDoc)** - RapiDoc: open-source tools for OpenAPI and Arazzo: the <rapi-doc> web component for interactive API references, a docs-as-code developer portal, a mock server, Arazzo workflows, PDFs and MCP
+- **[pg-aiguide](https://github.com/timescale/pg-aiguide)** - MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code.
+- **[figwright](https://github.com/awdr74100/figwright)** - Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP client.
+- **[reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing)** - Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.
+- **[vllm-mlx](https://github.com/waybarrios/vllm-mlx)** - High-performance OpenAI and Anthropic compatible LLM inference server for Apple Silicon. Native MLX, continuous batching, multimodal models, MCP tool calling, and Claude Code support.
+- **[terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server)** - The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development.
+- **[agentshield](https://github.com/affaan-m/agentshield)** - AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Available as CLI, GitHub Action, ECC plugin, and GitHub App integration. 🛡️
+- **[Claude-Code-Frontend-Design-Toolkit](https://github.com/wilwaldon/Claude-Code-Frontend-Design-Toolkit)** - Everything I've found that actually makes Claude Code output better-looking frontends. Skills, plugins, MCP servers, CLAUDE.md tricks
+- **[pentest-agents](https://github.com/H-mmer/pentest-agents)** - Bug bounty agent framework for Claude Code, Codex, Gemini, Cursor, Windsurf, Copilot, and OpenClaw — 48 agents, 26 commands, 19 CLI tools, 2 MCP servers, autonomous hunt loops, exploit chain builder.
+- **[shift](https://github.com/chen9965/shift)** - Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, web and desktop.
+- **[codedb](https://github.com/justrach/codedb)** - Zig code intelligence server and MCP toolset for AI agents. Fast tree, outline, symbol, search, read, edit, deps, snapshot, and remote GitHub repo queries.
+- **[Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp)** - Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, capture and record live sites. A Mobbin alternative. No API key.
+- **[deepwiki-mcp](https://github.com/regenrek/deepwiki-mcp)** - 📖 MCP server for fetch deepwiki.com and get latest knowledge in Cursor and other Code Editors
+- **[apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp)** - MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objective-C APIs & code examples in Claude, Cursor & AI assistants
+- **[safe-anything](https://github.com/erkamyaman/safe-anything)** - Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.
+- **[himarket](https://github.com/higress-group/himarket)** - HiMarket is an enterprise-level "AI Capability Marketplace and Developer Ecosystem Hub." It is not merely a simple aggregation of traditional APIs, but rather a comprehensive platform that packages, publishes, manages, and operates core AI assets such as enterprise Model APIs, MCP Servers, Agent APIs, etc., through standardized product formats.
+- **[claude-code-mcp](https://github.com/steipete/claude-code-mcp)** - Claude Code as one-shot MCP server to have an agent in your agent.
+- **[Lightswind-UI-Library](https://github.com/codingstella/Lightswind-UI-Library)** - Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and liquid glass. Install as source code with the CLI, or through the MCP server in Claude, Cursor and Copilot.
+- **[token-savior](https://github.com/Mibayy/token-savior)** - MCP server that gets Claude to 97.9% (188/192) on a real coding benchmark at -80% active tokens and -83% wall time, vs 78.3% plain. Structural code navigation + persistent memory engine. Works with every MCP client.
+- **[Gearboy](https://github.com/drhelius/Gearboy)** - Game Boy / Game Boy Color / Super Game Boy emulator and debugger with embedded MCP server for macOS, Windows, Linux, BSD and RetroArch.
+- **[crucible](https://github.com/codepawl/crucible)** - Open WebGL2/WebGPU 3D engine and MCP server for AI agents
+- **[Proxima](https://github.com/Zen4-bit/Proxima)** - Multi-AI MCP Server - Connect ChatGPT, Claude, Gemini & Perplexity to your coding tools without any API
+- **[mcp-golang](https://github.com/metoro-io/mcp-golang)** - Write Model Context Protocol servers in few lines of go code. Docs at https://mcpgolang.com . Created by https://metoro.io
+- **[MODULAR-RAG-MCP-SERVER](https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER)** - A modular RAG (Retrieval-Augmented Generation) system with MCP Server architecture. Using Skill to make AI follow each step of the spec and complete the code 100% by AI.
+- **[agent-plugin](https://github.com/ChatCut-Inc/agent-plugin)** - AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and filler words, create motion graphics, and export an editable timeline.
+- **[atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server)** - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.
+- **[hoprig](https://github.com/allswebtech/hoprig)** - Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.
+- **[kraken-cli](https://github.com/krakenfx/kraken-cli)** - Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI agent. Built-in MCP server for Claude, Codex and Cursor, JSON output, and paper trading on live prices.
+- **[fess](https://github.com/codelibs/fess)** - Open-source, self-hosted enterprise & site search server built on OpenSearch. Crawls web / file / DB / cloud sources, 20+ languages, REST API, and AI/RAG & semantic search. Apache-2.0.
+- **[travel-hacking-toolkit](https://github.com/borski/travel-hacking-toolkit)** - AI-powered travel hacking and search with cash, points, miles, and award flights. Drop-in skills and MCP servers for Claude, Codex, and OpenCode.
+- **[mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry)** - Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.
+- **[digital-oracle](https://github.com/komako-workshop/digital-oracle)** - Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarket, Kalshi, FRED, CFTC, GPU & LLM prices, Shanghai gold premium, shipping & more).
+- **[SuperHive](https://github.com/wangrongding/SuperHive)** - An open-source shared workspace for humans and AI coding agents. Run it on your own computer or a cloud server and open it in the browser.
+- **[server](https://github.com/buggregator/server)** - One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug in the browser, MCP for AI agents.
+- **[awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins)** - Awesome Claude Code plugins — a curated list of slash commands, subagents, MCP servers, and hooks for Claude Code
+- **[code-index-mcp](https://github.com/johnhuang316/code-index-mcp)** - A Model Context Protocol (MCP) server that helps large language models index, search, and analyze code repositories with minimal setup
+- **[devnors-data-mcp](https://github.com/DevnorsAI/devnors-data-mcp)** - MCP Server：让 AI Agent 用一个 API Key 调用中国数据——裁判文书检索、法律法规、企业工商信息查询与企业风险、海关编码（HS编码）、论文与专利检索、招投标数据、高考志愿填报；支持远程 Streamable HTTP 与本地 stdio。MCP server for Chinese legal data (laws, court judgments), company registry & risk, HS code, patent search, tender and gaokao data.
+- **[MegaMemory](https://github.com/0xK3vin/MegaMemory)** - Persistent project knowledge graph for coding agents. MCP server with semantic search, in-process embeddings, and web explorer.
+- **[aseprite-ai-artist](https://github.com/with-pebbly/aseprite-ai-artist)** - Your coding agent paints pixel art in the Aseprite window you already have open. MCP server + skills for Claude Code, omp, Codex, Gemini CLI and Cursor — draws, looks at its work, animates and exports. Gallery and benchmark: pixeli.pebbly.space
+- **[okf-agent-memory](https://github.com/okf-memory/okf-agent-memory)** - Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.
+- **[projectmem](https://github.com/riponcm/projectmem)** - Open-source persistent memory for AI coding agents. This Coding agents memory will records issues, attempts, fixes and decisions, then warns your agent before it repeats an approach that already failed. Native MCP server for Claude Code, Cursor, Antigravity and Codex. 100% local
+- **[anythingmcp](https://github.com/HelpCode-ai/anythingmcp)** - Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge graph, SSO/RBAC, audit log and governance built in. Your AI company brain.
+- **[jadx-mcp-server](https://github.com/zinja-coder/jadx-mcp-server)** - MCP server for JADX-AI Plugin
+- **[golf](https://github.com/golf-mcp/golf)** - Production-Ready MCP Server Framework • Build, deploy & scale secure AI agent infrastructure • Includes Auth, Observability, Debugger, Telemetry & Runtime • Run real-world MCPs powering AI Agents 
+- **[clipy-mcp](https://github.com/clipy-recorder/clipy-mcp)** - Screen recording MCP server for Clipy: Claude, Codex, Cursor and any MCP client search your screen recordings and read transcripts, summaries and key moments.
+- **[idea-reality-mcp](https://github.com/mnemox-ai/idea-reality-mcp)** - Pre-build reality check for AI coding agents. Scans GitHub, HN, npm, PyPI, Product Hunt. MCP server. 290+ stars.
+- **[purple](https://github.com/erickochen/purple)** - Free, open-source terminal SSH manager and SSH config editor in Rust for macOS and Linux that keeps ~/.ssh/config in sync with 18 cloud providers, monitors live SSH tunnels and manages Docker and Podman containers fleet-wide. Plus scp, Vault SSH certs and an MCP server for AI agents.
+- **[axuse](https://github.com/ctoldigital/axuse)** - Accessibility-first browser & computer use for AI agents — one MCP server for every harness (Codex, Claude Code, OpenCode, Antigravity). Instruments the DOM/accessibility tree via CDP instead of screenshot loops: diffed snapshots, stable element refs, trusted input, typed errors. Zero dependencies
+- **[mcp-marketplace](https://github.com/cline/mcp-marketplace)** - This is the official repository for submitting MCP servers to be included in Cline's MCP Marketplace. If you’ve built an MCP server and want it to be discoverable and easily installable by millions of developers using Cline, submit your server here.
+- **[drift](https://github.com/dadbodgeoff/drift)** - Codebase intelligence for AI. Detects patterns & conventions + remembers decisions across sessions. MCP server for any IDE. Offline CLI.
+- **[metaharness](https://github.com/ruvnet/metaharness)** - 🛠️ The meta-harness for AI agents — scaffold your own focused, branded agent harness with its own npx CLI, MCP server, memory, learning loop, and witness-signed releases. Works with Claude Code, Codex, pi.dev, Hermes, OpenClaw, and RVM (hardware-isolated sandbox).
+- **[fauxnix](https://github.com/20000419/fauxnix)** - Run Linux-style commands on Windows via deterministic bash→PowerShell translation. No VM, no WSL. MCP server + CLI built for AI agents (Claude Code, Codex, OpenCode...). GNU-style output, bash-style errors, UTF-8/GBK handled.
+- **[formae](https://github.com/platform-engineering-labs/formae)** - Open-source Infrastructure As Code that starts from what already runs. formae discovers your estate, versions drift and hands back current code. A Terraform and Pulumi alternative built on Pkl, with an MCP server for AI agents.
+- **[codanna](https://github.com/bartolli/codanna)** - Local code intelligence MCP server and CLI for AI coding agents
+- **[Aletheore](https://github.com/Aletheore/Aletheore)** - Open-source code intelligence for AI agents and PR review. Scans a repo into evidence-backed context: dependency graph, change impact, vulnerabilities, secrets. MCP server, GitHub Action and live dashboard. AGPL-3.0.
+- **[Agenvoy](https://github.com/pardnchiu/Agenvoy)** - A local AI agent written in Go for workflow automation. Run models with Ollama, schedule tasks and share custom tools with Claude Code and Codex via an MCP server.
+- **[unprompted](https://github.com/mocasus/unprompted)** - Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.
+- **[ios-mcp](https://github.com/witchan/ios-mcp)** - 让 Claude、Codex、Cursor 等 AI 助手看懂 iPhone 屏幕并直接操作手机的 iOS 自动化工具与 MCP Server，支持 UI 树获取、元素定位、截图与 OCR 识别、点击滑动、文字输入、应用管理和日志读取，适用于自动化测试与 iOS 逆向调试
+- **[apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server)** - A MCP Server for APK Tool (Part of Android Reverse Engineering MCP Suites)
+- **[tunnel-client](https://github.com/openai/tunnel-client)** - Customer-run client for Secure MCP Tunnel: connect private or localhost MCP servers to ChatGPT, Codex, the Responses API, and AgentKit without exposing them to the public internet.
+- **[firefox-mcp](https://github.com/mozilla/firefox-mcp)** - Model Context Protocol (MCP) server that lets AI agents browse the web and debug web pages with Firefox
+- **[sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server)** - Official SonarQube MCP Server for code quality and security in AI agents
+- **[life-sciences](https://github.com/anthropics/life-sciences)** - Repo for the Claude Code Marketplace to use with the Claude for Life Sciences Launch. This will continue to host the marketplace.json long-term, but not the actual MCP servers.
+- **[premiere-pro-mcp](https://github.com/leancoderkavy/premiere-pro-mcp)** - Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.
+- **[mcp](https://github.com/semgrep/mcp)** - A MCP server for using Semgrep to scan code for security vulnerabilities.
+- **[capa](https://github.com/infragate/capa)** - One capabilities.yaml wires skills, tools, rules, sub-agents, MCP servers, and plugins into Cursor, Claude Code, Codex, Windsurf, GitHub Copilot, and 30+ other AI coding agents
+- **[claw-orchestrator](https://github.com/Enderfga/claw-orchestrator)** - Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write pass. Cross-engine fan-out, councils, session handoff, spend caps, MCP server, ACP agent.
+- **[Decompile](https://github.com/1llu50ry/Decompile)** - MCP (Model Context Protocol) server for game hacking & reverse engineering. A structured knowledge base of 6.000+ skills with full source code archives, specialized agents, and workflow tools - designed to be plugged into Claude, Codex, Cursor, or any MCP-compatible client.
+- **[open-second-brain](https://github.com/itechmeat/open-second-brain)** - Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections into confirmed rules, while agents search past decisions and post questions for you on a live board. Connects to Claude Code, Codex, Hermes, with an MCP server for anything else.
+- **[home-assistant-vibecode-agent](https://github.com/Coolver/home-assistant-vibecode-agent)** - Home Assistant MCP server agent. Enable Claude Code, Cursor, VS Code or any MCP-enabled IDE to help you vibe-code and manage Home Assistant: create and debug automations, design dashboards, tweak themes, modify configs, and deploy changes using natural language
+- **[sigmap](https://github.com/manojmallick/sigmap)** - ~97% token reduction for AI coding sessions — zero deps, 38 languages, MCP server
+- **[Overture](https://github.com/SixHq/Overture)** - Overture is an open-source, locally running web interface delivered as an MCP (Model Context Protocol) server that visually maps out the execution plan of any AI coding agent as an interactive flowchart/graph before the agent begins writing code. 
+- **[better-design](https://github.com/marvkr/better-design)** - Open-source design MCP server and shadcn/ui registry: every Better Design design system, with design tokens, UI principles and accessibility rules for Claude Code, Cursor, Codex and any MCP client. Browse the catalog at better-design.com/design-systems.
+- **[apple-doc-mcp](https://github.com/MightyDillah/apple-doc-mcp)** - MCP server providing seamless access to Apple Developer Documentation with smart search and wildcard support
+- **[mcp-ssh-manager](https://github.com/bvisible/mcp-ssh-manager)** - MCP server for SSH: let Claude Code, Codex and any MCP client run commands, transfer files and manage servers over SSH, with human approval, an encrypted vault and a live audit trail. Desktop app and CLI included.
+- **[soundbox](https://github.com/mirli-ai/soundbox)** - Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS and Linux, an HTTP API, and a 49-tool MCP server with skills for Claude Code.
+- **[enferno](https://github.com/level09/enferno)** - Lean Flask framework built for coding agents: Vue 3 + Vuetify with no build step, production-ready auth (2FA, passkeys, OAuth), AGENTS.md, an agent skill and a read-only MCP server. No webpack, no node_modules, just Python.
+- **[x64dbg-mcp](https://github.com/SetsunaYukiOvO/x64dbg-mcp)** - MCP server plugin for x64dbg debugger - enables AI agents and external tools to control debugging via JSON-RPC 2.0 over HTTP/SSE
+- **[claude-code-mastery](https://github.com/TheDecipherist/claude-code-mastery)** - The complete guide to Claude Code: CLAUDE.md, hooks, skills, MCP servers, and commands
+- **[MisakaNet](https://github.com/Ikalus1988/MisakaNet)** - Failure-memory MCP server for coding agents: 1.2k+ verified lessons, a provenance gate in CI, and an open benchmark corpus.
+- **[ask-search](https://github.com/ythx-101/ask-search)** - Self-hosted web search for AI agents: a CLI + MCP server that wraps SearxNG to aggregate Google, Bing, DuckDuckGo, Brave and more — no API key, no paid search API. Works with Claude Code, OpenClaw, Antigravity and any shell; optional Tavily backend. 给 AI Agent 用的自托管联网搜索（SearxNG）。
+- **[octocode](https://github.com/Muvon/octocode)** - Structural code intelligence for AI agents — semantic search, knowledge graphs, and a built-in MCP server in one Rust binary. Give Claude, Cursor, and any MCP client a deep understanding of your codebase.
+- **[HarnessKit](https://github.com/RealZST/HarnessKit)** - More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!
+- **[revyl-cli](https://github.com/RevylAI/revyl-cli)** - Cloud iOS simulators, Android emulators, browsers and Macs for coding agents: CLI, hosted MCP server and agent skills
+- **[marionette_mcp](https://github.com/leancodepl/marionette_mcp)** - MCP server enabling AI agents to interact with Flutter apps at runtime - let them inspect widgets, simulate taps, enter text, scroll, and take screenshots.
+- **[designing-real-world-ai-agents-workshop](https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop)** - Hands-on workshop: Build a multi-agent AI system from scratch — Deep Research Agent + Writing Workflow served as MCP servers. Includes code, slides, and video
+- **[Agent-Cockpit](https://github.com/chutingyean/Agent-Cockpit)** - Evidence-chain whiteboard + MCP server for AI research agents: every claim traces back to the run and code that produced it. 讓 AI agent 做研究時，每個結論都能追到產生它的程式碼。Claude Code · Codex · Cursor · Gemini CLI
+- **[gemini-cli-desktop](https://github.com/Piebald-AI/gemini-cli-desktop)** - Web/desktop UI for Gemini CLI/Qwen Code.  Manage projects, switch between tools, search across past conversations, and manage MCP servers, all from one multilingual interface, locally or remotely.
+- **[notebooklm-skill](https://github.com/claude-world/notebooklm-skill)** - NotebookLM does the research, Claude writes the content. Research → Synthesis → Content Creation → Publishing. Claude Code Skill + MCP Server.
+- **[roam-code](https://github.com/Cranot/roam-code)** - Local code intelligence for coding agents and reviewers. Trace callers, compare algorithms, check patches and test a rewrite against recorded results. CLI and MCP server with 28 languages, 290 commands and 261 MCP tools across presets. Local analysis needs no API key.
+- **[iam-policy-autopilot](https://github.com/awslabs/iam-policy-autopilot)** - IAM Policy Autopilot is an open source static code analysis tool that helps you quickly create baseline AWS IAM policies that you can refine as your application evolves. This tool is available as a command-line utility and MCP server for use within AI coding assistants for quickly building IAM policies.
+- **[facebook-marketplace-mcp](https://github.com/jdcodes1/facebook-marketplace-mcp)** - MCP server for searching Facebook Marketplace via Chrome session cookies
+- **[vibe-check-mcp-server](https://github.com/PV-Bhat/vibe-check-mcp-server)** - Vibe Check is a tool that provides mentor-like feedback to AI Agents, preventing tunnel-vision, over-engineering and reasoning lock-in for complex and long-horizon agent workflows. KISS your over-eager AI Agents goodbye! Effective for: Coding, Ambiguous Tasks, High-Risk tasks
+- **[phonedriver](https://github.com/hridaya423/phonedriver)** - MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.
+- **[muxin](https://github.com/LumaryLabsLLC/muxin)** - All your machines, one app. For you and your AI agents: agent sessions, desktops, files, logs and GitHub across your Macs, Linux and Windows machines, with an MCP server.
+- **[awesome-mcp-devtools](https://github.com/punkpeye/awesome-mcp-devtools)** - A curated list of developer tools, SDKs, libraries, and testing utilities for Model Context Protocol (MCP) server development.
+- **[r3bl-open-core](https://github.com/r3bl-org/r3bl-open-core)** - Fully async Rust TUI engine 🦀. For powering AI/LLM coding agents, Cloud/SSH workflows & interactive CLIs: non-blocking readline, inline dialogs, React/Elm-style full-screen TUI, Markdown editor, PTY multiplexing & rust-analyzer MCP server.
+- **[meta-ads-analyzer](https://github.com/mathiaschu/meta-ads-analyzer)** - Meta Ads Analyzer skill + MCP server for Claude Code. Breakdown Effect, Learning Phase, and expert-level campaign diagnosis.
+- **[deoptfuscator](https://github.com/Gyoonus/deoptfuscator)** - Removes counter-based opaque predicates from Android apps, with a proof for each removal. A Redex pass, a CLI and an MCP server for coding agents.
+- **[Auryn](https://github.com/FalkorDB/Auryn)** - Auryn turns your codebases into one codegraph in FalkorDB. Your coding agent queries it over MCP and traces calls across repos and languages, with file and line citations. 16 languages, runs locally, no server needed to start.
+- **[quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server)** - The QuickBooks MCP Server lets AI assistants access QuickBooks data via a standard interface. It uses the Model Context Protocol to expose QBO features as callable tools, enabling developers to build AI apps that fetch real-time QBO data through MCP.
+- **[evmole](https://github.com/cdump/evmole)** - Fast EVM bytecode analyzer: function selectors, arguments, state mutability, storage layout, proxies. Rust, JS, Python, Go libraries and an MCP server.
+- **[levelrail](https://github.com/glincker/levelrail)** - Deploy and run production apps on your own servers, from one machine to many. git push deploys, zero-downtime rollouts, free HTTPS, previews, backups, rollbacks. Idles at 223 MB RAM. Open source Vercel, Heroku and Coolify alternative with a built-in MCP server.
+- **[code-context-engine](https://github.com/elara-labs/code-context-engine)** - Save 94% on AI coding tokens. Index your codebase, agents search instead of reading files. Works with Claude Code, Codex, Copilot, Cursor, Gemini CLI. Local MCP server, free, open source.
+- **[awesome-deepseek-harness](https://github.com/Dominic789654/awesome-deepseek-harness)** - A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh
+- **[mcp-email-server](https://github.com/Wh1isper/mcp-email-server)** - Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code, Codex, Cursor & OpenClaw — connect Gmail, iCloud, Fastmail, Proton Mail Bridge, QQ & 163 Mail with private credential storage and allowlists.
+- **[robloxstudio-mcp](https://github.com/Chrrxs/robloxstudio-mcp)** - MCP server for Roblox Studio runtime debugging, playtest control, screenshots/input, multiplayer testing, and per-peer server/client eval from AI agents.
+- **[mcp-local-rag](https://github.com/shinpr/mcp-local-rag)** - Local-first RAG server for developers. Semantic + keyword search for code and technical docs. Works with MCP or CLI. Fully private, zero setup.
+- **[marm-memory](https://github.com/Lyellr88/marm-memory)** - Local-first 3-in-1 AI memory layer & MCP server for Claude Code, Codex, Grok, Gemini, VS Code and Cursor. Fuses session history, codebase indexing & concept graphs in SQLite. Enables zero-cloud, privacy-first context & instant recall, supports multi-agent swarms.
+- **[mcp-server-spec-driven-development](https://github.com/formulahendry/mcp-server-spec-driven-development)** - Spec-Driven Development MCP Server, not just Vibe Coding
+- **[Drissionpage-MCP-Server](https://github.com/jumodada/Drissionpage-MCP-Server)** - DrissionPage MCP Server · Browser automation for Claude Code, Codex, and MCP clients
+- **[guaardvark](https://github.com/guaardvark/guaardvark)** - Self-hosted AI studio on your own GPU: chat with your files (RAG), screen and browser agents, coding swarms, LoRA training, an MCP server for Claude Code and Cursor, and local video, image, music and voice generation. No telemetry.
+- **[mcp-server](https://github.com/sv-number/mcp-server)** - MCP server for AI agents that need a phone number: order a private number in 200+ countries, read the SMS verification code, hand it back. The widest country coverage in the category, and you can check it with one API call.
+- **[EDDI](https://github.com/labsai/EDDI)** - Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Codex, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0.
+- **[mcp](https://github.com/IBM/mcp)** - A collection of Model Context Protocol (MCP) servers, clients and developer tools by IBM.
+- **[kindly-web-search-mcp-server](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server)** - Kindly Web Search MCP Server: Web search + robust content retrieval for AI coding tools (Claude Code, Codex, Cursor, GitHub Copilot, Gemini, etc.) and AI agents (Claude Desktop, OpenClaw, Hermes, etc.). Supports Serper, Tavily, and SearXNG.
+- **[Gearsystem](https://github.com/drhelius/Gearsystem)** - Sega Master System / Game Gear / SG-1000 emulator and debugger with embedded MCP server for macOS, Windows, Linux, BSD and RetroArch.
+- **[renderdoc-mcp](https://github.com/JiaboLi-GitHub/renderdoc-mcp)** - An MCP server for RenderDoc: Empowering AI assistants to analyze GPU frame captures and debug graphics pipelines.
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** - Free Blender MCP server and add-on: 741 typed tools for AI-assisted 3D modeling, sculpting, rigging, animation and rendering in a running Blender 3.6-5.3. Works with Claude, Codex, Cursor and other MCP clients. Tested on Windows; macOS contributor-tested; Linux community-tested.
+- **[tw-legal-rag](https://github.com/aa0101181514/tw-legal-rag)** - Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,294 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.
+- **[mcp-code-graph](https://github.com/diffbot/mcp-code-graph)** - MCP Server for code graph analysis and visualization by CodeGPT
+- **[cross-code-organizer](https://github.com/mcpware/cross-code-organizer)** - Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dashboard for Claude Code, Codex CLI, MCP servers, skills, memories, agents, sessions, security scanning, context budget, and backups.
+- **[mcp-server](https://github.com/e2b-dev/mcp-server)** - Giving Claude ability to run code with E2B via MCP (Model Context Protocol)
+- **[vscode-mcp-server](https://github.com/juehang/vscode-mcp-server)** - MCP server to expose VS Code editing features to an LLM for AI coding
+- **[loom](https://github.com/ClickHouse/loom)** - The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.
+- **[public](https://github.com/dbcodeio/public)** - The database IDE for VS Code, Cursor, and Windsurf. 80+ databases: Postgres, MySQL, SQL Server, MongoDB, Snowflake, and more. AI queries, ER diagrams, SQL notebooks.
+- **[copilot-plugins](https://github.com/github/copilot-plugins)** - The official GitHub Copilot plugins collection — MCP servers, skills, hooks, and other extensibility tools for GitHub Copilot.
+- **[OverleafMCP](https://github.com/mjyoo2/OverleafMCP)** - Model Context Protocol (MCP) server that lets AI assistants read Overleaf projects, parse LaTeX document structure, and push          section-level edits back via Git. Compatible with Claude Desktop, Cursor, Windsurf, and any MCP client.
+- **[xcode-mcp-server](https://github.com/r-huijts/xcode-mcp-server)** - MCP Server implementation for Xcode integration
+- **[claude-code-tool-manager](https://github.com/tylergraydev/claude-code-tool-manager)** - GUI app to manage MCP servers for Claude Code
+- **[omni-macos](https://github.com/hanxiao/omni-macos)** - Search your Mac by meaning: documents, code, photos, recordings and videos, in any language. A native macOS app that runs entirely on Apple silicon, with a command line and MCP server for AI agents.
+- **[kiln](https://github.com/instruktlabs/kiln)** - Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export.
+- **[mcpsnoop](https://github.com/kerlenton/mcpsnoop)** - Wireshark for MCP. A transparent proxy between your AI client and MCP server. Watch every call live in your terminal, fail CI on what it finds, export OpenTelemetry spans.
+- **[profitmaker](https://github.com/suenot/profitmaker)** - Crypto trading terminal on SolidJS 2: 100+ exchanges, your own widgets and modules, HTTP API, CLI and an MCP server for AI agents. Hosted or self-hosted.
+- **[cheap-ag](https://github.com/muaaz9329/cheap-ag)** - 50x your usage with cheap-ag. Opus/Astra plans, a dirt-cheap model writes every line, and tests decide what ships. Your $20 plan stops hitting limits. One MCP server for Claude Code & Codex.
+- **[tilth](https://github.com/jahala/tilth)** - Smart code reading for humans and AI agents. Definitions, callers, dependencies and function-level diffs from tree-sitter. One binary, no index. MCP server + CLI. Install: cargo install tilth or npx tilth
+- **[mcp-omnisearch](https://github.com/spences10/mcp-omnisearch)** - 🔍 A Model Context Protocol (MCP) server providing unified access to multiple search engines (Tavily, Brave, Kagi, Exa), AI tools (Kagi FastGPT, Exa, Linkup), and content extraction services (Firecrawl, Tavily, Kagi). Includes GitHub search. All through a single interface.
+- **[servicenow-mcp](https://github.com/aartiq/servicenow-mcp)** - NowAIKit: The #1 AI App for ServiceNow. 500+ tools and 40 AI skills for Claude, ChatGPT, Microsoft Copilot and Teams, Claude Code, Cursor and VS Code. Hosted connector with per-user sign-in at mcp.nowaikit.com, or run the MCP server yourself from npm. Free and source available.
+- **[canvas-mcp](https://github.com/vishalsachdev/canvas-mcp)** - Canvas LMS MCP server — up to 102 tools and 8 agent skills for students & educators. Works with Claude, Cursor, Codex, and 40+ agents.
+- **[codemogger](https://github.com/glommer/codemogger)** - Codemogger is a code indexing library and MCP server for AI coding agents
+- **[interactive-mcp](https://github.com/ttommyth/interactive-mcp)** - Vibe coding should have human in the loop! interactive-mcp: Local, cross-platform MCP server for interact with your AI Agent
+- **[devtools-debugger-mcp](https://github.com/ScriptedAlchemy/devtools-debugger-mcp)** - An MCP server exposing full Chrome DevTools Protocol debugging: breakpoints, step/run, call stacks, eval, and source maps.
+- **[mcp-server-code-execution-mode](https://github.com/elusznik/mcp-server-code-execution-mode)** - An MCP server that executes Python code in isolated rootless containers with optional MCP server proxying. Implementation of Anthropic's and Cloudflare's ideas for reducing MCP tool definitions context bloat.
+- **[mcp_agent_mail_rust](https://github.com/Dicklesworthstone/mcp_agent_mail_rust)** - Rust MCP server for coordinating AI coding agents: messaging, inboxes and threads, advisory file locks, a Git-backed archive with SQLite indexing, a TUI, a web UI, and an agent-first robot CLI.
+- **[rabbithole](https://github.com/shlokkhemani/rabbithole)** - An infinite canvas for learning — select text, ask, and answers branch out as documents. MCP server for Claude Code, Codex, and any agent.
+- **[funplay-unity-mcp](https://github.com/FunplayAI/funplay-unity-mcp)** - The Most Advanced MCP Server for Unity Editor with execute_code, prompts/resources, input simulation, screenshots, and play mode automation.
+- **[browsentic](https://github.com/imshaikot/browsentic)** - An agentic browser harness: an AI side panel & orb in your own logged-in Chrome, Edge, Arc, Brave or even Firefox run by the agent/subscription you already use (Claude Code, Codex, Antigravity). Free, open source, no API key. Also an MCP server.
+- **[BurpMCP-Ultra](https://github.com/Cy-S3c/BurpMCP-Ultra)** - AI-powered MCP server for Burp Suite Professional — 149 tools across proxy, scanner, inline fuzzer, race conditions, guided injection, JWT/IDOR attacks, recon & OOB, with a real-time dashboard and hardened localhost security. Drive Burp from Claude Code or any MCP client.
+- **[postman-mcp-server](https://github.com/postmanlabs/postman-mcp-server)** - Postman MCP Server — connect AI agents (Claude Code, Cursor, VS Code Copilot, Gemini CLI) to your Postman collections, OpenAPI specs, and environments via Model Context Protocol (MCP)
+- **[iran-mcp](https://github.com/sepehr071/iran-mcp)** - 147 MCP servers, 1,426 tools and 29 Claude Code bundles for Iranian websites. Compare prices on Digikala and Torob, search Divar, find stays on Jajiga and explore research on Noormags. Includes 147 Agent Skills with Persian and English descriptions for Claude Code, Codex, Cursor and other clients.
+- **[x-post-reader](https://github.com/escape9th/x-post-reader)** - Read and browse X/Twitter without login or an API key - tweets, replies, threads, timelines, trending, and search. Ships as an agent skill (Claude Code / Codex / dsh), an MCP server, and a Python CLI.
+- **[iso-topology](https://github.com/NexusFox88/iso-topology)** - Draw and edit cloud architecture diagrams with a coding agent. Render a flat topology and a 2.5D isometric view from one project. Review changed connections in Git. Local CLI, MCP server and Studio.
+- **[code-sandbox-mcp](https://github.com/Automata-Labs-team/code-sandbox-mcp)** - An MCP server to create secure code sandbox environment for executing code within Docker containers. This MCP server provides AI applications with a safe and isolated environment for running code while maintaining security through containerization.
+- **[mcp-neovim-server](https://github.com/bigcodegen/mcp-neovim-server)** - Control Neovim using Model Context Protocol (MCP) and the official neovim/node-client JavaScript library
+- **[chrome-devtools-mcp](https://github.com/benjaminr/chrome-devtools-mcp)** - An MCP Server for Chrome DevTools, following the Chrome DevTools Protocol. Integrates with Claude Desktop and Claude Code.
+- **[wave-mcp](https://github.com/Tencent/wave-mcp)** - Open-source, license-free MCP server for RTL waveform debug: reads FST waveforms (VCD/FSDB auto-convert) plus a SystemVerilog netlist, with 34 tools covering driver analysis, value/X tracing, pass-fail waveform diff, a browser wave viewer the agent drives, and pre-simulation static analysis.
+- **[knowledge-rag](https://github.com/lyonzin/knowledge-rag)** - Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector search with cross-encoder reranking on by default, 13 MCP tools, 33 file types including code, re-indexing on file changes. One Python process with embedded ChromaDB and FastEmbed ONNX: no Docker, database server or API key; offline after the first model download.
+- **[Kiln](https://github.com/codeofaxel/Kiln)** - 3D printer MCP server for ChatGPT, Claude and any AI app. In ChatGPT's plugin directory and Claude's connector directory. Your AI designs, checks and prints objects on Bambu Lab, Creality, Prusa, Elegoo, Klipper, OctoPrint and more. Open source. Also works with Gemini, GitHub Copilot, Codex, Cursor, Grok and Hermes. Branch, merge and undo designs.
+- **[olcli](https://github.com/aloth/olcli)** - Overleaf CLI - pull, push, sync, compile LaTeX projects from your terminal. Git remote helper, MCP server for AI agents, and TypeScript library.
+- **[mcp-git-ingest](https://github.com/adhikasp/mcp-git-ingest)** - A Model Context Protocol (MCP) server that helps read GitHub repository structure and important files.
+- **[dsh-baton](https://github.com/JialaoLiu/dsh-baton)** - Pass the baton from Claude Code, Codex or Antigravity to a local DeepSeek Harness. An MCP server that hands off tasks and brings the result back.
+- **[XiHan.BasicApp](https://github.com/XiHanFun/XiHan.BasicApp)** - 🔥 A beautiful general-purpose admin kernel on .NET 10 + Vue 3, ready out of the box, the top pick for the AI era. Multi-tenancy, RBAC + ABAC down to field level, approval workflows, form/report/print designers, codegen, chat and calls, AI assistants, plugins, OAuth2/OIDC. PostgreSQL/MySQL/SQL Server. One API over HTTP, gRPC and MCP.
+- **[three.ws](https://github.com/nirholas/three.ws)** - Give your AI agent a 3D body: text or photo to rigged GLB avatars and 3D models through a free MCP server and Claude Code plugin, a one-tag Three.js embed, an LLM brain and a Solana wallet.
+- **[tty-table](https://github.com/tecfu/tty-table)** - Cross-platform terminal table (Windows, Linux, macOS). Can also run in the browser console and provide. MCP server gives your coding agent with a quick way to add text-wrapped ASCII tables to your README or other files.
+- **[tmux-mcp](https://github.com/nickgnd/tmux-mcp)** - A MCP server for our beloved terminal multiplexer tmux.
+- **[claudit-sec](https://github.com/HarmonicSecurity/claudit-sec)** - Security audit tool for Claude Desktop and Claude Code on macOS — single-command visibility into MCP servers, extensions, plugins, connectors, scheduled tasks, and permissions.
+- **[remote-mcp-server-with-auth](https://github.com/coleam00/remote-mcp-server-with-auth)** - Template for a remote MCP server with GitHub OAuth - following best practices for building MCP servers so you can take this as a starting point for any MCP server you want to build!
+- **[rust-docs-mcp-server](https://github.com/Govcraft/rust-docs-mcp-server)** - 🦀 Prevents outdated Rust code suggestions from AI assistants. This MCP server fetches current crate docs, uses embeddings/LLMs, and provides accurate context via a tool call.
+- **[superlocalmemory](https://github.com/qualixar/superlocalmemory)** - Persistent local memory for AI agents. MCP server and plugins for Claude Code, Codex, Cursor, VS Code Copilot, Antigravity and more: your agents remember across sessions, on your machine. arXiv:2608.08253
+- **[mcp-server](https://github.com/strands-agents/mcp-server)** - This MCP server provides documentation about Strands Agents to your GenAI tools, so you can use your favorite AI coding assistant to vibe-code Strands Agents.
+- **[perplexity-mcp](https://github.com/DaInfernalCoder/perplexity-mcp)** - A Model Context Protocol (MCP) server for research and documentation assistance using Perplexity AI. Won 1st @ Cline Hackathon
+- **[pctx](https://github.com/portofcontext/pctx)** - pctx is the execution layer for agentic tool calls. It auto-converts agent tools and MCP servers into code that runs in secure sandboxes for token-efficient workflows.
+- **[ai-trading-agent](https://github.com/zeeekh35k/ai-trading-agent)** - AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.
+- **[meGPT](https://github.com/adrianco/meGPT)** - Code to process many kinds of content by an author into an MCP server
+- **[geminimcp](https://github.com/GuDaStudio/geminimcp)** - Gemini-MCP is an MCP server that encapsulates Google's Gemini CLI tool into a standard MCP protocol interface, enabling Claude Code to invoke Gemini for AI-assisted programming tasks.
+- **[idx](https://github.com/fzn0x/idx)** - IDX - Analyze the Indonesian stock market (IDX/IHSG) from web terminal, CLI, or any AI agents via MCP server. IHSG Prices, Fundamentals, and Screening. Free and No API keys required.
+- **[claude-modular](https://github.com/oxygen-fragment/claude-modular)** - Production-ready modular Claude Code framework with 30+ commands, token optimization, and MCP server integration. Achieves 2-10x productivity gains through   systematic command organization and hierarchical configuration.
+- **[micu-image-mcp](https://github.com/Subaru486desuwa/micu-image-mcp)** - MCP server wrapping 米醋 gpt-image-2 / gpt-image-2-pro proxy. One-click install for Claude Code / Codex / Cursor.
+- **[mcp-1c](https://github.com/feenlace/mcp-1c)** - MCP server for 1С:Enterprise — AI assistant sees your configuration and generates accurate BSL code. One binary, zero dependencies, 19 tools.
+- **[geo-mcp-servers](https://github.com/sparkgeo/geo-mcp-servers)** - A curated, tracked list of Model Context Protocol (MCP) servers for geospatial, GIS, mapping, and earth-observation work — geocoding, routing, PostGIS, STAC/imagery, QGIS/ArcGIS, weather, and the commercial location platforms.
+- **[laravel-claude-code-setup](https://github.com/laraben/laravel-claude-code-setup)** - One-command setup for AI-powered Laravel development with Claude Code and MCP servers
+- **[llmtrim](https://github.com/fkiene/llmtrim)** - Local proxy that compresses your LLM API requests so you pay less, with no change to the answers. Trims wasted tokens from prompts, history, tool output, and code before they're sent: -31% input / -74% output, measured live. Any provider, no extra model calls. Also an MCP server and embeddable library (Rust, Python, Ruby, Kotlin, Swift, JS/TS).
+- **[gemini-mcp](https://github.com/RLabs-Inc/gemini-mcp)** - MCP Server that enables Claude code to interact with Gemini
+- **[mcp-dev-latam](https://github.com/codespar/mcp-dev-latam)** - Open-source MCP servers for Latin American commerce — Pix, NF-e, banking, fiscal, logistics, and messaging across Brazil, Mexico, Argentina, Colombia, Chile, and Peru. MIT, on npm.
+- **[Doyunha-Gopeak](https://github.com/HaD0Yun/Doyunha-Gopeak)** - GoPeak — The most comprehensive MCP server for Godot Engine. 95+ tools: scene management, GDScript LSP, DAP debugger, screenshot capture, input injection, ClassDB introspection, CC0 asset library. npx gopeak
+- **[trap](https://github.com/buggregator/trap)** - Enough dumping. Let's trap! A local debug server and dump functions for PHP: dumps, logs, Sentry, emails, OpenTelemetry traces and profiles from XHProf, Xdebug, Excimer, SPX and pprof.
+- **[deepcontext-mcp](https://github.com/Wildcard-Official/deepcontext-mcp)** - DeepContext is an MCP server that adds symbol-aware semantic search to Claude Code, Codex CLI, and other agents for faster, smarter context on large codebases.
+- **[Dataverse-skills](https://github.com/microsoft/Dataverse-skills)** - Microsoft Dataverse skills for AI coding agents. Wraps the Dataverse MCP server, Dataverse CLI, Python SDK, and PAC CLI behind specialist skills for building, querying, deploying, and administering Dataverse environments.
+- **[Geargrafx](https://github.com/drhelius/Geargrafx)** - PC Engine / TurboGrafx-16 / SuperGrafx / CD-ROM² / LD-ROM² emulator and debugger with embedded MCP server for macOS, Windows, Linux, BSD and RetroArch.
+- **[integrate-mcp-with-copilot](https://github.com/skills/integrate-mcp-with-copilot)** - Learn how to use MCP Servers with GitHub Copilot
+- **[squeez](https://github.com/claudioemmanuel/squeez)** - Hook-based token compressor for 7 AI CLI hosts (Claude Code, Copilot CLI, OpenCode, Gemini CLI, Codex CLI, Pi, Hermes). Up to 95% bash compression, signature-mode for code reads, cross-call dedup, MCP server, self-teaching protocol. Zero runtime deps.
+- **[zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server)** - MCP server for the complete Zabbix API - 256 tools, Zabbix 5.0 to 8.0, multi-server, OAuth 2.1 + bearer auth, admin portal, PDF reports. Works with ChatGPT, Claude, VS Code, Codex, JetBrains and any MCP client.
