@@ -1,55 +1,211 @@
-# MCP Universe
+# 🌌 MCP Universe
 
-A curated catalog of Model Context Protocol servers, tools, integrations, and resources.
+**Discover • Verify • Analyze • Audit MCP Servers**
 
-## Statistics
+MCP Universe is a Python-based platform for discovering, cataloging, verifying, and analyzing Model Context Protocol (MCP) servers. It combines data from the official MCP Registry and GitHub to provide a centralized catalog with protocol verification, transport classification, security auditing, and an interactive dashboard.
 
-- **Total collected entries:** 11085
-- **Categories:** 7
+## ✨ Features
 
-## Categories
+- **Server Discovery:** Collects MCP server records from the official MCP Registry and GitHub.
+- **Unified Catalog:** Combines collected records into a centralized JSON-based dataset.
+- **Endpoint Discovery:** Identifies available remote server endpoints.
+- **Protocol Verification:** Checks remote MCP endpoints through initialization and tool-list requests.
+- **Transport Classification:** Identifies STDIO and remote HTTP-based server information.
+- **Security Audit:** Detects potential security concerns using heuristic analysis.
+- **Interactive Dashboard:** Provides server search, filtering, statistics, and detailed results.
+- **Server Comparison:** Allows users to compare server information.
+- **REST API:** Exposes server data and statistics through FastAPI endpoints.
 
-- [AI & Machine Learning](categories/ai.md) (7396 entries)
-- [Databases](categories/databases.md) (170 entries)
-- [Browser Automation](categories/browser.md) (147 entries)
-- [Developer Tools](categories/developer-tools.md) (840 entries)
-- [Cloud & DevOps](categories/cloud.md) (441 entries)
-- [Security](categories/security.md) (513 entries)
-- [Productivity](categories/productivity.md) (607 entries)
+## 🔄 Workflow
 
-## Featured MCP Servers
+```text
+MCP Registry + GitHub
+          |
+          v
+    Data Collection
+          |
+          v
+    Data Aggregation
+          |
+          v
+   Unified Server Catalog
+          |
+          v
+    Endpoint Discovery
+          |
+          v
+  MCP Protocol Verification
+          |
+          v
+  Transport Classification
+          |
+          v
+      Security Audit
+          |
+          v
+    Data Processing
+          |
+          v
+      FastAPI Backend
+          |
+          v
+  Interactive Dashboard
+```
 
-- **[Colleague Meeting Polls](https://colleague.ac/polls/)** - Create meeting polls, compare time zones, and share voting links. No account needed to start.
-- **[compare.ac: HVAC Quote Check, Heat Pump Rebates, Permit Rules, AC & Heater Prices](https://compare.ac/ai-assistants)** - Is an HVAC quote fair? Heat pump rebates and permit rules by state, live AC & heater prices.
-- **inference.sh** - run any ai model. compose agents, stack knowledge, connect tools. one api, pay per run.
-- **[Mizan](https://mizan.ac/capabilities)** - Player ban records from 560+ game community ban lists, with Steam's own bans. Reads need no key.
-- **ac.snag/snag** - Gives your coding agent the captured console, network, replay and screenshot evidence for a bug.
-- **[ac.tandem/docs-mcp](https://tandem.ac/docs-mcp)** - Remote MCP server for Tandem docs, install guides, SDKs, workflows, and agent setup help.
-- **[Apex AI Academy](https://apexai.academy/developers/)** - Co-Learn with your Agent: fact-checked AI lessons with Human and Agent views.
-- **[Agentic Engineering Periodic System](https://ase.academy/agentic-engineering/periodic-system/)** - Practices for building software with coding agents, each with a test you check on your repo.
-- **[Career Co-Pilot](https://careercopilot.academy/use-your-ai)** - NHS careers: live NHS jobs, skills from real job packs, trust intelligence and sponsorship checks.
-- **[Jason Lau Academy](https://jasonlau.academy/ai-assistants/)** - Vibe coding classes for teens in Hong Kong: class info, AI tool age limits, guides, enquiries.
-- **[MyContent Google Ads](https://googleads-mcp.mycontent.academy/review)** - Google Ads reporting and reviewable change plans using your own Google authorization.
-- **[Cobblemon data](https://pokerayou.academy/en/cobblemon-mcp-server/)** - Cobblemon 1.8.4 facts: spawns, evolutions, drops, recipes, TMs, moves, add-ons. No network.
-- **[Service Engineer AI](https://serviceengineer.academy/ai/connect/)** - Medical equipment troubleshooting and spare parts lookup for biomedical and service engineers.
-- **[Apogee: The Agentic Ad System for Meta, TikTok & Snapchat](https://www.apogee.ad/developers/mcp/)** - The agentic ad system: AI agents launch & scale Meta, TikTok, Snapchat ads in bulk. Pinterest stats.
-- **[Getlead](https://getle.ad/mcp)** - Find B2B leads with verified work emails, find and verify emails, and run cold email outreach.
-- **[Inside Ads](https://inside.ad)** - Telegram ad exchange: estimate reach and cost with no account, then create and run campaigns.
-- **[Pantheon](https://pantheon.ad)** - Meta ads library, competitor ads, brand voice, avatars and offer briefs from your Pantheon account.
-- **[Spiral](https://spiral.ad)** - Research Meta, TikTok, Google & Snapchat ads, spot trends, and create ads for mobile apps.
-- **[tide](https://tide.ad/docs/mcp)** - Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL.
-- **[Tributs](https://tributs.ad/en/ai)** - Andorran accounting and tax data in Tributs: read invoices, bank, IGI filings; prepare drafts.
+## 📊 Dataset & Scan Results
 
-## Dashboard and API
+Current recorded dataset:
 
-Install dependencies with `python -m pip install -r requirements.txt`, then run `python -m uvicorn app:app --reload`. Open `http://127.0.0.1:8000`. API routes: `/api/stats`, `/api/servers`, `/api/compare`.
+| Metric | Count |
+|---|---:|
+| Official MCP Registry | 5,065 |
+| GitHub Repositories | 1,000 |
+| Combined Catalog | 6,065 |
+| Discovered Endpoints | 4,776 |
+| Protocol Verification Records | 4,621 |
+| STDIO Records | 477 |
 
-Security and quality scores summarize available catalog evidence; they are heuristic signals, not certifications. Static checks scan stored tool names and descriptions only. No server code or remote MCP tool is executed.
+### Protocol Verification
 
-## Contributing
+| Status | Count |
+|---|---:|
+| VERIFIED | 1,784 |
+| PROTOCOL_ERROR | 2,720 |
+| TIMEOUT | 117 |
 
-Contributions are welcome! Help discover, verify, and categorize useful MCP servers.
+### Security Audit
 
-## License
+| Metric | Count |
+|---|---:|
+| Records Audited | 6,065 |
+| Servers with Findings | 52 |
+| Total Findings | 62 |
+| Scan Errors | 0 |
 
-This directory is a collection of links and metadata. Individual projects retain their own licenses.
+*Statistics represent the current recorded dataset and may change after future scans.*
+
+## 🛠️ Technology Stack
+
+- Python 3.12
+- FastAPI
+- HTML, CSS, JavaScript
+- MCP Protocol
+- GitHub
+- Official MCP Registry
+- JSON
+
+## 📁 Project Structure
+
+```text
+mcp-universe/
+│
+├── app.py
+├── mcp_universe.py
+├── requirements.txt
+├── README.md
+│
+├── data/
+│   ├── registry_servers.json
+│   ├── registry_metadata.json
+│   ├── all_servers.json
+│   └── security_audit.json
+│
+└── web/
+    └── index.html
+```
+
+## ⚙️ Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/ZoonishaAbbas/mcp-universe.git
+```
+
+**2. Open the project directory**
+
+```bash
+cd mcp-universe
+```
+
+**3. Create a virtual environment**
+
+```bash
+python -m venv venv
+```
+
+**4. Activate it (Windows PowerShell)**
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+**5. Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+## ▶️ Run the Application
+
+Start the FastAPI server:
+
+```bash
+uvicorn app:app --reload
+```
+
+Open the dashboard:
+
+http://127.0.0.1:8000
+
+API documentation:
+
+http://127.0.0.1:8000/docs
+
+## 🔌 API Endpoints
+
+| Endpoint | Description |
+|---|---|
+| `/api/stats` | Dashboard statistics |
+| `/api/servers` | Server search and filtering |
+| `/api/compare` | Server comparison |
+
+Example requests:
+
+```http
+GET /api/stats
+GET /api/servers?q=github
+GET /api/servers?protocol_status=STDIO
+GET /api/servers?protocol_status=VERIFIED
+GET /api/compare
+```
+
+## 🔐 Security & Limitations
+
+- Remote verification performs MCP initialization and tool-list requests only.
+- MCP tools are not executed during verification.
+- Security findings are heuristic indicators, not confirmed vulnerabilities.
+- Protocol verification does not guarantee server security or complete functionality.
+- STDIO classification and remote protocol verification are separate properties.
+- Results depend on endpoint availability and collected metadata.
+
+## 🚀 Future Improvements
+
+- Automated data synchronization.
+- Advanced security analysis.
+- Historical server monitoring.
+- Improved endpoint health checks.
+- Exportable security reports.
+- Expanded MCP ecosystem analytics.
+
+## 👩‍💻 Author
+
+**Zoonisha Abbas**
+
+GitHub: [ZoonishaAbbas](https://github.com/ZoonishaAbbas)
+
+**Repository:** [MCP Universe](https://github.com/ZoonishaAbbas/mcp-universe)
+
+---
+
+*Explore the MCP Ecosystem. One Universe, Thousands of Servers.* 🌌
