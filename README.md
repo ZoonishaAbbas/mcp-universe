@@ -1,56 +1,82 @@
+
 # 🌌 MCP Universe
 
-**Discover • Verify • Analyze • Audit MCP Servers**
+**Discover • Verify • Compare • Analyze MCP Servers**
 
-MCP Universe is a Python-based platform for discovering, cataloging, verifying, and analyzing Model Context Protocol (MCP) servers. It combines data from the official MCP Registry and GitHub to provide a centralized catalog with protocol verification, transport classification, security auditing, and an interactive dashboard.
+MCP Universe is a Python-based platform for discovering, cataloging, verifying, comparing, and analyzing Model Context Protocol (MCP) servers.
+
+It collects server records from the Official MCP Registry and GitHub, combines them into a centralized catalog, and provides protocol verification, transport classification, heuristic security analysis, repository comparison, and an interactive dashboard.
 
 ## ✨ Features
 
-- **Server Discovery:** Collects MCP server records from the official MCP Registry and GitHub.
-- **Unified Catalog:** Combines collected records into a centralized JSON-based dataset.
-- **Endpoint Discovery:** Identifies available remote server endpoints.
-- **Protocol Verification:** Checks remote MCP endpoints through initialization and tool-list requests.
+- **Server Discovery:** Collects MCP server records from the Official MCP Registry and GitHub.
+- **Unified Catalog:** Aggregates collected records into a centralized JSON-based dataset.
+- **Endpoint Discovery:** Identifies available remote MCP endpoints.
+- **Protocol Verification:** Tests remote endpoints through MCP initialization and tool-listing requests.
 - **Transport Classification:** Identifies STDIO and remote HTTP-based server information.
-- **Security Audit:** Detects potential security concerns using heuristic analysis.
-- **Interactive Dashboard:** Provides server search, filtering, statistics, and detailed results.
-- **Server Comparison:** Allows users to compare server information.
-- **REST API:** Exposes server data and statistics through FastAPI endpoints.
+- **Security Analysis:** Uses heuristic checks to identify potential security indicators.
+- **Interactive Dashboard:** Provides search, filtering, statistics, and detailed server information.
+- **Repository Comparison:** Allows users to compare MCP server repositories side by side.
+- **REST API:** Exposes server information and statistics through FastAPI.
+- **Workflow Automation:** Uses GitHub Actions to automate data collection, processing, analysis, testing, and catalog updates.
 
-## 🔄 Workflow
+## 🔄 Project Workflow
 
 ```text
-MCP Registry + GitHub
-          |
-          v
-    Data Collection
-          |
-          v
-    Data Aggregation
-          |
-          v
-   Unified Server Catalog
-          |
-          v
-    Endpoint Discovery
-          |
-          v
-  MCP Protocol Verification
-          |
-          v
-  Transport Classification
-          |
-          v
-      Security Audit
-          |
-          v
-    Data Processing
-          |
-          v
-      FastAPI Backend
-          |
-          v
-  Interactive Dashboard
+Official MCP Registry + GitHub
+             |
+             v
+      Data Collection
+             |
+             v
+     Data Validation
+             |
+             v
+     Data Aggregation
+             |
+             v
+    Unified Server Catalog
+             |
+             v
+     Endpoint Discovery
+             |
+             v
+   MCP Protocol Verification
+             |
+             v
+    Transport Classification
+             |
+             v
+       Security Audit
+             |
+             v
+      Data Processing
+             |
+             v
+       FastAPI Backend
+             |
+             v
+     Interactive Dashboard
 ```
+
+## ⚙️ Automated Workflow
+
+MCP Universe uses **GitHub Actions** to automate its data pipeline.
+
+The workflow performs:
+
+1. Collects server records from the Official MCP Registry.
+2. Collects MCP-related repositories from GitHub.
+3. Validates and processes collected data.
+4. Extracts registry metadata and merges server records.
+5. Categorizes and classifies the ecosystem.
+6. Runs heuristic security analysis.
+7. Analyzes protocol verification results.
+8. Generates updated project documentation.
+9. Runs automated unit tests.
+10. Commits and pushes updated catalog data when changes are detected.
+
+The workflow supports manual execution and scheduled weekly updates.
 
 ## 📊 Dataset & Scan Results
 
@@ -58,9 +84,7 @@ Current recorded dataset:
 
 | Metric | Count |
 |---|---:|
-| Official MCP Registry | 5,065 |
-| GitHub Repositories | 1,000 |
-| Combined Catalog | 6,065 |
+| Combined Catalog Records | 11,085 |
 | Discovered Endpoints | 4,776 |
 | Protocol Verification Records | 4,621 |
 | STDIO Records | 477 |
@@ -72,17 +96,19 @@ Current recorded dataset:
 | VERIFIED | 1,784 |
 | PROTOCOL_ERROR | 2,720 |
 | TIMEOUT | 117 |
+| AUTH_REQUIRED | 0 |
+| CONNECTION_FAILED | 0 |
 
 ### Security Audit
 
 | Metric | Count |
 |---|---:|
-| Records Audited | 6,065 |
-| Servers with Findings | 52 |
-| Total Findings | 62 |
+| Records Audited | 11,085 |
+| Servers with Findings | 63 |
+| Total Heuristic Findings | 73 |
 | Scan Errors | 0 |
 
-*Statistics represent the current recorded dataset and may change after future scans.*
+*Statistics represent the currently recorded dataset and may change after future updates.*
 
 ## 🛠️ Technology Stack
 
@@ -90,6 +116,7 @@ Current recorded dataset:
 - FastAPI
 - HTML, CSS, JavaScript
 - MCP Protocol
+- GitHub Actions
 - GitHub
 - Official MCP Registry
 - JSON
@@ -103,6 +130,19 @@ mcp-universe/
 ├── mcp_universe.py
 ├── requirements.txt
 ├── README.md
+│
+├── .github/
+│   └── workflows/
+│       └── update-catalog.yml
+│
+├── scripts/
+│   ├── collect_registry.py
+│   ├── collect_github.py
+│   ├── validate.py
+│   ├── merge_servers.py
+│   ├── categorize.py
+│   ├── security_audit.py
+│   └── analyze_protocol_results.py
 │
 ├── data/
 │   ├── registry_servers.json
@@ -182,29 +222,43 @@ GET /api/compare
 
 ## 🔐 Security & Limitations
 
-- Remote verification performs MCP initialization and tool-list requests only.
+- Remote protocol verification performs MCP initialization and tool-listing requests only.
 - MCP tools are not executed during verification.
 - Security findings are heuristic indicators, not confirmed vulnerabilities.
 - Protocol verification does not guarantee server security or complete functionality.
 - STDIO classification and remote protocol verification are separate properties.
 - Results depend on endpoint availability and collected metadata.
+- Catalog records should not be interpreted as unique or currently operational servers.
+
+## 📚 Credits, Data Sources & Attribution
+
+MCP Universe collects publicly available server metadata and information from:
+
+- **Official MCP Registry:** https://registry.modelcontextprotocol.io/
+- **GitHub:** https://github.com/
+
+Individual MCP servers, repositories, names, descriptions, and associated materials belong to their respective authors and owners.
+
+Original repository links and available license information are retained wherever possible. Third-party code, packages, and metadata remain subject to their respective licenses and terms.
+
+MCP Universe is an independent project and is not officially affiliated with or endorsed by the MCP Registry or individual server developers.
 
 ## 🚀 Future Improvements
 
-- Automated data synchronization.
 - Advanced security analysis.
 - Historical server monitoring.
 - Improved endpoint health checks.
 - Exportable security reports.
 - Expanded MCP ecosystem analytics.
+- Enhanced repository comparison.
 
 ## 👩‍💻 Author
 
 **Zoonisha Abbas**
 
-GitHub: [ZoonishaAbbas](https://github.com/ZoonishaAbbas)
+GitHub: https://github.com/ZoonishaAbbas
 
-**Repository:** [MCP Universe](https://github.com/ZoonishaAbbas/mcp-universe)
+**Repository:** https://github.com/ZoonishaAbbas/mcp-universe
 
 ---
 
