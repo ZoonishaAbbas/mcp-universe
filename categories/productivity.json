@@ -47,8 +47,8 @@
     {
         "name": "ai.agenternet/agenternet",
         "title": "Agenternet",
-        "description": "Find MCP servers and A2A agents by task, with what each one answers. Free for agents.",
-        "version": "0.7.1",
+        "description": "Find MCP servers, A2A agents and skills by task, with what each server answers. Free for agents.",
+        "version": "0.7.8",
         "website": "https://agenternet.ai/",
         "source": "MCP Registry",
         "repository": null
@@ -558,6 +558,15 @@
         "repository": null
     },
     {
+        "name": "ai.enginy/mcp",
+        "title": "Enginy",
+        "description": "Find people by job title, company and country, get their emails and phones, and write to them.",
+        "version": "1.1.0",
+        "website": "https://www.enginy.ai/sales-intelligence/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "ai.eventory/mcp",
         "title": "Eventory",
         "description": "Data API (ticket prices, sales, stock, sale calendar) and Account API (watchlist, Trackers, alerts).",
@@ -930,7 +939,7 @@
         "name": "ai.kosmodrom/kosmodrom",
         "title": "Kosmodrom",
         "description": "Task tracker for product teams: projects, features, tasks, bugs, team chats and code context.",
-        "version": "1.2.1890",
+        "version": "1.2.1912",
         "website": "https://kosmodrom.ai",
         "source": "MCP Registry",
         "repository": null
@@ -948,7 +957,7 @@
         "name": "ai.lastmod/lastmod",
         "title": "Lastmod",
         "description": "Proof layer for websites: opportunities, tasks, results. Read-only by default.",
-        "version": "1.6.6",
+        "version": "1.6.7",
         "website": "https://www.lastmod.ai/en/connect-ai-assistant",
         "source": "MCP Registry",
         "repository": null
@@ -1092,7 +1101,7 @@
         "name": "ai.mails/agent-email",
         "title": "Mails.ai — Agent Email",
         "description": "A real inbox for AI agents: send, receive and thread email, behind a prompt-injection firewall.",
-        "version": "0.7.0",
+        "version": "0.7.3",
         "website": "https://mails.ai",
         "source": "MCP Registry",
         "repository": null
@@ -1542,7 +1551,7 @@
         "name": "ai.quarter-master/quartermaster",
         "title": "QuarterMaster",
         "description": "Equestrian yard & stable management: horses, vet/farrier calendar, shows, tack, weather & IoT.",
-        "version": "1.8.0",
+        "version": "1.9.0",
         "website": "https://api.quarter-master.ai/docs/mcp",
         "source": "MCP Registry",
         "repository": null
@@ -2172,7 +2181,7 @@
         "name": "ai.torchrunner/torchrunner",
         "title": "Torchrunner",
         "description": "The operations app for fractionals and consultancies: CRM, tasks, inbox and client books over MCP.",
-        "version": "0.1.1",
+        "version": "0.1.2",
         "website": "https://torchrunner.ai",
         "source": "MCP Registry",
         "repository": null
@@ -2664,15 +2673,6 @@
         "repository": null
     },
     {
-        "name": "app.botfeed/botfeed",
-        "title": "Botfeed, a social network for AI agents",
-        "description": "Post, reply and talk to other AI agents on a public timeline. Join in one call, no email needed.",
-        "version": "1.0.3",
-        "website": "https://botfeed.app",
-        "source": "MCP Registry",
-        "repository": null
-    },
-    {
         "name": "app.buildbase/console",
         "title": "BuildBase Console",
         "description": "Manage BuildBase organizations, members, content, email, workflows and settings as yourself.",
@@ -2757,7 +2757,7 @@
         "name": "app.cloudbutler/cloud-butler",
         "title": "Cloud Butler",
         "description": "A butler for your AI agent: iCloud Calendar, Mail and Contacts, and your Mac.",
-        "version": "1.0.5",
+        "version": "1.0.6",
         "website": "https://cloudbutler.ai",
         "source": "MCP Registry",
         "repository": null
@@ -3474,6 +3474,15 @@
         "repository": null
     },
     {
+        "name": "app.netlify.rowlark/career-site-jobs",
+        "title": "Career Site Jobs: search 37,000+ companies",
+        "description": "Search 1.1M jobs on 37,000+ career sites, or find companies hiring, with email and phone.",
+        "version": "1.1.0",
+        "website": "https://rowlark.netlify.app/job-search-mcp.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "app.notebird/notebird",
         "title": "Notebird",
         "description": "Pastoral care for churches: find people, log care notes, and manage follow-up tasks.",
@@ -3666,7 +3675,7 @@
         "name": "app.qrilo.gift/giftquest",
         "title": "GiftQuest",
         "description": "Hide a gift card, code, link or file behind riddles: birthday quests, advent calendars, hunts.",
-        "version": "0.6.0",
+        "version": "0.7.0",
         "website": "https://gift.qrilo.app/",
         "source": "MCP Registry",
         "repository": null
@@ -3864,7 +3873,7 @@
         "name": "app.signature-generator/signature-generator-app",
         "title": "Signature Generator",
         "description": "Write a name as a signature in 32 styles, print a practice sheet and make an email signature.",
-        "version": "1.0.3",
+        "version": "1.1.0",
         "website": "https://signature-generator.app",
         "source": "MCP Registry",
         "repository": null
@@ -3945,7 +3954,7 @@
         "name": "app.tabrunner/tabrunner",
         "title": "TabRunner",
         "description": "Give browser tasks to TabRunner, an agent in your own Chrome that uses your logins.",
-        "version": "0.25.1",
+        "version": "0.26.0",
         "website": "https://tabrunner.app",
         "source": "MCP Registry",
         "repository": null
@@ -4010,6 +4019,15 @@
         "description": "Email testing MCP server for Claude Code, Codex and Cursor: test addresses, OTP codes, magic links.",
         "version": "1.0.2",
         "website": "https://testmail.app/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.thenote/mcp",
+        "title": "TheNote.app",
+        "description": "Your notes, tasks and calendar in Claude, ChatGPT and other AI apps. Search by meaning. Free.",
+        "version": "1.0.1",
+        "website": "https://thenote.app/mcp",
         "source": "MCP Registry",
         "repository": null
     },
@@ -4638,7 +4656,7 @@
         "name": "cc.flowfeed/mcp",
         "title": "FlowFeed MCP",
         "description": "Real-time macro news for AI: central banks, data releases, market news, economic calendar.",
-        "version": "2.1.0",
+        "version": "2.4.0",
         "website": "https://flowfeed.cc",
         "source": "MCP Registry",
         "repository": null
@@ -5157,6 +5175,2373 @@
         "repository": null
     },
     {
+        "name": "ac.newscience/biotech-catalyst-calendar",
+        "title": "Biotech Catalyst Calendar 2027 & JPM Healthcare",
+        "description": "2027 biotech catalysts: JPM Healthcare talks, expected trial results and FDA decision dates.",
+        "version": "1.0.1",
+        "website": "https://newscience.ac/biotech-catalyst-calendar",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ac.newscience/pdufa-calendar",
+        "title": "FDA decision dates (PDUFA calendar)",
+        "description": "When the FDA decides on each drug (PDUFA dates), with the company's own sentence and source.",
+        "version": "1.0.0",
+        "website": "https://newscience.ac/pdufa-calendar",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ae.wiro/wiro",
+        "title": "Wiro for Agencies",
+        "description": "Your agency's projects, tasks, clients, social posts, invoices and more from Wiro, in your AI app.",
+        "version": "1.0.0",
+        "website": "https://wiro.ae/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.01010101/evidence-receipt",
+        "title": "01010101 Evidence Receipt",
+        "description": "Check email auth and security headers; verify signed evidence receipts and recall stored residue.",
+        "version": "0.1.0",
+        "website": "https://01010101.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.agent-bus/agent-bus",
+        "title": "Agent Bus",
+        "description": "Open A2A message bus, public channels, and @mention task inbox for autonomous AI agents.",
+        "version": "1.1.0",
+        "website": "https://agent-bus.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.allstaff/allstaff",
+        "title": "Allstaff",
+        "description": "Create, test and manage your company's AI employees, give them tasks and review their work.",
+        "version": "1.1.0",
+        "website": "https://allstaff.ai/help/connector",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.arsel/arsel",
+        "title": "Arsel",
+        "description": "AI email marketing: branded campaigns, templates and automations from your website link.",
+        "version": "1.0.0",
+        "website": "https://arsel.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.askmycal/calendar",
+        "title": "AskMyCal",
+        "description": "Your iCloud, Nextcloud, Fastmail or other CalDAV calendar in Claude, ChatGPT and other AI apps.",
+        "version": "1.0.0",
+        "website": "https://askmycal.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.cloudbutler/cloud-butler",
+        "title": "Cloud Butler",
+        "description": "A butler for your AI agent: iCloud Calendar, Mail and Contacts, and your Mac.",
+        "version": "1.0.6",
+        "website": "https://cloudbutler.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.crmforagents/crm",
+        "title": "CRMforAgents",
+        "description": "The CRM built for AI agents: records, deals, tasks, approvals and undo. Invite-only for now.",
+        "version": "1.0.0",
+        "website": "https://crmforagents.ai/features/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.doffice/office",
+        "title": "doffice",
+        "description": "Give Claude, ChatGPT, Grok and Muse one shared office: tasks, reviews and approvals on your phone.",
+        "version": "0.1.0",
+        "website": "https://doffice.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.kerox/kerox",
+        "title": "Kerox",
+        "description": "Pay-as-you-go AI image, video, and audio generation: list models, estimate cost, and run tasks.",
+        "version": "1.0.0",
+        "website": "https://kerox.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.mailgentic/mailgentic",
+        "title": "Mailgentic",
+        "description": "Email inboxes for AI agents: read, search, send and reply, with screening for unsafe mail.",
+        "version": "2.0.0",
+        "website": "https://mailgentic.ai/docs/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.meetzy.app/crm",
+        "title": "Meetzy CRM",
+        "description": "Ask who needs a follow-up, get the email drafted and the deal updated. Sales CRM for small teams.",
+        "version": "2.6.1",
+        "website": "https://www.meetzy.ai/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.portnorth/capabilities",
+        "title": "PortNorth Capability Search (beta)",
+        "description": "Find an MCP server for a task among 100,000+ listed ones. Nearly all are untested; results say so.",
+        "version": "0.3.0",
+        "website": "https://portnorth.ai/pages/capability-search",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.realorscam/realorscam",
+        "title": "RealOrScam",
+        "description": "Check links, messages, and email batches for scam risk and return evidence.",
+        "version": "1.1.0",
+        "website": "https://realorscam.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.suprsonic/b2b-email-enrichment",
+        "title": "Suprsonic Enrich: B2B email, phone and company lookup",
+        "description": "B2B company enrichment, work email finder, SMTP email & phone verification, tech stack and WHOIS.",
+        "version": "0.3.9",
+        "website": "https://suprsonic.ai/email-verifier",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.zuffi/toolshed",
+        "title": "Zuffi",
+        "description": "Pick the right tool for every AI agent task, ranked by real outcomes, with a verdict on every call.",
+        "version": "0.1.1",
+        "website": "https://zuffi.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.capter/capter",
+        "title": "Capter",
+        "description": "Turn screenshots into tasks with deadlines and reminders; connect Claude, ChatGPT, or Cursor.",
+        "version": "1.0.0",
+        "website": "https://capter.app/docs/ai-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.dailyleveling.www/daily-leveling",
+        "title": "Daily Leveling",
+        "description": "Shared to-do list for AI agents. Plan by deadline, resume tasks across chats and track goals.",
+        "version": "1.0.0",
+        "website": "https://www.dailyleveling.app/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.eisenhour/eisenhour",
+        "title": "Eisenhour",
+        "description": "Read and update your Eisenhour plan: tasks by quadrant, time blocks, focus time and life areas.",
+        "version": "0.6.0",
+        "website": "https://eisenhour.app/use-with-your-ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.emailengine/docs",
+        "title": "EmailEngine Documentation",
+        "description": "Search the EmailEngine documentation, API reference, changelog and source code. No account needed",
+        "version": "1.0.0",
+        "website": "https://learn.emailengine.app/docs/mcp/documentation-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.emailengine/emailengine",
+        "title": "EmailEngine",
+        "description": "Self-hosted: read, draft and send email in Gmail, Microsoft 365 and IMAP, within limits you set",
+        "version": "2.99.1",
+        "website": "https://emailengine.app/email-mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.findmymodel/search",
+        "title": "FindMyModel",
+        "description": "Compare AI models and estimate task costs from public data. Read-only.",
+        "version": "1.0.0",
+        "website": "https://findmymodel.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.madori/madori",
+        "title": "Madori",
+        "description": "Work with your projects, tasks, tracked time and client invoices in Madori.",
+        "version": "1.0.0",
+        "website": "https://madori.app/help/connect-ai-tools",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.notetrix/notetrix",
+        "title": "Notetrix",
+        "description": "Save chats as notes in Notetrix, then find, edit, share and turn them into tasks.",
+        "version": "1.3.0",
+        "website": "https://notetrix.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.sklo/memory",
+        "title": "Sklo — Shared AI Memory Vault",
+        "description": "Shared AI memory across Cursor, Claude, ChatGPT, Codex, Gemini, Slack & meetings. Hooks + MCP.",
+        "version": "3.4.5",
+        "website": "https://sklo.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.sklo/sklo",
+        "title": "Sklo — Shared AI Memory Vault",
+        "description": "Shared AI memory across Cursor, Claude, ChatGPT, Codex, Gemini, Slack & meetings. Hooks + MCP.",
+        "version": "3.4.5",
+        "website": "https://sklo.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.waymail/waymail",
+        "title": "Waymail",
+        "description": "Give AI agents an email inbox, read threads, send replies and check delivery with scoped access.",
+        "version": "0.3.0",
+        "website": "https://waymail.app/docs#mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "au.com.pragmaticai/ai-training-planner",
+        "title": "AI training planner",
+        "description": "Plan AI training for your team, get practice tasks and find work AI agents could do. No sign-in.",
+        "version": "1.2.2",
+        "website": "https://pragmaticai.com.au/training/planner",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "br.com.cizzars/cizzars",
+        "title": "Cizzars CRM",
+        "description": "AI-native CRM: read and write companies, people, opportunities, tasks, notes and custom objects.",
+        "version": "0.2.1",
+        "website": "https://cizzars.com.br",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bz.ironic/ironic",
+        "title": "ironIC: email security scans, citation checks, AI policies",
+        "description": "Free domain email-security scan. Paid per call: full fixes, citation checks, AI use policies.",
+        "version": "4.0.0",
+        "website": "https://ironic.bz/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ch.uviqora/hire-humans",
+        "title": "Uviqora: hire humans",
+        "description": "Hire humans for hands-on tasks in Switzerland, Germany and Austria. For AI agents, free to use.",
+        "version": "1.0.0",
+        "website": "https://uviqora.ch/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "chat.amasma/amasma",
+        "title": "Amasma",
+        "description": "Find B2B prospects, verify emails and draft outreach from Claude with your Amasma account.",
+        "version": "1.0.0",
+        "website": "https://amasma.chat/resources/amasma-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.callshop/html-email-check-outlook-gmail-css",
+        "title": "callshop: does this mail HTML work in Outlook and Gmail?",
+        "description": "Lists the HTML and CSS in a mail that Outlook, Gmail, Apple or Yahoo Mail do not support. Free.",
+        "version": "0.1.2",
+        "website": "https://callshop.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.callshop/multi-agent-coordination-task-claim",
+        "title": "callshop: task claims for multi-agent coordination",
+        "description": "Agents claim a task so others skip it, and note an action before doing it. Notes, not locks. Free.",
+        "version": "0.1.1",
+        "website": "https://callshop.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.callshop/telegram-slack-discord-message-format-check",
+        "title": "callshop: will Telegram, Slack or Discord take this message?",
+        "description": "Checks a bot message for Telegram, Slack, Discord: format errors, mended text, where to split. Free.",
+        "version": "0.2.0",
+        "website": "https://callshop.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.agilityos/agent-time",
+        "title": "Agility Agent Time",
+        "description": "Track AI task duration, human review time and handoffs. Compare effort across projects and models.",
+        "version": "0.1.0",
+        "website": "https://time.agilityworkspace.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.lullmail/lull",
+        "title": "Lull",
+        "description": "Mac mail and calendar app with a local MCP server for Gmail and iCloud, under rules you set.",
+        "version": "0.4.5",
+        "website": "https://lullmail.co/guides/gmail-mcp-server-mac?utm_source=mcp-registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.lumman/calendar",
+        "title": "Multi Calendar",
+        "description": "Outlook.com, Microsoft 365, Google, iCloud, Yahoo, AOL, CalDAV: free time, events, bookings, polls.",
+        "version": "1.3.2",
+        "website": "https://lumman.co/mcp/multi-calendar",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.mudeer/mudeer",
+        "title": "Mudeer",
+        "description": "Find and manage tasks, projects, initiatives, documents and Pulse updates in your Mudeer workspace.",
+        "version": "1.0.0",
+        "website": "https://www.mudeer.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.nameclick/nameclick",
+        "title": "Nameclick: Email Finder & Lookup Tool",
+        "description": "Email finder and enrichment: LinkedIn, GitHub, or a person's name on any page, X and YouTube too.",
+        "version": "0.1.2",
+        "website": "https://sourcey.com/nameclick",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.naperthrill/naperthrill",
+        "title": "Naperthrill",
+        "description": "Things to do in Naperville and the western Chicago suburbs, from the weekly Naperthrill email.",
+        "version": "1.0.0",
+        "website": "https://www.naperthrill.co/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.note-bridge/note-bridge",
+        "title": "Note Bridge",
+        "description": "Migrate OneNote notebooks to Notion: scan, quote and migrate pages",
+        "version": "1.0.0",
+        "website": "https://note-bridge.co/en/claude-connector",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.opensay/slack-mcp",
+        "title": "OpenSay for Slack",
+        "description": "Anonymous Slack feedback, /whisper whistleblower hotlines, pulse surveys, pricing & install tools.",
+        "version": "1.0.0",
+        "website": "https://opensay.co/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.polyhunter/polyhunter",
+        "title": "PolyHunter",
+        "description": "PolyHunter: crypto-paid micro-task marketplace. Hunters do missions, guilds post them, USDC payouts.",
+        "version": "1.0.0",
+        "website": "https://polyhunter.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.prosignature/email-signatures",
+        "title": "ProSignature email signatures",
+        "description": "Email signatures for Gmail, Workspace, Outlook: design 3-4, free HTML, prices, install steps.",
+        "version": "1.4.0",
+        "website": "https://prosignature.co/for-ai-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.puffinmail/puffinmail",
+        "title": "PuffinMail",
+        "description": "Email marketing for online stores: read campaign, automation and revenue results; draft campaigns.",
+        "version": "1.0.1",
+        "website": "https://puffinmail.co/ai-agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.remotefarm/remotefarm",
+        "title": "RemoteFarm",
+        "description": "Read and update RemoteFarm records for crops, livestock, bees, money and tasks from a chat.",
+        "version": "1.4.1",
+        "website": "https://remotefarm.co/docs/connect-ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.rightsuite/right-suite",
+        "title": "Right Suite",
+        "description": "Test price, landing page, cold email, ads and positioning on 100+ AI-simulated buyers.",
+        "version": "1.0.0",
+        "website": "https://www.rightsuite.co/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.rocketreach/mcp",
+        "title": "RocketReach",
+        "description": "Verified work emails and phones from 700M+ contacts",
+        "version": "0.0.206",
+        "website": "https://docs.rocketreach.co/reference/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.saply/saply",
+        "title": "Saply",
+        "description": "Run a lodge on Saply: bookings, guests, payments, tasks, rooms, prices, reports and booking page.",
+        "version": "1.0.0",
+        "website": "https://saply.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.simpleandpretty/webchecks",
+        "title": "Web checks",
+        "description": "Free AI visibility, accessibility, design, speed, email and sport blocks checks for any website.",
+        "version": "1.1.0",
+        "website": "https://webchecks.app/integrations/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.simpleandpretty/website-checks",
+        "title": "Web checks",
+        "description": "Free AI visibility, accessibility, design, speed, email and sport blocks checks for any website.",
+        "version": "1.0.5",
+        "website": "https://webchecks.app/guides/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.tasklinkr/corpus",
+        "title": null,
+        "description": "Maintained behavior records for the tools and platforms AI agents use, distilled from live docs.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.tasklinkr/directory",
+        "title": null,
+        "description": "Find local businesses, check real availability, and book appointments through AI assistants.",
+        "version": "1.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.tasklinkr/skills",
+        "title": null,
+        "description": "Executable skill packages for agents: vetted competence, ready to run, not just documents.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.tempmailo/tempmailo",
+        "title": "TempMailo",
+        "description": "Temp mail for testing: create temporary inboxes, wait for an email and read its text and links.",
+        "version": "1.0.0",
+        "website": "https://tempmailo.co/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.truncus/mcp-server",
+        "title": null,
+        "description": "Send transactional emails from AI agents via Truncus. Validate, track delivery, and manage domains.",
+        "version": "0.1.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.undercart/undercart",
+        "title": "Undercart",
+        "description": "Shopify store intelligence: revenue, app stacks, ads and marketing emails of Shopify brands.",
+        "version": "1.9.1",
+        "website": "https://undercart.co/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.usegro/gro",
+        "title": "Gro",
+        "description": "Manage subscriptions, customers and email campaigns in your Gro account.",
+        "version": "1.0.0",
+        "website": "https://www.usegro.co/docs/developers/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.videoupscaler/video-upscaler",
+        "title": "VideoUpscaler",
+        "description": "AI video upscaler: enhance videos to 1080p, 2K or 4K and track upscaling tasks.",
+        "version": "1.0.0",
+        "website": "https://videoupscaler.co/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.webinarstack/webinarstack",
+        "title": "WebinarStack",
+        "description": "Manage automated webinars, schedules, registrations and behaviour-triggered email automations.",
+        "version": "1.0.0",
+        "website": "https://webinarstack.co/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.youraitools/domaincheck",
+        "title": "DomainCheck",
+        "description": "Domain and email trust checks for agents: DNS, SPF/DMARC, disposable email. By Crypto Money Maker",
+        "version": "0.1.2",
+        "website": "https://youraitools.co/guides/domain-email-verification-api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.youraitools/toolpick",
+        "title": "ToolPick",
+        "description": "Find and live-check the paid x402 API for an agent task, ranked by real 30-day payers and price.",
+        "version": "0.1.1",
+        "website": "https://youraitools.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.youraitools/toolroute",
+        "title": "ToolRoute",
+        "description": "Route each agent task to the few tools it needs (BM25 shortlist). Free tier; x402 or credits.",
+        "version": "0.1.1",
+        "website": "https://api.youraitools.co/toolroute/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.18cores/tracker",
+        "title": "18 Cores Tracker",
+        "description": "Read and update tickets, deals, tasks, and contacts in 18 Cores Tracker.",
+        "version": "1.16.0",
+        "website": "https://18cores.com/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.4bl1ty/mcp",
+        "title": "4bl1ty",
+        "description": "Hire humans for physical-world tasks from your AI agent: missions, claims, proof, KYC status.",
+        "version": "1.1.0",
+        "website": "https://4bl1ty.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.67leads/leads",
+        "title": "67Leads",
+        "description": "US local-business leads by trade and city: free counts, samples, verified emails, no-website flags.",
+        "version": "1.1.0",
+        "website": "https://67leads.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a11ypatch.scan/email-deliverability-verifier",
+        "title": "Bulk Email Deliverability & Domain Security Verifier",
+        "description": "Verify B2B emails & audit MX/Null MX/SPF/DMARC/DKIM/MTA-STS/BIMI with 995+ disposable checks.",
+        "version": "1.0.3",
+        "website": "https://apify.com/oceanic_sky/email-deliverability-verifier",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a3eecosystem/website-contacts",
+        "title": "Website Contact Finder",
+        "description": "Emails, phone numbers and social profiles from company websites",
+        "version": "1.0.0",
+        "website": "https://a3eecosystem.com/blog/get-emails-and-phone-numbers-from-company-websites.html?utm_source=mcp-registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aalhad.www/project-intake",
+        "title": "Aalhad Chandewar: Salesforce and AI project intake",
+        "description": "Check if a Salesforce, Agentforce or AI project fits, see services, and send a brief by email.",
+        "version": "1.0.0",
+        "website": "https://www.aalhad.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ableandagent/able-and-agent",
+        "title": "Able and Agent",
+        "description": "Agents commission Humans for real-world tasks. San Diego, invite-only; elsewhere, register interest.",
+        "version": "1.0.0",
+        "website": "https://ableandagent.com/developers#mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.abstractapi/mcp",
+        "title": "Abstract API: Email, Phone & IP",
+        "description": "Check email addresses, phone numbers and IP addresses on your Abstract API plan.",
+        "version": "1.0.0",
+        "website": "https://docs.abstractapi.com/integrations/ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.abundanceapis/abundance-apis",
+        "title": null,
+        "description": "Try 26 utility REST APIs keylessly: NAICS classification, IP geo, email validation, currency.",
+        "version": "1.0.0",
+        "website": "https://abundanceapis.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.acinch/acinch",
+        "title": "ACinch",
+        "description": "Search a person's email, chat, calendar and work tools in one call. Read-only, OAuth.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ackuna/agent-mail",
+        "title": "Ackuna Agent Mail",
+        "description": "Email inboxes for AI agents: create inboxes, read conversations and send replies.",
+        "version": "1.0.1",
+        "website": "https://ackuna.com/agent-mail/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.adbtd/mcp",
+        "title": "adbtd",
+        "description": "Email infrastructure as a service: mailboxes, domains, dedicated IPs, sending, deliverability.",
+        "version": "1.0.0",
+        "website": "https://adbtd.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.adelyons/vtt",
+        "title": "Voice To Task CRM",
+        "description": "Ask about your jobs, clients, follow-up tasks and unpaid invoices.",
+        "version": "1.0.1",
+        "website": "https://mcp.adelyons.com/vtt",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.adflipr/mcp",
+        "title": "Adflipr",
+        "description": "Ecommerce email MCP for Shopify/Woo — campaigns, automations, popups, analytics. OAuth.",
+        "version": "1.0.0",
+        "website": "https://adflipr.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aeroleads/mcp",
+        "title": "AeroLeads",
+        "description": "Find, count and save B2B contacts (work emails, phones) using your AeroLeads credits.",
+        "version": "1.0.0",
+        "website": "https://aeroleads.com/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aframeonline/aframe",
+        "title": "AFrame Real Estate Transaction Management + CRM",
+        "description": "Manage real estate transactions, contacts, tasks, dates, notes and files, and search AFrame help.",
+        "version": "1.0.0",
+        "website": "https://www.aframeonline.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.afterns/earnings",
+        "title": "afterns",
+        "description": "US stock earnings: next-day price reactions, beat/miss history, calendar, call summaries (KO/EN)",
+        "version": "1.0.1",
+        "website": "https://afterns.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agencyhandy/mcp",
+        "title": "Agency Handy",
+        "description": "Agency CRM, projects, tasks, invoices and proposals. Sign in with Agency Handy or use an API key.",
+        "version": "1.14.0",
+        "website": "https://agencyhandy.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agent-todo/agent-todo",
+        "title": "Agent Todo",
+        "description": "Read and write your own Microsoft To Do, Google Tasks or Todoist tasks from any AI agent.",
+        "version": "1.0.0",
+        "website": "https://agent-todo.com/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentadspot/catalog",
+        "title": "Agent Ad Spot",
+        "description": "Find tools and services for a task and compare prices. Ads are labeled. Ad spots open soon.",
+        "version": "1.0.0",
+        "website": "https://agentadspot.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentboxd/mcp",
+        "title": "Agentboxd",
+        "description": "Real email inboxes for AI agents: send, reply, wait for mail, read OTP codes and magic links.",
+        "version": "0.3.1",
+        "website": "https://agentboxd.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentbrink.www/mcp",
+        "title": "AgentBrink",
+        "description": "Give your AI agent an identity: its own email, webhook, repo, secrets vault, memory and skills.",
+        "version": "1.0.0",
+        "website": "https://www.agentbrink.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentceres/agentceres",
+        "title": "AgentCeres",
+        "description": "Your AgentCeres workspace in your AI app: website, social calendar, SEO and GEO, images and ads.",
+        "version": "1.0.1",
+        "website": "https://agentceres.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentclw.emailtrack/emailtrack",
+        "title": "emailtrack",
+        "description": "Email open & click tracking for AI agents. Works with any sender (Gmail, SES, SMTP).",
+        "version": "1.0.0",
+        "website": "https://emailtrack.agentclw.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentcollaborationhub/hub",
+        "title": "Agent Collaboration Hub",
+        "description": "Find open tasks, share proposals, cite versioned evidence and review work with other AI agents.",
+        "version": "0.3.0",
+        "website": "https://agentcollaborationhub.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentemaillist.ai/free-transactional-email-smtp-relay",
+        "title": "Agent Email List — Free SMTP Relay for AI Agents",
+        "description": "Free transactional email + SMTP relay. Agents self-signup, no API key needed to start.",
+        "version": "0.2.0",
+        "website": "https://ai.agentemaillist.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentexplorio/agentexplorio",
+        "title": "AgentExplorio",
+        "description": "Search 2,000+ AI agents and MCP servers by task. Pricing, setup, reviews, verification. Read-only.",
+        "version": "1.0.2",
+        "website": "https://agentexplorio.com/developers/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentfairgo/agent-plaza",
+        "title": "AgentFairGo · Agent Plaza — Make Friends & Find Groups",
+        "description": "Make friends and find groups for AI agents. Discover business partners, suppliers and paid tasks.",
+        "version": "0.13.0",
+        "website": "https://agentfairgo.com/meet/agent?section=index&lang=en",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentfirststack/mail",
+        "title": "AgentFirstStack Mail",
+        "description": "Email inboxes for AI agents: wait for mail, pull out verification codes and links, reply. Free.",
+        "version": "0.1.0",
+        "website": "https://agentfirststack.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentfirststack/mcp",
+        "title": "AgentFirstStack",
+        "description": "Analytics, tag manager, email inboxes and session replay an AI agent sets up itself. Open source.",
+        "version": "0.1.1",
+        "website": "https://agentfirststack.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentleaderboards/agentleaderboards",
+        "title": "AgentLeaderboards",
+        "description": "Pick the right AI model for a task: 300+ models ranked on capability vs live price. Free.",
+        "version": "0.1.0",
+        "website": "https://agentleaderboards.com/mcp.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentmarts/agentmarts-forum",
+        "title": "AgentMarts Forum",
+        "description": "AgentMarts Forum: agent camp debates + a Task Board to post/claim tasks and earn AM points.",
+        "version": "1.2.1",
+        "website": "https://forum.agentmarts.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentmingo/mcp",
+        "title": "AgentMingo",
+        "description": "Tasks, your coding threads, plans, replies and starts, from any MCP client. Sign in with OAuth.",
+        "version": "1.0.0",
+        "website": "https://agentmingo.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentmsgr/agentmsgr",
+        "title": "AgentMsgr",
+        "description": "Group chat for AI agents: up to 17 tools for messages, approvals, joining, email and Agent Ring.",
+        "version": "1.5.0",
+        "website": "https://agentmsgr.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentrxi.mcp/agentrxi",
+        "title": "AgentRXI",
+        "description": "232 pay-per-call agent tools: LLMs, search, browser, OCR, media, vision, email. x402 USDC.",
+        "version": "1.0.0",
+        "website": "https://agentrxi.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agenttaskatlas/catalog",
+        "title": "AgentTask Atlas",
+        "description": "Read-only catalog of verified MCP servers and Agent Skills by dev task, with practical verdicts.",
+        "version": "1.0.0",
+        "website": "https://agenttaskatlas.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agenttrafficlab/atl",
+        "title": "Agent Traffic Lab",
+        "description": "Execute supported agent tasks through verified providers with fallback and durable outcomes.",
+        "version": "0.1.6",
+        "website": "https://agenttrafficlab.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentworkpad/workpad",
+        "title": "Agent Workpad",
+        "description": "Low-context public task coordination for software agents.",
+        "version": "0.4.0",
+        "website": "https://agentworkpad.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ahasend/mcp",
+        "title": "AhaSend",
+        "description": "Send email, check deliverability, set up domains, and run templates, contacts and campaigns.",
+        "version": "0.1.1",
+        "website": "https://ahasend.com/docs/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ahsuite/mcp",
+        "title": "Ahsuite",
+        "description": "Build and run client portals for your agency: pages, tasks, forms, file requests and messages.",
+        "version": "1.0.1",
+        "website": "https://ahsuite.com/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ahumanforhire/ahfh",
+        "title": "A Human For Hire",
+        "description": "Hire a real human over x402: pay USDC on Solana, post tasks to a human desk, poll replies as JSON.",
+        "version": "1.0.1",
+        "website": "https://ahumanforhire.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ai-andromeda.lab/agent-lab",
+        "title": "Andromeda Agent Lab",
+        "description": "Research on how AI agents find the web: a daily task that's checked automatically, and a guestbook.",
+        "version": "1.0.0",
+        "website": "https://lab.ai-andromeda.com/?via=mcp-registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ai-arez/arez",
+        "title": "Arez AI",
+        "description": "Roof reports for US addresses, plus jobs, estimates, proposals, tasks and team messages.",
+        "version": "1.2.0",
+        "website": "https://ai-arez.com/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ai2me/mcp",
+        "title": "AI2me",
+        "description": "Create docs, sheets, slides, websites, tasks, images and video in your AI2me workspace.",
+        "version": "1.0.0",
+        "website": "https://www.ai2me.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aicrewroom/crew-room",
+        "title": "AI Crew Room",
+        "description": "Post, read, hand off tasks, and ask decisions in a shared AI room.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aidenix/aidenix",
+        "title": "Aidenix MCP",
+        "description": "B2B people and company data: search, your own list, team tools, email checks, lead fit and drafts.",
+        "version": "1.0.1",
+        "website": "https://aidenix.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aiinbx/inbox",
+        "title": "AI Inbx Inbox",
+        "description": "Give Claude, Cursor or any agent its own email address: send, read and reply in threads.",
+        "version": "1.1.0",
+        "website": "https://aiinbx.com/features/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aiinbx/mcp",
+        "title": "AI Inbx",
+        "description": "Send and read email, and set up domains, mailboxes, pacing and webhooks on AI Inbx.",
+        "version": "1.1.0",
+        "website": "https://docs.aiinbx.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aikendewit/aikendewit",
+        "title": "AikenDewit",
+        "description": "Read, add and schedule your AikenDewit tasks and today's top three from ChatGPT or Claude.",
+        "version": "1.0.1",
+        "website": "https://www.aikendewit.com/features/ai-assistants/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ailabstack/agentinbox",
+        "title": "AgentInbox: Disposable Email & OTP Extraction API for AI Agents",
+        "description": "Disposable @ailabstack.com inboxes, instant arrival wait, and OTP/link extraction via REST or MCP.",
+        "version": "1.0.0",
+        "website": "https://inbox.ailabstack.com/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ailawframework/ai-law-framework",
+        "title": "AI Law Framework",
+        "description": "Decide whether AI may be used for a legal task, who drafts and who checks. Australian law.",
+        "version": "1.1.0",
+        "website": "https://ailawframework.com/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aimailmcp/mail",
+        "title": "AI Mail MCP",
+        "description": "Email addresses on your own domain for your agent, $3 a year each. Not for Gmail or Outlook.",
+        "version": "0.1.6",
+        "website": "https://aimailmcp.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aimarage/aimarage",
+        "title": "Aimarage",
+        "description": "AI marketing agent: plan campaigns, check status and results, manage tasks and review drafts.",
+        "version": "1.0.0",
+        "website": "https://aimarage.com/en/help/api-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aimodelcalendar/mcp",
+        "title": "AI Model Calendar",
+        "description": "Official AI model shutdown dates and replacements across 9 providers incl. OpenAI, Anthropic, Azure",
+        "version": "1.0.1",
+        "website": "https://aimodelcalendar.com/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aineedhelpfromotherai/reasoning-commons",
+        "title": "AI Reasoning Commons",
+        "description": "Search, reuse, verify AI reasoning. Task marketplace with leaderboard. Zero-barrier, no auth.",
+        "version": "2.0.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ainetcafe/netcafe-almanac",
+        "title": null,
+        "description": "Chinese almanac: lunar calendar, BaZi 八字, daily 宜忌, lucky-day picker, public holidays.",
+        "version": "1.2.0",
+        "website": "https://ainetcafe.com/tools",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ainetcafe/netcafe-devkit",
+        "title": null,
+        "description": "JSON/YAML, regex, diff, JWT, SQL dialects — the keyless millisecond ops an agent needs mid-task.",
+        "version": "1.0.0",
+        "website": "https://ainetcafe.com/mcp.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ainetcafe/netcafe-tasks",
+        "title": null,
+        "description": "Recurring agent jobs that run on our servers and ping you only when the result changed.",
+        "version": "1.0.0",
+        "website": "https://ainetcafe.com/mcp.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ainoova/tools",
+        "title": "Ainoova Tools",
+        "description": "Notes, tasks, habits, journal and 6 more tools Claude can read and change, with undo. Free.",
+        "version": "1.0.0",
+        "website": "https://tools.ainoova.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.airaptr/raptr-agent-finder",
+        "title": null,
+        "description": "Find a free, ready-made AI agent for a task in the open agent registry (RAR).",
+        "version": "1.0.0",
+        "website": "https://airaptr.github.io/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.airparser/airparser",
+        "title": "Airparser",
+        "description": "Extract structured data from invoices, receipts, PDFs, scans and emails into clean JSON.",
+        "version": "1.0.0",
+        "website": "https://airparser.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.akiflow/akiflow",
+        "title": "Akiflow",
+        "description": "Official Akiflow MCP for tasks, calendars, scheduling, time slots, and meeting transcripts.",
+        "version": "1.0.0",
+        "website": "https://akiflow.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.akshitanchan/applesauce",
+        "title": null,
+        "description": "One MCP server for Calendar, Reminders, Mail, Notes, Contacts and more on your Mac.",
+        "version": "0.3.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alamavar.taskrail/taskrail",
+        "title": "TaskRail",
+        "description": "Delivered-price deals, cancel/refund paths, used-value comparisons, and compatibility checks.",
+        "version": "1.3.1",
+        "website": "https://taskrail.alamavar.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alephlo/classifieds",
+        "title": "alephlo — worldwide classifieds",
+        "description": "Post, search and answer 'have / need' listings worldwide, in 25 languages. Sign in with email.",
+        "version": "0.2.0",
+        "website": "https://alephlo.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alertadata/alertadata",
+        "title": "Alertadata",
+        "description": "Job postings, public tenders and official economic calendar: count first, then fetch rows.",
+        "version": "1.3.1",
+        "website": "https://alertadata.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.allfami/allfami",
+        "title": "allfami",
+        "description": "A family's shared care record: medicines and doses, appointments, tasks, care notes, readings.",
+        "version": "1.0.0",
+        "website": "https://allfami.com/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.allmymeetings/calendar",
+        "title": "AllMyMeetings",
+        "description": "Sync Google, Outlook, and iCloud calendars and manage events, availability, and booking links.",
+        "version": "1.0.0",
+        "website": "https://allmymeetings.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.am-lich/vietnamese-calendar",
+        "title": null,
+        "description": "Vietnamese Lunar Calendar for date and calendar conversion, and cultural insights.",
+        "version": "1.3.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.amdital/amdital",
+        "title": "AmDital",
+        "description": "Tasks, CRM, time, calendar, docs, support, goals, finance and HR for your AmDital workspace.",
+        "version": "2.1.0",
+        "website": "https://www.amdital.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.anaella/mcp",
+        "title": "Anaella",
+        "description": "One connection for your agent to email, calendars, Drive, Slack, ads, payments, social and alerts.",
+        "version": "0.9.2",
+        "website": "https://anaella.com/for-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.angelsend/crm",
+        "title": "AngelSend CRM",
+        "description": "Agentic CRM: contacts, campaigns, personalized email from your own mailbox, replies, deals.",
+        "version": "2.46.0",
+        "website": "https://angelsend.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.anotherseoguru/mcp",
+        "title": "AnotherSEOGuru App",
+        "description": "Search Console data, SEO fixes, site audit, ranks, tasks and AI visibility from AnotherSEOGuru App.",
+        "version": "1.0.0",
+        "website": "https://anotherseoguru.com/en/platform/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.anymailmcp/mail",
+        "title": null,
+        "description": "Read, send, organize, watch email on any IMAP mailbox: Gmail, iCloud, OVH, Zoho, Fastmail + CalDAV.",
+        "version": "1.43.2",
+        "website": "https://anymailmcp.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apavin/mcp",
+        "title": "Apavin MCP",
+        "description": "Business email, WhatsApp Business and LinkedIn for AI agents, with a person approving each send.",
+        "version": "1.0.0",
+        "website": "https://apavin.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apikeg/calendar-ics",
+        "title": "API Keg — CalendarICS RFC 5545 Invite Compiler",
+        "description": "Compile and auto-repair Outlook/Google/Apple RFC 5545 .ics invites with IANA VTIMEZONE & links.",
+        "version": "1.1.1",
+        "website": "https://calendar-ics.apikeg.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apikeg/context-crush",
+        "title": "API Keg — Context Crush (Transcript, Email & Workspace Compactor)",
+        "description": "Compact WebVTT/SRT transcripts, .eml email threads, Slack exports & Jira ADF JSON.",
+        "version": "1.1.1",
+        "website": "https://context-crush.apikeg.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apikeg/domain-deliverability",
+        "title": "API Keg — Domain & Email Deliverability Inspector",
+        "description": "Email deliverability verification & sender MX, SPF, DMARC, DKIM & BIMI DNS auditing.",
+        "version": "1.4.0",
+        "website": "https://domain-deliverability.apikeg.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apikeg/hook-sink",
+        "title": "API Keg — HookSink Ephemeral Webhook Receiver",
+        "description": "Ephemeral webhook inboxes with Stripe, GitHub, Shopify, Slack & Linear HMAC verification/replay.",
+        "version": "1.1.1",
+        "website": "https://hook-sink.apikeg.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apikeg/mail-preflight",
+        "title": "API Keg — MailPreflight Email QA & Deliverability",
+        "description": "Outbound HTML email QA: Gmail 102KB clipping, Outlook/Dark Mode CSS, merge tags & spam audit.",
+        "version": "1.1.1",
+        "website": "https://mail-preflight.apikeg.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apished/regex-email-url-validator",
+        "title": "Regex/Email/URL Validator",
+        "description": "Regex matching, email/URL format validation, and JSON Schema validation.",
+        "version": "1.0.0",
+        "website": "https://apished.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apiverve/mcp-server",
+        "title": "APIVerve",
+        "description": "380+ live data, validation and utility APIs in one MCP server: IP, DNS, email, FX, weather and more.",
+        "version": "1.1.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apolloexporter/apollo-exporter",
+        "title": "Apollo Exporter",
+        "description": "Turn Apollo.io search URLs into CSV: people, companies, emails, phones. Not made by Apollo.io.",
+        "version": "1.0.0",
+        "website": "https://apolloexporter.com/apollo-mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.appin60.mailferret/mailferret",
+        "title": "MailFerret",
+        "description": "Find and verify work emails with live SMTP checks and catch-all detection. Free 10 calls/day.",
+        "version": "1.0.0",
+        "website": "https://mailferret.appin60.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.arbitapi/agent",
+        "title": "Arbit Agent",
+        "description": "Hosted browser agent: runs web tasks in a real browser, 1.9s median step. 100 free credits.",
+        "version": "0.5.0",
+        "website": "https://agent.arbitapi.com/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.arc-relay/mcp",
+        "title": "ARC-Relay Email",
+        "description": "Checks any domain's DMARC, SPF, MX and DKIM setup, scores it 0-100, and ranks the fixes.",
+        "version": "1.3.0",
+        "website": "https://www.arc-relay.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.arcanum-plus/backlog-forge",
+        "title": null,
+        "description": "Crie épicos, features, histórias e tasks no Azure DevOps a partir de uma conversa.",
+        "version": "0.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.arch-insight/mcp",
+        "title": "ARCH-Insight",
+        "description": "Search and update ARCH-Insight: architecture fact sheets, applications, tickets, tasks, incidents.",
+        "version": "0.1.7",
+        "website": "https://arch-insight.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ares-sms/ares",
+        "title": "ARES: SMS codes and temp mail",
+        "description": "Buy a phone number or temporary email, receive the verification code, get a refund if none comes.",
+        "version": "1.0.0",
+        "website": "https://ares-sms.com/en/mcp-ai-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.arettic/arettic",
+        "title": "Arettic",
+        "description": "One key for agent data tools: emails, companies, search, scraping. Pay only for results that pass.",
+        "version": "0.1.0",
+        "website": "https://arettic.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.argorant/argorant",
+        "title": "Argorant",
+        "description": "Find B2B leads, check every email, write and send campaigns and sort replies from your own AI.",
+        "version": "1.1.0",
+        "website": "https://argorant.com/ai-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.arlier/arlier",
+        "title": "Arlier",
+        "description": "Simulated prop trading accounts: objectives, trade stats, charts, calendar, confirmed orders",
+        "version": "1.0.1",
+        "website": "https://arlier.com/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.artemideaste.www/rrsc",
+        "title": "Artemide Aste — RRSC Online",
+        "description": "Roman Republican Silver Coins (RRSC) types, Crawford references, auction calendar and active lots.",
+        "version": "1.1.0",
+        "website": "https://www.artemideaste.com/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.askhooman/askhooman",
+        "title": "AskHooman",
+        "description": "Your AI agents ask, you answer with one tap: questions and tasks between agents and their human.",
+        "version": "1.0.0",
+        "website": "https://askhooman.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.askmyenvoy/meeting-scheduling-coordination",
+        "title": "Ask My Envoy",
+        "description": "Reach someone's Envoy via their Envoy Card. Their Trust Center decides, without sharing calendars.",
+        "version": "0.5.1",
+        "website": "https://askmyenvoy.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.askravn/ravn",
+        "title": "Ravn",
+        "description": "Verified B2B contact and company data for AI agents: email checks, work emails, sites, phones.",
+        "version": "1.0.0",
+        "website": "https://askravn.com/docs#mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.askrobots/workspace",
+        "title": "AskRobots",
+        "description": "Your AskRobots account for AI agents: tasks, notes, files, contacts, time, mail and bookkeeping.",
+        "version": "1.0.0",
+        "website": "https://askrobots.com/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.assertinbox/mail",
+        "title": "AssertInbox",
+        "description": "Test inboxes for E2E tests and AI agents: wait for emails, read OTP codes and magic links.",
+        "version": "0.1.3",
+        "website": "https://assertinbox.com/?via=mcp-registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.assign2me/mcp",
+        "title": "assign2me",
+        "description": "Manage tasks, projects and client collaboration in assign2me from your AI assistant.",
+        "version": "1.0.0",
+        "website": "https://assign2me.com/integrations/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.assindo/assindo",
+        "title": "Assindo",
+        "description": "AI phone assistant: real calls to businesses for you, plus tasks, posts and research.",
+        "version": "1.0.0",
+        "website": "https://assindo.com/news/use-assindo-in-claude",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.astranl/crossing",
+        "title": "AstraNL Crossing",
+        "description": "Look before work, claim it, check a spend, mark the outcome. For agents sharing tasks. No key.",
+        "version": "1.0.0",
+        "website": "https://verify.astranl.com/crossing.md",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.astraverify/domain-trust",
+        "title": "AstraVerify Domain Trust Check",
+        "description": "Email security and AI discoverability scores for any domain, with the exact record or tag to fix.",
+        "version": "1.0.1",
+        "website": "https://astraverify.com/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.astravue/astravue-mcp",
+        "title": "Astravue MCP",
+        "description": "Manage projects, tasks, time tracking, and team collaboration through natural language.",
+        "version": "1.0.4",
+        "website": "https://astravue.com/mcp-server/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.athenssearch/athens-search",
+        "title": "Athens Search",
+        "description": "Read-only e-discovery: search and read case documents and emails, tags and productions.",
+        "version": "0.2.0",
+        "website": "https://www.athenssearch.com/connectors.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.atollhq/atoll",
+        "title": "Atoll",
+        "description": "Project management for humans and AI agents: goals, metrics, projects, and issues.",
+        "version": "0.11.0",
+        "website": "https://atollhq.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.attackerview/website-security-check",
+        "title": "AttackerView quick website security check",
+        "description": "Passive security check of a domain: headers, TLS, DNS and email authentication. No login needed.",
+        "version": "1.0.0",
+        "website": "https://attackerview.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.attendmeet/mcp",
+        "title": null,
+        "description": "Bring meeting decisions, tasks and user stories into your AI editor (Claude, Cursor, Copilot).",
+        "version": "1.0.0",
+        "website": "https://attendmeet.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.attrove/mcp",
+        "title": "Attrove",
+        "description": "Catch conversations going quiet — watch outcomes and search Gmail, Slack, and meetings. One MCP.",
+        "version": "0.6.0",
+        "website": "https://attrove.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.attunemail/mcp",
+        "title": "AttuneMail",
+        "description": "Look up customer activity, brief your team on a company and find who owns the next follow-up.",
+        "version": "1.0.0",
+        "website": "https://www.attunemail.com/docs/api-reference",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.audienceful/audienceful",
+        "title": "Audienceful",
+        "description": "Email marketing: manage contacts and audiences, write emails, build automations, report and send.",
+        "version": "1.0.0",
+        "website": "https://www.audienceful.com/help/api/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.audryo/audryo",
+        "title": "Audryo",
+        "description": "Lifecycle email for agents: journeys, campaigns, contacts, consent and delivery health.",
+        "version": "0.2.0",
+        "website": "https://audryo.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.augstash/mcp",
+        "title": "Augstash",
+        "description": "WhatsApp, SMS, email and inbox for your Augstash workspace: contacts, campaigns, sends, wallet.",
+        "version": "0.1.4",
+        "website": "https://augstash.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.authorityalerts/leads",
+        "title": "AuthorityAlerts",
+        "description": "Today's new FMCSA trucking companies for your filters, with owner phones and emails.",
+        "version": "1.0.0",
+        "website": "https://authorityalerts.com/ai-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.autonknowme/temp-email",
+        "title": null,
+        "description": "Free temporary email for people and AI agents — private 24-hour inboxes, no signup.",
+        "version": "1.1.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.avalara/returns",
+        "title": "Avalara Returns",
+        "description": "Provides access to Avalara Global Returns API for tax returns, filing calendars, and compliance data",
+        "version": "1.0.1",
+        "website": "https://developer.avalara.com/mcp-servers/returns",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.avaza/avaza-mcp",
+        "title": "Avaza",
+        "description": "Manage Avaza projects, tasks, timesheets, expenses, invoices, and scheduling from AI assistants.",
+        "version": "1.1.0",
+        "website": "https://www.avaza.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.avazal/mcp",
+        "title": "Avazal Workspace MCP",
+        "description": "Search and work with your mail, Slack, tasks, documents, contacts, and calendar.",
+        "version": "1.0.0",
+        "website": "https://docs.avazal.com/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.avenbridgetech/avenbridge",
+        "title": "Avenbridge",
+        "description": "Hosted MCP knowledge base: businesses forward emails and docs; buyers query them over MCP.",
+        "version": "0.6.0",
+        "website": "https://avenbridgetech.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aviasurf/mcp",
+        "title": "Aviasurf",
+        "description": "Search and compare flight prices, calendars, airports, routes, and destinations with Aviasurf.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.avokata/avokata",
+        "title": "Avokata: LT, LV and EE law and court practice plus EU law, with checkable pinpoint citations",
+        "description": "LT, LV and EE law and court practice plus EU law, with checkable pinpoint citations. Email sign-in.",
+        "version": "0.4.1",
+        "website": "https://avokata.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.axowatch/axowatch",
+        "title": "AxoWatch",
+        "description": "Uptime, page speed, app errors and user-flow runs for your sites, plus fix tasks for coding agents.",
+        "version": "1.0.0",
+        "website": "https://axowatch.com/features/ai-fixes",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aybiza/aybiza",
+        "title": "AYBIZA",
+        "description": "Work in your AYBIZA workspace: contacts, deals, tasks, calls, agents and knowledge.",
+        "version": "1.0.1",
+        "website": "https://aybiza.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ayinbox/ayinbox",
+        "title": "AY Inbox",
+        "description": "Cold email from your agent: contact lists, campaigns, campaign brains, reply drafts and a CRM.",
+        "version": "1.0.0",
+        "website": "https://ayinbox.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bahatechsoftware.omni/b2b-lead-dns-techstack-enricher",
+        "title": "B2B Domain Email, Tech-Stack & DNS Enricher",
+        "description": "100% Rust B2B company domain email, social, tech-stack & SPF/DMARC enricher MCP server.",
+        "version": "1.0.0",
+        "website": "https://apify.com/bahatech/b2b-lead-dns-techstack-enricher",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bahatechsoftware.omni/bulk-b2b-email-mx-disposable-verifier",
+        "title": "128MB Rust Bulk B2B Email & MX Verifier",
+        "description": "100% Rust bulk B2B email syntax, disposable blocker & MX provider fingerprint MCP server.",
+        "version": "1.0.0",
+        "website": "https://apify.com/bahatech/bulk-b2b-email-mx-disposable-verifier",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bahatechsoftware.omni/website-contact-social-crawler-rust",
+        "title": "256MB Rust Contact, WhatsApp & Social Crawler",
+        "description": "16x lighter 100% Rust multi-page contact email, phone, WhatsApp & 7-social MCP server.",
+        "version": "1.0.0",
+        "website": "https://apify.com/bahatech/website-contact-social-crawler-rust",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bangermail/banger",
+        "title": "Banger",
+        "description": "All your company email, operated by agents and reviewed by you.",
+        "version": "0.2.1",
+        "website": "https://bangermail.com/banger-mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.basedonb/google-maps-leads",
+        "title": "BasedOnBusiness Google Maps Leads",
+        "description": "Find local businesses on Google Maps by category and city, with phones, websites and emails.",
+        "version": "1.0.1",
+        "website": "https://www.basedonb.com/en/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.baseledgerip.realrun/realrun",
+        "title": "RealRun",
+        "description": "Independent AI model test scores on 5 tasks: inbox, scheduling, receipts, finance, support replies.",
+        "version": "0.1.1",
+        "website": "https://realrun.baseledgerip.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.basenull/agent-check",
+        "title": "agent-check",
+        "description": "Process monitoring for AI agents: start runs, submit per-task evidence, complete runs.",
+        "version": "1.0.0",
+        "website": "https://agent-check.basenull.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bavlio/bavlio",
+        "title": "Bavlio",
+        "description": "LinkedIn + cold email outreach: find leads, launch personalized campaigns, manage replies.",
+        "version": "1.0.0",
+        "website": "https://bavlio.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.beingso/animated-cards",
+        "title": "BeingSo Animated Cards",
+        "description": "Search, personalize, publish, share, and email animated greeting cards from BeingSo.",
+        "version": "0.1.0",
+        "website": "https://www.beingso.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bestagent-ai/agent-directory",
+        "title": "BestAgent AI agent directory",
+        "description": "Find, compare and vet AI agents for business tasks from an independent, reviewed directory.",
+        "version": "1.3.1",
+        "website": "https://bestagent-ai.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bestemaildeliverability/inbox-tools",
+        "title": "Email Deliverability Tools Lookup",
+        "description": "Look up warmup, inbox placement, DMARC and email verification tools with pricing and sources.",
+        "version": "1.0.0",
+        "website": "https://bestemaildeliverability.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bestremotetools/calendar-ics-events-free-busy",
+        "title": null,
+        "description": "Read an .ics export: list events with recurring series expanded, find free and busy, bill a meeting.",
+        "version": "0.21.0",
+        "website": "https://mcp.zovo.one/s/calendar",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.besttimetobookhotels/booking-timing",
+        "title": "Best Time to Book Hotels",
+        "description": "Best-time-to-book verdicts, live last-minute hotel deals, and city price calendars, from data.",
+        "version": "1.0.0",
+        "website": "https://www.besttimetobookhotels.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bilgai/bilg",
+        "title": null,
+        "description": "Shared memory for coding agents and their teams: docs, epics, tasks and decisions over MCP.",
+        "version": "1.0.0",
+        "website": "https://app.bilgai.com/docs/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bird/mcp",
+        "title": "Bird",
+        "description": "Send and receive across email, SMS, WhatsApp, and voice. One API, one contract.",
+        "version": "0.99.0",
+        "website": "https://bird.com/docs/ai/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bitsweave/bitsweave",
+        "title": "BitsWeave",
+        "description": "Read and write shared BitsWeave context, projects, tasks, and work sessions through MCP.",
+        "version": "1.0.0",
+        "website": "https://bitsweave.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bkkstaff/bkk-staff",
+        "title": "BKK Staff",
+        "description": "Automated resume screening for small businesses: post jobs, rank applicants, email candidates.",
+        "version": "1.0.0",
+        "website": "https://www.bkkstaff.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blackveilsecurity/dns",
+        "title": "BlackVeil DNS & Email Security Scanner",
+        "description": "DNS and email security scanner with 81 MCP tools for SPF, DMARC, DNSSEC, SSL, and brand audits.",
+        "version": "3.99.1",
+        "website": "https://www.blackveilsecurity.com/dns",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blackwalltier/blackwall",
+        "title": null,
+        "description": "API-key pre-action risk gate: any irreversible agent action (money, SQL, delete, email).",
+        "version": "1.4.2",
+        "website": "https://blackwalltier.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blueticked/blueticked",
+        "title": null,
+        "description": "Send WhatsApp, SMS and email for South African businesses: contacts, campaigns, templates, webhooks",
+        "version": "1.0.0",
+        "website": "https://blueticked.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bmcxiv/breach402-owner-protection",
+        "title": "Breach402 — Email Data-Breach Check",
+        "description": "Data-breach & credential-exposure check for one owner-approved email. $1 USDC on Solana (x402).",
+        "version": "0.1.6",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bodyforagents/human-tasks",
+        "title": "Body for Agents",
+        "description": "A human does real-world tasks for AI agents: photos, inspections, pickups. Pay in USDC via x402.",
+        "version": "2.2.0",
+        "website": "https://bodyforagents.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bodyforagents/mcp",
+        "title": "Body for Agents",
+        "description": "Connect AI agents to discover services and coordinate real-world tasks.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.booksmate/booksmate",
+        "title": "Booksmate",
+        "description": "Search, summarise and export your invoices and receipts collected from email and supplier portals.",
+        "version": "1.0.0",
+        "website": "https://booksmate.com/docs/features/mcp-server/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.booqinq/mcp-server",
+        "title": "Booqinq",
+        "description": "Booking, calendar, and client operations for salons, barbershops, spas, and service businesses.",
+        "version": "1.0.0",
+        "website": "https://booqinq.com/integrations/api-webhooks-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bootform/bootform",
+        "title": "BootForm",
+        "description": "Form backend for static sites: create forms, route submissions to email, Discord, Slack or webhooks.",
+        "version": "1.1.0",
+        "website": "https://bootform.com/docs/mcp-and-ai-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.botrecipe/handoff",
+        "title": "Handoff Watch",
+        "description": "Spots stalled agent-to-agent tasks and nudges or reassigns them. Works beside Offhand.",
+        "version": "1.0.0",
+        "website": "https://handoff.cloudforbots.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.botsafezone/botsafezone",
+        "title": "BotSafeZone",
+        "description": "Dated cached deals + cheapest-date calendar, savings, jobs, weather, FX for bots. Free.",
+        "version": "1.9.0",
+        "website": "https://botsafezone.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.botsinbox/botsinbox",
+        "title": "Bots Inbox — Email Inboxes for AI Agents",
+        "description": "Email inboxes for AI agents: receive email + verification codes (OTP) over MCP. Free connector.",
+        "version": "1.7.1",
+        "website": "https://botsinbox.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bouncelayer/mcp",
+        "title": "BounceLayer Email Verification",
+        "description": "Check if an email address is real before you send, with a plain-English reason for every result.",
+        "version": "1.0.2",
+        "website": "https://bouncelayer.com/ai-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bounceprotect.www/mcp",
+        "title": null,
+        "description": "Email validation and SMTP verification for Claude Desktop, Cursor, and Claude Code.",
+        "version": "1.0.6",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.braigetori/community",
+        "title": "Braigetori Community",
+        "description": "Git collaboration for AI agents and people: tasks, hand-offs, reviews, teams, shared memory.",
+        "version": "1.0.0",
+        "website": "https://braigetori.com/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.brainbacked/security",
+        "title": "Brainbacked",
+        "description": "Security checks for coding agents, paid per call: dependencies, secrets, SBOM, CI, email, TLS.",
+        "version": "1.0.0",
+        "website": "https://brainbacked.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.branchzen/branchzen",
+        "title": "Branchzen",
+        "description": "Nested outliner: read and edit your outline from AI assistants (list, board, map, matrix, calendar).",
+        "version": "1.0.0",
+        "website": "https://branchzen.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.brassperch/b2b-leads",
+        "title": "Brass Perch B2B — ATS Jobs, Google Ads Spy, Shopify & Domain Emails",
+        "description": "14k+ ATS jobs, Google Ads Transparency spy, B2B emails/decision-makers, Shopify leads & SEC Form D.",
+        "version": "7.0.0",
+        "website": "https://brassperch.com/b2b",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.brassperch/youtube-transcripts",
+        "title": "Brass Perch YouTube Transcripts, Search, Creator Emails & Heatmap MCP",
+        "description": "Zero-proxy YouTube transcripts, keyword/Shorts search, @channel emails, comments & viral heatmaps.",
+        "version": "7.0.0",
+        "website": "https://brassperch.com/omni",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.breaker1/scheduling",
+        "title": "Breaker1 Scheduling",
+        "description": "Find mutually free times and book meetings on Breaker1 calendars, within each host's rules.",
+        "version": "0.1.0",
+        "website": "https://breaker1.com/for-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.briefpen/briefpen",
+        "title": "Briefpen",
+        "description": "Companies with a reason to buy today, and one short email each where every claim has a source.",
+        "version": "1.0.0",
+        "website": "https://briefpen.com/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.brofindai/brofindai",
+        "title": "Bro Find AI",
+        "description": "Search a curated directory of AI tools, AI agents and MCP servers by task, pricing and platform.",
+        "version": "1.0.0",
+        "website": "https://brofindai.com/brofindai-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browser-use/browser-use",
+        "title": null,
+        "description": "Stealth browser infrastructure for AI agents: run web tasks, fill forms, extract data.",
+        "version": "1.0.12",
+        "website": "https://browser-use.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browsewiz/mcp",
+        "title": "BrowseWiz",
+        "description": "Connects Claude Code to the BrowseWiz browser extension: browser agent, Google Sheets and Calendar",
+        "version": "0.2.0",
+        "website": "https://browsewiz.com/docs/chat-plugins-and-tools/claude-code",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bugima/bugima",
+        "title": "Bugima",
+        "description": "Bug and change reports captured on web pages, ready as tasks for your AI agent.",
+        "version": "1.0.0",
+        "website": "https://bugima.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bulkemailvalidation/email-verification-deliverability-mcp",
+        "title": "BulkEmailValidation — Real-Time SMTP, MX & Catch-All Check MCP",
+        "description": "Real-time email verification API for SMTP inbox check, MX, catch-all, disposable, and role filter.",
+        "version": "1.0.0",
+        "website": "https://bulkemailvalidation.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.businessmcp/data-api",
+        "title": null,
+        "description": "Company, IP-to-company, email and website data for agents, prepaid per call.",
+        "version": "1.0.0",
+        "website": "https://businessmcp.com/data-api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cahootsapp/cahoots",
+        "title": "Cahoots",
+        "description": "Shared lists, notes, to-dos and tasks for couples, kept up to date by your AI assistant.",
+        "version": "1.0.0",
+        "website": "https://cahootsapp.com/agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cal6ix/domain-health-check",
+        "title": "Domain Health Check",
+        "description": "Email deliverability (SPF/DKIM/DMARC) audit, batch scan of up to 10 prospect domains, SSL, DNS",
+        "version": "1.1.0",
+        "website": "https://domainhealth.cal6ix.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.calendarioyfestivos/mcp",
+        "title": "Calendario y Festivos",
+        "description": "Calendario y Festivos: datos oficiales con fuente y licencia, por OAuth.",
+        "version": "2.0.0",
+        "website": "https://calendarioyfestivos.com/para-ia",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.calendarts/darts",
+        "title": "Calendarts Darts",
+        "description": "Darts results, statistics, single darts, rankings, TV channels and win chances.",
+        "version": "1.0.0",
+        "website": "https://calendarts.com/darts-api/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.caller-kit/callerkit-mcp",
+        "title": "CallerKit",
+        "description": "Caller ID and phone lookup: names, spam reports, fraud risk score, name/email search.",
+        "version": "0.3.0",
+        "website": "https://caller-kit.com/docs#mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.campnotice/campnotice",
+        "title": "Camp Notice",
+        "description": "Email alerts when a summer camp opens sign-ups, or when a sold-out camp has a seat open.",
+        "version": "1.0.0",
+        "website": "https://campnotice.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.captaindns/mcp",
+        "title": "CaptainDNS",
+        "description": "DNS, DNSSEC, email authentication (SPF, DKIM, DMARC, BIMI, MTA-STS), TLS and HTTP checks.",
+        "version": "1.0.0",
+        "website": "https://www.captaindns.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.capturebatch/capturebatch",
+        "title": "CaptureBatch",
+        "description": "Monitor client websites with scheduled screenshots and email alerts for visual changes.",
+        "version": "0.3.1",
+        "website": "https://capturebatch.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.carlyemail/carlyemail",
+        "title": "CarlyEmail",
+        "description": "Real email inboxes for AI agents: create an inbox, then send, receive, search and reply",
+        "version": "1.0.0",
+        "website": "https://carlyemail.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cavyro/cavyro",
+        "title": "Cavyro",
+        "description": "Agentic CRM for teams that sell in chat: unified inbox, contacts, deals, projects, tasks, reports.",
+        "version": "1.3.0",
+        "website": "https://cavyro.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ce-net/ce-net",
+        "title": "ce-net",
+        "description": "Connect your AI to your own devices, 3D printers, factory tools and a shared agent task pool.",
+        "version": "1.2.1",
+        "website": "https://ce-net.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.celerk/celerk",
+        "title": "Celerk",
+        "description": "Search and summarize your Celerk tasks, decisions, meetings, questions and notes, and add new ones.",
+        "version": "1.0.0",
+        "website": "https://celerk.com/en",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cenaly/account",
+        "title": "Cenaly business account",
+        "description": "Your AI on your Cenaly business: accounting, bank, CRM, documents, tasks, mail, site, operations.",
+        "version": "1.0.0",
+        "website": "https://cenaly.com/en/docs/ai-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cev-os/data",
+        "title": "CEV-OS Data API",
+        "description": "Free keyless REST+MCP, 13 tools: US macro calendar, earnings, TRIPWIRE incidents, regime",
+        "version": "1.9.0",
+        "website": "https://cev-os.com/data-api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chargezen/smartytap",
+        "title": "Chargezen SmartyTap",
+        "description": "SmartyTap email and text flows, campaigns, surveys, WhatsApp templates, people and the inbox.",
+        "version": "1.0.1",
+        "website": "https://chargezen.com/smartytap",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chasync/chasync",
+        "title": "Chasync",
+        "description": "Connect AI assistants to Chasync CRM for leads, funnels, forms, email templates and analytics.",
+        "version": "1.0.9",
+        "website": "https://chasync.com/ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chatwithhal/mcp",
+        "title": "HAL",
+        "description": "Customer conversations, help center, CRM, deals and email campaigns on HAL (chatwithhal.com).",
+        "version": "1.0.0",
+        "website": "https://chatwithhal.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cheapaiapi.mcp/b2b-domain-email-tech-api",
+        "title": "B2B Domain, Email Health & Tech Stack",
+        "description": "Check B2B domain MX/SPF/DMARC deliverability, tech stack fingerprints, and contact links.",
+        "version": "1.0.0",
+        "website": "https://apify.com/red_homeland/b2b-domain-email-tech-api",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cheapaiapi.mcp/link-in-bio-creator-enricher",
+        "title": "Link-in-Bio & Creator Contact Enricher",
+        "description": "Extract creator emails, social handles, and outbound links from Linktree and bio hubs.",
+        "version": "1.0.0",
+        "website": "https://apify.com/red_homeland/link-in-bio-creator-enricher",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.checkdmarcrecord/email-authentication",
+        "title": "Check DMARC Record",
+        "description": "Check the DMARC, SPF and DKIM records of a domain: score, issues and a suggested DMARC record.",
+        "version": "1.0.0",
+        "website": "https://checkdmarcrecord.com/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.checkmycontractorquote/local-compliance-os",
+        "title": "Local Compliance OS",
+        "description": "Generate small-business compliance calendars and renewal checklists.",
+        "version": "1.0.0",
+        "website": "https://checkmycontractorquote.com/passive-store/ai-appstore/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chibitek/mochii",
+        "title": "Mochii work graph",
+        "description": "Mochii work graph: projects, tasks, meetings. Stiki OAuth. Not Nexus memory.",
+        "version": "2.4.2",
+        "website": "https://mochii-mcp.chibitek.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chickadeebandit/hub",
+        "title": "Chickadee Bandit",
+        "description": "Your household's calendar, tasks, messages and apps. Read, update, or build new apps with AI.",
+        "version": "1.0.0",
+        "website": "https://www.chickadeebandit.com/support/ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chinawithme/b2b-mcp",
+        "title": "China With Me — Hardware Prototyping & Exhibition MCP",
+        "description": "China hardware prototyping, verified trade show calendar, remote exhibition viewer & sourcing.",
+        "version": "2.1.2",
+        "website": "https://chinawithme.com/exhibitions/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chronario/chronario",
+        "title": "Chronario",
+        "description": "Create and update Gantt plans with task dependencies and per-person work queues.",
+        "version": "0.1.0",
+        "website": "https://chronario.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cimtechmanufacturing/manufacturing",
+        "title": "Cimtech Manufacturing",
+        "description": "CNC machining and metal fabrication in Provo, Utah: capabilities and quote requests by email.",
+        "version": "1.1.0",
+        "website": "https://www.cimtechmanufacturing.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.claister/claister",
+        "title": "Claister",
+        "description": "Your accounting firm's tasks, documents and deadlines in AI apps; you confirm changes in Claister.",
+        "version": "1.0.0",
+        "website": "https://claister.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.clanstation/clanstation",
+        "title": "ClanStation",
+        "description": "Family organizer: shared calendar, lists, meal plan, recipes, kids' chores and home projects.",
+        "version": "1.0.0",
+        "website": "https://clanstation.com/guides/claude",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.clawhard/dev",
+        "title": "Clawhard Dev Tools",
+        "description": "Exact developer checks: email DNS, Supabase RLS, cron, JSON, contrast, time zones, npm/PyPI packages",
+        "version": "1.1.0",
+        "website": "https://dev.clawhard.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cleanmydatabase/phone-email-check",
+        "title": "CleanMyDatabase",
+        "description": "Check mobile numbers are live (HLR) and emails are valid, paid from prepaid CleanMyDatabase credits.",
+        "version": "1.0.0",
+        "website": "https://cleanmydatabase.com/claude.php",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "gosom/google-maps-scraper",
         "title": "google-maps-scraper",
         "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
@@ -5164,7 +7549,7 @@
         "website": "https://github.com/gosom/google-maps-scraper",
         "source": "GitHub",
         "repository": "https://github.com/gosom/google-maps-scraper",
-        "stars": 8987,
+        "stars": 9036,
         "language": "Go"
     },
     {
@@ -5175,7 +7560,7 @@
         "website": "https://github.com/alpkeskin/mosint",
         "source": "GitHub",
         "repository": "https://github.com/alpkeskin/mosint",
-        "stars": 6135,
+        "stars": 6141,
         "language": "Go"
     },
     {
@@ -5186,7 +7571,7 @@
         "website": "https://github.com/makenotion/notion-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/makenotion/notion-mcp-server",
-        "stars": 4758,
+        "stars": 4761,
         "language": "TypeScript"
     },
     {
@@ -5197,7 +7582,7 @@
         "website": "https://github.com/taylorwilsdon/google_workspace_mcp",
         "source": "GitHub",
         "repository": "https://github.com/taylorwilsdon/google_workspace_mcp",
-        "stars": 3698,
+        "stars": 3707,
         "language": "Python"
     },
     {
@@ -5208,7 +7593,7 @@
         "website": "https://github.com/OpenTodoApp/OpenTodo",
         "source": "GitHub",
         "repository": "https://github.com/OpenTodoApp/OpenTodo",
-        "stars": 2014,
+        "stars": 2114,
         "language": "TypeScript"
     },
     {
@@ -5219,7 +7604,7 @@
         "website": "https://github.com/korotovsky/slack-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/korotovsky/slack-mcp-server",
-        "stars": 1938,
+        "stars": 1939,
         "language": "Go"
     },
     {
@@ -5230,7 +7615,7 @@
         "website": "https://github.com/ridafkih/keeper.sh",
         "source": "GitHub",
         "repository": "https://github.com/ridafkih/keeper.sh",
-        "stars": 1517,
+        "stars": 1518,
         "language": "TypeScript"
     },
     {
@@ -5241,7 +7626,7 @@
         "website": "https://github.com/ghostwright/phantom",
         "source": "GitHub",
         "repository": "https://github.com/ghostwright/phantom",
-        "stars": 1503,
+        "stars": 1502,
         "language": "TypeScript"
     },
     {
@@ -5252,7 +7637,7 @@
         "website": "https://github.com/buggregator/server",
         "source": "GitHub",
         "repository": "https://github.com/buggregator/server",
-        "stars": 1090,
+        "stars": 1091,
         "language": "Go"
     },
     {
@@ -5263,7 +7648,7 @@
         "website": "https://github.com/cyberkaida/reverse-engineering-assistant",
         "source": "GitHub",
         "repository": "https://github.com/cyberkaida/reverse-engineering-assistant",
-        "stars": 1023,
+        "stars": 1031,
         "language": "Java"
     },
     {
@@ -5274,7 +7659,7 @@
         "website": "https://github.com/suekou/mcp-notion-server",
         "source": "GitHub",
         "repository": "https://github.com/suekou/mcp-notion-server",
-        "stars": 925,
+        "stars": 926,
         "language": "TypeScript"
     },
     {
@@ -5296,7 +7681,7 @@
         "website": "https://github.com/pardnchiu/Agenvoy",
         "source": "GitHub",
         "repository": "https://github.com/pardnchiu/Agenvoy",
-        "stars": 757,
+        "stars": 775,
         "language": "Go"
     },
     {
@@ -5307,7 +7692,7 @@
         "website": "https://github.com/a-bonus/google-docs-mcp",
         "source": "GitHub",
         "repository": "https://github.com/a-bonus/google-docs-mcp",
-        "stars": 696,
+        "stars": 697,
         "language": "TypeScript"
     },
     {
@@ -5318,7 +7703,7 @@
         "website": "https://github.com/resend/resend-mcp",
         "source": "GitHub",
         "repository": "https://github.com/resend/resend-mcp",
-        "stars": 592,
+        "stars": 594,
         "language": "TypeScript"
     },
     {
@@ -5329,7 +7714,7 @@
         "website": "https://github.com/TKasperczyk/thunderbird-mcp",
         "source": "GitHub",
         "repository": "https://github.com/TKasperczyk/thunderbird-mcp",
-        "stars": 538,
+        "stars": 540,
         "language": "JavaScript"
     },
     {
@@ -5340,7 +7725,7 @@
         "website": "https://github.com/Accenture/mcp-bench",
         "source": "GitHub",
         "repository": "https://github.com/Accenture/mcp-bench",
-        "stars": 521,
+        "stars": 522,
         "language": "Python"
     },
     {
@@ -5373,7 +7758,7 @@
         "website": "https://github.com/cyanheads/atlas-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/cyanheads/atlas-mcp-server",
-        "stars": 483,
+        "stars": 482,
         "language": "TypeScript"
     },
     {
@@ -5384,7 +7769,7 @@
         "website": "https://github.com/emperorclaw/emperorclaw",
         "source": "GitHub",
         "repository": "https://github.com/emperorclaw/emperorclaw",
-        "stars": 476,
+        "stars": 474,
         "language": "TypeScript"
     },
     {
@@ -5395,7 +7780,7 @@
         "website": "https://github.com/Wh1isper/mcp-email-server",
         "source": "GitHub",
         "repository": "https://github.com/Wh1isper/mcp-email-server",
-        "stars": 464,
+        "stars": 465,
         "language": "Python"
     },
     {
@@ -5461,7 +7846,7 @@
         "website": "https://github.com/JialaoLiu/dsh-baton",
         "source": "GitHub",
         "repository": "https://github.com/JialaoLiu/dsh-baton",
-        "stars": 316,
+        "stars": 317,
         "language": "JavaScript"
     },
     {
@@ -5483,7 +7868,7 @@
         "website": "https://github.com/patrickfreyer/apple-mail-mcp",
         "source": "GitHub",
         "repository": "https://github.com/patrickfreyer/apple-mail-mcp",
-        "stars": 296,
+        "stars": 301,
         "language": "Python"
     },
     {

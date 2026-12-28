@@ -7,7 +7,7 @@
         "website": "https://github.com/PrefectHQ/fastmcp",
         "source": "GitHub",
         "repository": "https://github.com/PrefectHQ/fastmcp",
-        "stars": 29122,
+        "stars": 29157,
         "language": "Python"
     },
     {
@@ -18,7 +18,7 @@
         "website": "https://github.com/modelcontextprotocol/python-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/python-sdk",
-        "stars": 25255,
+        "stars": 25298,
         "language": "Python"
     },
     {
@@ -29,7 +29,7 @@
         "website": "https://github.com/modelcontextprotocol/typescript-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/typescript-sdk",
-        "stars": 13994,
+        "stars": 14014,
         "language": "TypeScript"
     },
     {
@@ -40,7 +40,7 @@
         "website": "https://github.com/mcp-use/mcp-use",
         "source": "GitHub",
         "repository": "https://github.com/mcp-use/mcp-use",
-        "stars": 11103,
+        "stars": 11112,
         "language": "TypeScript"
     },
     {
@@ -51,7 +51,7 @@
         "website": "https://github.com/modelcontextprotocol/go-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/go-sdk",
-        "stars": 5509,
+        "stars": 5519,
         "language": "Go"
     },
     {
@@ -62,7 +62,7 @@
         "website": "https://github.com/modelcontextprotocol/csharp-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/csharp-sdk",
-        "stars": 4710,
+        "stars": 4717,
         "language": "C#"
     },
     {
@@ -73,7 +73,7 @@
         "website": "https://github.com/modelcontextprotocol/java-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/java-sdk",
-        "stars": 3786,
+        "stars": 3789,
         "language": "Java"
     },
     {
@@ -95,7 +95,7 @@
         "website": "https://github.com/modelcontextprotocol/swift-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/swift-sdk",
-        "stars": 1680,
+        "stars": 1691,
         "language": "Swift"
     },
     {
@@ -106,7 +106,7 @@
         "website": "https://github.com/modelcontextprotocol/kotlin-sdk",
         "source": "GitHub",
         "repository": "https://github.com/modelcontextprotocol/kotlin-sdk",
-        "stars": 1510,
+        "stars": 1514,
         "language": "Kotlin"
     },
     {
@@ -128,7 +128,7 @@
         "website": "https://github.com/laravel/mcp",
         "source": "GitHub",
         "repository": "https://github.com/laravel/mcp",
-        "stars": 898,
+        "stars": 900,
         "language": "PHP"
     },
     {

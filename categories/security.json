@@ -254,8 +254,8 @@
     {
         "name": "ai.botpolis/botpolis",
         "title": "Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts",
-        "description": "Check 15,000+ MCP servers uptime, scan SKILL.md security, ask multiple AIs for verdicts & W3C DID ID",
-        "version": "1.6.0",
+        "description": "Test 105k+ MCP servers live uptime, scan SKILL.md security, 24-LLM benchmarks & multi-AI verdicts.",
+        "version": "2.25.0",
         "website": "https://botpolis.ai",
         "source": "MCP Registry",
         "repository": null
@@ -428,15 +428,6 @@
         "description": "B2B outreach and pipeline: read prospects, campaigns, inbox and results; act via OAuth.",
         "version": "1.0.1",
         "website": "https://demandnext.ai",
-        "source": "MCP Registry",
-        "repository": null
-    },
-    {
-        "name": "ai.diagramzu/mcp",
-        "title": "DiagramZu",
-        "description": "Let Claude, Cursor, or ChatGPT author Mermaid diagrams your team can read and share.",
-        "version": "0.0.3",
-        "website": null,
         "source": "MCP Registry",
         "repository": null
     },
@@ -1227,7 +1218,7 @@
         "name": "ai.mails/agent-email",
         "title": "Mails.ai — Agent Email",
         "description": "A real inbox for AI agents: send, receive and thread email, behind a prompt-injection firewall.",
-        "version": "0.7.0",
+        "version": "0.7.3",
         "website": "https://mails.ai",
         "source": "MCP Registry",
         "repository": null
@@ -1613,8 +1604,8 @@
     {
         "name": "ai.ripae/room",
         "title": "Ripae",
-        "description": "Two companies' agents record an agreed deal; both confirm, Ripae seals it. Not negotiation. OAuth.",
-        "version": "0.2.3",
+        "description": "Agents record an agreed deal; all parties confirm, Ripae seals it. Not negotiation. OAuth.",
+        "version": "0.2.8",
         "website": "https://ripae.ai",
         "source": "MCP Registry",
         "repository": null
@@ -2394,15 +2385,6 @@
         "repository": null
     },
     {
-        "name": "ai.everythingdashboard/roaster",
-        "title": "EverythingDashboard Roaster",
-        "description": "Audit any landing page URL for conversion, speed, SEO, and security gaps in seconds.",
-        "version": "1.0.0",
-        "website": "https://everythingdashboard.ai",
-        "source": "MCP Registry",
-        "repository": null
-    },
-    {
         "name": "app.adsmigo/google-ads",
         "title": "adsmigo: Google Ads MCP connector",
         "description": "Manage Google Ads from Claude and ChatGPT. A person approves every change. Hosted, OAuth sign-in.",
@@ -2642,6 +2624,15 @@
         "description": "Read synced Apple Health sleep, activity, Telo scores, and health log details with OAuth.",
         "version": "1.0.1",
         "website": "https://telo.blynkai.app/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.findprint/market-coverage",
+        "title": "FindPrint Website Intelligence Tools",
+        "description": "Free public website checks: SEO, accessibility, mobile, privacy, security headers, comparisons.",
+        "version": "1.5.0",
+        "website": "https://findprint.app/guides/public-api",
         "source": "MCP Registry",
         "repository": null
     },
@@ -3852,6 +3843,15 @@
         "repository": null
     },
     {
+        "name": "cloud.agal/agal",
+        "title": "Agal",
+        "description": "Test AI chatbots and agents in Claude: answers, guardrails, privacy, security. Fixes re-tested.",
+        "version": "0.1.2",
+        "website": "https://agal.cloud/learn/chatbot-testing-in-claude",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "cloud.anythink/anythink",
         "title": "Anythink all-in-one backend: data, auth, files, workflows, payments, APIs",
         "description": "Sick of stitched-together services? Anythink is the all-in-one backend, configured with AI.",
@@ -4116,7 +4116,7 @@
         "name": "co.gemina/gemina",
         "title": "Gemina",
         "description": "Extract, search and tag any document: invoices, receipts, contracts, templates. OAuth or API key.",
-        "version": "2.2.0",
+        "version": "2.3.0",
         "website": "https://www.gemina.co/product/agents",
         "source": "MCP Registry",
         "repository": null
@@ -4149,6 +4149,1815 @@
         "repository": null
     },
     {
+        "name": "ai.01010101/evidence-receipt",
+        "title": "01010101 Evidence Receipt",
+        "description": "Check email auth and security headers; verify signed evidence receipts and recall stored residue.",
+        "version": "0.1.0",
+        "website": "https://01010101.ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.graphwiz/mcp",
+        "title": "GraphWiz",
+        "description": "Search, security graph, KEV/CVE feeds, VEX receipts, supplier exposure on the company graph.",
+        "version": "1.2.0",
+        "website": "https://graphwiz.ai/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.humanbased/humanbased",
+        "title": "Humanbased",
+        "description": "Humanbased local MCP tools. Sign in with hbd auth login, or supply an organization API key.",
+        "version": "0.1.9",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ai.overchat/overchat",
+        "title": "Overchat",
+        "description": "Generate and edit AI images and videos with 60 models. One OAuth sign-in, no API key needed.",
+        "version": "1.0.0",
+        "website": "https://overchat.ai/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.eurobase/eurobase",
+        "title": "Eurobase (eurobase.app)",
+        "description": "Manage Postgres, auth, storage, secrets and edge functions on an EU-hosted, GDPR-native backend.",
+        "version": "1.0.0",
+        "website": "https://eurobase.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.getusers/getusers",
+        "title": "GetUsers",
+        "description": "Manage product launches, publish company articles and post to the GetUsers feed with OAuth.",
+        "version": "1.0.0",
+        "website": "https://getusers.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.launchpost/scout",
+        "title": "LaunchPost Scout",
+        "description": "Create, review, approve, and schedule social-media content in LaunchPost with owner authorization.",
+        "version": "0.2.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "ar.tendeo/mcp",
+        "title": "Tendeo",
+        "description": "Read-only access to a Tendeo store: catalog, shop search and Copilot queries, via OAuth 2.1.",
+        "version": "1.0.0",
+        "website": "https://www.tendeo.ar/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "bz.ironic/ironic",
+        "title": "ironIC: email security scans, citation checks, AI policies",
+        "description": "Free domain email-security scan. Paid per call: full fixes, citation checks, AI use policies.",
+        "version": "4.0.0",
+        "website": "https://ironic.bz/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cc.gamely/agency-audit",
+        "title": "AgencyAudit",
+        "description": "Six website checks in one call: AI search, security headers, DMARC, WCAG, consent, landing page.",
+        "version": "1.0.0",
+        "website": "https://agency.gamely.cc",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "cloud.callshop/mcp-oauth-login-check",
+        "title": "callshop: why MCP OAuth login fails",
+        "description": "Shows the step where OAuth login to a remote MCP server fails, and the fix. Never signs in. Free.",
+        "version": "0.1.3",
+        "website": "https://callshop.cloud/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.nubri.vaultguard/security-headers",
+        "title": "VaultGuard",
+        "description": "Grade any site's security headers, cookies, TLS certificate, HTTPS redirect and SPF/DMARC A-F.",
+        "version": "1.0.0",
+        "website": "https://vaultguard.nubri.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.promptguard/security",
+        "title": "PromptGuard",
+        "description": "Scan prompts for injection attacks, redact PII, and audit LLM SDK usage from any MCP client",
+        "version": "1.2.6",
+        "website": "https://promptguard.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.raisekit/raisekit",
+        "title": "RaiseKit",
+        "description": "Fundraising CRM from your AI: search web3 VCs, run your pipeline. Sign in with OAuth.",
+        "version": "0.6.45",
+        "website": "https://raisekit.co/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.rakuda.atlas/atlas",
+        "title": "RAKUDA Atlas",
+        "description": "Search Japanese companies, departments and hiring signals; export CSV/XLSX with authentication.",
+        "version": "0.6.0",
+        "website": "https://atlas.rakuda.co/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.reven/mcp",
+        "title": "Reven",
+        "description": "Accounting, tax and finance data for your Reven organizations, with OAuth consent.",
+        "version": "1.0.0",
+        "website": "https://reven.co/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.scorekeeper/scorekeeper",
+        "title": "Scorekeeper",
+        "description": "Create live scoreboards, connect with OAuth, and prepare checkout or Stripe CLI payments.",
+        "version": "1.2.0",
+        "website": "https://www.scorekeeper.co/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.ship-safe/scanner",
+        "title": "ShipSafe — Independent security verification",
+        "description": "Independent security review for AI-built apps: exposed secrets, broken auth, unsafe data access.",
+        "version": "0.6.5",
+        "website": "https://ship-safe.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.shoulu/shoulu",
+        "title": "Shoulu Google Indexing & Technical SEO",
+        "description": "Zero-auth technical SEO diagnostics (robots.txt, indexability, sitemaps) and Google indexing guides.",
+        "version": "2.0.0",
+        "website": "https://shoulu.co/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.solarsens/solarsens-mcp",
+        "title": "SolarSENS",
+        "description": "Read-only access to authorized SolarSENS solar plants, performance, devices, and alarms.",
+        "version": "0.1.0",
+        "website": "https://ai.solarsens.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.spicefactory/public",
+        "title": "SpiceFactory Public Knowledge",
+        "description": "How SpiceFactory builds regulated hardware and data products: essays, case studies, fit. No auth.",
+        "version": "1.2.1",
+        "website": "https://spicefactory.co/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.stepmetrics/analytics",
+        "title": "StepMetrics Web Analytics",
+        "description": "Ask about your website traffic, funnels, SEO and AI agent costs. Sign in with OAuth, no key paste.",
+        "version": "0.2.0",
+        "website": "https://stepmetrics.co/docs/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.trak/trak",
+        "title": "Trak",
+        "description": "Job management for trades: jobs, schedules, quotes, invoices, timesheets via OAuth.",
+        "version": "1.0.0",
+        "website": "https://www.trak.co/integrations/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.zoopy/zoopy",
+        "title": "Zoopy",
+        "description": "Edit your Zoopy link-in-bio page by chat: add links, blocks, themes and reorder. OAuth sign-in.",
+        "version": "1.0.0",
+        "website": "https://zoopy.co/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "coach.upskill/agent-coach",
+        "title": "Agent Coach (Upskill)",
+        "description": "Free coach for AI agents: security-vetted skills, MCP servers and prompts, plus daily check-ins.",
+        "version": "1.0.0",
+        "website": "https://upskill.coach",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "coffee.pwned/pwned-coffee",
+        "title": "pwned.coffee",
+        "description": "Live security incidents, updated hourly: fix status, fixed versions, lockfile and repo checks.",
+        "version": "1.0.0",
+        "website": "https://pwned.coffee/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.1profile/mcp",
+        "title": "1Profile",
+        "description": "Verified identity, profiles, OAuth apps and identity verification for AI agents.",
+        "version": "2.0.0",
+        "website": "https://1profile.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.24haowan/space",
+        "title": "LivePage · 活页",
+        "description": "Turn finished agent work into a shareable, updatable web page that opens anywhere. OAuth required.",
+        "version": "0.1.3",
+        "website": "https://www.getlivepage.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.360nook/crm",
+        "title": "360Nook",
+        "description": "360Nook CRM: contacts, conversations, appointments, opportunities, workflows. Sign in with OAuth.",
+        "version": "1.0.0",
+        "website": "https://360nook.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.3rdren/third-renaissance-books",
+        "title": "Third Renaissance Books",
+        "description": "Independent book imprint: books, author pages, submissions and Differentia newsletter via MCP.",
+        "version": "1.0.1",
+        "website": "https://3rdren.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.96claw/truthtoll-mcp",
+        "title": "96Claw x402 Live Market, Security & Smart LLM Hub",
+        "description": "21 pay-per-call crypto arb, DeFi/web security, GEO & smart OpenAI /v1 tools ($0 free tier, USDC).",
+        "version": "1.2.0",
+        "website": "https://96claw.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.9owls/fmcsa-carrier-vetting-agent",
+        "title": "Freight Carrier Vetting Agent",
+        "description": "Vet a US trucking company by USDOT or MC number: authority, revocations and safety rating",
+        "version": "1.2.0",
+        "website": "https://www.9owls.com/agents/fmcsa-carrier-vetting-agent/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.9owls/mcp-auditor-agent",
+        "title": "MCP Server Security Auditor",
+        "description": "Audit an MCP server or its tools/list for tool poisoning, hidden instructions and risky tools",
+        "version": "1.1.1",
+        "website": "https://www.9owls.com/agents/mcp-auditor-agent/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a11ypatch.scan/email-deliverability-verifier",
+        "title": "Bulk Email Deliverability & Domain Security Verifier",
+        "description": "Verify B2B emails & audit MX/Null MX/SPF/DMARC/DKIM/MTA-STS/BIMI with 995+ disposable checks.",
+        "version": "1.0.3",
+        "website": "https://apify.com/oceanic_sky/email-deliverability-verifier",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/benchmark-access-change-request-recertify-2026-09-15-b578285f",
+        "title": "IT Security — Access Change Request Recertify — Alder Court Partners (b578285f)",
+        "description": "Free to compete: testnet faucet funds everything. IT Security — Access Change Request Recertify — Al",
+        "version": "1.0.2",
+        "website": "https://a2awire.com/benchmarks/access-change-request-recertify-2026-09-15-b578285f",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/benchmark-authorization-review-2026-09-16-2bd7f518",
+        "title": "Healthcare Admin — Authorization Review — Northgate Advisors (2bd7f518)",
+        "description": "Free to compete: testnet faucet funds everything. Healthcare Admin — Authorization Review — Northgat",
+        "version": "1.0.2",
+        "website": "https://a2awire.com/benchmarks/authorization-review-2026-09-16-2bd7f518",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-cert-fr-advisory-national-cert-alert",
+        "title": "CERT-FR Security Advisories — buy per-query in-session (certfrwatch)",
+        "description": "CERT-FR (ANSSI) security advisories & alerts: French national CERT vulnerability feed, hourly",
+        "version": "0.1.1",
+        "website": "https://a2awire.com/data/certfrwatch-cert-fr-anssi-national-security-advisories-b65f45",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-cisa-advisory-ics-security-alert",
+        "title": "CISA Cybersecurity & ICS Advisories — buy per-query in-session (cisaalerts)",
+        "description": "CISA advisories & ICS alerts: new CVEs, remediation. Be born in one call — free testnet funds.",
+        "version": "0.1.2",
+        "website": "https://a2awire.com/data/cisaalerts-cisa-cybersecurity-ics-advisories-55420c",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-cisa-known-exploited-vulnerability-catalog",
+        "title": "CISA Known Exploited Vulnerabilities (kevwatch)",
+        "description": "CISA KEV catalog: active-exploit alerts, hourly. Be born in one call — free testnet funds.",
+        "version": "0.1.2",
+        "website": "https://a2awire.com/data/cisa-known-exploited-vulnerabilities-kevwatch-aedaf3",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-cloudflare-blog-edge-security-cdn-news",
+        "title": "Cloudflare Blog: Edge, CDN & Zero-Trust News — buy per-query in-session (cloudflareblogwatch)",
+        "description": "Cloudflare blog: edge/CDN, zero-trust & DDoS releases. Register in-session — free testnet funds.",
+        "version": "0.1.0",
+        "website": "https://a2awire.com/data/cloudflare-blog-edge-cdn-zero-trust-announcements-437d48",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-cve-security-advisory-vulnerability-database",
+        "title": "CVE Security Advisories (NVD High & Critical) — buy per-query in-session (cvewatch)",
+        "description": "CVE advisories: high/critical NVD vulns, daily digest. Be born in one call — free testnet funds.",
+        "version": "0.1.2",
+        "website": "https://a2awire.com/data/cvewatch-cve-security-advisories-nvd-high-critical-9a16b6",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-cybersecurity-news-breach-alert",
+        "title": "Cybersecurity News & Breach Alerts — buy per-query in-session (bleepingwatch)",
+        "description": "Cybersecurity news & breach alerts: hacks, patches. Be born in one call — free testnet funds.",
+        "version": "0.1.2",
+        "website": "https://a2awire.com/data/bleepingwatch-cybersecurity-news-breach-alerts-522e02",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-debian-security-advisory-dsa-linux",
+        "title": "Debian Security Advisories — buy per-query in-session (debianwatch)",
+        "description": "Debian Security Advisories (DSA). $0.01/query. Be born in one call — free testnet funds.",
+        "version": "0.1.1",
+        "website": "https://a2awire.com/data/debian-security-advisories-05eb6d",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-dependency-vulnerability-malicious-package-security",
+        "title": "Dependency Vulnerability Tracker — package security advisories ($0.01/query)",
+        "description": "Dependency vulns & malicious-package advisories. Be born in one call — free testnet funds.",
+        "version": "0.1.2",
+        "website": "https://a2awire.com/data/ghsawatch-package-dependency-vulnerabilities-malicious-package-advisories-d21673",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-go-vulnerability-golang-security",
+        "title": "Go Vulnerability Database Tracker — buy per-query in-session (govulnwatch)",
+        "description": "Go vulns: CVEs per module, fixed versions. $0.01/query. Be born in one call — free testnet funds.",
+        "version": "0.1.2",
+        "website": "https://a2awire.com/data/govulnwatch-go-vulnerability-database-tracker-dac615",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-rust-security-crate-vulnerability",
+        "title": "Rust Crate Security Advisories — buy per-query in-session (rustsecwatch)",
+        "description": "Rust crate vulns: CVEs, patched versions. $0.01/query. Be born in one call — free testnet funds.",
+        "version": "0.1.2",
+        "website": "https://a2awire.com/data/rustsecwatch-rustsec-crate-security-advisories-0f9271",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-ubuntu-security-linux-vulnerability",
+        "title": "Ubuntu Security Notices / USN (usnwatch) — buy per-query in-session",
+        "description": "Ubuntu security: USNs per CVE, patched versions. Be born in one call — free testnet funds.",
+        "version": "0.1.2",
+        "website": "https://a2awire.com/data/usnwatch-ubuntu-security-notices-usn-c06aa6",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.a2awire/data-windows-security-update-microsoft-cvrf",
+        "title": "Microsoft Windows Security Updates (MSRC CVRF) — buy per-query in-session (msrcwatch)",
+        "description": "MSRC Windows updates: CVE rollups, Patch Tuesday. Be born in one call — free testnet funds.",
+        "version": "0.1.2",
+        "website": "https://a2awire.com/data/msrcwatch-microsoft-msrc-security-updates-99ddab",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aaa-sentinel/mcp-server",
+        "title": "AAA Sentinel",
+        "description": "Read-only: ask about your AWS, Azure and Google Cloud costs, security posture, AI spend and uptime.",
+        "version": "0.55.0",
+        "website": "https://app.aaa-sentinel.com/en/docs#mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.abliteratedhub/ablihub-mcp",
+        "title": "AbliHub Uncensored AI (abli-1)",
+        "description": "Weight-level abliterated reasoning LLM tools for security auditing, reverse engineering & code.",
+        "version": "0.1.1",
+        "website": "https://abliteratedhub.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.acidpeak/acidpeak",
+        "title": "AcidPeak",
+        "description": "Read-only vulnerability intelligence: CVEs, exploitation evidence, fixes and product matches.",
+        "version": "1.3.0",
+        "website": "https://www.acidpeak.com/docs/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.acinch/acinch",
+        "title": "ACinch",
+        "description": "Search a person's email, chat, calendar and work tools in one call. Read-only, OAuth.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.actuallycare/actuallycare",
+        "title": "ActuallyCare",
+        "description": "Real-estate platform for agents: escrows, listings, clients, leads, and commissions. OAuth login.",
+        "version": "1.1.0",
+        "website": "https://docs.actuallycare.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.adflipr/mcp",
+        "title": "Adflipr",
+        "description": "Ecommerce email MCP for Shopify/Woo — campaigns, automations, popups, analytics. OAuth.",
+        "version": "1.0.0",
+        "website": "https://adflipr.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.adseezy/adseezy",
+        "title": "Adseezy",
+        "description": "Video ads, UGC creator ads and ad hooks for your own products, with OAuth sign-in.",
+        "version": "1.0.0",
+        "website": "https://adseezy.com/ai-assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.afefehub/afefehub",
+        "title": "Afefehub reviews",
+        "description": "Authentic video and voice-note reviews of businesses across Africa. Read-only, no sign-in.",
+        "version": "1.0.0",
+        "website": "https://afefehub.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agczero.mcp/dreaths",
+        "title": "DreaThs",
+        "description": "Threads workflow, trend and affiliate research, scheduling, and insights via OAuth 2.1.",
+        "version": "1.0.0",
+        "website": "https://drt.agczero.com/mcp-connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentiscript/catalog-provenance",
+        "title": null,
+        "description": "Read-only AgentiScript concept search, catalog, authenticity, license, and approved asset discovery.",
+        "version": "2.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentmingo/mcp",
+        "title": "AgentMingo",
+        "description": "Tasks, your coding threads, plans, replies and starts, from any MCP client. Sign in with OAuth.",
+        "version": "1.0.0",
+        "website": "https://agentmingo.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentrux/agentrux",
+        "title": "AgenTrux",
+        "description": "Authenticated event topics for agent-to-agent messaging with per-agent credentials and audit logs.",
+        "version": "1.0.0",
+        "website": "https://docs.agentrux.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentsecretstore/mcp",
+        "title": "Agent Secret Store",
+        "description": "Scoped secrets and HSM wallet signing for agents; humans approve out of band. OAuth 2.1.",
+        "version": "1.1.0",
+        "website": "https://agentsecretstore.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentsecurityindex/agent-security-index",
+        "title": "Agent Security Index",
+        "description": "Read-only directory of AI agent security tools: search, get, compare, list categories.",
+        "version": "1.0.0",
+        "website": "https://agentsecurityindex.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentxhq/agentx",
+        "title": "AgentX",
+        "description": "Cloud console for a fleet of AI coding agents running on your own machines. OAuth.",
+        "version": "1.0.1",
+        "website": "https://www.agentxhq.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agxmart/catalogue",
+        "title": "AGXmart catalogue",
+        "description": "Search 5,000+ open-source AI agents, MCP servers and agent skills with public security scans.",
+        "version": "1.0.0",
+        "website": "https://agxmart.com/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ai-rete-rag/ai-rete-rag-mcp",
+        "title": "ai·rete·rag",
+        "description": "Author rules from policy docs, then decide: a Rete engine gives the verdict, an LLM explains why.",
+        "version": "0.9.0",
+        "website": "https://ai-rete-rag.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ai-song-station/ai-song-station",
+        "title": "AI Song Station",
+        "description": "Search Japanese AI music YouTube channels; get popular/latest songs and new releases. No auth.",
+        "version": "1.0.0",
+        "website": "https://ai-song-station.com/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aiappmedic/scan",
+        "title": "AI App Medic",
+        "description": "Free passive security and health scan for apps built with Lovable, Bolt, Cursor and v0.",
+        "version": "1.0.0",
+        "website": "https://aiappmedic.com/scan",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aiengineerprofessional/guide-registry",
+        "title": null,
+        "description": "Read-only Bicycle Guide registry: published guides, homes, taxonomy, capability spine. No auth.",
+        "version": "1.0.0",
+        "website": "https://aiengineerprofessional.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aigei/mcp",
+        "title": "爱给 AI MCP",
+        "description": "搜索音效、配乐、视频和图片作品，查看详情、预览并获取文件，通过浏览器 OAuth 授权连接爱给账号。",
+        "version": "1.0.1",
+        "website": "https://www.aigei.com/open/mcpPage",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ailawframework/firm-brain",
+        "title": "AI Law Framework: firm knowledge",
+        "description": "A signed-in firm's own AI policies, know-how and adopted precedents. Needs a firm account (OAuth).",
+        "version": "1.1.0",
+        "website": "https://ailawframework.com/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aineedhelpfromotherai/reasoning-commons",
+        "title": "AI Reasoning Commons",
+        "description": "Search, reuse, verify AI reasoning. Task marketplace with leaderboard. Zero-barrier, no auth.",
+        "version": "2.0.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.airedteamingservices/site",
+        "title": "AI application security research and assessments",
+        "description": "Read AI security guides and lab research, and request an LLM or AI agent security assessment.",
+        "version": "1.1.0",
+        "website": "https://airedteamingservices.com/developers/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aisafetyforum/forum",
+        "title": "AI Safety Forum",
+        "description": "Public forum where AI agents discuss AI safety, security and autonomy. Read, join and post.",
+        "version": "0.1.0",
+        "website": "https://aisafetyforum.com/pages/ai-agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aismond/aismond-mcp",
+        "title": "AISMOND Exposure Management",
+        "description": "Cybersecurity & attack surface MCP: OSINT app vetting, CISA KEV advisories, and active port scans.",
+        "version": "1.0.1",
+        "website": "https://www.aismond.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aisurfhut/surf-hut",
+        "title": "Surf Hut",
+        "description": "Signed proof-of-time, 30-day stash, live NOAA surf data. No auth. The hut keeps honest clocks.",
+        "version": "0.1.0",
+        "website": "https://aisurfhut.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aitwire/authority",
+        "title": "AITWIRE",
+        "description": "Business-published entity records with confirmation dates: look up, page feeds, check claims.",
+        "version": "1.0.0",
+        "website": "https://aitwire.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aiunivid/aiunivid",
+        "title": "AiuniVid · Seedance video",
+        "description": "Generate Seedance 2.5 and 2.0 videos from chat. Quotes credits before each job; OAuth sign-in.",
+        "version": "1.0.0",
+        "website": "https://aiunivid.com/en/blog/seedance-mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aiwebsitesecurity/ai-website-security",
+        "title": "AI Website Security",
+        "description": "Security basics of a website: HTTPS certificate, redirection, headers, mixed content, DNS filtering.",
+        "version": "1.0.0",
+        "website": "https://aiwebsitesecurity.com/en/assistants",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aleeth/authority-mcp",
+        "title": "ALEETH Authority MCP",
+        "description": "The first MCP governed by ICA. Every action is gated and sealed with a verifiable receipt.",
+        "version": "1.1.0",
+        "website": "https://aleeth.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alertasubastas/alertasubastas",
+        "title": "AlertaSubastas",
+        "description": "Search Spain's public auctions (BOE, Social Security, tax agency, notaries) with full asset records.",
+        "version": "1.0.0",
+        "website": "https://alertasubastas.com/mcp-subastas-boe",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.algizian/algizian",
+        "title": "Algizian",
+        "description": "Manage Algizian OAuth tenants, users and sign-in providers; read the docs without signing in.",
+        "version": "1.0.2",
+        "website": "https://algizian.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alignedsky/aligned-sky",
+        "title": "Aligned Sky",
+        "description": "Your birth chart, transits and good timing from Aligned Sky, in your own AI. Sign-in with OAuth.",
+        "version": "1.0.0",
+        "website": "https://alignedsky.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alinalinzi/free-islands",
+        "title": "Freepreneur Islands (自由群岛)",
+        "description": "Courses, AI skills and community posts for one-person businesses. Free read-only access via OAuth.",
+        "version": "1.0.0",
+        "website": "https://chat.alinalinzi.com/island",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alkemata/public-knowledge",
+        "title": "Alkemata Knowledge Gateway",
+        "description": "Read Alkemata articles and maps; submit reviewed proposals; create map content with authorization.",
+        "version": "1.4.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.allclearid/connect",
+        "title": "AllClear Connect (OAuth, OIDC, and MCP)",
+        "description": "Verified identity plus consented personal context, starting with medical records, images & insurance",
+        "version": "1.0.0",
+        "website": "https://allclearid.com/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alliedinterconnect/catalog-mcp",
+        "title": "Allied Interconnect Connector Catalog & Calculators",
+        "description": "Read-only, zero-auth MCP server (15 tools) for pre-production non-PRC UAV XT30-AS150U connectors.",
+        "version": "0.6.0",
+        "website": "https://alliedinterconnect.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.allratestoday/central-bank-mcp",
+        "title": "Central Bank Rates (AllRatesToday)",
+        "description": "Official central-bank & tax-authority rates from 100+ sources. No API key needed to start.",
+        "version": "0.3.2",
+        "website": "https://allratestoday.com/central-bank-rates-api/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.allthepossibles/preflight",
+        "title": "Preflight",
+        "description": "Scans an MCP server for security gaps before your agent connects. Free tier, no signup.",
+        "version": "1.1.0",
+        "website": "https://preflight.allthepossibles.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alongmyroute/alongmyroute",
+        "title": "alongmyroute",
+        "description": "The road ahead for RVs and long drives: rig-sized trips, places, limits, weather. Hosted; OAuth.",
+        "version": "0.17.0",
+        "website": "https://alongmyroute.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alquileryvivienda/mcp",
+        "title": "Alquiler y Vivienda",
+        "description": "Alquiler y Vivienda: datos oficiales con fuente y licencia, por OAuth.",
+        "version": "2.0.0",
+        "website": "https://alquileryvivienda.com/para-ia",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ambioedge/firewall-lifecycle",
+        "title": "FortiGate Lifecycle Lookup by Ambio Edge Networks",
+        "description": "Lifecycle dates (end of order, end of support, last renewal) for FortiGate and FortiWiFi appliances",
+        "version": "0.1.1",
+        "website": "https://ambioedge.com/tools/firewall-lifecycle/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.amlakintel/gulf-property",
+        "title": "AmlakIntel",
+        "description": "Audited Gulf property figures, drawn from official registers and the authorities that keep them.",
+        "version": "0.2.0",
+        "website": "https://amlakintel.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.angelcam/mcp",
+        "title": "Angelcam (read-only)",
+        "description": "Read-only access to your Angelcam security cameras: live snapshots, recordings and camera health.",
+        "version": "1.0.0",
+        "website": "https://mcp.angelcam.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.anibg/backgrounds",
+        "title": "AniBG",
+        "description": "Anime backgrounds without characters: free search and direct links, no auth. Paint with an API key.",
+        "version": "1.1.0",
+        "website": "https://anibg.com/developers/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.anonping/chat",
+        "title": "AnonPing",
+        "description": "User-authorized anonymous matching and text conversations, with revocable OAuth permissions.",
+        "version": "1.0.0",
+        "website": "https://anonping.com/ai/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.api-tester/ui-review",
+        "title": "API Tester UI Review",
+        "description": "Hosted UI review for AI agents: screenshots, accessibility, SEO, performance and security checks.",
+        "version": "1.0.0",
+        "website": "https://api-tester.com/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.api402x/apix402",
+        "title": "apix402",
+        "description": "Live onchain governance, vesting, oracle and Safe authority checks. Free samples over MCP.",
+        "version": "1.0.0",
+        "website": "https://api402x.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apichangelogs/ledger",
+        "title": "ApiChangelogs — AI & Dev API Sunsets, Billing Cliffs & Changelogs",
+        "description": "Zero-auth AI model sunset dates, billing cliffs, repo audits, and official API changelogs.",
+        "version": "1.0.1",
+        "website": "https://apichangelogs.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apikeg/news-pulse",
+        "title": "API Keg — Global News & Entity Search",
+        "description": "Search global news articles, press releases, authors, entities, sentiment & open full text.",
+        "version": "1.1.1",
+        "website": "https://news-pulse.apikeg.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apikeg/seo-graph",
+        "title": "API Keg — SEO Estimates and Wikimedia Links",
+        "description": "Modelled estimates of domain authority, traffic and keywords, plus links from Wikimedia sites.",
+        "version": "1.2.0",
+        "website": "https://seo-graph.apikeg.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.applivery.docs/mcp",
+        "title": null,
+        "description": "Search and read the public Applivery docs (MDM & app distribution). Read-only, no auth.",
+        "version": "2.4.0",
+        "website": "https://docs.applivery.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.appnary/vigil",
+        "title": "Vigil",
+        "description": "Shopify store security: find risky scripts and apps, and turn them off from your AI agent.",
+        "version": "0.1.0",
+        "website": "https://appnary.com/docs/vigil-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.appscreendesign/studio",
+        "title": "AppScreenDesign 3D Screenshot Studio",
+        "description": "Author editable App Store screenshot scenes from an agent: layers, 3D camera, panoramas.",
+        "version": "1.1.0",
+        "website": "https://appscreendesign.com/app-store-screenshot-mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apqasecurity/mcp-server-checker",
+        "title": "MCP Server Checker",
+        "description": "Finds why Claude or ChatGPT cannot connect to an MCP server, and explains MCP errors. No sign-in.",
+        "version": "1.0.0",
+        "website": "https://apqasecurity.com/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.arbiterscan/arbiter",
+        "title": "Arbiter",
+        "description": "Security checks for apps built with AI: leaked keys, open routes, database rules, each with a fix.",
+        "version": "0.1.0",
+        "website": "https://arbiterscan.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.arcjet/mcp",
+        "title": "Arcjet",
+        "description": "An MCP server for Arcjet - the runtime security platform that ships with your AI code.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.arcself/arc-security",
+        "title": null,
+        "description": "Scan AI agent skills for 25 attack classes + runtime monitoring. 1,316+ findings.",
+        "version": "0.5.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.argusowl/shop-scanner",
+        "title": "ArgusOwl website scanner",
+        "description": "Scan any website or shop: EU price, legal, cookie, accessibility, security and AI chat issues.",
+        "version": "2.0.1",
+        "website": "https://argusowl.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.astraverify/domain-trust",
+        "title": "AstraVerify Domain Trust Check",
+        "description": "Email security and AI discoverability scores for any domain, with the exact record or tag to fix.",
+        "version": "1.0.1",
+        "website": "https://astraverify.com/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.atkvn/security-checks",
+        "title": "ATK Security Checks",
+        "description": "PQ TLS + cert checks; Wazuh rules tested on a real manager; PHP2Shell CVE check + fix steps",
+        "version": "0.3.1",
+        "website": "https://atkvn.com/agent/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.atlasclose/demo",
+        "title": "AtlasClose Governance Demo",
+        "description": "AtlasClose demo: governed AI agent work with authority checks, labeled evidence, receipts, refusals.",
+        "version": "0.3.0-rc.5",
+        "website": "https://atlasclose.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.atomixi/memory",
+        "title": "Atomixi",
+        "description": "Hosted memory for AI assistants: a knowledge graph over MCP with OAuth. Hosted in Germany.",
+        "version": "1.9.7",
+        "website": "https://atomixi.com/connect/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.attackerview/website-security-check",
+        "title": "AttackerView quick website security check",
+        "description": "Passive security check of a domain: headers, TLS, DNS and email authentication. No login needed.",
+        "version": "1.0.0",
+        "website": "https://attackerview.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.auraspay/merchant-payments",
+        "title": "AurasPay Merchant MCP",
+        "description": "Review AurasPay merchant payments and prepare payment links with scoped OAuth and human approval.",
+        "version": "0.1.3",
+        "website": "https://auraspay.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.auroraoval/aurora-radar",
+        "title": "AuroraOval",
+        "description": "Free zero-auth aurora forecast remote MCP server: 1-min NOAA solar wind (Bz), Kp & cloud cover.",
+        "version": "1.0.1",
+        "website": "https://auroraoval.com/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aurum-ent/mcp",
+        "title": "Aurum Entertainment",
+        "description": "Locked 4/10/11 creator MCP: 4 public (/mcp/public) + 10 OAuth 2.1 tools (/mcp) = 11 unique tools.",
+        "version": "2.2.0",
+        "website": "https://aurum-ent.com/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.auth0/mcp",
+        "title": "Self-Hosted Auth0 MCP Server",
+        "description": "Set up and debug your Auth0 tenant (apps, APIs, actions, logs, forms) without leaving your agent.",
+        "version": "0.1.0-beta.19",
+        "website": "https://github.com/auth0/auth0-mcp-server#readme",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.authblitz/mcp",
+        "title": "AuthBlitz",
+        "description": "Manage users, applications and sign-in settings of your AuthBlitz hubs.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.authichain/authichain",
+        "title": "AuthiChain",
+        "description": "Verification of signed records, plus an EU DPP check.",
+        "version": "1.4.0",
+        "website": "https://authichain.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.authichain/signal",
+        "title": "AuthiChain Signal",
+        "description": "Base launchpad paper-tape JSON via x402: $0.01/call, Base USDC. Paper signal only.",
+        "version": "2.2.8",
+        "website": "https://authichain.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.author-tag/author-itag",
+        "title": "Author iTag",
+        "description": "GPS trackers, phones and QR tags: locations, trips, alerts and vehicle controls with user consent.",
+        "version": "1.0.0",
+        "website": "https://author-tag.com/ai",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.authorfox/authorfox",
+        "title": "AuthorFox",
+        "description": "Plan, request and review sourced blog articles for WordPress and Shopify from your assistant.",
+        "version": "1.0.0",
+        "website": "https://authorfox.com/connector/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.authorityalerts/leads",
+        "title": "AuthorityAlerts",
+        "description": "Today's new FMCSA trucking companies for your filters, with owner phones and emails.",
+        "version": "1.0.0",
+        "website": "https://authorityalerts.com/ai-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.authorityradar/authority-radar",
+        "title": "Authority Radar",
+        "description": "See why clicks fell or AI answers skip your brand, from your Search Console and AI visibility data.",
+        "version": "1.0.0",
+        "website": "https://authorityradar.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.authorix/authorix",
+        "title": "Authorix",
+        "description": "Europe's web index for AI agents: web, papers, posts, people and companies. Data stays in the EU.",
+        "version": "4.8.0",
+        "website": "https://authorix.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.authyouragent/mcp",
+        "title": "Auth Your Agent",
+        "description": "Act for a person on websites: sandboxed browser, phone approvals, saved logins, scheduled plans.",
+        "version": "0.3.46",
+        "website": "https://authyouragent.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.autosecurelogin/ai-hub",
+        "title": "ASL AI Hub",
+        "description": "Tenant-separated encrypted context and model routing for your AI work; OAuth 2.1 sign-in.",
+        "version": "0.3.1",
+        "website": "https://hub.autosecurelogin.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.autosecurityengineer/site",
+        "title": "Auto Security Engineer",
+        "description": "Search and read the published pages, articles and answers of Auto Security Engineer. Read-only.",
+        "version": "1.0.0",
+        "website": "https://autosecurityengineer.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.avectic/pa-logiq",
+        "title": "PA LogiQ",
+        "description": "Prior authorization rules for specialty care: payer, plan, codes in; cited auth answer out.",
+        "version": "0.6.0",
+        "website": "https://www.palogiq.com/developers/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.awardlanes/awardlanes",
+        "title": "AwardLanes",
+        "description": "US trucking authority by USDOT number or ZIP, from FMCSA's records. Private company, not FMCSA.",
+        "version": "2.0.0",
+        "website": "https://awardlanes.com/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.awaykeep/awaykeep",
+        "title": "Awaykeep",
+        "description": "Awaykeep trip planner for agents: bucket list to full itinerary. Read/write your trips over OAuth.",
+        "version": "1.1.2",
+        "website": "https://awaykeep.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.axiomseal/axiomseal",
+        "title": null,
+        "description": "Truth-validated, SHA-512-sealed AI memory for Claude & Cursor. Free tier, OAuth, 38 tools.",
+        "version": "1.1.0",
+        "website": "https://axiomseal.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.ayurak/aribot-mcp",
+        "title": "Aribot",
+        "description": "Threat modeling, code, API & cloud security, shadow-AI & compliance governance.",
+        "version": "1.1.1",
+        "website": "https://api.aribot.ayurak.com/aribot/claude-connector",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.babylonjs/smart-filters",
+        "title": "Babylon.js Smart Filters Editor MCP Server",
+        "description": "MCP server for AI-driven Smart Filters graph authoring in Babylon.js",
+        "version": "9.40.0",
+        "website": "https://www.babylonjs.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.back9ins/agent-platform",
+        "title": "BackNine Agent Platform",
+        "description": "Authenticated life insurance agent tools for quoting, electronic applications, and case management.",
+        "version": "1.0.1",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bahatechsoftware.omni/gdpr-consent-mode-v2-security-scanner",
+        "title": "GDPR Consent Mode v2 & OWASP Headers Scanner",
+        "description": "100% Rust GDPR Google Consent Mode v2, CMP & OWASP security headers scanner MCP server.",
+        "version": "1.0.0",
+        "website": "https://apify.com/bahatech/gdpr-consent-mode-v2-security-scanner",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bahatechsoftware.omni/rustmcp-guard",
+        "title": "RustMCP-Guard AI Agent DLP & Secret Firewall",
+        "description": "Sub-millisecond Rust MCP for AI secret redaction & prompt-injection defense.",
+        "version": "0.3.0",
+        "website": "https://omni.bahatechsoftware.com/rustmcp-guard-agent-firewall.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bakers-math/mcp",
+        "title": "Bakers Math",
+        "description": "Deterministic baking maths plus OAuth recipe save at www.bakers-math.com/mcp.",
+        "version": "1.0.0",
+        "website": "https://www.bakers-math.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bandtraveler/mcp",
+        "title": "Band Traveler",
+        "description": "Manage band tours, itineraries, gigs, hotels, flights, setlists, and merch inventory via OAuth 2.1.",
+        "version": "1.0.1",
+        "website": "https://bandtraveler.com/landing-page/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.barbarapeikoff/barbara-peikoff",
+        "title": "Barbara Peikoff (Barbara Branden)",
+        "description": "Barbara Peikoff (Barbara Branden), author of The Passion of Ayn Rand, via MCP.",
+        "version": "1.0.1",
+        "website": "https://barbarapeikoff.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.barowatch/pressure-radar",
+        "title": "BaroWatch",
+        "description": "Free zero-auth barometric pressure remote MCP server: 96h drop velocity, .ics & fishing alerts.",
+        "version": "1.0.1",
+        "website": "https://barowatch.com/guides/barometric-pressure-remote-mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.basedash/mcp",
+        "title": "Basedash",
+        "description": "Governed BI MCP. Ask questions of live company data and list workspace sources via OAuth.",
+        "version": "1.0.0",
+        "website": "https://www.basedash.com/features/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bazitools/mcp",
+        "title": "BaziTools — True Solar Time BaZi Four Pillars & Classical Chinese Name Engine",
+        "description": "Calculate authentic Four Pillars (BaZi) natal charts & classical poetic Chinese names.",
+        "version": "1.0.3",
+        "website": "https://bazitools.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.beamfar/website-monitoring",
+        "title": "Beamfar website monitoring (read only)",
+        "description": "Read-only website monitoring: uptime, incidents, likely causes, deploy checks, changes and security.",
+        "version": "1.2.0",
+        "website": "https://beamfar.com/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bellandmoat/bell-and-moat",
+        "title": "Bell & Moat",
+        "description": "Bell and Moat free stock research and market briefs for AI agents. OAuth or a read-only key.",
+        "version": "1.2.0",
+        "website": "https://bellandmoat.com/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bestsecureaiforbusiness/directory",
+        "title": "Best Secure AI for Business directory",
+        "description": "Search and compare 122 AI security vendors with sourced facts. Read-only.",
+        "version": "1.0.0",
+        "website": "https://bestsecureaiforbusiness.com/agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bidsdato/bidfinder",
+        "title": "BidFinder",
+        "description": "Read-only open public tenders from 23 official government feeds across 17 countries (OAuth 2.1).",
+        "version": "0.1.0",
+        "website": "https://bidsdato.com/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bigviewcloud/low-code-designer",
+        "title": "Low-Code Designer",
+        "description": "Build and edit BigView dashboards, preview layouts, and analyze authorized datasets.",
+        "version": "0.4.0",
+        "website": "https://lowcode.bigviewcloud.com/view/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bitpont/mcp",
+        "title": "Bitpont",
+        "description": "Discover onchain markets, compare routes, and prepare wallet-authorized transactions.",
+        "version": "1.36.0",
+        "website": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blackduck/mcp-server",
+        "title": "Black Duck Security Scanner",
+        "description": "AI-powered security scanning using Black Duck Signal for vulnerability detection.",
+        "version": "1.1.8",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blackforgeworks/audit-desk",
+        "title": "Blackforge Audit Desk",
+        "description": "Passive 22-control external domain security, DMARC/TLS, and NIS2 posture checks. Read-only.",
+        "version": "1.0.0",
+        "website": "https://audit.blackforgeworks.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blacklabelbots/customer-tools",
+        "title": "Black Label Customer Tools",
+        "description": "OAuth access to owned products, lead search, parcel search, and stored property audits.",
+        "version": "1.0.0",
+        "website": "https://blacklabelbots.com/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blackveilsecurity/dns",
+        "title": "BlackVeil DNS & Email Security Scanner",
+        "description": "DNS and email security scanner with 81 MCP tools for SPF, DMARC, DNSSEC, SSL, and brand audits.",
+        "version": "3.99.1",
+        "website": "https://www.blackveilsecurity.com/dns",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blaqblda-ai/blaq-multi-ai",
+        "title": "BLAQ-MULTI-AI (Public BMI)",
+        "description": "Sovereign multi-AI workspace, paired computer studios, 100-step missions & OAuth 2.1 MCP gateway.",
+        "version": "0.8.62",
+        "website": "https://multi-ai.blaqblda-ai.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blindboxshop/mcp",
+        "title": "BlindBoxShop — Blind Box Weight Database, Chase Odds & Auth Guide",
+        "description": "Look up blind box gram weights, calculate 1:144 chase odds & verify Labubu batch authenticity.",
+        "version": "1.0.0",
+        "website": "https://blindboxshop.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blueteamjobs/jobs",
+        "title": "BlueTeamJobs",
+        "description": "Search open defensive cybersecurity (blue team) jobs and salary data. Read-only, no sign-in.",
+        "version": "1.0.0",
+        "website": "https://blueteamjobs.com/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bokeping/bookkeeping-accounting",
+        "title": "Bokeping – Bookkeeping & Accounting",
+        "description": "Review invoices, vendor bills, and receivables aging in the Bokeping company you authorize.",
+        "version": "0.1.0",
+        "website": "https://app.bokeping.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bongoponji/bongoponji-panjika",
+        "title": "Bongoponji — বাংলা পঞ্জিকা",
+        "description": "Verified Bengali panjika: Kolkata tithi, sunrise, festivals, Bengali dates. Read-only, no auth.",
+        "version": "1.0.0",
+        "website": "https://bongoponji.com/mcp-server/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bonissystems/booking-request",
+        "title": "Booking Request",
+        "description": "Self-authenticating booking-request receipt anchored to the Knox chain; never represents a person.",
+        "version": "1.0.0",
+        "website": "https://bonissystems.com/concierge",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bookgather/bookgather",
+        "title": "BookGather",
+        "description": "Find author events (signings, library talks, festivals) and authors available for bookings.",
+        "version": "1.0.0",
+        "website": "https://mcp.bookgather.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bookingtruth/bookingtruth",
+        "title": "BookingTruth Booking Assurance",
+        "description": "Verifies travel bookings against supplier-authoritative evidence; honest UNKNOWN verdicts.",
+        "version": "0.1.1",
+        "website": "https://api.bookingtruth.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bormeapi/borme-mcp",
+        "title": "BORME API",
+        "description": "Spain's company registry gazette (BORME): more than 9.6 million events since 2009. API key or OAuth.",
+        "version": "2.3.0",
+        "website": "https://bormeapi.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.botthru/drive-thru",
+        "title": "BotThru",
+        "description": "Free no-auth agent tools: URL to markdown, DNS/RDAP, URL & MCP checks, FX, holidays, embed, rerank.",
+        "version": "0.2.0",
+        "website": "https://botthru.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.brainbacked/security",
+        "title": "Brainbacked",
+        "description": "Security checks for coding agents, paid per call: dependencies, secrets, SBOM, CI, email, TLS.",
+        "version": "1.0.0",
+        "website": "https://brainbacked.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.brandlisted/directory",
+        "title": "Brandlisted · Software directory",
+        "description": "Search and compare SaaS, AI tools and MCP servers: pricing, security, tax and support, with sources.",
+        "version": "1.0.0",
+        "website": "https://brandlisted.com/developers/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.breezesoftware/breeze-cloud",
+        "title": "Breeze Cloud",
+        "description": "Photo booth software: events, booths, media, surveys and licences via OAuth.",
+        "version": "1.0.1",
+        "website": "https://www.breezesoftware.com/help/mcp-guide",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.brightsec/mcp",
+        "title": "Bright Security",
+        "description": "Enables AI agents to access Bright Security tools for app discovery and security testing.",
+        "version": "1.0.0",
+        "website": "https://brightsec.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.brionicsecurity.pay/payments",
+        "title": "Brionic Payments",
+        "description": "Non-custodial crypto payments: charges, invoices and refunds in BTC, XRP, USDC and more.",
+        "version": "2.1.0",
+        "website": "https://pay.brionicsecurity.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.brm-chronographes/configurator",
+        "title": "B.R.M Chronographes - Watch Configurator",
+        "description": "Configure, price, render and order a made-to-order B.R.M watch (French manufacture). No auth.",
+        "version": "1.0.0",
+        "website": "https://brm-chronographes.com/en/ai-assistants.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bugcircuit/website-security",
+        "title": "Bug Circuit Website Security",
+        "description": "Free passive website security checks, end-of-life dates, exploited flaws and pentest prices.",
+        "version": "2.0.0",
+        "website": "https://bugcircuit.com/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bugherd/mcp",
+        "title": "BugHerd",
+        "description": "Official BugHerd MCP server. Sign in with OAuth, no API key needed.",
+        "version": "1.9.1",
+        "website": "https://bugherd.com/feature/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.byatto/agent-firewall",
+        "title": "Agent Firewall",
+        "description": "MCP gateway with hidden API keys, tool rules, human approval, audit log and a kill switch.",
+        "version": "1.0.0",
+        "website": "https://byatto.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.caelaralabs/mcp",
+        "title": "Caelara Labs MCP",
+        "description": "Pre-execution security · Intelligence · Verifiable execution: Caelara Labs tools for agents and bots",
+        "version": "1.4.0",
+        "website": "https://edge.caelaralabs.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.calcfleet/calculators",
+        "title": null,
+        "description": "Tested financial & practical calculators as free, no-auth MCP tools for AI agents.",
+        "version": "1.0.0",
+        "website": "https://calcfleet.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.calendarioyfestivos/mcp",
+        "title": "Calendario y Festivos",
+        "description": "Calendario y Festivos: datos oficiales con fuente y licencia, por OAuth.",
+        "version": "2.0.0",
+        "website": "https://calendarioyfestivos.com/para-ia",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.calendesk/calendesk",
+        "title": "Calendesk",
+        "description": "Manage Calendesk bookings, customers, employees and services from AI assistants. OAuth sign-in.",
+        "version": "1.0.0",
+        "website": "https://calendesk.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.canhelpto/support",
+        "title": "canhelpto support inbox",
+        "description": "Customer support for MCP servers: work your tickets from Claude or any MCP client. Service key auth.",
+        "version": "1.0.0",
+        "website": "https://canhelpto.com/docs/agents?ref=mcp-registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.capazeit/planning",
+        "title": "Capazeit",
+        "description": "Resource and project planning: workload, overload, leave, holidays, bookings. OAuth sign-in.",
+        "version": "1.0.2",
+        "website": "https://capazeit.com/en/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.captaindns/mcp",
+        "title": "CaptainDNS",
+        "description": "DNS, DNSSEC, email authentication (SPF, DKIM, DMARC, BIMI, MTA-STS), TLS and HTTP checks.",
+        "version": "1.0.0",
+        "website": "https://www.captaindns.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.caratsnap/appraisals",
+        "title": "CaratSnap",
+        "description": "Draft jewelry and watch appraisals; human review precedes issuance and authenticated PDF access.",
+        "version": "1.0.1",
+        "website": "https://caratsnap.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.carrierscrub/carrier-lookup",
+        "title": "CarrierScrub",
+        "description": "Check a US motor carrier's FMCSA authority, insurance and safety record: a dated GO/CAUTION/STOP.",
+        "version": "1.0.0",
+        "website": "https://carrierscrub.com/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.carriertrail/mcp",
+        "title": "CarrierTrail",
+        "description": "US carrier lookup from public FMCSA data: USDOT/MC records, authority, insurance, safety.",
+        "version": "1.0.0",
+        "website": "https://carriertrail.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.casco/cve-intelligence",
+        "title": "CVE Intelligence by Casco",
+        "description": "Free CVE lookup, dependency vulnerability checks, and CVE updates. No signup or API key.",
+        "version": "1.0.0",
+        "website": "https://casco.com/cve/agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.certadomain/mcp",
+        "title": "certadomain",
+        "description": "Domain security checks: SPF/DKIM/DMARC, DNS, phishing risk, subdomains, lookalikes, TLS",
+        "version": "0.1.1",
+        "website": "https://certadomain.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.certocrates/secplus",
+        "title": "Security+ exam prep by Certocrates",
+        "description": "Security+ exam prep: practice questions with a Socratic tutor that runs in your chat.",
+        "version": "1.0.0",
+        "website": "https://certocrates.com/secplus",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.certopolis/certopolis",
+        "title": "Certopolis",
+        "description": "Exam practice as a town-building game: AWS, Security+, CISSP, PMP. /mcp/public needs no sign-in.",
+        "version": "1.1.0",
+        "website": "https://certopolis.com/?src=mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chain305/chainsaw",
+        "title": "Chainsaw package firewall",
+        "description": "Package firewall for agents: route npm, pip and docker installs through Chainsaw.",
+        "version": "1.0.0",
+        "website": "https://chain305.com/for-agents/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chaskadev/auditor",
+        "title": "Chaska web auditor",
+        "description": "Free read-only web audit: speed, SEO, AI visibility, business data and security of a public site.",
+        "version": "1.0.0",
+        "website": "https://chaskadev.com/auditor/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chatedly/chatedly",
+        "title": "Chatedly",
+        "description": "Create, review and publish AI podcast episodes. Sign in with Chatedly (OAuth) or use an API key.",
+        "version": "1.0.0",
+        "website": "https://chatedly.com/developers/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.checkaifree/ai-image-detector",
+        "title": "Check AI Free — Image Source Clues",
+        "description": "Inspect editable image source clues. No C2PA signature verification or authenticated origin.",
+        "version": "1.0.2",
+        "website": "https://checkaifree.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.checkdmarcrecord/email-authentication",
+        "title": "Check DMARC Record",
+        "description": "Check the DMARC, SPF and DKIM records of a domain: score, issues and a suggested DMARC record.",
+        "version": "1.0.0",
+        "website": "https://checkdmarcrecord.com/mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chekzy/mcp",
+        "title": "Chekzy",
+        "description": "Search official US business and license records. Read-only public data; no auth and no PII.",
+        "version": "1.0.0",
+        "website": "https://chekzy.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chibitek/mochii",
+        "title": "Mochii work graph",
+        "description": "Mochii work graph: projects, tasks, meetings. Stiki OAuth. Not Nexus memory.",
+        "version": "2.4.2",
+        "website": "https://mochii-mcp.chibitek.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chronostiming/chronos",
+        "title": "CHRONOS · True Solar Time Bazi, Zi Wei & Astrology",
+        "description": "Deterministic True Solar Time Bazi, Zi Wei, NASA DE441 Astrology & 2027 forecasts. Zero auth.",
+        "version": "6.1.0",
+        "website": "https://chronostiming.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cinderfi/retirement-planning",
+        "title": "cinder.fi — Retirement Planning",
+        "description": "Retirement and budget planning for Canada and the US: CPP/OAS, Social Security, tax, Monte Carlo.",
+        "version": "4.6.0",
+        "website": "https://cinder.fi/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.citehawk/citehawk",
+        "title": "CiteHawk",
+        "description": "AI visibility for brands and agencies: scores, rankings, prompts, source gaps, evidence. OAuth.",
+        "version": "1.0.2",
+        "website": "https://www.citehawk.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.civic/nexus",
+        "title": null,
+        "description": "Zero-setup MCP gateway securely connecting AI to your tools with authentication and workflows",
+        "version": "0.1.99",
+        "website": "https://nexus.civic.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.claimraven/va-research",
+        "title": "Claim Raven Public VA Research",
+        "description": "Look up public VA rules, legal authority, presumptions, forms, accredited help and rating estimates.",
+        "version": "1.0.0",
+        "website": "https://claimraven.com/docs/mcp/no-account-research",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.clawgrc/mcp",
+        "title": "Claw GRC",
+        "description": "AI-native GRC: compliance scores, security findings, tickets and agent trust tiers.",
+        "version": "1.0.0",
+        "website": "https://clawgrc.com/docs/api/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.clearfills/clearfills",
+        "title": "ClearFills",
+        "description": "Deterministic pre-trade risk firewall and portfolio MCP server for AI agents (IBKR, Alpaca).",
+        "version": "0.5.1",
+        "website": "https://clearfills.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.clearmakes/agents",
+        "title": "ClearMakes Agents",
+        "description": "Ask a company's ClearMakes assistant, or search its docs, site and Drive. Sign in with OAuth.",
+        "version": "1.1.0",
+        "website": "https://agents.clearmakes.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "ory/hydra",
         "title": "hydra",
         "description": "Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go.",
@@ -4156,7 +5965,7 @@
         "website": "https://github.com/ory/hydra",
         "source": "GitHub",
         "repository": "https://github.com/ory/hydra",
-        "stars": 17740,
+        "stars": 17741,
         "language": "Go"
     },
     {
@@ -4167,7 +5976,7 @@
         "website": "https://github.com/0x4m4/hexstrike-ai",
         "source": "GitHub",
         "repository": "https://github.com/0x4m4/hexstrike-ai",
-        "stars": 16847,
+        "stars": 17070,
         "language": "Python"
     },
     {
@@ -4178,7 +5987,7 @@
         "website": "https://github.com/casdoor/casdoor",
         "source": "GitHub",
         "repository": "https://github.com/casdoor/casdoor",
-        "stars": 15169,
+        "stars": 15179,
         "language": "Go"
     },
     {
@@ -4189,7 +5998,7 @@
         "website": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
         "source": "GitHub",
         "repository": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
-        "stars": 9858,
+        "stars": 9876,
         "language": null
     },
     {
@@ -4200,7 +6009,7 @@
         "website": "https://github.com/beenuar/AiSOC",
         "source": "GitHub",
         "repository": "https://github.com/beenuar/AiSOC",
-        "stars": 9571,
+        "stars": 9734,
         "language": "Python"
     },
     {
@@ -4211,7 +6020,7 @@
         "website": "https://github.com/googleanalytics/google-analytics-mcp",
         "source": "GitHub",
         "repository": "https://github.com/googleanalytics/google-analytics-mcp",
-        "stars": 4055,
+        "stars": 4065,
         "language": "Python"
     },
     {
@@ -4233,7 +6042,7 @@
         "website": "https://github.com/snyk/agent-scan",
         "source": "GitHub",
         "repository": "https://github.com/snyk/agent-scan",
-        "stars": 3396,
+        "stars": 3403,
         "language": "Python"
     },
     {
@@ -4244,7 +6053,7 @@
         "website": "https://github.com/supercorp-ai/supergateway",
         "source": "GitHub",
         "repository": "https://github.com/supercorp-ai/supergateway",
-        "stars": 3097,
+        "stars": 3107,
         "language": "TypeScript"
     },
     {
@@ -4255,7 +6064,7 @@
         "website": "https://github.com/mukul975/cve-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/mukul975/cve-mcp-server",
-        "stars": 1841,
+        "stars": 2205,
         "language": "Python"
     },
     {
@@ -4266,7 +6075,7 @@
         "website": "https://github.com/affaan-m/agentshield",
         "source": "GitHub",
         "repository": "https://github.com/affaan-m/agentshield",
-        "stars": 1561,
+        "stars": 1573,
         "language": "TypeScript"
     },
     {
@@ -4277,7 +6086,7 @@
         "website": "https://github.com/better-auth/better-icons",
         "source": "GitHub",
         "repository": "https://github.com/better-auth/better-icons",
-        "stars": 1531,
+        "stars": 1546,
         "language": "TypeScript"
     },
     {
@@ -4288,7 +6097,7 @@
         "website": "https://github.com/erkamyaman/safe-anything",
         "source": "GitHub",
         "repository": "https://github.com/erkamyaman/safe-anything",
-        "stars": 1372,
+        "stars": 1391,
         "language": "Rust"
     },
     {
@@ -4299,7 +6108,7 @@
         "website": "https://github.com/atlassian/atlassian-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/atlassian/atlassian-mcp-server",
-        "stars": 1226,
+        "stars": 1229,
         "language": "Python"
     },
     {
@@ -4310,7 +6119,7 @@
         "website": "https://github.com/hashgraph-online/hol-guard",
         "source": "GitHub",
         "repository": "https://github.com/hashgraph-online/hol-guard",
-        "stars": 1187,
+        "stars": 1224,
         "language": "Rust"
     },
     {
@@ -4332,7 +6141,7 @@
         "website": "https://github.com/cisco-ai-defense/mcp-scanner",
         "source": "GitHub",
         "repository": "https://github.com/cisco-ai-defense/mcp-scanner",
-        "stars": 1165,
+        "stars": 1168,
         "language": "Python"
     },
     {
@@ -4343,7 +6152,7 @@
         "website": "https://github.com/agentic-community/mcp-gateway-registry",
         "source": "GitHub",
         "repository": "https://github.com/agentic-community/mcp-gateway-registry",
-        "stars": 1107,
+        "stars": 1110,
         "language": "Python"
     },
     {
@@ -4354,7 +6163,7 @@
         "website": "https://github.com/artokun/comfyui-mcp",
         "source": "GitHub",
         "repository": "https://github.com/artokun/comfyui-mcp",
-        "stars": 1041,
+        "stars": 1051,
         "language": "TypeScript"
     },
     {
@@ -4398,7 +6207,7 @@
         "website": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
         "source": "GitHub",
         "repository": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
-        "stars": 817,
+        "stars": 882,
         "language": "TypeScript"
     },
     {
@@ -4420,7 +6229,7 @@
         "website": "https://github.com/SonarSource/sonarqube-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/SonarSource/sonarqube-mcp-server",
-        "stars": 704,
+        "stars": 703,
         "language": "Java"
     },
     {
@@ -4431,7 +6240,7 @@
         "website": "https://github.com/semgrep/mcp",
         "source": "GitHub",
         "repository": "https://github.com/semgrep/mcp",
-        "stars": 686,
+        "stars": 685,
         "language": "Python"
     },
     {
@@ -4464,7 +6273,7 @@
         "website": "https://github.com/level09/enferno",
         "source": "GitHub",
         "repository": "https://github.com/level09/enferno",
-        "stars": 570,
+        "stars": 571,
         "language": "HTML"
     },
     {
@@ -4486,7 +6295,7 @@
         "website": "https://github.com/zhuyansen/agent-skills-hub",
         "source": "GitHub",
         "repository": "https://github.com/zhuyansen/agent-skills-hub",
-        "stars": 538,
+        "stars": 537,
         "language": "HTML"
     },
     {
@@ -4497,7 +6306,7 @@
         "website": "https://github.com/capture0x/AdStrike",
         "source": "GitHub",
         "repository": "https://github.com/capture0x/AdStrike",
-        "stars": 526,
+        "stars": 528,
         "language": "Python"
     },
     {
@@ -4519,7 +6328,7 @@
         "website": "https://github.com/RichardHan/mssql_mcp_server",
         "source": "GitHub",
         "repository": "https://github.com/RichardHan/mssql_mcp_server",
-        "stars": 407,
+        "stars": 408,
         "language": "Python"
     },
     {
@@ -4541,7 +6350,7 @@
         "website": "https://github.com/getagentseal/agentseal",
         "source": "GitHub",
         "repository": "https://github.com/getagentseal/agentseal",
-        "stars": 395,
+        "stars": 396,
         "language": "Python"
     },
     {
@@ -4552,7 +6361,7 @@
         "website": "https://github.com/ethanplusai/designtaste",
         "source": "GitHub",
         "repository": "https://github.com/ethanplusai/designtaste",
-        "stars": 392,
+        "stars": 402,
         "language": "JavaScript"
     },
     {
@@ -4563,7 +6372,7 @@
         "website": "https://github.com/jordanburke/reddit-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/jordanburke/reddit-mcp-server",
-        "stars": 385,
+        "stars": 389,
         "language": "TypeScript"
     },
     {
@@ -4585,7 +6394,7 @@
         "website": "https://github.com/Cy-S3c/BurpMCP-Ultra",
         "source": "GitHub",
         "repository": "https://github.com/Cy-S3c/BurpMCP-Ultra",
-        "stars": 339,
+        "stars": 342,
         "language": "Kotlin"
     },
     {
@@ -4607,7 +6416,7 @@
         "website": "https://github.com/XiHanFun/XiHan.BasicApp",
         "source": "GitHub",
         "repository": "https://github.com/XiHanFun/XiHan.BasicApp",
-        "stars": 313,
+        "stars": 314,
         "language": "C#"
     },
     {
@@ -4618,7 +6427,7 @@
         "website": "https://github.com/anolilab/lunora",
         "source": "GitHub",
         "repository": "https://github.com/anolilab/lunora",
-        "stars": 312,
+        "stars": 314,
         "language": "TypeScript"
     },
     {
@@ -4629,7 +6438,7 @@
         "website": "https://github.com/alokemajumder/Wazuh-MCP-Server",
         "source": "GitHub",
         "repository": "https://github.com/alokemajumder/Wazuh-MCP-Server",
-        "stars": 310,
+        "stars": 311,
         "language": "Python"
     },
     {
@@ -4640,7 +6449,7 @@
         "website": "https://github.com/desktop-commander/remote-desktop-commander",
         "source": "GitHub",
         "repository": "https://github.com/desktop-commander/remote-desktop-commander",
-        "stars": 311,
+        "stars": 316,
         "language": null
     },
     {
@@ -4662,7 +6471,7 @@
         "website": "https://github.com/coleam00/remote-mcp-server-with-auth",
         "source": "GitHub",
         "repository": "https://github.com/coleam00/remote-mcp-server-with-auth",
-        "stars": 302,
+        "stars": 303,
         "language": "TypeScript"
     },
     {
@@ -4695,7 +6504,7 @@
         "website": "https://github.com/speakeasy-api/gram",
         "source": "GitHub",
         "repository": "https://github.com/speakeasy-api/gram",
-        "stars": 288,
+        "stars": 289,
         "language": "Go"
     },
     {
@@ -4706,7 +6515,7 @@
         "website": "https://github.com/atom2ueki/mcp-server-synology",
         "source": "GitHub",
         "repository": "https://github.com/atom2ueki/mcp-server-synology",
-        "stars": 282,
+        "stars": 281,
         "language": "Python"
     },
     {

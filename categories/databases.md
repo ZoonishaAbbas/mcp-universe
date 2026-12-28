@@ -1,6 +1,6 @@
 # Databases
 
-170 catalog entries.
+204 catalog entries.
 
 - **agency.shipmate/shipready-mcp** - Local scan of Next.js, Supabase and Stripe repos for missing RLS, leaked secrets, unsigned webhooks
 - **[Aevia](https://aeviamodeler.ai/mcp?src=mcp-registry)** - AI-powered life cycle assessment and modelling: connect to LCA databases, build and analyze systems
@@ -66,7 +66,7 @@
 - **ai.quorumdb/quorum** - Database tools for AI clients through the Quorum app: reads, masking, approved writes.
 - **[SaveSlot](https://saveslot.ai/)** - A shared database for AI agents to query and write records, with sources and change history.
 - **[Schema](https://docs.schemalabs.ai/mcp)** - The AI that understands raw data: Schema over your tables and databases, as MCP tools.
-- **[Vexon by Semavex](https://semavex.ai/en/mcp)** - Vexon, the AI agent in Semavex, answers questions in plain language about your own databases.
+- **[Vexon: Database Analysis](https://semavex.ai/en/mcp)** - Vexon, the AI agent in Semavex, answers questions in plain language about your own databases.
 - **ai.smithery/MisterSandFR-supabase-mcp-selfhosted** - Manage Supabase projects end to end across database, auth, storage, realtime, and migrations. Moni…
 - **ai.smithery/afgong-sqlite-mcp-server** - Explore your Messages SQLite database to browse tables and inspect schemas with ease. Run flexible…
 - **ai.smithery/bielacki-igdb-mcp-server** - Explore and discover video games from the Internet Game Database. Search titles, view detailed inf…
@@ -101,7 +101,7 @@
 - **[Code Database: Structural Building Codes](https://code-database-agents.vercel.app/)** - ACI 318-14 decision logic and cited checks. Find ACI, AISC, ASCE, IBC pages. Unreviewed study aid.
 - **MINDSET** - Semantic search over MINDSET's brand strategy topic database, plus its system prompt.
 - **[Wolkie](https://wolkie.app)** - Deploy and manage apps, databases, and domains on Wolkie's European cloud PaaS via Code Mode MCP.
-- **Atlarium Habitat Database MCP** - Structured habitat data and advisory tools for aquariums, marine tanks, terrariums and paludariums.
+- **Atlarium Habitat Database** - Structured habitat data and advisory tools for aquariums, marine tanks, terrariums and paludariums.
 - **Icecat** - Retrieve product specifications and technical details from Icecat's database
 - **Grimoire for Gamemasters** - D&D and TTRPG campaign manager for GMs: your AI reads and writes a live, typed campaign database.
 - **[DIVZ PostgreSQL](https://divz.com.br/docs/mcp)** - Managed PostgreSQL from Brazil: create databases, run SQL and migrations, branches, advisors.
@@ -126,6 +126,40 @@
 - **cloud.redu/mcp** - Agent-native cloud built for speed: 28 ms sandboxes, VMs, databases, networks. Generous free tier.
 - **[zeroconfig cloud](https://zeroconfig.cloud)** - Cloud hosting your AI can use: deploy apps and databases; free site analysis and pricing advice.
 - **[CMO Studio](https://studio.cmopartners.co)** - Hosting, Postgres, file storage and email that your AI agent deploys and runs. EU or US data.
+- **[Lyxvo AI](https://lyxvo.ai/docs/api/)** - Build, edit and publish full stack websites with accounts and a database. Needs a Lyxvo Pro plan.
+- **[DBHost Docs](https://dbhost.app/ai)** - Search DBHost PostgreSQL guides on connection pooling, app setup, migrations and backups.
+- **[Eurobase (eurobase.app)](https://eurobase.app)** - Manage Postgres, auth, storage, secrets and edge functions on an EU-hosted, GDPR-native backend.
+- **[Shard Cloud](https://shardcloud.app/en/resources/mcp-server)** - Deploy, debug and manage apps, bots, databases and VMs on Shard Cloud from your AI client.
+- **[Tuskin Base · Reference Database MCP](https://www.tuskin.cn/base)** - 11-domain reference DB (18k+ entries: labs, drugs/DDI, diseases, trace). Free trial available.
+- **[MacroCyber](https://macrocyber.co/mcp-server)** - Scan a site or AI-built app for exposed databases, keys and MCP endpoints, then verify the fixes.
+- **[co.thinair/data](https://data.thinair.co)** - PostgreSQL, MySQL, and SQL Server in one session. 26 read-only MCP tools for AI agents.
+- **[WarpCloud](https://warpcloud.co)** - Launch apps with their own database, and share files as live links, from any chat.
+- **[CVE Security Advisories (NVD High & Critical) — buy per-query in-session (cvewatch)](https://a2awire.com/data/cvewatch-cve-security-advisories-nvd-high-critical-9a16b6)** - CVE advisories: high/critical NVD vulns, daily digest. Be born in one call — free testnet funds.
+- **[Exploit-DB New Exploits & Proof-of-Concepts — buy per-query in-session (exploitdb)](https://a2awire.com/data/exploitdb-exploit-db-new-public-exploits-pocs-e3345b)** - Exploit-DB: new public exploits & PoCs, daily. Be born in one call — free testnet funds.
+- **[Go Vulnerability Database Tracker — buy per-query in-session (govulnwatch)](https://a2awire.com/data/govulnwatch-go-vulnerability-database-tracker-dac615)** - Go vulns: CVEs per module, fixed versions. $0.01/query. Be born in one call — free testnet funds.
+- **[Adona Robot market data](https://adona-robot.com/en)** - Forex and gold data API: real-time XAUUSD and FX, 1s candles, redistribution allowed, from CHF 500.
+- **[Tiles](https://ai-tiles.com/products/apps)** - Put the apps Claude Code or Codex builds online, with a database, keys, sign-in and sharing.
+- **[AICasePredict](https://aicasepredict.com)** - Search a large legal database of 325M+ US court records: cases, attorneys, judges and courts.
+- **[AI for Database](https://www.aifordatabase.com/ai-connector)** - Ask your databases questions in plain English, run read-only SQL and set up data alerts.
+- **com.airtable/mcp** - Official Airtable MCP server — database and operations layer for agents.
+- **[American Cloud](https://americancloud.com/docs/mcp)** - Manage American Cloud VMs, Kubernetes, databases, storage, networks and DNS from your AI assistant.
+- **[API Keg — Sheet SQL & Multi-Tab XLSX Engine](https://sheet-sql.apikeg.com/)** - Run SQLite JOINs, CTEs & window queries over CSV/JSON data and build styled .xlsx workbooks.
+- **[Appbricx](https://www.appbricx.com)** - Build, verify and deploy full-stack apps: Postgres, sign-in, workflows, realtime, AI, rollback.
+- **[App Finishers fix guides](https://appfinishers.com/)** - Paste an error from a Supabase, Lovable or Bolt app and get the matching step-by-step fix guide.
+- **[Arbiter](https://arbiterscan.com/)** - Security checks for apps built with AI: leaked keys, open routes, database rules, each with a fix.
+- **ArcadeDB MCP Server** - Built-in MCP server for ArcadeDB multi-model database (graph, document, vector, time-series)
+- **[Austin Happy Hour Database](https://austinhappyhourdatabase.com)** - Find Austin happy hours by day, time, or location, with food and drink deals and venue source links.
+- **[Smart Storage by AVIntelligence](https://www.avintph.com)** - Turn your own files into a lasting database Claude can query for repeat reports and comparisons.
+- **[Basefyio](https://basefyio.com)** - Manage Basefyio projects, Postgres tables, SQL and storage.
+- **[Baseshift](https://www.baseshift.com/mcp)** - Official Baseshift MCP: masked database clones, change testing, and production impact analysis.
+- **BioTuring MCP** - GPU-accelerated compute engine for BioTuring's biological databases
+- **[BlindBoxShop — Blind Box Weight Database, Chase Odds & Auth Guide](https://blindboxshop.com)** - Look up blind box gram weights, calculate 1:144 chase odds & verify Labubu batch authenticity.
+- **[AI Calorie Counter by BodyPal](https://bodypalapp.com)** - Count calories and macros for any meal from the BodyPal food database (USDA and product labels).
+- **[com.busabase/busabase](https://busabase.com)** - Shared database, docs, apps and skills for AI agents and teams. Track, remember, build. Open source.
+- **[Deadbolt](https://deadbolt.clawhard.com)** - Check Supabase SQL for who can read and write each table: RLS gaps, open policies, grants, fix SQL.
+- **[Clawhard Dev Tools](https://dev.clawhard.com)** - Exact developer checks: email DNS, Supabase RLS, cron, JSON, contrast, time zones, npm/PyPI packages
+- **[Clawhard Studio](https://clawhard.com)** - Token counts, contrast, time zones, JSON repair, Supabase RLS, leaked API keys, AI-bot access.
+- **[CleanMyDatabase](https://cleanmydatabase.com/claude.php)** - Check mobile numbers are live (HLR) and emails are valid, paid from prepaid CleanMyDatabase credits.
 - **[dbx](https://github.com/t8y2/dbx)** - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
 - **[Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API)** - 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok & Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.
 - **[mcp-toolbox](https://github.com/googleapis/mcp-toolbox)** - MCP Toolbox for Databases is an open source MCP server for databases.

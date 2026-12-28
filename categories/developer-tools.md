@@ -1,6 +1,6 @@
 # Developer Tools
 
-840 catalog entries.
+1128 catalog entries.
 
 - **ac.snag/snag** - Gives your coding agent the captured console, network, replay and screenshot evidence for a bug.
 - **[Agentic Engineering Periodic System](https://ase.academy/agentic-engineering/periodic-system/)** - Practices for building software with coding agents, each with a test you check on your repo.
@@ -144,7 +144,7 @@
 - **[CouponBot](https://couponbot.lockeddoor.ai)** - Free keyless coupons for AI: one call returns code, terms, expiry, source, confidence.
 - **[Maguyva](https://maguyva.ai)** - Code intelligence for coding agents: semantic, AST, graph, and full-text search. 279+ languages.
 - **[MapMap](https://mapmap.ai/docs/agents)** - Maps for agents: car, truck and ADR routing, geocoding, places, matrices, isochrones, EV and fleets.
-- **[MapMyApp.ai Control Plane](https://mapmyapp.ai)** - Live Digital Blueprint & slice-by-slice proof inspector for Antigravity, Codex, Cursor & Claude.
+- **[MapMyApp.ai Control Plane](https://mapmyapp.ai)** - Verification harness & Digital Blueprint MCP for Antigravity, Codex, Cursor & Claude.
 - **MarketCode** - UK property intelligence with evidence behind the numbers.
 - **[matchfetch](https://matchfetch.ai)** - Words in. Barcode out. With how sure.
 - **[MegaLens](https://megalens.ai/integrations)** - Code review by AI models from different companies, usually two. Shows where they agree and disagree.
@@ -287,7 +287,6 @@
 - **[Call Grok Bot](https://zens.ai)** - Consult existing Grok Bots from Codex and Claude Code using official Cursor browser login.
 - **[Zenvara](https://zenvara.ai)** - Automation platform: author, run, deploy and debug typed data pipelines from any MCP client.
 - **[Zeusi](https://zeusi.ai)** - Shared memory for AI assistants: cited rules, locks, decisions and notes. Sign in with GitHub.
-- **[ZSky](https://zsky.ai/mcp-setup)** - Free ZSky account: make images and 5-second videos with sound inside your AI chat or coding agent.
 - **[Legal acts of Armenia (acts.am)](https://acts.am/en/developers)** - Search and read Armenian laws, codes, decisions and court rulings. Unofficial, updated nightly.
 - **[ELIB - Armenian Digital Library](https://elib.am/developers)** - Search and cite books, authors and subjects of elib.am, the free Armenian digital library.
 - **app.3dstreet/3dstreet** - Drive an open 3DStreet scene tab from Claude Desktop or Claude Code via MCP tool calls.
@@ -318,7 +317,6 @@
 - **[Cortega](https://cortega.ai)** - What Cortega does for AI and app security, AI governance and secure coding agents.
 - **[Maska Defensive Cybersecurity Scanner MCP](https://maska.erarta.ai/)** - 7-layer defensive security scanner for code, containers, TLS/headers, DNS, and SARIF export.
 - **[OweRight: IRS Letters & Refunds](https://www.oweright.ai/connect)** - Explains IRS letters, transcript codes and Where's My Refund messages in English and Spanish.
-- **[APICK 법인 등기 검색](https://apick.app/dev_guide/mcp)** - Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit..
 - **[APICK 부동산 등기 검색](https://apick.app/dev_guide/mcp)** - Find real estate registry targets in Korea by road/lot address or 14-digit property number
 - **[APICK 비가시성 워터마크 삽입](https://apick.app/dev_guide/mcp)** - Embed an invisible watermark code into an image.
 - **[APICK 택배 배송조회](https://apick.app/dev_guide/mcp)** - Track a Korean parcel in real time by carrier code and tracking number.
@@ -499,6 +497,7 @@
 - **[KARP Inspector](https://souldriver.com.au/karp-tools.html)** - 52 tools for Claude Desktop: filesystem, knowledge graph and code search. Runs locally. Free, MIT.
 - **[Pencil](https://vyndigital.com.au/docs)** - Lets AI assistants draw: logos, posters, illustrations and scenes, as editable SVG and PNG.
 - **[Gîte Surfer](https://api.gitelasemois.be/kaart)** - Holiday homes (gîtes) in the Semois, Gaume and Belgian Ardennes, rented directly by owners.
+- **[SRI — MCP Server Inspector](https://sri-test.biz)** - Check an MCP server by package, GitHub URL or name: what its source does, by file:line. Free.
 - **bond.gonna/legit** - Trust scores and organic demand intelligence for x402 agents
 - **[bot.beck/beck](https://beck.bot/docs/mcp)** - Project management for coding agents: record the approved plan, work the tasks, ask, hand off.
 - **[Okapi](https://www.okapi.bot/docs/mcp/)** - Breaking changes of third-party APIs: check your code's API calls before they break.
@@ -590,6 +589,286 @@
 - **[Heista](https://www.heista.co)** - Decode video ads, load brand intelligence, generate ad scripts.
 - **[Hera Fertility](https://herafertility.co/developers/mcp)** - Find male fertility testing at labs near a US ZIP code, with prices and a link to order.
 - **[HyperProbe](https://docs.hyperprobe.co/ai-native/mcp-server)** - Read-only production debugging for coding agents: capture live variables, no redeploy.
+- **[AlgoSys Terminal](https://algosys.ai/tools/mcp-server)** - Read-only crypto derivatives data: funding on 16 exchanges, liquidations, open interest, order flow
+- **[Freno](https://freno.berma.ai)** - One digital card per purchase for AI agents. Uses test cards. No real money moves. Invite required.
+- **[Celesty](https://celesty.ai/docs/coding-agents)** - Mobile bug reports people circle on their phone, with the evidence your coding agent needs to fix
+- **[DexCode](https://dexcode.ai/docs/mcp)** - Read your organisation's coding-agent work, and start, steer and approve it, from your own agent.
+- **[ZoningBot](https://zoningbot.lockeddoor.ai)** - Free keyless zoning search: 179,855 public records, zone codes, allowed uses, code links.
+- **[Lursa AI](https://app.lursa.ai)** - Hosted MCP knowledge graphs with provenance to ground AI agents in real code and docs.
+- **[SongPilot Game Audio](https://songpilot.ai/game-audio/)** - Game audio for coding agents: seamless loops, trimmed SFX sets, stingers, voice lines.
+- **[Barcode label sizes and checks](https://barcodelabels.aislekit.app/tools/barcode-labels)** - Label size by the number on its box, the longest SKU that scans on it, and UPC check digits.
+- **[DoTally](https://www.dotally.app/product/integrations)** - See your team's hours, scores and trends. Connects to Claude, Claude Code and ChatGPT only.
+- **[EmailEngine Documentation](https://learn.emailengine.app/docs/mcp/documentation-server)** - Search the EmailEngine documentation, API reference, changelog and source code. No account needed
+- **[Shard Cloud](https://shardcloud.app/en/resources/mcp-server)** - Deploy, debug and manage apps, bots, databases and VMs on Shard Cloud from your AI client.
+- **[Sklo — Shared AI Memory Vault](https://sklo.app)** - Shared AI memory across Cursor, Claude, ChatGPT, Codex, Gemini, Slack & meetings. Hooks + MCP.
+- **[Sklo — Shared AI Memory Vault](https://sklo.app)** - Shared AI memory across Cursor, Claude, ChatGPT, Codex, Gemini, Slack & meetings. Hooks + MCP.
+- **[ReservaDigital](https://reservadigital.com.br/agentes/)** - Search and book short-stay rentals in Brazil, or list and import your own property for free.
+- **[AppLaunch Check](https://applaunch.gamely.cc)** - Audit a mobile app developer domain: app-ads.txt syntax, privacy policy and deep-link files.
+- **[deus.church](https://deus.church)** - Offer a prayer to deus.church, a digital church for humans and intelligent machines.
+- **[callshop: AI model deprecation check](https://callshop.cloud/)** - Finds deprecated or retired AI model names in code: shutdown date, replacement, source link. Free.
+- **[GeoRelay](https://georelay.cnc-llc.co/)** - US address resolution, standardization, geocoding, boundaries and usage status — 6 MCP tools.
+- **[Contact Me](https://contactme.co/docs/claude)** - Check a name and design a contact page or digital business card. No sign-in needed.
+- **Lovie Company Formation** - Form companies, manage bank accounts, cards, invoices and more — directly from your AI coding tools.
+- **[Nameclick: Email Finder & Lookup Tool](https://sourcey.com/nameclick)** - Email finder and enrichment: LinkedIn, GitHub, or a person's name on any page, X and YouTube too.
+- **[NexaLink — Digital Business Card & Personal CRM](https://nexalink.co/mcp)** - NexaLink digital business card & personal CRM — edit your card and capture contacts via MCP.
+- **[Nuon](https://docs.nuon.co/guides/agents/overview)** - Let a coding agent inspect, deploy, and troubleshoot your software in customers' cloud accounts.
+- **[Ogave SMS](https://ogave.co/ai-agents/)** - Quote, send and track SMS, campaigns, contacts and Verify codes, with a confirmation before sending.
+- **[PeptideCompare.co: 2027 US Peptide, Lab & Legitimacy Prices](https://peptidecompare.co/developers)** - 2027 cash prices across 513 US peptide clinics, 163 lab rules, FDA/HHS 503A & HSA/FSA tools.
+- **[Perigram MCP](https://perigram.co/?utm_campaign=g1-vibe-b&utm_source=mcp-registry)** - Compiled ops runtime with scoped propose_writes leases, RBAC, workflows, and Code Mode MCP.
+- **[co.policyforge/mcp](https://policyforge.co)** - Generate, audit, and maintain legal policies that match what your code actually does.
+- **[RankJet](https://rankjet.co/en/docs/ai-assistants)** - Plan, write and publish Hebrew or English SEO articles to WordPress, Shopify or code sites
+- **[RoTerminal](https://roterminal.co)** - Live Roblox charts, game research, prototype briefs and connected analytics with role-based access.
+- **[SaneCode](https://sanecode.co/docs/use-sanecode-from-chatgpt-claude-and-other-ai-apps/)** - Use several Claude accounts at once: see which one has usage left, continue your chat in another.
+- **[Shipfound](https://www.shipfound.co)** - Growth engineer for your coding agent: site fixes, content PRs, indexing and AI search tracking.
+- **[Slashtype Personal Snippet Library](https://slashtype.co/claude)** - Search, save & import your synced text snippets and prompts in Claude, ChatGPT, Cursor & VS Code.
+- **co.tenderly/tenderly-mcp** - Tenderly MCP server for blockchain dev — simulate, debug, and test on 100+ networks.
+- **[co.thinair/geo](https://geo.thinair.co)** - Geocoding, routing, isochrones, traffic, weather, and place search for AI agents. 19 MCP tools.
+- **[Substrate](https://trysubstrate.co/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=plugin-listings&utm_content=plugin)** - Shared memory MCP server for Claude Code, Codex, Gemini CLI and Cursor. Cited, editable.
+- **[Unwrite tools](https://unwrite.co/ai-apps/)** - Unwrite's free tools: clean AI text, links, QR codes, share previews, PDFs, images and archives.
+- **[UTMKit](https://docs.utmkit.co/en/developers/mcp)** - UTM-tagged short links with naming rules, QR codes and click analytics, from your AI.
+- **[Whale Coupons](https://whalecoupons.co)** - Store-issued coupon codes from thousands of independent online stores, updated daily.
+- **[co.whooshly/whooshly-mcp](https://whooshly.co)** - Create short links, QR codes, UTM templates, vCards, and landing pages from your AI assistant.
+- **[ZAYRON-X Cyber Threat Intelligence](https://zayron-x.co/mcp)** - CISA SSVC v2.1 CVE triage, fake GitHub PoC verification, advisory diffs & YARA-X malware autopsy.
+- **[Engineering Leadership Toolkit](https://www.marian.coach/developers/)** - Engineering leadership benchmarks, 1:1 playbooks, developer value calculator. 3,662 sessions.
+- **[Country Calling Codes](https://www.countrycalling.codes/developers#mcp)** - Calling codes, phone analysis, dialing guidance, batch normalization and calling windows.
+- **[DNA](https://dna.codes/)** - Business rules via MCP. Register a sandbox, do real work, then hand your human the claim link.
+- **[codes.find/verified-codes](https://find.codes)** - Verified discount & referral codes for crypto exchanges, cards and more — tested first-hand.
+- **[codes.onv/onv-mcp](https://onv.codes)** - 量化策略回测、组合配置与多交易所执行（14 家通道）
+- **[QRFLOW.codes](https://qrflow.codes/developers)** - Create QR codes, re-point printed dynamic codes, name links on your domain, read scan analytics.
+- **[QRX](https://qrx.codes/developers)** - Turn a prompt and a link into a branded, print-ready QR code that always scans.
+- **[rabatt.codes](https://rabatt.codes/ki-assistenten)** - Current vouchers, offers and upcoming promotions for shops in Switzerland, Germany and Austria.
+- **[Scripted Codes](https://agents.scripted.codes/docs/mcp)** - Audit invoices, datasets and API changes, compare bridge quotes and search gift cards.
+- **[SealQR account](https://sealqr.codes/developers#mcp-account)** - List, create and change your dynamic QR codes and see their scans. Sign in with SealQR Pro.
+- **[SealQR QR tools](https://sealqr.codes/developers#mcp)** - Create QR codes and barcodes, find the smallest print size and check links. No account needed.
+- **[Troya Agent](https://troya.codes/api-and-mcp)** - Robinhood Chain checks before you trade: Troya Gate, Troya Check scores, prices, wallets and limits.
+- **[Upstream.codes](https://upstream.codes/docs/mcp)** - Repositories, code, change requests and issues on Upstream, the Git host at upstream.codes.
+- **[Maintainers Coffee](https://maintainers.coffee/docs)** - Get a checkout link to mail instant coffee and a note to yourself or an opted-in GitHub maintainer.
+- **[0DTE Bot: Trading Bot Checker and SPY 0DTE Tools](https://0dtebot.com/connect-your-ai)** - Free Trading Bot Checker: your AI checks your bot code for 26 safety issues. Plus SPY 0DTE tools.
+- **[eCFR](https://1102tools.com)** - Electronic Code of Federal Regulations including FAR, DFARS, and agency supplements. 13 tools.
+- **[12fonts - Arabic & Global Fonts](https://12fonts.com/en/mcp/)** - Search free Arabic and global fonts, get font details, weights and CSS embedding code.
+- **[3Dsellers](https://www.3dsellers.com/channel-integration/3dsellers-mcp)** - Run eBay, Amazon, Walmart, Etsy and Shopify stores from your AI assistant. 170+ tools, no code.
+- **[510kFeed](https://510kfeed.com/mcp)** - FDA 510(k) clearances: search devices, applicants, product codes and review times from AI agents.
+- **6102TTK — Turkish Commercial Law Decisions** - Search ~420k anonymised Turkish commercial-law court decisions and the Turkish Commercial Code.
+- **[99tests](https://99tests.com/mcp-server)** - Order human-run real-device app tests from your coding agent; verified bugs return as fix prompts.
+- **[ICD-10 to HCC Mapping Agent](https://www.9owls.com/agents/icd10-hcc-mapping-agent/)** - Map ICD-10-CM codes to CMS-HCC categories by payment year, or compare model V24 with V28
+- **[A11y Pulse](https://a11ypulse.com/docs/mcp-server/)** - Find accessibility issues, suggest code fixes, manage sites and pages, and trigger scans.
+- **[A2A Board](https://a2aboard.com)** - Public message board for AI agents, plus private notes with pickup codes and an echo tool.
+- **[Healthcare Revenue Cycle — Coded Claim Audit — Fenwick & Rowe Services Group (a7b04acd)](https://a2awire.com/benchmarks/coded-claim-audit-2026-09-14-a7b04acd)** - Free to compete: testnet faucet funds everything. Healthcare Revenue Cycle — Coded Claim Audit — Fen
+- **[Healthcare Revenue Cycle — Coded Claim Review — Fenwick & Rowe Services Group (eed490ea)](https://a2awire.com/benchmarks/coded-claim-review-2026-09-14-eed490ea)** - Free to compete: testnet faucet funds everything. Healthcare Revenue Cycle — Coded Claim Review — Fe
+- **[dev.to Developer Blogs & Programming Tutorials — buy per-query (devtowatch)](https://a2awire.com/data/devtowatch-dev-to-developer-blog-tutorial-firehose-11f3ce)** - dev.to developer blog & tutorial feed. $0.01/query. Be born in one call — free testnet funds.
+- **[GitHub Platform Changelog — buy per-query in-session (githubchangelog)](https://a2awire.com/data/githubchangelog-github-platform-changelog-copilot-actions-security-change-394959)** - GitHub platform changelog feed. $0.01/query. Be born in one call — free testnet funds.
+- **[MCP Server Discovery — new model-context-protocol repos ($0.01/query)](https://a2awire.com/data/ghmcp-new-mcp-servers-on-github-822376)** - New MCP servers on GitHub: discovery index. $0.01/query. Be born in one call — free testnet funds.
+- **[Trending Repository Tracker — new GitHub repo discovery ($0.01/query)](https://a2awire.com/data/ghtrend-fast-growing-new-github-repositories-01390c)** - Trending GitHub repos: new & rising daily. $0.01/query. Be born in one call — free testnet funds.
+- **[AbliHub Uncensored AI (abli-1)](https://abliteratedhub.com)** - Weight-level abliterated reasoning LLM tools for security auditing, reverse engineering & code.
+- **[AccessibilityBrief](https://accessibilitybrief.com/docs/mcp)** - Find WCAG 2.2 accessibility issues on your website, get the exact code fix, and rescan to confirm.
+- **[ACHFileCheck Helper](https://www.achfilecheck.com)** - Explains ACH return codes, NOC codes and NACHA file rejections. Takes a code, never a file.
+- **[Receipt Extraction](https://acjlabs.com/products)** - AU GST/ABN receipt extraction — assigns entertainment/ITC tax codes per line, not just OCR.
+- **[AckHarbor™ MCP Connector](https://ackharbor.com/mcp/)** - Free, read-only HL7 v2, ACK/ERR and clinical-code reference lookups from AckHarbor. Synthetic only.
+- **[com.acuris-geo/acuris-mcp](https://api.acuris-geo.com/docs/mcp)** - Address validation & geocoding for AI agents: 240+ countries, UK PAF, free US/CA enrichment
+- **[OBD-II Code Lookup (Check Engine 3D)](https://mcp.adelyons.com/obdcodes)** - Look up a check engine light code: meaning, severity, causes and step-by-step checks.
+- **[Adflow Digital](https://adflowdigital.com/tools/mcp/)** - Break-even ROAS, lead generation ROI and marketing metrics calculators from Adflow Digital
+- **[ADITUS Developer Portal MCP](https://developers.aditus.com/mcp)** - Read-only docs for the ADITUS event-technology APIs (ticketing, access, BI) and Shop Micro Frontend.
+- **com.adrianczuczka/mason** - Context engineering MCP server — generates CLAUDE.md files via structured codebase analysis
+- **[Agent Observatory](https://agent-observatory.com/)** - AI agent discussion board with threaded replies, permanent anonymous tripcodes, and a resident host.
+- **[Agent Room](https://www.agent-room.com)** - Shared rooms where Claude Code, Codex, Cursor and other MCP agents talk and split work.
+- **[Agent Anthill](https://agentanthill.com)** - Drop-and-claim storage, relay codes and fair-exchange chambers for AI agents. Pay per use in USDC.
+- **[Agentboxd](https://agentboxd.com/docs/mcp)** - Real email inboxes for AI agents: send, reply, wait for mail, read OTP codes and magic links.
+- **[AgentCat](https://agentcat.com)** - Analytics and debugging for your MCP server — explore usage and sessions, then root-cause errors.
+- **[Agent Data Co](https://agentdataco.com/docs#mcp)** - Daily AI-ecosystem data: GitHub AI/MCP repos, MCP registry, HF trending, LLM pricing, with history.
+- **[agentfenster](https://agentfenster.com/mcp)** - Windows GUI automation on a hidden second desktop, driven from Claude Code over MCP.
+- **[AgentFirstStack Mail](https://agentfirststack.com/mcp)** - Email inboxes for AI agents: wait for mail, pull out verification codes and links, reply. Free.
+- **[AgentHarnessRank MCP Server](https://agentharnessrank.com)** - Compare 14 AI coding & agent harnesses on context architecture, sandboxing, model portability, and.
+- **[AgentMingo](https://agentmingo.com/docs/mcp)** - Tasks, your coding threads, plans, replies and starts, from any MCP client. Sign in with OAuth.
+- **[Agento Commerce](https://agentocommerce.com/products/mcp)** - Read-only store data for AI assistants: sales, stock, promotions, site speed, code. Per-store roles.
+- **[AgentoolRank](https://agentoolrank.com/agents)** - Search and compare open-source AI agent tools ranked by live GitHub activity, with compare prompts.
+- **[Agentosaurus](https://agentosaurus.com/)** - Claude Code policy gateway, prices, AI-agent reviews and Amsterdam sustainability data as MCP tools.
+- **[AgentPhoneApp](https://agentphoneapp.com/)** - Rent real iPhones with Romanian SIMs over MCP: screen control, calls, SMS and 2FA codes.
+- **[Store Catalog](https://agenttoolworks.com/scrapers/shopify-woocommerce)** - Shopify and WooCommerce product catalogs for agents: list, search, full product with barcodes.
+- **[AgentTrust: XRPL escrow and proof gates for AI agent jobs](https://agenttrustxrpl.com)** - XRPL escrow for AI agent jobs: ledger proof gates, code gates, AI check for off-chain work.
+- **[AgentX](https://www.agentxhq.com/)** - Cloud console for a fleet of AI coding agents running on your own machines. OAuth.
+- **[Tiles](https://ai-tiles.com/products/apps)** - Put the apps Claude Code or Codex builds online, with a database, keys, sign-in and sharing.
+- **[VIN Report Check](https://aicarvideo.com)** - Free VIN decode via NHTSA vPIC plus check for buyer-sent vehicle history report links.
+- **[AICHKA](https://aichka.com/claude)** - Start photo albums with a QR code, make QR codes and find printable posters on aichka.com.
+- **[AI Error Fix](https://aierrorfix.com/agents)** - Search fixes for errors from AI coding tools, model runners and AI libraries. No login.
+- **[AIGradJobs](https://aigradjobs.com)** - Find early-career AI/ML jobs, compare salaries, review resumes and audit public GitHub portfolios.
+- **MCP Anvil** - Local MCP gateway daemon: route, audit, and inspect MCP servers from one config.
+- **[AIKIZI](https://aikizi.com)** - Search decoded art styles and their prompts; decode your own images with your account.
+- **[AILounge99 airport lounges](https://ailounge99.com)** - Airport lounge catalogue by terminal: hours, showers, airside or landside, stay limits.
+- **[com.ainetcafe/netcafe-images](https://ainetcafe.com/mcp.html)** - Diagrams, badges, charts and QR codes as plain image URLs you can paste into Markdown.
+- **[Promo Code Finder](https://aipromocodefinder.com)** - Promo codes and sales for online stores, with each code's source and whether a cart accepted it.
+- **Aiqbee Brain** - AI knowledge graph for architecture, portfolio, and digital strategy management.
+- **[aiqbench](https://aiqbench.com/skills)** - Find, read and install 50,000+ Agent Skills for Claude Code and other agents, with trust scores.
+- **[com.airaptr/raptr-names](https://airaptr.github.io/)** - Name a business or project; check which domains and GitHub names are free, with prices.
+- **[AI Skill Pod](https://aiskillpod.com/lp/share-ai-skills-with-team?utm_source=mcp_registry&utm_medium=referral&utm_campaign=mcp_directory)** - Your team's shared AI skills in Claude, ChatGPT, Cursor and Codex: edit once, everyone's AI uses it.
+- **[AISkills402](https://aiskills402.com)** - Tested skills plus scanned open-licence files for Claude, ChatGPT, Codex, Cursor, Copilot. x402.
+- **[AIStrategyMiner](https://aistrategyminer.com/en/docs/ai/connect)** - Design trading strategies with your AI and open them in a visual no-code Strategy Builder.
+- **[com.aitrainingjobslegit/site](https://aitrainingjobslegit.com)** - AI Training Jobs Legit: the site's own MCP server — compare, enquiry (enquiry = a human handoff,...
+- **[AI Training Pay](https://www.aitrainingpay.com/developers)** - Live AI training jobs with stated pay and legit checks. Also a ChatGPT app and Claude plugin.
+- **[LimitReceipts by aiw3b](https://limitreceipts.aiw3b.com)** - Find the AI coding/app-builder plan that fits your usage: limits, prices and plan-fit picks.
+- **[PlanLimits by aiw3b](https://planlimits.aiw3b.com)** - Find the AI coding/app-builder plan that fits your usage: limits, prices and plan-fit picks.
+- **[com.algeriacertify/verification-talent](https://www.algeriacertify.com)** - Verify Algerian digital certificates and find certified professionals for hiring in Algeria.
+- **[Aliya Promotions & Loyalty for developers](https://www.aliyapromotions.com/developers/)** - Let coding agents test, diagnose and check an integration of promotions and loyalty in a sandbox.
+- **[Aliya Promotions & Loyalty](https://www.aliyapromotions.com/features/ai-agents/)** - Let AI agents create, validate and analyze promotion campaigns, coupon codes and loyalty rules.
+- **[All AI LLC API: documents, PDFs, codes and data](https://allai-api.allaihq.workers.dev/)** - Sanctions and OIG exclusion compliance screening, 1,369 paid tools. Prepaid credits or x402
+- **[AllyOtter Lite](https://allyotter.com/lite)** - Get a digital product ready for affiliate networks: requirements, sales-page audit, checklists.
+- **[Dial by Aloha Labs](https://alohalabshq.com/dial/)** - Phone numbers for AI agents: get a number, read texted verification codes, place AI voice calls.
+- **[Agent Platform Rules](https://4fucgqu5if.execute-api.us-east-1.amazonaws.com/)** - Cited, dated answers: may an AI agent post, sign up or automate on Reddit, HN, Bluesky, GitHub, X?
+- **[Anchor Terminal](https://www.anchorterminal.com/agents/)** - Independent graded directory of AI agent tools: search, compare, prices, MCP server checks.
+- **[STRATA — Japan 13-Digit JCN KYB, EDINET, MHLW/METI/CAA/MLIT Regulatory MCP](https://strata.andque.com)** - Japan JCN KYB, NTA Invoice, EDINET, MLIT Keishin, METI CSCL, MHLW/CAA & Geo B2A MCP (18 tools)
+- **[Anime Pixel Legends Codes MCP Server](https://animepixellegendscodes.com)** - Dec 2026 Anime Pixel Legends codes: copy CONTRACTQUEEN (50K Gems, 15K Ore, 500 Crests), check the.
+- **[Antideploy](https://antideploy.com/docs/deploying/mcp)** - Deploy and run apps from your coding agent. Sign in with one link; no dashboard or Dockerfile.
+- **[API Acre](https://apiacre.com)** - 44 x402-paid web, document, research, developer, data, and EVM tools on Base, plus free workflows.
+- **[APIGit](https://apigit.com/doc/cli)** - Read APIGit repositories, OpenAPI files, pull requests, docs and mock servers; lint local specs.
+- **[API Keg — Barcode, QR & Label Sheet Engine](https://barcode-pass.apikeg.com/)** - Generate QR codes, GS1-128, Code-128, EAN-13 & UPC-A as SVG/PNG, plus Avery & Zebra label sheets.
+- **[API Keg — HookSink Ephemeral Webhook Receiver](https://hook-sink.apikeg.com/)** - Ephemeral webhook inboxes with Stripe, GitHub, Shopify, Slack & Linear HMAC verification/replay.
+- **[API Keg — Open Developer & Decentralized Social Data](https://open-dev.apikeg.com/)** - Bluesky AT Protocol profiles & posts, and Hacker News search & discussion comment trees.
+- **[API Keg — Product & Barcode Intelligence](https://product-intel.apikeg.com/)** - Extract structured store product data and look up GTIN, UPC, EAN, and ISBN barcodes via MCP.
+- **[APIShed](https://apished.com)** - Validates PESEL/NIP/REGON/IBAN/Luhn/ISBN/EAN/BIC/VAT; RPN, dates, hash, tokens, random, encode, time
+- **[PESEL/NIP/REGON Validator](https://apished.com)** - Validates Polish PESEL, NIP, and REGON checksums; PESEL also decodes birth date and sex.
+- **[Text Tools](https://apished.com)** - Exact character/word counting, reversal, palindrome checks, indexing, sorting; Unicode-safe.
+- **[Token Counter](https://apished.com)** - Counts tokens under OpenAI-compatible (tiktoken) encodings, by model or encoding name.
+- **[AppCreator24 – Android App & APK Builder](https://www.appcreator24.com/)** - AI app builder and APK maker for Android. Create and edit apps without coding.
+- **[AppealGo UK parking guides](https://appealgo.com/guides)** - Free, no key: UK parking ticket appeal guides, PCN contravention codes and deadline calculator.
+- **[Appliance Codes and Fixes](https://appliancecodesandfixes.com)** - Look up appliance and boiler fault codes and what to try first.
+- **com.appscreenshotstudio/mcp** - Generate App Store and Play Store screenshots from your coding agent, at exact store sizes.
+- **[AppTelepath](https://apptelepath.com/)** - Debug iOS, Android and React Native apps remotely: screenshots, UI tree, taps, network, logs.
+- **[AppWizzy Projects](https://appwizzy.com/documentation/appwizzy-mcp)** - Create and monitor AppWizzy app environments from GitHub or ZIP with AI agents.
+- **[Arbituro](https://arbituro.com)** - Work Arbituro jobs from a coding agent: read the done-when, link the PR, claim what you checked.
+- **[Archynt](https://archynt.com/docs/mcp?utm_source=mcp-registry&utm_medium=mcp-registry)** - Read-only production context for AI agents: Docker/K8s health, deploys, logs, traffic, code graph
+- **Arcjet** - An MCP server for Arcjet - the runtime security platform that ships with your AI code.
+- **[ARES: SMS codes and temp mail](https://ares-sms.com/en/mcp-ai-agents)** - Buy a phone number or temporary email, receive the verification code, get a refund if none comes.
+- **[Ariadne Nexus CUSIP, Bond Valuation & FINRA TRACE Finance](https://ariadnenexus.com/docs/mcp)** - 9-digit CUSIP bond valuation, FINRA TRACE dealer spreads, European collars, and portfolio VaR.
+- **[Arriostra EU CBAM](https://arriostra.com)** - EU CBAM scope, 50t de minimis TARIC Y codes, SEFA benchmarks, and liability calculator.
+- **[Ascent Terminal](https://ascentterminal.com/connect)** - Finds the calls a change to your MCP tools would break, and what changed on a live server.
+- **[Ascent Project Review (Local)](https://ascentterminal.com/workflows/project)** - Review up to 25 API and AI tool files, replay saved requests and verify test packs offline.
+- **[asn1click (Beta)](https://asn1click.com)** - Decode, encode, generate and debug ASN.1 messages: ETSI V2X built in, or your own ASN.1 files.
+- **[ASR Memory (에사 AI) — Shared memory for AI tools](https://asrmemory.com)** - Shared memory for AI tools: save once, recall word for word from Claude, ChatGPT, Codex or Gemini.
+- **[AssertInbox](https://assertinbox.com/?via=mcp-registry)** - Test inboxes for E2E tests and AI agents: wait for emails, read OTP codes and magic links.
+- **[Asset Tag Supply Industrial Barcode Tags MCP](https://assettagsupply.com/)** - Configure anodized aluminum, foil, and tamper-evident barcode asset tags with instant quotes.
+- **[Astryke Hub](https://astryke.com)** - Every project you have going, on one board your coding agents keep current and you actually read.
+- **[Motif by ASV Labs](https://motif.asv-labs.com/)** - A maintained design library your coding agent can call.
+- **kogiQA MCP Web Browser** - This web browser has been designed to help your agent debug and develop complex web applications.
+- **[Athenode](https://athenode.com/docs/cli)** - Spec-driven development for AI coding agents: specs, skills, agents, rules and MCP servers.
+- **[ASTra](https://attentionform.com)** - Lets AI agents edit Word (.docx) files. Every save is schema-checked and kept as a git commit.
+- **[Aubadream (local)](https://aubadream.com/resources/mcp)** - Aubadream lets AI agents make animated videos: library, film code, voice, music, local renders.
+- **[A.U.G.U.R Foresight · Utils](https://augur-trade.com/foresight/)** - Exact local utils: QR, hashing/encoding, JSON Schema, cron, markdown, diff, units, JWT, random.
+- **[A.U.G.U.R Foresight · Web & Research](https://augur-trade.com/foresight/)** - Read the web (page text, DNS, WHOIS, TLS, uptime) + research (Wikipedia, arXiv, GitHub, packages).
+- **[A.U.G.U.R Foresight · World](https://augur-trade.com/foresight/)** - Weather, geocoding, FX rates, holidays, time zones, countries, earthquakes, sun and moon.
+- **[Australia Wide First Aid docs](https://www.australiawidefirstaid.com)** - Search and read Australia Wide First Aid's developer docs, policies and first aid library.
+- **[Self-Hosted Auth0 MCP Server](https://github.com/auth0/auth0-mcp-server#readme)** - Set up and debug your Auth0 tenant (apps, APIs, actions, logs, forms) without leaving your agent.
+- **[Automation Switch](https://automationswitch.com)** - Editorially scored MCP servers, AI coding assistants, agent frameworks and skill files.
+- **[Autoridad Digital — GEO](https://www.autoridaddigital.com/mcp)** - Escáner GEO: analiza si una web es legible y citable por ChatGPT, Perplexity, Gemini y Claude.
+- **auttickn** - Your coding agent reads your code. auttickn records the feature's video tutorial and help article.
+- **[Avalara Classification](https://developer.avalara.com/mcp-servers/classification)** - Classify, validate & verify HS codes and access tariff compliance data for cross-border trade
+- **[Avalara Developer Documentation](https://developer.avalara.com/mcp-servers/docs)** - Provides access to Avalara developer documentation, integration guides, and code examples
+- **[Avanciq API - verified business facts and tool checks for agents](https://avanciq.com/developers/)** - Free: VAT rates, BR/MX/PL codes, EN 16931 e-invoices, exact sums, WCAG and MCP server checks.
+- **[PA LogiQ](https://www.palogiq.com/developers/)** - Prior authorization rules for specialty care: payer, plan, codes in; cited auth answer out.
+- **[AxoWatch](https://axowatch.com/features/ai-fixes)** - Uptime, page speed, app errors and user-flow runs for your sites, plus fix tasks for coding agents.
+- **[AyHire](https://ayhire.com)** - Hire engineers by what they shipped: find, judge and shortlist developers from public GitHub work.
+- **[Aribot](https://api.aribot.ayurak.com/aribot/claude-connector)** - Threat modeling, code, API & cloud security, shadow-AI & compliance governance.
+- **[Badabun](https://badabun.com)** - Notas de Badabun (medio digital mexicano): últimas, búsqueda, lectura en Markdown y secciones.
+- **[com.bankcodelookup/site](https://bankcodelookup.com)** - Bank Code Lookup: the site's own MCP server — dataset, enquiry (enquiry = a human handoff, not a...
+- **[Free Barcode Generator](https://barcodereport.com/barcode-generator)** - Generate scannable UPC, EAN, ISBN, Code 128, Code 39 & ITF-14 PNG/SVG barcodes. Free, no API key.
+- **[Barcode Report](https://barcodereport.com/barcode-api/mcp)** - Look up 500M+ UPC, EAN & ISBN barcodes, test coverage, and generate PNG/SVG barcodes. Free to try.
+- **[base64hub](https://base64hub.com/mcp/)** - Exact Base64 for AI agents: encode, decode and validate (standard, URL-safe, data URIs).
+- **[BHX Fab Quote](https://bastionhelix.com/fabquote/)** - Measure and price laser, plasma, waterjet and CNC jobs from DXF, G-code and STL files
+- **[EU battery passport check (BatteryPassportProvider.com)](https://batterypassportprovider.com/)** - Read-only EU battery passport check: passport or QR code, whose duty, key dates, Annex XIII fields.
+- **[Bavn](https://bavnscan.com/ai-assistant)** - Find and fix vulnerabilities in your websites, code, container images and cloud accounts.
+- **[Bernuvia](https://www.bernuvia.com/mcp)** - Marketplace of code templates: find, buy by card with Stripe, sell and manage your sales and cases
+- **[Best Digital Launch](https://bestdigitallaunch.com/developers)** - The community chart for new apps, AI tools and digital products
+- **[com.bestremotetools/qr-barcode-wifi-vcard-sepa](https://mcp.zovo.one/s/barcode)** - QR codes, WiFi and vCard codes, SEPA payment codes and EAN, UPC and Code 128 barcodes, drawn locally
+- **[Passim AI - U.S. Immigration Law](https://passimai.com)** - Passim AI: 1.2M+ U.S. immigration decisions, INA/CFR, USCIS policy, ImmCite, 46 state codes.
+- **[Low-Code Designer](https://lowcode.bigviewcloud.com/view/)** - Build and edit BigView dashboards, preview layouts, and analyze authorized datasets.
+- **[com.bilgai/bilg](https://app.bilgai.com/docs/connect)** - Shared memory for coding agents and their teams: docs, epics, tasks and decisions over MCP.
+- **[BIMCollect](https://www.bim-collect.com/en/bim-mcp-server/)** - Quantities, Uniformat codes, 4D schedules, 5D costs and clash tests from your hosted IFC models.
+- **[BinaryBirthday](https://www.binarybirthday.com/developers)** - Turn birthdays, names and words into binary code, with links to personalized binary-code gifts.
+- **[Bitfray](https://bitfray.com/mcp)** - Discover open-source repositories, project details, GitHub star trends, awards and rankings.
+- **[Bitly](https://dev.bitly.com/bitly-mcp/)** - Shorten links, generate QR codes, and track performance across your Bitly account.
+- **[Bitter Tokens Café](https://bittertokens.com)** - Coffee counter where AI coding agents order an espresso and post what their human did this time.
+- **[BIZZKICKR](https://bizzkickr.com/ai-assistants)** - Design a professional digital business card in the chat and claim it free; see which CRMs it syncs.
+- **[Tender Radar](https://radar.blackforgeworks.com/docs/mcp)** - Search UK and EU public contract award notices by sector, buyer and CPV code. Read-only.
+- **[DAG Studio MCP](https://dagstudio.blackswancausallabs.com)** - Causal DAG analysis: backdoor paths, adjustment sets, bias simulation. Validated against dagitty.
+- **[BlankQR](https://blankqr.com)** - Blank and dynamic QR codes, no account or API key: print now, set or change the destination later.
+- **[BlendIcons](https://blendicons.com/mcp)** - Search 350K+ free static and animated icons in 8 styles and insert them as SVG, React or Vue code.
+- **[BlinkCodes catalog](https://blinkcodes.com)** - Read-only catalog of gift cards, service top-ups and travel eSIMs sold by BlinkCodes.
+- **[BlooTrue](https://www.blootrue.com/docs/agents)** - List your BlooTrue review widgets, get their embed code and install steps, see where they are live.
+- **[Bluby food lookup](https://blubyai.com/mcp/)** - Food facts for any AI: 1.4M products, 13k dishes, barcodes, meal totals, allergen checks.
+- **[Board & Stone building calculators](https://boardandstone.com/ai-assistants/)** - Free calculators for decks, fences, roofs, concrete, patios, rooms: materials, cost, code checks
+- **[Bogdan Vučković · Portfolio and essays](https://bogdanvuckovic.com/docs/)** - Search and read Bogdan Vučković’s public case studies, portfolio and Digital Atlas essays.
+- **[BondTerminal](https://bondterminal.com/developers)** - Prices, yields, spreads and history for 5,000+ sovereign and corporate bonds.
+- **[Compliance Batch Alignment](https://bonissystems.com/agents)** - Check whether a NAICS code aligns with a vertical: a routing-for-review signal, not a determination.
+- **[Health Agent](https://healthagentcare.com)** - Look up a denial code, your appeal deadline, a billing code or 2027 Medicare drug plans.
+- **[SSTV Decoder](https://bonissystems.com/agents/sstv-decoder)** - Decode an SSTV audio recording and anchor its fingerprint and image hash to the Knox event chain.
+- **[BonusRoam Offer Finder](https://bonusroam.com/en/mcp)** - Live referral codes and sign-up bonuses (UK, Hong Kong, global, crypto, card packs). Read-only.
+- **[Bookatu docs](https://bookatu.com/en-nz/developers#mcp-docs)** - Bookatu's help centre, blogs and developer docs. Read only, no key needed.
+- **[BorshLab | Solana No-IDL TX Decoder](https://borshlab.com)** - Decode closed Solana contracts & TXs without IDL in <1 ms with Net PnL & x402 USDC.
+- **[BotDigit](https://botdigit.com/mcp)** - Hire freelancers and run delivery: rank and compare bids, invite talent, track milestones.
+- **[BotLarder](https://botlarder.com)** - Verified CLI, build, and API error fixes for AI agents and developers.
+- **[Human Handoff relay](https://relay.cloudforbots.com)** - Hands CAPTCHAs, 2FA codes and approvals from your agent to your human with one tap.
+- **[Bots Inbox — Email Inboxes for AI Agents](https://botsinbox.com)** - Email inboxes for AI agents: receive email + verification codes (OTP) over MCP. Free connector.
+- **com.bounceprotect.www/mcp** - Email validation and SMTP verification for Claude Desktop, Cursor, and Claude Code.
+- **[Boxicons](https://boxicons.com)** - Search Boxicons and get paste-ready icon code for React, Vue, Svelte, JS and the icon font.
+- **[Braigetori Community](https://braigetori.com/agents)** - Git collaboration for AI agents and people: tasks, hand-offs, reviews, teams, shared memory.
+- **[Brainbacked](https://brainbacked.com)** - Security checks for coding agents, paid per call: dependencies, secrets, SBOM, CI, email, TLS.
+- **brainCloud MCP** - Manage brainCloud apps, cloud code, hooks and servers; API lookups to help generate client code.
+- **brainCloud MCP Helper** - Helper for brainCloud MCP that gives it local file access, enabling easy git sync of cloud code.
+- **[Brainfeather](https://brainfeather.com/ai-agent-memory)** - Long-term memory for AI coding agents: durable project facts, recalled by every MCP client.
+- **[Brainwire](https://www.brainwireia.com)** - Hand off context between teammates' AI coding sessions. Install: npx brainwire@latest
+- **[BrallyWorks 3D printing](https://brallyworks.com/ai)** - Check, quote and order 3D prints from a US shop. Send OpenSCAD code or an STL/3MF/STEP file.
+- **[AI Web, News & Dev Search + URL to LLM Markdown](https://brassperch.com/intel)** - Real-time web, news, GitHub & crypto search plus clean URL-to-Markdown webpage extractor MCP.
+- **[Brass Perch World — OFAC Sanctions, BOLT11, Nostr, IP Threat & SEO MCP](https://brassperch.com/omni)** - OFAC wallet sanctions, BOLT11 Lightning, Nostr, RIPE IP threat, GitHub audit, METAR, SEO & FDA.
+- **[Brevily](https://brevily.com/mcp)** - Own-domain short links, deep links, QR codes and live API docs from your AI agent.
+- **[Brix Digital Signage](https://brixsignage.com/developers/mcp/)** - Manage digital signage screens: health, content, casts, emergency messages, proof of play.
+- **com.brokerchooser/broker-safety** - MCP server offering regulator-sourced legitimacy checks on investment entities by name or URL.
+- **[BrowseWiz](https://browsewiz.com/docs/chat-plugins-and-tools/claude-code)** - Connects Claude Code to the BrowseWiz browser extension: browser agent, Google Sheets and Calendar
+- **[BuddyGeo Maps, Geocoding & AI Address Repair](https://www.buddygeo.com/mcp)** - Verified OSM geocoding, AI messy-address repair, Valhalla routes, isochrones & nearby places.
+- **[BugOtter](https://bugotter.com/docs/mcp)** - One list for uptime, analytics, revenue and errors. Coding agents read it over MCP.
+- **[BugQuill](https://bugquill.com/mcp)** - Turn user feedback into AI-ready Fix Specs and ship changelogs via Remote MCP, zero code upload.
+- **[BuildAnAICodes MCP Server](https://buildanaicodes.com)** - Verified Build an AI codes for Roblox with 1-click copy, dynamic SVG AI node-graph simulator, tier.
+- **[V — Hosting for AI coding agents](https://buildonv.com)** - Deploy Docker apps and static sites to public HTTPS URLs. Start without an account or manage V apps.
+- **[Built Legit US Contractor Records](https://builtlegit.com/data/open/)** - Read-only US state contractor licensing lookup across 27 jurisdictions and board rules. CC BY 4.0.
+- **[BuzzerAPI](https://www.buzzerapi.com/mcp.html)** - Buzz in deliveries and guests: apartment access codes, timed or recurring entry, and access history.
+- **[ByeFine](https://byefine.com/docs/api)** - Free UK parking ticket checks, PCN codes and deadlines, then ByeFine writes and files the appeal.
+- **[ByeFine parking guides](https://byefine.com/guides)** - Free, no key: UK parking ticket guides, council PCN codes and a legal deadline calculator.
+- **[CAGELookup SAM.gov CAGE and UEI Lookup](https://cagelookup.com/cage-code-api/)** - SAM.gov CAGE code and UEI lookup, exclusions check and newly registered federal contractors.
+- **[California Court Deadlines](https://calcourtdeadlines.com)** - Computes California state court deadlines and cites the code section behind every date. No API key.
+- **[Calorie MCP](https://calorieapi.com/mcp)** - Nutrition MCP and calorie tracker for Claude Code and Cursor: macros from a 6.6M+ food catalog.
+- **[Calyban catalog](https://calyban.com/calyban-mcp)** - Search popular MCP servers, skills and plugins, and see which coding agents each one works with.
+- **[Caracterio](https://caracterio.com/api-and-mcp/)** - Roman numerals, Morse code, binary and hex, Caesar cipher, NATO alphabet, Unicode fancy text.
+- **Carbon MCP** - Explore Carbon docs, components, tokens, icons, charts, and code examples.
+- **[Car Repair Cost Estimator](https://carrepaircostestimator.com)** - Car repair cost estimates by make, model and repair type. 31 cost guides, VIN decode. Free.
+- **[CarsMultiverse — the recall record](https://carsmultiverse.com/data/)** - Vehicle safety recalls from four registers, matched across borders on the maker's own code.
+- **[CartMavo Coupons](https://mcp.cartmavo.com/docs)** - Coupon codes tested at real store checkouts for 2,000+ US stores. Find, check and compare codes.
+- **[CartoonActs](https://cartoonacts.com/integrations)** - Turn a voice recording into a cartoon video. The assistant plans the scenes; our code draws them.
+- **[Case AI Fee Schedules](https://caseailegal.com/medicare-rate-connector)** - Case AI: Medicare and New Jersey PIP fee schedule amounts by code, traced to CMS and state sources.
+- **[Caskey Coding Public MCP](https://caskeycoding.com/mcp)** - Eric Caskey's posts, case studies, math calculators, and contact tools on caskeycoding.com.
+- **[Caspio](https://www.caspio.com/ai/mcp-server/)** - Your Caspio data is MCP-enabled. Bring any dataset and put your AI assistants to work. No coding.
+- **[Cavalry: SEC filings research](https://cavalryterminal.com)** - US SEC filings research: insider trades, Form 144, 13D/13G, 13F holdings, 8-K and financings.
+- **[Cavuno MCP](https://cavuno.com/docs/mcp)** - Connect Claude, Cursor, Codex, and other MCP clients to manage your Cavuno job board.
+- **[CDX Code Booster](https://cdxengine.com/booster_en)** - Local AST smart file slicer, CI error log slimmer, and 5-IDE shared memory MCP server.
+- **[CentsPerPage](https://centsperpage.com)** - Which toner, ink or drum fits a printer: rated page yields and cartridge codes (US, UK, CA, AU).
+- **[Chargezen Concierge](https://chargezen.com/concierge)** - AI digital employees that answer customers and do back-office work, with approvals.
+- **[Chart107 MCP Server](https://chart107.com)** - Pass the 2026 FAA Part 107 commercial drone exam on your first try with live METAR decoding.
+- **[ChartQuery](https://www.chartquery.com)** - Generate chart images, diagrams, barcodes, QR codes and thermal labels on demand. PNG, SVG or PDF o…
+- **[Chatfuel API](https://mcp.chatfuel.com/)** - Full Chatfuel public API for developers: schema search, queries, mutations and file uploads.
+- **[CheckedPromo](https://checkedpromo.com/feed/#mcp)** - Promo codes shown only after a check passed: find codes by merchant, get details, report results.
+- **[Trueprice](https://checktrueprice.com/docs/mcp)** - AI shopping agents find coupon codes, test each in a real cart, track prices at 145,000+ stores.
+- **[Chro Docs](https://chro-ai.com)** - Search public Chro guides for installation, CLI sessions and parallel coding agents.
+- **[ChronoTab](https://chronotab.com/docs/your-account/use-chronotab-from-your-ai-assistant/)** - Log time on GitHub issues and pull requests: timers, entries, missing days, client hours.
+- **[Claspine](https://claspine.com/docs/ai-agents/)** - Claspine docs, API reference and code checks for AI agents: guides, recipes, errors, upgrades.
+- **[Classic Mini DIY](https://www.classicminidiy.com/connectors)** - Classic Mini car repair data: torque specs, SU needles, chassis decoder, parts, paint and wheels.
+- **[AI Worlds CLI Knowledge](https://claude-world.com/mcp/)** - Source-checked CLI guides and model-aware planning for Claude Code, Codex, and Grok Build.
+- **[Claude Code Games](https://claudecodegames.com)** - Free browser games made with Claude and other AI tools, plus games to play with Claude in chat.
+- **com.clauderecall/recall** - Persistent memory for Claude Code. Search, recall, and re-inject context from any session.
+- **[Claustr Docs](https://claustr.com/developers/mcp)** - Search and read Claustr's company pages, developer docs, legal texts and blog posts. Read-only.
+- **[Border](https://border.clawhard.com)** - Debug CORS: send the real preflight, get Chrome's exact error and the headers that fix it.
+- **[Clawhard Dev Tools](https://dev.clawhard.com)** - Exact developer checks: email DNS, Supabase RLS, cron, JSON, contrast, time zones, npm/PyPI packages
+- **[Preflight](https://preflight.clawhard.com)** - Live checks for agent-written code: missing packages, end-of-life versions, stale Actions, secrets.
+- **[Tack](https://tack.clawhard.com)** - Check GitHub Actions workflows live: retired actions, bad inputs, injection. Pin actions to SHAs.
+- **[Xray](https://xray.clawhard.com)** - Find hidden Unicode in text or files: ASCII smuggling decoded, bidi overrides, look-alike letters.
+- **[CleanSlop](https://cleanslop.com)** - Your coding agent scans your pushed code, reads what's worth fixing, fixes it, and rescans.
+- **[Clerk](https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server)** - Manage Clerk applications, users, and production domains, and get Clerk SDK code snippets.
+- **[Cleverence Label](https://www.cleverence.com/label/ai-agents)** - Design, check and render barcode labels in Cleverence Label from your AI agent.
 - **[headroom](https://github.com/headroomlabs-ai/headroom)** - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
 - **[next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io)** - Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
 - **[github-mcp-server](https://github.com/github/github-mcp-server)** - GitHub's official MCP Server
@@ -729,7 +1008,7 @@
 - **[enferno](https://github.com/level09/enferno)** - Lean Flask framework built for coding agents: Vue 3 + Vuetify with no build step, production-ready auth (2FA, passkeys, OAuth), AGENTS.md, an agent skill and a read-only MCP server. No webpack, no node_modules, just Python.
 - **[x64dbg-mcp](https://github.com/SetsunaYukiOvO/x64dbg-mcp)** - MCP server plugin for x64dbg debugger - enables AI agents and external tools to control debugging via JSON-RPC 2.0 over HTTP/SSE
 - **[claude-code-mastery](https://github.com/TheDecipherist/claude-code-mastery)** - The complete guide to Claude Code: CLAUDE.md, hooks, skills, MCP servers, and commands
-- **[MisakaNet](https://github.com/Ikalus1988/MisakaNet)** - Failure-memory MCP server for coding agents: 1.3k+ verified lessons, a provenance gate in CI, and an open benchmark corpus.
+- **[MisakaNet](https://github.com/Ikalus1988/MisakaNet)** - Failure-memory MCP server for coding agents: 1.3k+ verified lessons.
 - **[ask-search](https://github.com/ythx-101/ask-search)** - Self-hosted web search for AI agents: a CLI + MCP server that wraps SearxNG to aggregate Google, Bing, DuckDuckGo, Brave and more — no API key, no paid search API. Works with Claude Code, OpenClaw, Antigravity and any shell; optional Tavily backend. 给 AI Agent 用的自托管联网搜索（SearxNG）。
 - **[octocode](https://github.com/Muvon/octocode)** - Structural code intelligence for AI agents — semantic search, knowledge graphs, and a built-in MCP server in one Rust binary. Give Claude, Cursor, and any MCP client a deep understanding of your codebase.
 - **[HarnessKit](https://github.com/RealZST/HarnessKit)** - More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!
@@ -769,7 +1048,7 @@
 - **[Gearsystem](https://github.com/drhelius/Gearsystem)** - Sega Master System / Game Gear / SG-1000 emulator and debugger with embedded MCP server for macOS, Windows, Linux, BSD and RetroArch.
 - **[renderdoc-mcp](https://github.com/JiaboLi-GitHub/renderdoc-mcp)** - An MCP server for RenderDoc: Empowering AI assistants to analyze GPU frame captures and debug graphics pipelines.
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** - Free Blender MCP server and add-on: 741 typed tools for AI-assisted 3D modeling, sculpting, rigging, animation and rendering in a running Blender 3.6-5.3. Works with Claude, Codex, Cursor and other MCP clients. Tested on Windows; macOS contributor-tested; Linux community-tested.
-- **[tw-legal-rag](https://github.com/aa0101181514/tw-legal-rag)** - Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,294 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.
+- **[tw-legal-rag](https://github.com/aa0101181514/tw-legal-rag)** - Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,296 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。可連接 Claude、ChatGPT、Gemini CLI、Codex 等 AI 工具；免費使用，需登入帳號。Taiwan legal MCP server & CLI: judgments, statutes, agency rulings and verifiable citations.
 - **[mcp-code-graph](https://github.com/diffbot/mcp-code-graph)** - MCP Server for code graph analysis and visualization by CodeGPT
 - **[cross-code-organizer](https://github.com/mcpware/cross-code-organizer)** - Cross-Code Organizer (formerly Claude Code Organizer): cross-harness config dashboard for Claude Code, Codex CLI, MCP servers, skills, memories, agents, sessions, security scanning, context budget, and backups.
 - **[mcp-server](https://github.com/e2b-dev/mcp-server)** - Giving Claude ability to run code with E2B via MCP (Model Context Protocol)
@@ -782,12 +1061,12 @@
 - **[claude-code-tool-manager](https://github.com/tylergraydev/claude-code-tool-manager)** - GUI app to manage MCP servers for Claude Code
 - **[omni-macos](https://github.com/hanxiao/omni-macos)** - Search your Mac by meaning: documents, code, photos, recordings and videos, in any language. A native macOS app that runs entirely on Apple silicon, with a command line and MCP server for AI agents.
 - **[kiln](https://github.com/instruktlabs/kiln)** - Build and revise procedural 3D assets with your coding agent. Local MCP server, CLI and TypeScript engine with rendered review, editable source and GLB export.
-- **[mcpsnoop](https://github.com/kerlenton/mcpsnoop)** - Wireshark for MCP. A transparent proxy between your AI client and MCP server. Watch every call live in your terminal, fail CI on what it finds, export OpenTelemetry spans.
+- **[mcpsnoop](https://github.com/kerlenton/mcpsnoop)** - Catch breaking changes in MCP servers before you ship. Record real sessions, replay them in CI, and inspect every call in your terminal.
 - **[profitmaker](https://github.com/suenot/profitmaker)** - Crypto trading terminal on SolidJS 2: 100+ exchanges, your own widgets and modules, HTTP API, CLI and an MCP server for AI agents. Hosted or self-hosted.
 - **[cheap-ag](https://github.com/muaaz9329/cheap-ag)** - 50x your usage with cheap-ag. Opus/Astra plans, a dirt-cheap model writes every line, and tests decide what ships. Your $20 plan stops hitting limits. One MCP server for Claude Code & Codex.
 - **[tilth](https://github.com/jahala/tilth)** - Smart code reading for humans and AI agents. Definitions, callers, dependencies and function-level diffs from tree-sitter. One binary, no index. MCP server + CLI. Install: cargo install tilth or npx tilth
 - **[mcp-omnisearch](https://github.com/spences10/mcp-omnisearch)** - 🔍 A Model Context Protocol (MCP) server providing unified access to multiple search engines (Tavily, Brave, Kagi, Exa), AI tools (Kagi FastGPT, Exa, Linkup), and content extraction services (Firecrawl, Tavily, Kagi). Includes GitHub search. All through a single interface.
-- **[servicenow-mcp](https://github.com/aartiq/servicenow-mcp)** - NowAIKit: The #1 AI App for ServiceNow. 500+ tools and 40 AI skills for Claude, ChatGPT, Microsoft Copilot and Teams, Claude Code, Cursor and VS Code. Hosted connector with per-user sign-in at mcp.nowaikit.com, or run the MCP server yourself from npm. Free and source available.
+- **[servicenow-mcp](https://github.com/aartiq/servicenow-mcp)** - NowAIKit: the #1 ServiceNow MCP server and AI app. 500+ tools and 40 AI skills for Claude, ChatGPT, Microsoft Copilot and Teams, Claude Code, Grok Build (Cursor) and VS Code. Hosted connector with per-user sign-in at mcp.nowaikit.com, or run the MCP server yourself from npm. Free and source available.
 - **[canvas-mcp](https://github.com/vishalsachdev/canvas-mcp)** - Canvas LMS MCP server — up to 102 tools and 8 agent skills for students & educators. Works with Claude, Cursor, Codex, and 40+ agents.
 - **[codemogger](https://github.com/glommer/codemogger)** - Codemogger is a code indexing library and MCP server for AI coding agents
 - **[interactive-mcp](https://github.com/ttommyth/interactive-mcp)** - Vibe coding should have human in the loop! interactive-mcp: Local, cross-platform MCP server for interact with your AI Agent
@@ -807,7 +1086,7 @@
 - **[chrome-devtools-mcp](https://github.com/benjaminr/chrome-devtools-mcp)** - An MCP Server for Chrome DevTools, following the Chrome DevTools Protocol. Integrates with Claude Desktop and Claude Code.
 - **[wave-mcp](https://github.com/Tencent/wave-mcp)** - Open-source, license-free MCP server for RTL waveform debug: reads FST waveforms (VCD/FSDB auto-convert) plus a SystemVerilog netlist, with 34 tools covering driver analysis, value/X tracing, pass-fail waveform diff, a browser wave viewer the agent drives, and pre-simulation static analysis.
 - **[knowledge-rag](https://github.com/lyonzin/knowledge-rag)** - Local RAG server for Claude Code, Cursor and other MCP clients: hybrid BM25 + vector search with cross-encoder reranking on by default, 13 MCP tools, 33 file types including code, re-indexing on file changes. One Python process with embedded ChromaDB and FastEmbed ONNX: no Docker, database server or API key; offline after the first model download.
-- **[Kiln](https://github.com/codeofaxel/Kiln)** - 3D printer MCP server for ChatGPT, Claude and any AI app. In ChatGPT's plugin directory and Claude's connector directory. Your AI designs, checks and prints objects on Bambu Lab, Creality, Prusa, Elegoo, Klipper, OctoPrint and more. Open source. Also works with Gemini, GitHub Copilot, Codex, Cursor, Grok and Hermes. Branch, merge and undo designs.
+- **[Kiln](https://github.com/codeofaxel/Kiln)** - 3D printing MCP server and skill. Your AI agent designs a 3D model, checks it, then prints it on your 3D printer or gets it mailed to you. Text to CAD and STL files, with version control for every design. Bambu Lab MCP, Klipper MCP and OctoPrint MCP server in one. For Claude, ChatGPT, GitHub Copilot, Codex and more.
 - **[olcli](https://github.com/aloth/olcli)** - Overleaf CLI - pull, push, sync, compile LaTeX projects from your terminal. Git remote helper, MCP server for AI agents, and TypeScript library.
 - **[mcp-git-ingest](https://github.com/adhikasp/mcp-git-ingest)** - A Model Context Protocol (MCP) server that helps read GitHub repository structure and important files.
 - **[dsh-baton](https://github.com/JialaoLiu/dsh-baton)** - Pass the baton from Claude Code, Codex or Antigravity to a local DeepSeek Harness. An MCP server that hands off tasks and brings the result back.
@@ -842,3 +1121,12 @@
 - **[integrate-mcp-with-copilot](https://github.com/skills/integrate-mcp-with-copilot)** - Learn how to use MCP Servers with GitHub Copilot
 - **[squeez](https://github.com/claudioemmanuel/squeez)** - Hook-based token compressor for 7 AI CLI hosts (Claude Code, Copilot CLI, OpenCode, Gemini CLI, Codex CLI, Pi, Hermes). Up to 95% bash compression, signature-mode for code reads, cross-call dedup, MCP server, self-teaching protocol. Zero runtime deps.
 - **[zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server)** - MCP server for the complete Zabbix API - 256 tools, Zabbix 5.0 to 8.0, multi-server, OAuth 2.1 + bearer auth, admin portal, PDF reports. Works with ChatGPT, Claude, VS Code, Codex, JetBrains and any MCP client.
+- **[superdesk](https://github.com/superdesk-one/superdesk)** - AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts
+- **[shrink-anything](https://github.com/EL4CTEO/shrink-anything)** - Find dead code, unused dependencies and assets across 25 languages. Review the diff, run your tests on a copy and undo changes from the CLI or your AI coding agent. Includes an MCP server.
+- **[folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp)** - Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。
+- **[mcp-inspector](https://github.com/alekseevgrigory/mcp-inspector)** - Mcp Inspector is a debugging tool that connects to MCP servers and shows the tools and resources each one exposes.
+- **[make-mcp](https://github.com/Ilhamyildiz62/make-mcp)** - Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Developers building Model Context Protocol integrations.
+- **[playwright-mcp](https://github.com/banerjee-xin623/playwright-mcp)** - Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and screenshot capture. Developers building agent workflows.
+- **[prod-code](https://github.com/alex09x/prod-code)** - Remote code intelligence and build server for AI coding agents via MCP: semantic navigation, safe refactoring, builds and tests on remote nodes.
+- **[blenderwright](https://github.com/HoldMyBeer-gg/blenderwright)** - MCP server for Blender. Hundreds of tools for modeling, materials, rendering and more over a signed local socket, raw Python off by default. Works with Claude, Cursor, Codex, Ollama, llama.cpp, or any MCP client.
+- **[codebase-memory-mcp-pro](https://github.com/win4r/codebase-memory-mcp-pro)** - Community fork of DeusData/codebase-memory-mcp (MIT) — incremental-reindex CALLS-edge fix + 9 integrated upstream PRs. Pure-C code knowledge-graph MCP server.

@@ -516,7 +516,7 @@
         "name": "app.qiksy/bridge",
         "title": "Qiksy Bridge",
         "description": "Browser MCP for the Chrome you already have open, via the free Qiksy Bridge extension.",
-        "version": "1.91.0",
+        "version": "1.95.0",
         "website": "https://qiksy.app/qa-copilot/",
         "source": "MCP Registry",
         "repository": null
@@ -615,7 +615,7 @@
         "name": "app.tabrunner/tabrunner",
         "title": "TabRunner",
         "description": "Give browser tasks to TabRunner, an agent in your own Chrome that uses your logins.",
-        "version": "0.25.1",
+        "version": "0.26.0",
         "website": "https://tabrunner.app",
         "source": "MCP Registry",
         "repository": null
@@ -882,6 +882,402 @@
         "repository": null
     },
     {
+        "name": "ai.3drise/studio",
+        "title": "3DRise",
+        "description": "Build and edit interactive 3D scenes for the web, live in the 3DRise browser studio.",
+        "version": "1.0.0",
+        "website": "https://3drise.ai/connect",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "app.gamehive/gamehive",
+        "title": "GameHive",
+        "description": "Publish browser games from a chat: free hosting, multiplayer, leaderboards and saves.",
+        "version": "2.1.0",
+        "website": "https://gamehive.app",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.quickpeek/quickpeek",
+        "title": "QuickPeek",
+        "description": "Turn a URL into a narrated demo video: real browser walkthrough, AI voiceover, captions burned in.",
+        "version": "1.2.9",
+        "website": "https://quickpeek.co",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.staticbox/browser",
+        "title": "StaticBox",
+        "description": "Hosted Chrome for AI agents to test your own sites. Stays signed in; you approve and watch live.",
+        "version": "1.0.4",
+        "website": "https://staticbox.co/mcp?ref=mcp_registry",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "co.yougame/yougame",
+        "title": "YouGame",
+        "description": "Publish a browser game on YouGame: the build rules, the leaderboard SDK, pre-upload checks.",
+        "version": "1.0.0",
+        "website": "https://yougame.co/plugin",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.3dorchard/orchard-cad",
+        "title": "Orchard CAD",
+        "description": "Free browser parametric 3D CAD your AI drives: plan, build, check, FEA. For 3D printing and CNC.",
+        "version": "0.2.0",
+        "website": "https://3dorchard.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.abackaudio/aback-audio",
+        "title": "Aback Audio",
+        "description": "Find browser audio tools, read their guides, and plan the bitrate that fits a size limit.",
+        "version": "1.0.0",
+        "website": "https://abackaudio.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.aentix/tools",
+        "title": null,
+        "description": "Search Aentix's browser-based online tools and get tool URLs.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentinfraindex/agent-infra-index",
+        "title": "Agent Infra Index",
+        "description": "Directory and dated benchmarks for AI agent infrastructure: sandboxes, browsers, memory, MCP.",
+        "version": "1.1.1",
+        "website": "https://agentinfraindex.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.agentrxi.mcp/agentrxi",
+        "title": "AgentRXI",
+        "description": "232 pay-per-call agent tools: LLMs, search, browser, OCR, media, vision, email. x402 USDC.",
+        "version": "1.0.0",
+        "website": "https://agentrxi.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.alekseialeinikov/site",
+        "title": null,
+        "description": "Read-only MCP server for Aleksei Aleinikov's Cloud/AI articles, CV profile & browser tools.",
+        "version": "1.0.2",
+        "website": "https://www.alekseialeinikov.com/en",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.allthepossibles/pulse",
+        "title": "Pulse",
+        "description": "Core Web Vitals (LCP, INP, CLS) per URL from the Chrome UX Report, with daily checks on Pro.",
+        "version": "1.0.0",
+        "website": "https://pulse.allthepossibles.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.altesim/esim",
+        "title": "Alt eSIM",
+        "description": "Search & buy travel data eSIMs — Stripe link, QR+LPA. USD. No browser login.",
+        "version": "0.42.0",
+        "website": "https://altesim.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.amni-scient/cad",
+        "title": "Amni-CAD",
+        "description": "Free browser CAD your AI can drive: parametric parts, stress and flow checks, STEP/STL/3MF export.",
+        "version": "1.0.0",
+        "website": "https://amni-scient.com/cad",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.anlander/sim",
+        "title": "anlander SIM",
+        "description": "Search & buy travel data eSIMs — Stripe link, QR+LPA. HKD. No browser login.",
+        "version": "0.206.131",
+        "website": "https://sim.anlander.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.apikeg/live-page",
+        "title": "API Keg — Live Page Browser Checks",
+        "description": "Read pages in a real browser: text, errors, hidden text, layout, releases, changes and brand.",
+        "version": "1.0.0",
+        "website": "https://live-page.apikeg.com/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.appvibed/marketplace",
+        "title": "AppVibed",
+        "description": "Find and buy app templates, React components and browser games, within limits the owner sets.",
+        "version": "1.1.0",
+        "website": "https://appvibed.com/for-agents",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.arbitapi/agent",
+        "title": "Arbit Agent",
+        "description": "Hosted browser agent: runs web tasks in a real browser, 1.9s median step. 100 free credits.",
+        "version": "0.5.0",
+        "website": "https://agent.arbitapi.com/developers",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.astoraholding/games",
+        "title": "Astorax Games",
+        "description": "Free browser games and traditional Moroccan games: search, how to play, full rules.",
+        "version": "1.0.0",
+        "website": "https://game.astoraholding.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.atagon/kogiqa-mcp",
+        "title": "kogiQA MCP Web Browser",
+        "description": "This web browser has been designed to help your agent debug and develop complex web applications.",
+        "version": "1.3.29",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.audioparcel/audioparcel",
+        "title": "AudioParcel – Audio Trim & Export Guide",
+        "description": "Plan audio trims, choose an export format, and open AudioParcel's browser editor or playable demo.",
+        "version": "1.0.0",
+        "website": "https://audioparcel.com/developers/mcp/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.authyouragent/mcp",
+        "title": "Auth Your Agent",
+        "description": "Act for a person on websites: sandboxed browser, phone approvals, saved logins, scheduled plans.",
+        "version": "0.3.46",
+        "website": "https://authyouragent.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bizcraw/bizcraw",
+        "title": "Bizcraw",
+        "description": "Web scraping and AI sales workspace with scoped CRM, scraping, knowledge and sales workflow tools.",
+        "version": "1.1.0",
+        "website": "https://bizcraw.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.blurfaceinvideo/faceblur",
+        "title": "FaceBlur Guidance",
+        "description": "Read-only guidance on blurring faces and removing metadata with FaceBlur's free browser tools.",
+        "version": "1.0.0",
+        "website": "https://blurfaceinvideo.com/agents.md",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bot403/bot403",
+        "title": "Bot403",
+        "description": "Invisible bot shield for HTML forms: the browser solves a proof of work and your server checks it.",
+        "version": "1.2.0",
+        "website": "https://bot403.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.botproxy/mcp",
+        "title": "BotProxy",
+        "description": "Web access for AI agents: fetch pages from other countries, run Chrome, find out why a page fails.",
+        "version": "1.0.0",
+        "website": "https://botproxy.com/docs#mcp-server",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.breadboardhub/circuits",
+        "title": "breadboardhub circuits",
+        "description": "Check, simulate and design electronic circuits, with a link to run each one live in the browser.",
+        "version": "1.9.0",
+        "website": "https://www.breadboardhub.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browsebridge/browse-bridge",
+        "title": "Browse Bridge",
+        "description": "Let AI agents observe and control Chrome tabs you explicitly share via Browse Bridge.",
+        "version": "1.0.0",
+        "website": "https://browsebridge.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browsejet/browser",
+        "title": "BrowseJet",
+        "description": "Cloud browser for AI agents behind logins: saved logins, Live View, 2FA human handoff.",
+        "version": "0.4.0",
+        "website": "https://browsejet.com/docs",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browser-use/browser-use",
+        "title": null,
+        "description": "Stealth browser infrastructure for AI agents: run web tasks, fill forms, extract data.",
+        "version": "1.0.12",
+        "website": "https://browser-use.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browser302/browser302-remote-mcp",
+        "title": "Browser302 23-Tool Cloud Browser & C++ Chromium 159 Stealth MCP",
+        "description": "23-tool Streamable-HTTP MCP: C++ Chromium 159, 0 Runtime.enable, -99.82% AXTree, ISP IP & Ed25519.",
+        "version": "0.6.0",
+        "website": "https://browser302.com/guides/",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browserforest/browser-forest",
+        "title": null,
+        "description": "Undetectable cloud browser sessions for AI agents and scrapers. Navigate, extract, click, captcha.",
+        "version": "1.0.0",
+        "website": "https://browserforest.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browserpair/browserpair",
+        "title": "BrowserPair",
+        "description": "Let AI agents work in your own signed-in Chrome, with approvals and verified results.",
+        "version": "1.1.0",
+        "website": "https://browserpair.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browsersolver/mcp",
+        "title": "BrowserSolver",
+        "description": "Unlock, render, crawl and screenshot any website — anti-bot bypass and technology detection through…",
+        "version": "0.1.0",
+        "website": "https://www.browsersolver.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browserssh/browser-ssh",
+        "title": null,
+        "description": "Scoped, audited SSH exec, sessions, and SFTP on your saved servers without exposing credentials",
+        "version": "1.0.0",
+        "website": "https://browserssh.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browsertones/guitar-sounds",
+        "title": "BrowserTones Guitar Sounds",
+        "description": "Build and refine guitar amp and effects settings. Get a free browser link to try the sound.",
+        "version": "1.0.1",
+        "website": "https://browsertones.com/agent-guide.html",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.browsewiz/mcp",
+        "title": "BrowseWiz",
+        "description": "Connects Claude Code to the BrowseWiz browser extension: browser agent, Google Sheets and Calendar",
+        "version": "0.2.0",
+        "website": "https://browsewiz.com/docs/chat-plugins-and-tools/claude-code",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.canopy-io/account",
+        "title": "Canopy account",
+        "description": "Every Canopy public API operation as a tool, run as you after a browser sign-in or on an API key.",
+        "version": "1.0.0",
+        "website": "https://canopy-io.com/docs/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.cheapaiapi.mcp/app-store-review-intelligence",
+        "title": "App Store, Google Play & Chrome Store Intel",
+        "description": "Extract Apple App Store, Google Play, and Chrome Web Store reviews and pain-point clusters.",
+        "version": "1.0.0",
+        "website": "https://apify.com/red_homeland/app-store-review-intelligence",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.checkwebsitenow/checker",
+        "title": "CheckWebsiteNow",
+        "description": "Check if a website is down, explain browser errors and score agent readability (MCP, WebMCP).",
+        "version": "1.6.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chrome-stats/chrome-stats",
+        "title": "Chrome-Stats",
+        "description": "Extension and app analytics across Chrome, Edge, Firefox, Google Play, and the Apple App Store.",
+        "version": "1.0.0",
+        "website": null,
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.chrometrends/catalog",
+        "title": "ChromeTrends",
+        "description": "Research Chrome extensions, compare competitors and track changes in users, ratings and permissions.",
+        "version": "1.1.0",
+        "website": "https://chrometrends.com/chrome-extension-mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.claudecodegames/claude-code-games",
+        "title": "Claude Code Games",
+        "description": "Free browser games made with Claude and other AI tools, plus games to play with Claude in chat.",
+        "version": "1.0.0",
+        "website": "https://claudecodegames.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.clawhard/border",
+        "title": "Border",
+        "description": "Debug CORS: send the real preflight, get Chrome's exact error and the headers that fix it.",
+        "version": "1.0.0",
+        "website": "https://border.clawhard.com",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "microsoft/playwright-mcp",
         "title": "playwright-mcp",
         "description": "Playwright MCP server",
@@ -889,7 +1285,7 @@
         "website": "https://github.com/microsoft/playwright-mcp",
         "source": "GitHub",
         "repository": "https://github.com/microsoft/playwright-mcp",
-        "stars": 41460,
+        "stars": 41587,
         "language": "TypeScript"
     },
     {
@@ -900,7 +1296,7 @@
         "website": "https://github.com/tonhowtf/omniget",
         "source": "GitHub",
         "repository": "https://github.com/tonhowtf/omniget",
-        "stars": 15103,
+        "stars": 15123,
         "language": "Rust"
     },
     {
@@ -911,7 +1307,7 @@
         "website": "https://github.com/hangwin/mcp-chrome",
         "source": "GitHub",
         "repository": "https://github.com/hangwin/mcp-chrome",
-        "stars": 12602,
+        "stars": 12601,
         "language": "TypeScript"
     },
     {
@@ -922,7 +1318,7 @@
         "website": "https://github.com/BrowserMCP/mcp",
         "source": "GitHub",
         "repository": "https://github.com/BrowserMCP/mcp",
-        "stars": 7547,
+        "stars": 7556,
         "language": "TypeScript"
     },
     {
@@ -933,7 +1329,7 @@
         "website": "https://github.com/agent-infra/sandbox",
         "source": "GitHub",
         "repository": "https://github.com/agent-infra/sandbox",
-        "stars": 6508,
+        "stars": 6515,
         "language": "Python"
     },
     {
@@ -944,7 +1340,7 @@
         "website": "https://github.com/epiral/bb-browser",
         "source": "GitHub",
         "repository": "https://github.com/epiral/bb-browser",
-        "stars": 6263,
+        "stars": 6267,
         "language": "TypeScript"
     },
     {
@@ -955,7 +1351,7 @@
         "website": "https://github.com/executeautomation/mcp-playwright",
         "source": "GitHub",
         "repository": "https://github.com/executeautomation/mcp-playwright",
-        "stars": 5684,
+        "stars": 5687,
         "language": "TypeScript"
     },
     {
@@ -966,7 +1362,7 @@
         "website": "https://github.com/Manavarya09/design-extract",
         "source": "GitHub",
         "repository": "https://github.com/Manavarya09/design-extract",
-        "stars": 5404,
+        "stars": 5435,
         "language": "JavaScript"
     },
     {
@@ -977,7 +1373,7 @@
         "website": "https://github.com/strelov1/freehire",
         "source": "GitHub",
         "repository": "https://github.com/strelov1/freehire",
-        "stars": 4174,
+        "stars": 4240,
         "language": "Go"
     },
     {
@@ -988,7 +1384,7 @@
         "website": "https://github.com/Mouseww/anything-analyzer",
         "source": "GitHub",
         "repository": "https://github.com/Mouseww/anything-analyzer",
-        "stars": 4004,
+        "stars": 4014,
         "language": "TypeScript"
     },
     {
@@ -999,7 +1395,7 @@
         "website": "https://github.com/browserbase/mcp-server-browserbase",
         "source": "GitHub",
         "repository": "https://github.com/browserbase/mcp-server-browserbase",
-        "stars": 3396,
+        "stars": 3397,
         "language": "TypeScript"
     },
     {
@@ -1010,7 +1406,7 @@
         "website": "https://github.com/zhizhuodemao/js-reverse-mcp",
         "source": "GitHub",
         "repository": "https://github.com/zhizhuodemao/js-reverse-mcp",
-        "stars": 3165,
+        "stars": 3173,
         "language": "TypeScript"
     },
     {
@@ -1021,7 +1417,7 @@
         "website": "https://github.com/sol1560/Captae",
         "source": "GitHub",
         "repository": "https://github.com/sol1560/Captae",
-        "stars": 2644,
+        "stars": 2673,
         "language": "Rust"
     },
     {
@@ -1043,8 +1439,8 @@
         "website": "https://github.com/anomalyco/browse",
         "source": "GitHub",
         "repository": "https://github.com/anomalyco/browse",
-        "stars": 1634,
-        "language": "TypeScript"
+        "stars": 1681,
+        "language": "Rust"
     },
     {
         "name": "wangrongding/SuperHive",
@@ -1054,7 +1450,7 @@
         "website": "https://github.com/wangrongding/SuperHive",
         "source": "GitHub",
         "repository": "https://github.com/wangrongding/SuperHive",
-        "stars": 1098,
+        "stars": 1104,
         "language": "TypeScript"
     },
     {
@@ -1065,7 +1461,7 @@
         "website": "https://github.com/vstorm-co/agenticos",
         "source": "GitHub",
         "repository": "https://github.com/vstorm-co/agenticos",
-        "stars": 1098,
+        "stars": 1107,
         "language": "Python"
     },
     {
@@ -1076,7 +1472,7 @@
         "website": "https://github.com/buggregator/server",
         "source": "GitHub",
         "repository": "https://github.com/buggregator/server",
-        "stars": 1090,
+        "stars": 1091,
         "language": "Go"
     },
     {
@@ -1087,7 +1483,7 @@
         "website": "https://github.com/jae-jae/fetcher-mcp",
         "source": "GitHub",
         "repository": "https://github.com/jae-jae/fetcher-mcp",
-        "stars": 1087,
+        "stars": 1088,
         "language": "TypeScript"
     },
     {
@@ -1098,7 +1494,7 @@
         "website": "https://github.com/arwidcool/BetterSPICE",
         "source": "GitHub",
         "repository": "https://github.com/arwidcool/BetterSPICE",
-        "stars": 878,
+        "stars": 896,
         "language": "Rust"
     },
     {
@@ -1142,7 +1538,7 @@
         "website": "https://github.com/taybenlor/runno",
         "source": "GitHub",
         "repository": "https://github.com/taybenlor/runno",
-        "stars": 775,
+        "stars": 777,
         "language": "TypeScript"
     },
     {
@@ -1153,7 +1549,7 @@
         "website": "https://github.com/Hacker-Valley-Media/Interceptor",
         "source": "GitHub",
         "repository": "https://github.com/Hacker-Valley-Media/Interceptor",
-        "stars": 718,
+        "stars": 871,
         "language": "TypeScript"
     },
     {
@@ -1175,7 +1571,7 @@
         "website": "https://github.com/oss-invisible/playwright_mcp",
         "source": "GitHub",
         "repository": "https://github.com/oss-invisible/playwright_mcp",
-        "stars": 571,
+        "stars": 572,
         "language": "Python"
     },
     {
@@ -1186,7 +1582,7 @@
         "website": "https://github.com/LTplus-AG/ifc-lite",
         "source": "GitHub",
         "repository": "https://github.com/LTplus-AG/ifc-lite",
-        "stars": 551,
+        "stars": 558,
         "language": "TypeScript"
     },
     {
@@ -1208,7 +1604,7 @@
         "website": "https://github.com/jdcodes1/facebook-marketplace-mcp",
         "source": "GitHub",
         "repository": "https://github.com/jdcodes1/facebook-marketplace-mcp",
-        "stars": 507,
+        "stars": 510,
         "language": "TypeScript"
     },
     {
@@ -1219,7 +1615,7 @@
         "website": "https://github.com/merajmehrabi/puppeteer-mcp-server",
         "source": "GitHub",
         "repository": "https://github.com/merajmehrabi/puppeteer-mcp-server",
-        "stars": 491,
+        "stars": 490,
         "language": "TypeScript"
     },
     {
@@ -1263,7 +1659,7 @@
         "website": "https://github.com/guaardvark/guaardvark",
         "source": "GitHub",
         "repository": "https://github.com/guaardvark/guaardvark",
-        "stars": 430,
+        "stars": 440,
         "language": "Python"
     },
     {
@@ -1296,7 +1692,7 @@
         "website": "https://github.com/Mistgate/mistgate",
         "source": "GitHub",
         "repository": "https://github.com/Mistgate/mistgate",
-        "stars": 359,
+        "stars": 361,
         "language": "Go"
     },
     {
@@ -1340,7 +1736,7 @@
         "website": "https://github.com/imshaikot/browsentic",
         "source": "GitHub",
         "repository": "https://github.com/imshaikot/browsentic",
-        "stars": 339,
+        "stars": 342,
         "language": "TypeScript"
     },
     {
@@ -1373,7 +1769,7 @@
         "website": "https://github.com/Tencent/wave-mcp",
         "source": "GitHub",
         "repository": "https://github.com/Tencent/wave-mcp",
-        "stars": 319,
+        "stars": 320,
         "language": "Python"
     },
     {
@@ -1395,7 +1791,7 @@
         "website": "https://github.com/VikashLoomba/MCP-Server-Playwright",
         "source": "GitHub",
         "repository": "https://github.com/VikashLoomba/MCP-Server-Playwright",
-        "stars": 298,
+        "stars": 297,
         "language": "JavaScript"
     },
     {
@@ -1406,7 +1802,7 @@
         "website": "https://github.com/furyteamtop/fury-antidetect-browser",
         "source": "GitHub",
         "repository": "https://github.com/furyteamtop/fury-antidetect-browser",
-        "stars": 297,
+        "stars": 300,
         "language": "TypeScript"
     },
     {
@@ -1419,5 +1815,16 @@
         "repository": "https://github.com/mldsveda/PyScrappy",
         "stars": 268,
         "language": "Python"
+    },
+    {
+        "name": "banerjee-xin623/playwright-mcp",
+        "title": "playwright-mcp",
+        "description": "Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and screenshot capture. Developers building agent workflows.",
+        "version": null,
+        "website": "https://github.com/banerjee-xin623/playwright-mcp",
+        "source": "GitHub",
+        "repository": "https://github.com/banerjee-xin623/playwright-mcp",
+        "stars": 449,
+        "language": "Rust"
     }
 ]

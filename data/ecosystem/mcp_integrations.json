@@ -27,6 +27,24 @@
         "repository": null
     },
     {
+        "name": "com.bestaithings/best-ai-things",
+        "title": "Best AI Things directory",
+        "description": "Search and compare hand-reviewed AI tools by pricing, platforms, API, and MCP support.",
+        "version": "1.0.0",
+        "website": "https://bestaithings.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
+        "name": "com.bestaithings/directory",
+        "title": "Best AI Things directory",
+        "description": "Search and compare 460+ hand-reviewed AI tools by pricing, platforms, API, MCP support, and more.",
+        "version": "1.0.0",
+        "website": "https://bestaithings.com/mcp",
+        "source": "MCP Registry",
+        "repository": null
+    },
+    {
         "name": "choyiny/saasmail",
         "title": "saasmail",
         "description": "Self-hosted email server for SaaS teams on Cloudflare Workers with WebMCP support",

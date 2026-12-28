@@ -1,6 +1,6 @@
 # Browser Automation
 
-147 catalog entries.
+192 catalog entries.
 
 - **[AgentUtility Browser Workflow](https://mcp.agentutility.ai/browser-workflow/)** - MCP server for the @agentutility browser-workflow cluster — pay-per-call x402 tools, no API keys…
 - **[Bumblebeez](https://bumblebeez.ai/go/dir-mcpregistry?to=billing)** - Cloud browser for Claude, ChatGPT, Cursor. Take over for logins and 2FA. 25-cent credit, no card.
@@ -100,6 +100,50 @@
 - **[Go Bananas](https://gobananas.co/connect)** - Make, change, play and share browser games by describing them.
 - **[co.instantreply/mcp](https://www.instantreply.co/mcp)** - AI access to InstantReply WhatsApp, Instagram, and Messenger inboxes, with browser pairing.
 - **[InternationalCall.co International Calling & Dialing](https://internationalcall.co/pricing)** - Call any phone abroad from a browser: numbers offices give callers abroad, how to dial, live prices.
+- **[3DRise](https://3drise.ai/connect)** - Build and edit interactive 3D scenes for the web, live in the 3DRise browser studio.
+- **[GameHive](https://gamehive.app)** - Publish browser games from a chat: free hosting, multiplayer, leaderboards and saves.
+- **[QuickPeek](https://quickpeek.co)** - Turn a URL into a narrated demo video: real browser walkthrough, AI voiceover, captions burned in.
+- **[StaticBox](https://staticbox.co/mcp?ref=mcp_registry)** - Hosted Chrome for AI agents to test your own sites. Stays signed in; you approve and watch live.
+- **[YouGame](https://yougame.co/plugin)** - Publish a browser game on YouGame: the build rules, the leaderboard SDK, pre-upload checks.
+- **[Orchard CAD](https://3dorchard.com)** - Free browser parametric 3D CAD your AI drives: plan, build, check, FEA. For 3D printing and CNC.
+- **[Aback Audio](https://abackaudio.com/)** - Find browser audio tools, read their guides, and plan the bitrate that fits a size limit.
+- **com.aentix/tools** - Search Aentix's browser-based online tools and get tool URLs.
+- **[Agent Infra Index](https://agentinfraindex.com)** - Directory and dated benchmarks for AI agent infrastructure: sandboxes, browsers, memory, MCP.
+- **[AgentRXI](https://agentrxi.com)** - 232 pay-per-call agent tools: LLMs, search, browser, OCR, media, vision, email. x402 USDC.
+- **[com.alekseialeinikov/site](https://www.alekseialeinikov.com/en)** - Read-only MCP server for Aleksei Aleinikov's Cloud/AI articles, CV profile & browser tools.
+- **[Pulse](https://pulse.allthepossibles.com)** - Core Web Vitals (LCP, INP, CLS) per URL from the Chrome UX Report, with daily checks on Pro.
+- **[Alt eSIM](https://altesim.com)** - Search & buy travel data eSIMs — Stripe link, QR+LPA. USD. No browser login.
+- **[Amni-CAD](https://amni-scient.com/cad)** - Free browser CAD your AI can drive: parametric parts, stress and flow checks, STEP/STL/3MF export.
+- **[anlander SIM](https://sim.anlander.com)** - Search & buy travel data eSIMs — Stripe link, QR+LPA. HKD. No browser login.
+- **[API Keg — Live Page Browser Checks](https://live-page.apikeg.com/)** - Read pages in a real browser: text, errors, hidden text, layout, releases, changes and brand.
+- **[AppVibed](https://appvibed.com/for-agents)** - Find and buy app templates, React components and browser games, within limits the owner sets.
+- **[Arbit Agent](https://agent.arbitapi.com/developers)** - Hosted browser agent: runs web tasks in a real browser, 1.9s median step. 100 free credits.
+- **[Astorax Games](https://game.astoraholding.com)** - Free browser games and traditional Moroccan games: search, how to play, full rules.
+- **kogiQA MCP Web Browser** - This web browser has been designed to help your agent debug and develop complex web applications.
+- **[AudioParcel – Audio Trim & Export Guide](https://audioparcel.com/developers/mcp/)** - Plan audio trims, choose an export format, and open AudioParcel's browser editor or playable demo.
+- **[Auth Your Agent](https://authyouragent.com)** - Act for a person on websites: sandboxed browser, phone approvals, saved logins, scheduled plans.
+- **[Bizcraw](https://bizcraw.com)** - Web scraping and AI sales workspace with scoped CRM, scraping, knowledge and sales workflow tools.
+- **[FaceBlur Guidance](https://blurfaceinvideo.com/agents.md)** - Read-only guidance on blurring faces and removing metadata with FaceBlur's free browser tools.
+- **[Bot403](https://bot403.com/docs/mcp)** - Invisible bot shield for HTML forms: the browser solves a proof of work and your server checks it.
+- **[BotProxy](https://botproxy.com/docs#mcp-server)** - Web access for AI agents: fetch pages from other countries, run Chrome, find out why a page fails.
+- **[breadboardhub circuits](https://www.breadboardhub.com)** - Check, simulate and design electronic circuits, with a link to run each one live in the browser.
+- **[Browse Bridge](https://browsebridge.com)** - Let AI agents observe and control Chrome tabs you explicitly share via Browse Bridge.
+- **[BrowseJet](https://browsejet.com/docs)** - Cloud browser for AI agents behind logins: saved logins, Live View, 2FA human handoff.
+- **[com.browser-use/browser-use](https://browser-use.com)** - Stealth browser infrastructure for AI agents: run web tasks, fill forms, extract data.
+- **[Browser302 23-Tool Cloud Browser & C++ Chromium 159 Stealth MCP](https://browser302.com/guides/)** - 23-tool Streamable-HTTP MCP: C++ Chromium 159, 0 Runtime.enable, -99.82% AXTree, ISP IP & Ed25519.
+- **[com.browserforest/browser-forest](https://browserforest.com)** - Undetectable cloud browser sessions for AI agents and scrapers. Navigate, extract, click, captcha.
+- **[BrowserPair](https://browserpair.com)** - Let AI agents work in your own signed-in Chrome, with approvals and verified results.
+- **[BrowserSolver](https://www.browsersolver.com)** - Unlock, render, crawl and screenshot any website — anti-bot bypass and technology detection through…
+- **[com.browserssh/browser-ssh](https://browserssh.com)** - Scoped, audited SSH exec, sessions, and SFTP on your saved servers without exposing credentials
+- **[BrowserTones Guitar Sounds](https://browsertones.com/agent-guide.html)** - Build and refine guitar amp and effects settings. Get a free browser link to try the sound.
+- **[BrowseWiz](https://browsewiz.com/docs/chat-plugins-and-tools/claude-code)** - Connects Claude Code to the BrowseWiz browser extension: browser agent, Google Sheets and Calendar
+- **[Canopy account](https://canopy-io.com/docs/mcp)** - Every Canopy public API operation as a tool, run as you after a browser sign-in or on an API key.
+- **[App Store, Google Play & Chrome Store Intel](https://apify.com/red_homeland/app-store-review-intelligence)** - Extract Apple App Store, Google Play, and Chrome Web Store reviews and pain-point clusters.
+- **CheckWebsiteNow** - Check if a website is down, explain browser errors and score agent readability (MCP, WebMCP).
+- **Chrome-Stats** - Extension and app analytics across Chrome, Edge, Firefox, Google Play, and the Apple App Store.
+- **[ChromeTrends](https://chrometrends.com/chrome-extension-mcp)** - Research Chrome extensions, compare competitors and track changes in users, ratings and permissions.
+- **[Claude Code Games](https://claudecodegames.com)** - Free browser games made with Claude and other AI tools, plus games to play with Claude in chat.
+- **[Border](https://border.clawhard.com)** - Debug CORS: send the real preflight, get Chrome's exact error and the headers that fix it.
 - **[playwright-mcp](https://github.com/microsoft/playwright-mcp)** - Playwright MCP server
 - **[omniget](https://github.com/tonhowtf/omniget)** - The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.
 - **[mcp-chrome](https://github.com/hangwin/mcp-chrome)** - Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.
@@ -149,3 +193,4 @@
 - **[MCP-Server-Playwright](https://github.com/VikashLoomba/MCP-Server-Playwright)** - MCP server for browser automation using Playwright
 - **[fury-antidetect-browser](https://github.com/furyteamtop/fury-antidetect-browser)** - Free, open-source anti-detect browser. A Chromium 158 fork that spoofs the fingerprint in C++ rather than with injected JavaScript, with per-profile personas and proxies, a built-in MCP server for AI assistants, and a self-hostable team server with per-project access. No seats, no per-profile pricing, no telemetry.
 - **[PyScrappy](https://github.com/mldsveda/PyScrappy)** - Adaptive Python web scraping toolkit + MCP server for AI agents. Self-healing selectors that survive site changes, TLS-fingerprint stealth to bypass anti-bot filters, CSS/XPath parsing, and 24 built-in scrapers, clean, structured, LLM-ready data from any URL.
+- **[playwright-mcp](https://github.com/banerjee-xin623/playwright-mcp)** - Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web navigation, form filling and screenshot capture. Developers building agent workflows.

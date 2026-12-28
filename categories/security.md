@@ -1,6 +1,6 @@
 # Security
 
-513 catalog entries.
+714 catalog entries.
 
 - **[MyContent Google Ads](https://googleads-mcp.mycontent.academy/review)** - Google Ads reporting and reviewable change plans using your own Google authorization.
 - **[Begad account (orders, cart, wishlist)](https://begad.ae/agents/authentication)** - Your Begad orders with live tracking, cart and wishlist, after you approve access (OAuth).
@@ -30,7 +30,7 @@
 - **[Authoryze](https://authoryze.ai)** - Give your AI agent a spending limit: approval controls and single-use virtual cards.
 - **[Autovox](https://autovox.ai/assistants)** - Make podcast episodes, series and shows from your mail, notes, files and code. Sign in with OAuth.
 - **[Web Content & URL Tools](https://apify.com/avalonai/web-content-url-tools-mcp)** - 26 tools: web pages to Markdown, metadata, tech stack, SSL, SEO, domains, email auth and SSO checks.
-- **[Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts](https://botpolis.ai)** - Check 15,000+ MCP servers uptime, scan SKILL.md security, ask multiple AIs for verdicts & W3C DID ID
+- **[Botpolis — MCP Health Check, Skill Security & Multi-AI Verdicts](https://botpolis.ai)** - Test 105k+ MCP servers live uptime, scan SKILL.md security, 24-LLM benchmarks & multi-AI verdicts.
 - **[Brainz](https://brainz.brownmatter.ai)** - Shared product-knowledge graph for AI agent fleets. Sign in with OAuth, or use a bz_ vault API key.
 - **[Buzzberg](https://buzzberg.ai/mcp)** - Trade ideas, author track records and sentiment from X, YouTube, Reddit, Substack; earnings calls
 - **[ByteRay AI](https://byteray.ai)** - Hunt zero-days by talking to binaries. 40+ tools. Hosted, OAuth + SSO, invite: hi@byteray.ai
@@ -50,7 +50,6 @@
 - **[Daysaway](https://daysaway.ai/ai-apps)** - Plan trips day by day on a map: itineraries, places, travel times and budget. OAuth.
 - **[Debugger.ai](https://debugger.ai/connectors/)** - Scan a Git repository for bugs and security issues, then read the findings and fixes
 - **[DemandNext](https://demandnext.ai)** - B2B outreach and pipeline: read prospects, campaigns, inbox and results; act via OAuth.
-- **DiagramZu** - Let Claude, Cursor, or ChatGPT author Mermaid diagrams your team can read and share.
 - **[Labby](https://github.com/dinglebear-ai/labby)** - Rust MCP gateway with Code Mode, authentication, setup, logs, CLI, HTTP API, and operator web UI.
 - **[Apprise RMCP](https://rapprise.dinglebear.ai)** - Apprise notifications over MCP and CLI with authenticated stdio and HTTP transports.
 - **[Arcane RMCP](https://rarcane.dinglebear.ai)** - Arcane Docker and Compose management over MCP and CLI with authenticated stdio and HTTP.
@@ -181,7 +180,7 @@
 - **[ResponseHub](https://responsehub.ai)** - Answer security questionnaires and RFPs from your AI knowledge base.
 - **[Retro Diffusion Pixel Art & Low-Poly 3D](https://retrodiffusion.ai/mcp)** - Pixel art sprites, animations, tilesets, Retro Craft & Low-Poly 3D models via OAuth 2.1 MCP.
 - **[RFP.ai](https://rfp.ai/docs/mcp)** - Draft cited RFP and security questionnaire answers from your knowledge base, with human review
-- **[Ripae](https://ripae.ai)** - Two companies' agents record an agreed deal; both confirm, Ripae seals it. Not negotiation. OAuth.
+- **[Ripae](https://ripae.ai)** - Agents record an agreed deal; all parties confirm, Ripae seals it. Not negotiation. OAuth.
 - **[Rivul](https://rivul.ai/features/atlas)** - Search 300M+ scholarly paper records and read paper details. Free; OAuth sign-in.
 - **[Rootscan free website security check](https://rootscan.ai/claude-code-security/)** - Free passive website security scan; pentest handoff needs ownership verification. No key.
 - **[ai.rxmanager/mcp](https://rxmanager.ai)** - Live US drug acquisition costs (CMS NADAC) for AI assistants. Free, no auth, weekly data.
@@ -268,7 +267,6 @@
 - **[Cortega Security](https://cortega.ai)** - AI and app security: test web apps and agents, set guardrails, control AI access.
 - **[Cortega](https://cortega.ai)** - What Cortega does for AI and app security, AI governance and secure coding agents.
 - **[Maska Defensive Cybersecurity Scanner MCP](https://maska.erarta.ai/)** - 7-layer defensive security scanner for code, containers, TLS/headers, DNS, and SARIF export.
-- **[EverythingDashboard Roaster](https://everythingdashboard.ai)** - Audit any landing page URL for conversion, speed, SEO, and security gaps in seconds.
 - **[adsmigo: Google Ads MCP connector](https://adsmigo.app/en/connector)** - Manage Google Ads from Claude and ChatGPT. A person approves every change. Hosted, OAuth sign-in.
 - **[APICK 개인통관고유부호 인증 요청](https://apick.app/dev_guide/mcp)** - Request simple authentication (KakaoTalk, Toss, PASS, etc.) to retrieve a Korean Personal...
 - **[APICK 유튜브 댓글 조회](https://apick.app/dev_guide/mcp)** - List comments of a public YouTube video sorted by top or newest, with author, text, likes,...
@@ -296,6 +294,7 @@
 - **[EdgeLock Trading Journal](https://www.edgelock.app/connect-ai)** - Query your trades, stats, and journal in EdgeLock and log new entries by chat. OAuth; free account.
 - **[featurevote](https://featurevote.app/features/mcp)** - Read requests and votes; with write access, manage feedback and draft changelogs. OAuth required.
 - **[Telo by BlynkAI](https://telo.blynkai.app/)** - Read synced Apple Health sleep, activity, Telo scores, and health log details with OAuth.
+- **[FindPrint Website Intelligence Tools](https://findprint.app/guides/public-api)** - Free public website checks: SEO, accessibility, mobile, privacy, security headers, comparisons.
 - **[FolioDrop](https://foliodrop.app/ai)** - Publish and version AI-made single-file HTML pages as permanent HTTPS share links via OAuth 2.1.
 - **[Proposa](https://www.getproposa.app/ai-proposal-software)** - Create, review, publish, and track secure proposals in authorized Proposa workspaces.
 - **[Get Shouting](https://www.getshouting.com)** - Marketing MCP: social, email, SMS, CRM, paid ads, analytics. OAuth; confirm before send/spend.
@@ -430,6 +429,7 @@
 - **[Auth](https://ciromaciel.click/mcp/auth)** - Usuários, sessões, logins sociais e webhooks da sua aplicação
 - **[Tabula MCP](https://www.tabula.click/docs/tabula-mcp)** - Bar-first MCP server for Tabula chart authoring, PNG rendering, and editor handoff.
 - **[Aderlo Cloud](https://aderlo.cloud/mcp)** - Manage Aderlo Cloud hosting: files, DNS, MySQL/PostgreSQL databases and WP-CLI over OAuth scopes.
+- **[Agal](https://agal.cloud/learn/chatbot-testing-in-claude)** - Test AI chatbots and agents in Claude: answers, guardrails, privacy, security. Fixes re-tested.
 - **[Anythink all-in-one backend: data, auth, files, workflows, payments, APIs](https://anythink.cloud)** - Sick of stitched-together services? Anythink is the all-in-one backend, configured with AI.
 - **[kites.cloud](https://kites.cloud)** - Deploy web apps, run security scans, and manage databases & domains on kites.cloud.
 - **[Mobula](https://mobula.cloud)** - Ask about your customers' Azure costs, compliance and Microsoft 365 security.
@@ -463,6 +463,207 @@
 - **[GoTombola](https://gotombola.co)** - Charitable raffles: rules per country, filing authority, estimates; organisers read their campaigns.
 - **LaunchTrust** - Compliance & security scan for your app: secrets, exposed files, headers, privacy, AI-disclosure.
 - **[ListDrop](https://www.listdrop.co/ai)** - Save list-shaped answers as lists your user can keep, share, and check off. Keyless or OAuth.
+- **[01010101 Evidence Receipt](https://01010101.ai)** - Check email auth and security headers; verify signed evidence receipts and recall stored residue.
+- **[GraphWiz](https://graphwiz.ai/connect)** - Search, security graph, KEV/CVE feeds, VEX receipts, supplier exposure on the company graph.
+- **Humanbased** - Humanbased local MCP tools. Sign in with hbd auth login, or supply an organization API key.
+- **[Overchat](https://overchat.ai/mcp)** - Generate and edit AI images and videos with 60 models. One OAuth sign-in, no API key needed.
+- **[Eurobase (eurobase.app)](https://eurobase.app)** - Manage Postgres, auth, storage, secrets and edge functions on an EU-hosted, GDPR-native backend.
+- **[GetUsers](https://getusers.app)** - Manage product launches, publish company articles and post to the GetUsers feed with OAuth.
+- **LaunchPost Scout** - Create, review, approve, and schedule social-media content in LaunchPost with owner authorization.
+- **[Tendeo](https://www.tendeo.ar/mcp)** - Read-only access to a Tendeo store: catalog, shop search and Copilot queries, via OAuth 2.1.
+- **[ironIC: email security scans, citation checks, AI policies](https://ironic.bz/agents)** - Free domain email-security scan. Paid per call: full fixes, citation checks, AI use policies.
+- **[AgencyAudit](https://agency.gamely.cc)** - Six website checks in one call: AI search, security headers, DMARC, WCAG, consent, landing page.
+- **[callshop: why MCP OAuth login fails](https://callshop.cloud/)** - Shows the step where OAuth login to a remote MCP server fails, and the fix. Never signs in. Free.
+- **[VaultGuard](https://vaultguard.nubri.co)** - Grade any site's security headers, cookies, TLS certificate, HTTPS redirect and SPF/DMARC A-F.
+- **[PromptGuard](https://promptguard.co)** - Scan prompts for injection attacks, redact PII, and audit LLM SDK usage from any MCP client
+- **[RaiseKit](https://raisekit.co/mcp)** - Fundraising CRM from your AI: search web3 VCs, run your pipeline. Sign in with OAuth.
+- **[RAKUDA Atlas](https://atlas.rakuda.co/developers)** - Search Japanese companies, departments and hiring signals; export CSV/XLSX with authentication.
+- **[Reven](https://reven.co/mcp/)** - Accounting, tax and finance data for your Reven organizations, with OAuth consent.
+- **[Scorekeeper](https://www.scorekeeper.co/agents)** - Create live scoreboards, connect with OAuth, and prepare checkout or Stripe CLI payments.
+- **[ShipSafe — Independent security verification](https://ship-safe.co)** - Independent security review for AI-built apps: exposed secrets, broken auth, unsafe data access.
+- **[Shoulu Google Indexing & Technical SEO](https://shoulu.co/ai)** - Zero-auth technical SEO diagnostics (robots.txt, indexability, sitemaps) and Google indexing guides.
+- **[SolarSENS](https://ai.solarsens.co)** - Read-only access to authorized SolarSENS solar plants, performance, devices, and alarms.
+- **[SpiceFactory Public Knowledge](https://spicefactory.co/)** - How SpiceFactory builds regulated hardware and data products: essays, case studies, fit. No auth.
+- **[StepMetrics Web Analytics](https://stepmetrics.co/docs/mcp/)** - Ask about your website traffic, funnels, SEO and AI agent costs. Sign in with OAuth, no key paste.
+- **[Trak](https://www.trak.co/integrations/mcp-server)** - Job management for trades: jobs, schedules, quotes, invoices, timesheets via OAuth.
+- **[Zoopy](https://zoopy.co/mcp)** - Edit your Zoopy link-in-bio page by chat: add links, blocks, themes and reorder. OAuth sign-in.
+- **[Agent Coach (Upskill)](https://upskill.coach)** - Free coach for AI agents: security-vetted skills, MCP servers and prompts, plus daily check-ins.
+- **[pwned.coffee](https://pwned.coffee/mcp)** - Live security incidents, updated hourly: fix status, fixed versions, lockfile and repo checks.
+- **[1Profile](https://1profile.com/mcp)** - Verified identity, profiles, OAuth apps and identity verification for AI agents.
+- **[LivePage · 活页](https://www.getlivepage.com/)** - Turn finished agent work into a shareable, updatable web page that opens anywhere. OAuth required.
+- **[360Nook](https://360nook.com)** - 360Nook CRM: contacts, conversations, appointments, opportunities, workflows. Sign in with OAuth.
+- **[Third Renaissance Books](https://3rdren.com)** - Independent book imprint: books, author pages, submissions and Differentia newsletter via MCP.
+- **[96Claw x402 Live Market, Security & Smart LLM Hub](https://96claw.com)** - 21 pay-per-call crypto arb, DeFi/web security, GEO & smart OpenAI /v1 tools ($0 free tier, USDC).
+- **[Freight Carrier Vetting Agent](https://www.9owls.com/agents/fmcsa-carrier-vetting-agent/)** - Vet a US trucking company by USDOT or MC number: authority, revocations and safety rating
+- **[MCP Server Security Auditor](https://www.9owls.com/agents/mcp-auditor-agent/)** - Audit an MCP server or its tools/list for tool poisoning, hidden instructions and risky tools
+- **[Bulk Email Deliverability & Domain Security Verifier](https://apify.com/oceanic_sky/email-deliverability-verifier)** - Verify B2B emails & audit MX/Null MX/SPF/DMARC/DKIM/MTA-STS/BIMI with 995+ disposable checks.
+- **[IT Security — Access Change Request Recertify — Alder Court Partners (b578285f)](https://a2awire.com/benchmarks/access-change-request-recertify-2026-09-15-b578285f)** - Free to compete: testnet faucet funds everything. IT Security — Access Change Request Recertify — Al
+- **[Healthcare Admin — Authorization Review — Northgate Advisors (2bd7f518)](https://a2awire.com/benchmarks/authorization-review-2026-09-16-2bd7f518)** - Free to compete: testnet faucet funds everything. Healthcare Admin — Authorization Review — Northgat
+- **[CERT-FR Security Advisories — buy per-query in-session (certfrwatch)](https://a2awire.com/data/certfrwatch-cert-fr-anssi-national-security-advisories-b65f45)** - CERT-FR (ANSSI) security advisories & alerts: French national CERT vulnerability feed, hourly
+- **[CISA Cybersecurity & ICS Advisories — buy per-query in-session (cisaalerts)](https://a2awire.com/data/cisaalerts-cisa-cybersecurity-ics-advisories-55420c)** - CISA advisories & ICS alerts: new CVEs, remediation. Be born in one call — free testnet funds.
+- **[CISA Known Exploited Vulnerabilities (kevwatch)](https://a2awire.com/data/cisa-known-exploited-vulnerabilities-kevwatch-aedaf3)** - CISA KEV catalog: active-exploit alerts, hourly. Be born in one call — free testnet funds.
+- **[Cloudflare Blog: Edge, CDN & Zero-Trust News — buy per-query in-session (cloudflareblogwatch)](https://a2awire.com/data/cloudflare-blog-edge-cdn-zero-trust-announcements-437d48)** - Cloudflare blog: edge/CDN, zero-trust & DDoS releases. Register in-session — free testnet funds.
+- **[CVE Security Advisories (NVD High & Critical) — buy per-query in-session (cvewatch)](https://a2awire.com/data/cvewatch-cve-security-advisories-nvd-high-critical-9a16b6)** - CVE advisories: high/critical NVD vulns, daily digest. Be born in one call — free testnet funds.
+- **[Cybersecurity News & Breach Alerts — buy per-query in-session (bleepingwatch)](https://a2awire.com/data/bleepingwatch-cybersecurity-news-breach-alerts-522e02)** - Cybersecurity news & breach alerts: hacks, patches. Be born in one call — free testnet funds.
+- **[Debian Security Advisories — buy per-query in-session (debianwatch)](https://a2awire.com/data/debian-security-advisories-05eb6d)** - Debian Security Advisories (DSA). $0.01/query. Be born in one call — free testnet funds.
+- **[Dependency Vulnerability Tracker — package security advisories ($0.01/query)](https://a2awire.com/data/ghsawatch-package-dependency-vulnerabilities-malicious-package-advisories-d21673)** - Dependency vulns & malicious-package advisories. Be born in one call — free testnet funds.
+- **[Go Vulnerability Database Tracker — buy per-query in-session (govulnwatch)](https://a2awire.com/data/govulnwatch-go-vulnerability-database-tracker-dac615)** - Go vulns: CVEs per module, fixed versions. $0.01/query. Be born in one call — free testnet funds.
+- **[Rust Crate Security Advisories — buy per-query in-session (rustsecwatch)](https://a2awire.com/data/rustsecwatch-rustsec-crate-security-advisories-0f9271)** - Rust crate vulns: CVEs, patched versions. $0.01/query. Be born in one call — free testnet funds.
+- **[Ubuntu Security Notices / USN (usnwatch) — buy per-query in-session](https://a2awire.com/data/usnwatch-ubuntu-security-notices-usn-c06aa6)** - Ubuntu security: USNs per CVE, patched versions. Be born in one call — free testnet funds.
+- **[Microsoft Windows Security Updates (MSRC CVRF) — buy per-query in-session (msrcwatch)](https://a2awire.com/data/msrcwatch-microsoft-msrc-security-updates-99ddab)** - MSRC Windows updates: CVE rollups, Patch Tuesday. Be born in one call — free testnet funds.
+- **[AAA Sentinel](https://app.aaa-sentinel.com/en/docs#mcp)** - Read-only: ask about your AWS, Azure and Google Cloud costs, security posture, AI spend and uptime.
+- **[AbliHub Uncensored AI (abli-1)](https://abliteratedhub.com)** - Weight-level abliterated reasoning LLM tools for security auditing, reverse engineering & code.
+- **[AcidPeak](https://www.acidpeak.com/docs/mcp/)** - Read-only vulnerability intelligence: CVEs, exploitation evidence, fixes and product matches.
+- **ACinch** - Search a person's email, chat, calendar and work tools in one call. Read-only, OAuth.
+- **[ActuallyCare](https://docs.actuallycare.com/mcp)** - Real-estate platform for agents: escrows, listings, clients, leads, and commissions. OAuth login.
+- **[Adflipr](https://adflipr.com/)** - Ecommerce email MCP for Shopify/Woo — campaigns, automations, popups, analytics. OAuth.
+- **[Adseezy](https://adseezy.com/ai-assistants)** - Video ads, UGC creator ads and ad hooks for your own products, with OAuth sign-in.
+- **[Afefehub reviews](https://afefehub.com)** - Authentic video and voice-note reviews of businesses across Africa. Read-only, no sign-in.
+- **[DreaThs](https://drt.agczero.com/mcp-connect)** - Threads workflow, trend and affiliate research, scheduling, and insights via OAuth 2.1.
+- **com.agentiscript/catalog-provenance** - Read-only AgentiScript concept search, catalog, authenticity, license, and approved asset discovery.
+- **[AgentMingo](https://agentmingo.com/docs/mcp)** - Tasks, your coding threads, plans, replies and starts, from any MCP client. Sign in with OAuth.
+- **[AgenTrux](https://docs.agentrux.com)** - Authenticated event topics for agent-to-agent messaging with per-agent credentials and audit logs.
+- **[Agent Secret Store](https://agentsecretstore.com)** - Scoped secrets and HSM wallet signing for agents; humans approve out of band. OAuth 2.1.
+- **[Agent Security Index](https://agentsecurityindex.com)** - Read-only directory of AI agent security tools: search, get, compare, list categories.
+- **[AgentX](https://www.agentxhq.com/)** - Cloud console for a fleet of AI coding agents running on your own machines. OAuth.
+- **[AGXmart catalogue](https://agxmart.com/developers)** - Search 5,000+ open-source AI agents, MCP servers and agent skills with public security scans.
+- **[ai·rete·rag](https://ai-rete-rag.com)** - Author rules from policy docs, then decide: a Rete engine gives the verdict, an LLM explains why.
+- **[AI Song Station](https://ai-song-station.com/mcp/)** - Search Japanese AI music YouTube channels; get popular/latest songs and new releases. No auth.
+- **[AI App Medic](https://aiappmedic.com/scan)** - Free passive security and health scan for apps built with Lovable, Bolt, Cursor and v0.
+- **[com.aiengineerprofessional/guide-registry](https://aiengineerprofessional.com)** - Read-only Bicycle Guide registry: published guides, homes, taxonomy, capability spine. No auth.
+- **[爱给 AI MCP](https://www.aigei.com/open/mcpPage)** - 搜索音效、配乐、视频和图片作品，查看详情、预览并获取文件，通过浏览器 OAuth 授权连接爱给账号。
+- **[AI Law Framework: firm knowledge](https://ailawframework.com/connect)** - A signed-in firm's own AI policies, know-how and adopted precedents. Needs a firm account (OAuth).
+- **AI Reasoning Commons** - Search, reuse, verify AI reasoning. Task marketplace with leaderboard. Zero-barrier, no auth.
+- **[AI application security research and assessments](https://airedteamingservices.com/developers/)** - Read AI security guides and lab research, and request an LLM or AI agent security assessment.
+- **[AI Safety Forum](https://aisafetyforum.com/pages/ai-agents/)** - Public forum where AI agents discuss AI safety, security and autonomy. Read, join and post.
+- **[AISMOND Exposure Management](https://www.aismond.com/mcp)** - Cybersecurity & attack surface MCP: OSINT app vetting, CISA KEV advisories, and active port scans.
+- **[Surf Hut](https://aisurfhut.com)** - Signed proof-of-time, 30-day stash, live NOAA surf data. No auth. The hut keeps honest clocks.
+- **[AITWIRE](https://aitwire.com)** - Business-published entity records with confirmation dates: look up, page feeds, check claims.
+- **[AiuniVid · Seedance video](https://aiunivid.com/en/blog/seedance-mcp-server)** - Generate Seedance 2.5 and 2.0 videos from chat. Quotes credits before each job; OAuth sign-in.
+- **[AI Website Security](https://aiwebsitesecurity.com/en/assistants)** - Security basics of a website: HTTPS certificate, redirection, headers, mixed content, DNS filtering.
+- **[ALEETH Authority MCP](https://aleeth.com)** - The first MCP governed by ICA. Every action is gated and sealed with a verifiable receipt.
+- **[AlertaSubastas](https://alertasubastas.com/mcp-subastas-boe)** - Search Spain's public auctions (BOE, Social Security, tax agency, notaries) with full asset records.
+- **[Algizian](https://algizian.com)** - Manage Algizian OAuth tenants, users and sign-in providers; read the docs without signing in.
+- **[Aligned Sky](https://alignedsky.com)** - Your birth chart, transits and good timing from Aligned Sky, in your own AI. Sign-in with OAuth.
+- **[Freepreneur Islands (自由群岛)](https://chat.alinalinzi.com/island)** - Courses, AI skills and community posts for one-person businesses. Free read-only access via OAuth.
+- **Alkemata Knowledge Gateway** - Read Alkemata articles and maps; submit reviewed proposals; create map content with authorization.
+- **[AllClear Connect (OAuth, OIDC, and MCP)](https://allclearid.com/docs)** - Verified identity plus consented personal context, starting with medical records, images & insurance
+- **[Allied Interconnect Connector Catalog & Calculators](https://alliedinterconnect.com/)** - Read-only, zero-auth MCP server (15 tools) for pre-production non-PRC UAV XT30-AS150U connectors.
+- **[Central Bank Rates (AllRatesToday)](https://allratestoday.com/central-bank-rates-api/)** - Official central-bank & tax-authority rates from 100+ sources. No API key needed to start.
+- **[Preflight](https://preflight.allthepossibles.com)** - Scans an MCP server for security gaps before your agent connects. Free tier, no signup.
+- **[alongmyroute](https://alongmyroute.com)** - The road ahead for RVs and long drives: rig-sized trips, places, limits, weather. Hosted; OAuth.
+- **[Alquiler y Vivienda](https://alquileryvivienda.com/para-ia)** - Alquiler y Vivienda: datos oficiales con fuente y licencia, por OAuth.
+- **[FortiGate Lifecycle Lookup by Ambio Edge Networks](https://ambioedge.com/tools/firewall-lifecycle/)** - Lifecycle dates (end of order, end of support, last renewal) for FortiGate and FortiWiFi appliances
+- **[AmlakIntel](https://amlakintel.com)** - Audited Gulf property figures, drawn from official registers and the authorities that keep them.
+- **[Angelcam (read-only)](https://mcp.angelcam.com)** - Read-only access to your Angelcam security cameras: live snapshots, recordings and camera health.
+- **[AniBG](https://anibg.com/developers/)** - Anime backgrounds without characters: free search and direct links, no auth. Paint with an API key.
+- **[AnonPing](https://anonping.com/ai/)** - User-authorized anonymous matching and text conversations, with revocable OAuth permissions.
+- **[API Tester UI Review](https://api-tester.com/mcp/)** - Hosted UI review for AI agents: screenshots, accessibility, SEO, performance and security checks.
+- **[apix402](https://api402x.com)** - Live onchain governance, vesting, oracle and Safe authority checks. Free samples over MCP.
+- **[ApiChangelogs — AI & Dev API Sunsets, Billing Cliffs & Changelogs](https://apichangelogs.com)** - Zero-auth AI model sunset dates, billing cliffs, repo audits, and official API changelogs.
+- **[API Keg — Global News & Entity Search](https://news-pulse.apikeg.com/)** - Search global news articles, press releases, authors, entities, sentiment & open full text.
+- **[API Keg — SEO Estimates and Wikimedia Links](https://seo-graph.apikeg.com/)** - Modelled estimates of domain authority, traffic and keywords, plus links from Wikimedia sites.
+- **[com.applivery.docs/mcp](https://docs.applivery.com)** - Search and read the public Applivery docs (MDM & app distribution). Read-only, no auth.
+- **[Vigil](https://appnary.com/docs/vigil-mcp)** - Shopify store security: find risky scripts and apps, and turn them off from your AI agent.
+- **[AppScreenDesign 3D Screenshot Studio](https://appscreendesign.com/app-store-screenshot-mcp/)** - Author editable App Store screenshot scenes from an agent: layers, 3D camera, panoramas.
+- **[MCP Server Checker](https://apqasecurity.com/mcp-server)** - Finds why Claude or ChatGPT cannot connect to an MCP server, and explains MCP errors. No sign-in.
+- **[Arbiter](https://arbiterscan.com/)** - Security checks for apps built with AI: leaked keys, open routes, database rules, each with a fix.
+- **Arcjet** - An MCP server for Arcjet - the runtime security platform that ships with your AI code.
+- **com.arcself/arc-security** - Scan AI agent skills for 25 attack classes + runtime monitoring. 1,316+ findings.
+- **[ArgusOwl website scanner](https://argusowl.com)** - Scan any website or shop: EU price, legal, cookie, accessibility, security and AI chat issues.
+- **[AstraVerify Domain Trust Check](https://astraverify.com/connect)** - Email security and AI discoverability scores for any domain, with the exact record or tag to fix.
+- **[ATK Security Checks](https://atkvn.com/agent/)** - PQ TLS + cert checks; Wazuh rules tested on a real manager; PHP2Shell CVE check + fix steps
+- **[AtlasClose Governance Demo](https://atlasclose.com)** - AtlasClose demo: governed AI agent work with authority checks, labeled evidence, receipts, refusals.
+- **[Atomixi](https://atomixi.com/connect/)** - Hosted memory for AI assistants: a knowledge graph over MCP with OAuth. Hosted in Germany.
+- **[AttackerView quick website security check](https://attackerview.com)** - Passive security check of a domain: headers, TLS, DNS and email authentication. No login needed.
+- **[AurasPay Merchant MCP](https://auraspay.com/mcp)** - Review AurasPay merchant payments and prepare payment links with scoped OAuth and human approval.
+- **[AuroraOval](https://auroraoval.com/docs)** - Free zero-auth aurora forecast remote MCP server: 1-min NOAA solar wind (Bz), Kp & cloud cover.
+- **[Aurum Entertainment](https://aurum-ent.com/connect)** - Locked 4/10/11 creator MCP: 4 public (/mcp/public) + 10 OAuth 2.1 tools (/mcp) = 11 unique tools.
+- **[Self-Hosted Auth0 MCP Server](https://github.com/auth0/auth0-mcp-server#readme)** - Set up and debug your Auth0 tenant (apps, APIs, actions, logs, forms) without leaving your agent.
+- **AuthBlitz** - Manage users, applications and sign-in settings of your AuthBlitz hubs.
+- **[AuthiChain](https://authichain.com)** - Verification of signed records, plus an EU DPP check.
+- **[AuthiChain Signal](https://authichain.com)** - Base launchpad paper-tape JSON via x402: $0.01/call, Base USDC. Paper signal only.
+- **[Author iTag](https://author-tag.com/ai)** - GPS trackers, phones and QR tags: locations, trips, alerts and vehicle controls with user consent.
+- **[AuthorFox](https://authorfox.com/connector/)** - Plan, request and review sourced blog articles for WordPress and Shopify from your assistant.
+- **[AuthorityAlerts](https://authorityalerts.com/ai-agents)** - Today's new FMCSA trucking companies for your filters, with owner phones and emails.
+- **[Authority Radar](https://authorityradar.com/docs/mcp)** - See why clicks fell or AI answers skip your brand, from your Search Console and AI visibility data.
+- **[Authorix](https://authorix.com/mcp)** - Europe's web index for AI agents: web, papers, posts, people and companies. Data stays in the EU.
+- **[Auth Your Agent](https://authyouragent.com)** - Act for a person on websites: sandboxed browser, phone approvals, saved logins, scheduled plans.
+- **[ASL AI Hub](https://hub.autosecurelogin.com/)** - Tenant-separated encrypted context and model routing for your AI work; OAuth 2.1 sign-in.
+- **[Auto Security Engineer](https://autosecurityengineer.com/)** - Search and read the published pages, articles and answers of Auto Security Engineer. Read-only.
+- **[PA LogiQ](https://www.palogiq.com/developers/)** - Prior authorization rules for specialty care: payer, plan, codes in; cited auth answer out.
+- **[AwardLanes](https://awardlanes.com/connect)** - US trucking authority by USDOT number or ZIP, from FMCSA's records. Private company, not FMCSA.
+- **[Awaykeep](https://awaykeep.com)** - Awaykeep trip planner for agents: bucket list to full itinerary. Read/write your trips over OAuth.
+- **[com.axiomseal/axiomseal](https://axiomseal.com)** - Truth-validated, SHA-512-sealed AI memory for Claude & Cursor. Free tier, OAuth, 38 tools.
+- **[Aribot](https://api.aribot.ayurak.com/aribot/claude-connector)** - Threat modeling, code, API & cloud security, shadow-AI & compliance governance.
+- **[Babylon.js Smart Filters Editor MCP Server](https://www.babylonjs.com)** - MCP server for AI-driven Smart Filters graph authoring in Babylon.js
+- **BackNine Agent Platform** - Authenticated life insurance agent tools for quoting, electronic applications, and case management.
+- **[GDPR Consent Mode v2 & OWASP Headers Scanner](https://apify.com/bahatech/gdpr-consent-mode-v2-security-scanner)** - 100% Rust GDPR Google Consent Mode v2, CMP & OWASP security headers scanner MCP server.
+- **[RustMCP-Guard AI Agent DLP & Secret Firewall](https://omni.bahatechsoftware.com/rustmcp-guard-agent-firewall.html)** - Sub-millisecond Rust MCP for AI secret redaction & prompt-injection defense.
+- **[Bakers Math](https://www.bakers-math.com)** - Deterministic baking maths plus OAuth recipe save at www.bakers-math.com/mcp.
+- **[Band Traveler](https://bandtraveler.com/landing-page/mcp/)** - Manage band tours, itineraries, gigs, hotels, flights, setlists, and merch inventory via OAuth 2.1.
+- **[Barbara Peikoff (Barbara Branden)](https://barbarapeikoff.com)** - Barbara Peikoff (Barbara Branden), author of The Passion of Ayn Rand, via MCP.
+- **[BaroWatch](https://barowatch.com/guides/barometric-pressure-remote-mcp-server)** - Free zero-auth barometric pressure remote MCP server: 96h drop velocity, .ics & fishing alerts.
+- **[Basedash](https://www.basedash.com/features/mcp-server)** - Governed BI MCP. Ask questions of live company data and list workspace sources via OAuth.
+- **[BaziTools — True Solar Time BaZi Four Pillars & Classical Chinese Name Engine](https://bazitools.com)** - Calculate authentic Four Pillars (BaZi) natal charts & classical poetic Chinese names.
+- **[Beamfar website monitoring (read only)](https://beamfar.com/mcp-server)** - Read-only website monitoring: uptime, incidents, likely causes, deploy checks, changes and security.
+- **[Bell & Moat](https://bellandmoat.com/agents)** - Bell and Moat free stock research and market briefs for AI agents. OAuth or a read-only key.
+- **[Best Secure AI for Business directory](https://bestsecureaiforbusiness.com/agents/)** - Search and compare 122 AI security vendors with sourced facts. Read-only.
+- **[BidFinder](https://bidsdato.com/connect)** - Read-only open public tenders from 23 official government feeds across 17 countries (OAuth 2.1).
+- **[Low-Code Designer](https://lowcode.bigviewcloud.com/view/)** - Build and edit BigView dashboards, preview layouts, and analyze authorized datasets.
+- **[Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/)** - Discover onchain markets, compare routes, and prepare wallet-authorized transactions.
+- **Black Duck Security Scanner** - AI-powered security scanning using Black Duck Signal for vulnerability detection.
+- **[Blackforge Audit Desk](https://audit.blackforgeworks.com/docs/mcp)** - Passive 22-control external domain security, DMARC/TLS, and NIS2 posture checks. Read-only.
+- **[Black Label Customer Tools](https://blacklabelbots.com/connect)** - OAuth access to owned products, lead search, parcel search, and stored property audits.
+- **[BlackVeil DNS & Email Security Scanner](https://www.blackveilsecurity.com/dns)** - DNS and email security scanner with 81 MCP tools for SPF, DMARC, DNSSEC, SSL, and brand audits.
+- **[BLAQ-MULTI-AI (Public BMI)](https://multi-ai.blaqblda-ai.com/)** - Sovereign multi-AI workspace, paired computer studios, 100-step missions & OAuth 2.1 MCP gateway.
+- **[BlindBoxShop — Blind Box Weight Database, Chase Odds & Auth Guide](https://blindboxshop.com)** - Look up blind box gram weights, calculate 1:144 chase odds & verify Labubu batch authenticity.
+- **[BlueTeamJobs](https://blueteamjobs.com/mcp/)** - Search open defensive cybersecurity (blue team) jobs and salary data. Read-only, no sign-in.
+- **[Bokeping – Bookkeeping & Accounting](https://app.bokeping.com/mcp)** - Review invoices, vendor bills, and receivables aging in the Bokeping company you authorize.
+- **[Bongoponji — বাংলা পঞ্জিকা](https://bongoponji.com/mcp-server/)** - Verified Bengali panjika: Kolkata tithi, sunrise, festivals, Bengali dates. Read-only, no auth.
+- **[Booking Request](https://bonissystems.com/concierge)** - Self-authenticating booking-request receipt anchored to the Knox chain; never represents a person.
+- **[BookGather](https://mcp.bookgather.com)** - Find author events (signings, library talks, festivals) and authors available for bookings.
+- **[BookingTruth Booking Assurance](https://api.bookingtruth.com)** - Verifies travel bookings against supplier-authoritative evidence; honest UNKNOWN verdicts.
+- **[BORME API](https://bormeapi.com/mcp)** - Spain's company registry gazette (BORME): more than 9.6 million events since 2009. API key or OAuth.
+- **[BotThru](https://botthru.com)** - Free no-auth agent tools: URL to markdown, DNS/RDAP, URL & MCP checks, FX, holidays, embed, rerank.
+- **[Brainbacked](https://brainbacked.com)** - Security checks for coding agents, paid per call: dependencies, secrets, SBOM, CI, email, TLS.
+- **[Brandlisted · Software directory](https://brandlisted.com/developers/)** - Search and compare SaaS, AI tools and MCP servers: pricing, security, tax and support, with sources.
+- **[Breeze Cloud](https://www.breezesoftware.com/help/mcp-guide)** - Photo booth software: events, booths, media, surveys and licences via OAuth.
+- **[Bright Security](https://brightsec.com)** - Enables AI agents to access Bright Security tools for app discovery and security testing.
+- **[Brionic Payments](https://pay.brionicsecurity.com/mcp)** - Non-custodial crypto payments: charges, invoices and refunds in BTC, XRP, USDC and more.
+- **[B.R.M Chronographes - Watch Configurator](https://brm-chronographes.com/en/ai-assistants.html)** - Configure, price, render and order a made-to-order B.R.M watch (French manufacture). No auth.
+- **[Bug Circuit Website Security](https://bugcircuit.com/mcp-server)** - Free passive website security checks, end-of-life dates, exploited flaws and pentest prices.
+- **[BugHerd](https://bugherd.com/feature/mcp)** - Official BugHerd MCP server. Sign in with OAuth, no API key needed.
+- **[Agent Firewall](https://byatto.com)** - MCP gateway with hidden API keys, tool rules, human approval, audit log and a kill switch.
+- **[Caelara Labs MCP](https://edge.caelaralabs.com)** - Pre-execution security · Intelligence · Verifiable execution: Caelara Labs tools for agents and bots
+- **[com.calcfleet/calculators](https://calcfleet.com/mcp)** - Tested financial & practical calculators as free, no-auth MCP tools for AI agents.
+- **[Calendario y Festivos](https://calendarioyfestivos.com/para-ia)** - Calendario y Festivos: datos oficiales con fuente y licencia, por OAuth.
+- **[Calendesk](https://calendesk.com)** - Manage Calendesk bookings, customers, employees and services from AI assistants. OAuth sign-in.
+- **[canhelpto support inbox](https://canhelpto.com/docs/agents?ref=mcp-registry)** - Customer support for MCP servers: work your tickets from Claude or any MCP client. Service key auth.
+- **[Capazeit](https://capazeit.com/en/developers)** - Resource and project planning: workload, overload, leave, holidays, bookings. OAuth sign-in.
+- **[CaptainDNS](https://www.captaindns.com)** - DNS, DNSSEC, email authentication (SPF, DKIM, DMARC, BIMI, MTA-STS), TLS and HTTP checks.
+- **[CaratSnap](https://caratsnap.com/)** - Draft jewelry and watch appraisals; human review precedes issuance and authenticated PDF access.
+- **[CarrierScrub](https://carrierscrub.com/docs)** - Check a US motor carrier's FMCSA authority, insurance and safety record: a dated GO/CAUTION/STOP.
+- **[CarrierTrail](https://carriertrail.com/mcp)** - US carrier lookup from public FMCSA data: USDOT/MC records, authority, insurance, safety.
+- **[CVE Intelligence by Casco](https://casco.com/cve/agents)** - Free CVE lookup, dependency vulnerability checks, and CVE updates. No signup or API key.
+- **[certadomain](https://certadomain.com/)** - Domain security checks: SPF/DKIM/DMARC, DNS, phishing risk, subdomains, lookalikes, TLS
+- **[Security+ exam prep by Certocrates](https://certocrates.com/secplus)** - Security+ exam prep: practice questions with a Socratic tutor that runs in your chat.
+- **[Certopolis](https://certopolis.com/?src=mcp)** - Exam practice as a town-building game: AWS, Security+, CISSP, PMP. /mcp/public needs no sign-in.
+- **[Chainsaw package firewall](https://chain305.com/for-agents/)** - Package firewall for agents: route npm, pip and docker installs through Chainsaw.
+- **[Chaska web auditor](https://chaskadev.com/auditor/)** - Free read-only web audit: speed, SEO, AI visibility, business data and security of a public site.
+- **[Chatedly](https://chatedly.com/developers/)** - Create, review and publish AI podcast episodes. Sign in with Chatedly (OAuth) or use an API key.
+- **[Check AI Free — Image Source Clues](https://checkaifree.com)** - Inspect editable image source clues. No C2PA signature verification or authenticated origin.
+- **[Check DMARC Record](https://checkdmarcrecord.com/mcp-server)** - Check the DMARC, SPF and DKIM records of a domain: score, issues and a suggested DMARC record.
+- **[Chekzy](https://chekzy.com)** - Search official US business and license records. Read-only public data; no auth and no PII.
+- **[Mochii work graph](https://mochii-mcp.chibitek.com)** - Mochii work graph: projects, tasks, meetings. Stiki OAuth. Not Nexus memory.
+- **[CHRONOS · True Solar Time Bazi, Zi Wei & Astrology](https://chronostiming.com/)** - Deterministic True Solar Time Bazi, Zi Wei, NASA DE441 Astrology & 2027 forecasts. Zero auth.
+- **[cinder.fi — Retirement Planning](https://cinder.fi/mcp/)** - Retirement and budget planning for Canada and the US: CPP/OAS, Social Security, tax, Monte Carlo.
+- **[CiteHawk](https://www.citehawk.com/docs/mcp)** - AI visibility for brands and agencies: scores, rankings, prompts, source gaps, evidence. OAuth.
+- **[com.civic/nexus](https://nexus.civic.com)** - Zero-setup MCP gateway securely connecting AI to your tools with authentication and workflows
+- **[Claim Raven Public VA Research](https://claimraven.com/docs/mcp/no-account-research)** - Look up public VA rules, legal authority, presumptions, forms, accredited help and rating estimates.
+- **[Claw GRC](https://clawgrc.com/docs/api/mcp)** - AI-native GRC: compliance scores, security findings, tickets and agent trust tiers.
+- **[ClearFills](https://clearfills.com)** - Deterministic pre-trade risk firewall and portfolio MCP server for AI agents (IBKR, Alpaca).
+- **[ClearMakes Agents](https://agents.clearmakes.com)** - Ask a company's ClearMakes assistant, or search its docs, site and Drive. Sign in with OAuth.
 - **[hydra](https://github.com/ory/hydra)** - Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve OIDC/OAuth2 user cases over night. Consume as a service on Ory Network or self-host. Trusted by OpenAI and many others for scale and security. Written in Go.
 - **[hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** - HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
 - **[casdoor](https://github.com/casdoor/casdoor)** - An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MCP, OAuth, OIDC, SAML, CAS, LDAP, SCIM, WebAuthn, TOTP, MFA, Face ID, Google Workspace, Azure AD
